@@ -89,7 +89,7 @@ class DaoDien:
         for c, g in zip(s.ds, s.tieng):
             van = s.vans[c["van"]]
             if c["van"] != iv: iv = c["van"]; t += .5; bd = s._bat_dau(iv); pha = s._pha(iv, t - .3, bd); i, ban = bd, t; s._tieng("chuyen-canh", t - .3, -4); s._mq(t - .3, None)
-            t = max(t, ban - s._cho_som(c, g, i)); t0, t1 = t, t + g["dai"]; moc = [t0 + m for m, _ in g["moc"]]; den = c["luot"]; can = list(range(i + 1, den + 1))
+            t = max(t, ban - s._cho_som(c, g, i)); t0, t1 = t, t + g["dai"]; moc = [t0 + m for m, _ in g["moc"]]; den = max(c["luot"], i); can = list(range(i + 1, den + 1))
             if pha["loai"] != "chinh": pha = s._pha(iv, max(t0 - .28, ban), i)
             if len(can) > 12 and van.mon == s.vans[iv].mon:          # nhảy xa: hòa cảnh tới sát chỗ cần kể, không chạy hàng chục nước
                 i = den - 1; pha = s._pha(iv, max(t0 - .1, ban), i); can = list(range(i + 1, den + 1)); s._tieng("chuyen-canh", t0 - .1, -7)

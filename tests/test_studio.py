@@ -115,6 +115,13 @@ class ChuyenDong(unittest.TestCase):
     def test_nhip_trong_khoang(s):
         for k, c in cau_hinh("chuyen-dong").items():
             if isinstance(c, dict): s.assertTrue(c["khoang"][0] <= c["dung"] <= c["khoang"][1], k)
+    def test_quan_bi_an_vang_ra_cho_trong(s):
+        for ma in ("TH02", "AMS1889_LASBAU", "UP504"):
+            v = mau(ma); bc = ban_ve.BoCuc(v.mon, "ngang"); de = 0
+            for n in v.nuoc:
+                if not n.bat: continue
+                m = chuyen_dong.NuocDi(bc, dung_hinh._doi(v, n, {"t0": 0, "t1": .5}, v.the[n.stt - 1] if hasattr(n, "stt") else {}, v.the[v.nuoc.index(n) + 1])); co = set(v.the[v.nuoc.index(n) + 1]); o = n.o_bat; dich = (o[0] + round(m.van[0]), o[1] - round(m.van[1])); quanh = [(o[0] + a, o[1] + b) for a in (-1, 0, 1) for b in (-1, 0, 1) if a or b]; de += dich in co and sum(q in co for q in quanh) < 4
+            s.assertEqual(de, 0, ma)
     def test_duong_di_lien_tuc(s): x = [chuyen_dong.di(i / 200) for i in range(201)]; s.assertAlmostEqual(x[0], 0); s.assertAlmostEqual(x[-1], 1, places=6); s.assertTrue(all(0 <= b - a < .02 for a, b in zip(x, x[1:])))
     def test_dau_va_hieu_ung_tat_het_gio(s):
         bc = ban_ve.BoCuc("co-vua", "ngang"); n = ban_ve.nen_ban(bc)

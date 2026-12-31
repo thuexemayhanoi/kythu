@@ -38,7 +38,9 @@ def lam(yc, ra=None, in_ra=print):
         t = time.time(); in_ra(f"[{ten}]", flush=True)
         try: x = ham()
         except LoiStudio: raise
-        except Exception as e: raise LoiStudio(ten, f"{type(e).__name__}: {e}") from e
+        except Exception as e:
+            import traceback
+            f = traceback.extract_tb(e.__traceback__)[-1]; raise LoiStudio(ten, f"{type(e).__name__}: {e} ({Path(f.filename).name} dòng {f.lineno})") from e
         do[ten] = round(time.time() - t, 1); return x
     vans = buoc("kỳ phổ", lambda: [Van(*tim(v, yc["mon"])) for v in yc["van"]])
     if yc["mon"] and any(v.mon != yc["mon"] for v in vans): raise LoiStudio("kỳ phổ", f"mã trận không thuộc môn {yc['mon']}")

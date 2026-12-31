@@ -34,7 +34,7 @@ class Pha:
 
 
 def _doi(van, n, x, t0, t1):
-    o = n.tu[1] * 9 + n.tu[0]; return {"quan": n.quan.ma, "vai": U.VAI.get(o) if n.quan.ma == "X" else None, "bat": n.bat, "tu": n.tu, "den": n.den, "o_bat": n.o_bat, "t0": x["t0"], "t1": x["t1"], "tl0": x.get("tl0"), "tl1": x.get("tl1"), "loai": "lat" if n.lat else "phong", "xe": n.xe and (n.xe[0], n.xe[1], n.xe[2], t1[n.xe[2]])}
+    o = n.tu[1] * 9 + n.tu[0]; return {"quan": n.quan.ma, "vai": U.VAI.get(o) if n.quan.ma == "X" else None, "bat": n.bat, "tu": n.tu, "den": n.den, "o_bat": n.o_bat, "co": set(t1), "t0": x["t0"], "t1": x["t1"], "tl0": x.get("tl0"), "tl1": x.get("tl1"), "loai": "lat" if n.lat else "phong", "xe": n.xe and (n.xe[0], n.xe[1], n.xe[2], t1[n.xe[2]])}
 
 
 class DungHinh:

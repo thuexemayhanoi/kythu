@@ -80,18 +80,18 @@ class Bang:
 
     def _doc(s, ben, d):
         im, m = s._nen(ben, d["on"]); w, h = im.width // Z, im.height // Z; nv = s.nv[ben]; s._tuong(im, 50, h / 2 - 2, 32, ben); g = ImageDraw.Draw(im); T = lambda x, y, t, f, c, neo: g.text((x * Z, y * Z), t, font=f, fill=c, anchor=neo)
-        T(96, 27, nv["ten"], TT(40), tuple(nv["mau"]), "lm"); T(96, 70, (d["nguoi"] or nv["phe"]) + (" · tới lượt" if d["luot"] else ""), kh.fit(g, d["nguoi"] or nv["phe"], R, 21, 300), VANG if d["luot"] else MO, "lm")
+        T(96, 27, nv["ten"], TT(40), tuple(nv["mau"]), "lm"); ten = (d["nguoi"] or nv["phe"]) + (" · tới lượt" if d["luot"] else ""); T(96, 69, ten, kh.fit(g, ten, R, 25, 296), VANG if d["luot"] else MO, "lm")
         T(w - 24, 30, d["nuoc"], kh.fit(g, d["nuoc"], B, 32, 330), TRANG, "rm"); n = len(d["bat"])
-        if d["ghi"]: T(w - 24, 67, d["ghi"], kh.fit(g, d["ghi"], R, 22, 300), MO, "rm")
+        if d["ghi"]: T(w - 24, 67, d["ghi"], kh.fit(g, d["ghi"], R, 26, 215 if n > 8 else 270), MO, "rm")
         if n: s._quan_bat(im, d["bat"], 402 if n > 5 else 420, 26 if n > 5 else 44, 14 if n > 5 else 17, 31 if n > 5 else 37, 8)
         return s._xong(im, m)
 
     @lru_cache(60)
     def dau_de(s, tieu_de, phu, mau):
         """Tên trận cho khổ dọc, đặt trong vùng an toàn phía trên."""
-        cx = (s.bc.an_toan[0] + s.bc.an_toan[2]) // 2; h = s.o[1][1] - 8; im = Image.new("RGBA", (s.bc.w * Z, h * Z)); b = Image.new("L", im.size); g, gb = ImageDraw.Draw(im), ImageDraw.Draw(b); f = kh.fit(g, tieu_de, TT, 74, 820); y = h - 102
-        for t, ff, yy in ((tieu_de, f, y), (phu, kh.fit(g, phu, B, 27, 820), h - 28)): gb.text((cx * Z, (yy + 3) * Z), t, font=ff, fill=230, anchor="mm")
-        den = Image.new("RGBA", im.size, (0, 0, 0, 0)); den.putalpha(b.filter(ImageFilter.GaussianBlur(7 * Z))); im = Image.alpha_composite(im, den); g = ImageDraw.Draw(im); g.text((cx * Z, y * Z), tieu_de, font=f, fill=mau, anchor="mm"); g.text((cx * Z, (h - 28) * Z), phu, font=kh.fit(g, phu, B, 27, 820), fill=TRANG, anchor="mm")
+        cx = (s.bc.an_toan[0] + s.bc.an_toan[2]) // 2; h = s.o[1][1] - 8; phu = _vua_dong(phu, 26, 760); im = Image.new("RGBA", (s.bc.w * Z, h * Z)); b = Image.new("L", im.size); g, gb = ImageDraw.Draw(im), ImageDraw.Draw(b); f = kh.fit(g, tieu_de, TT, 74, 820); y = h - 102
+        for t, ff, yy in ((tieu_de, f, y), (phu, kh.fit(g, phu, B, 30, 760), h - 28)): gb.text((cx * Z, (yy + 3) * Z), t, font=ff, fill=230, anchor="mm")
+        den = Image.new("RGBA", im.size, (0, 0, 0, 0)); den.putalpha(b.filter(ImageFilter.GaussianBlur(7 * Z))); im = Image.alpha_composite(im, den); g = ImageDraw.Draw(im); g.text((cx * Z, y * Z), tieu_de, font=f, fill=mau, anchor="mm"); g.text((cx * Z, (h - 28) * Z), phu, font=kh.fit(g, phu, B, 30, 760), fill=TRANG, anchor="mm")
         return ve.nhan_alpha(im.resize((s.bc.w, h), Image.LANCZOS))
 
     def thanh(s, img, p):
@@ -104,6 +104,14 @@ class Bang:
             if x1 > x0 and y1 > y0: cv2.rectangle(img, (x0, y0), (x1 - 1, y1 - 1), mm, -1)
         if bc.ngang: cv2.line(img, (a - 2, (b + d) // 2), (c + 1, (b + d) // 2), (250, 210, 120), 1)
         else: cv2.line(img, ((a + c) // 2, b - 2), ((a + c) // 2, d + 1), (250, 210, 120), 1)
+
+
+def _vua_dong(s, nho_nhat, rong):
+    """Tên giải quá dài thì cắt ở ranh giới từ và thêm dấu ba chấm, để chữ không bé hơn cỡ đọc được trên điện thoại. Tên đầy đủ vẫn nằm trong seo.json."""
+    g = ImageDraw.Draw(Image.new("L", (8, 8))); f = B(nho_nhat); w = s.split()
+    if g.textlength(s, font=f) <= rong * Z: return s
+    while w and g.textlength(" ".join(w) + "…", font=f) > rong * Z: w.pop()
+    return " ".join(w).rstrip(" ,·") + "…"
 
 
 def _bo_nhan(p): a = np.maximum(p[..., 3:].astype(np.float32), 1); return np.dstack([np.clip(p[..., :3].astype(np.float32) * 255 / a, 0, 255), p[..., 3:]]).astype(np.uint8)
