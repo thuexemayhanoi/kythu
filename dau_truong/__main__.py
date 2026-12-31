@@ -39,6 +39,7 @@ def main():
     lenh("jqe", "Kiểm kho JQE Results bằng trọng tài của ta", A("thu_muc"), A("--toi-da", type=int))
     lenh("doi-chieu", "So trọng tài Python với trọng tài C++ trên ván ngẫu nhiên", A("--van", type=int, default=200), A("--hat", type=int, default=1), A("--luat", default="viet-nam", choices=list(LUAT)))
     lenh("matrix", "Ghi lại Master Matrix")
+    lenh("hieu-chuan", "Khớp thang điểm từng engine từ kết quả giải, rồi tính lại xác suất thắng trong kho ván", A("bang"), A("bo"))
     lenh("bao-cao", "Ghi lại docs/BAO-CAO-QA.md từ số liệu trong kho")
     a = p.parse_args()
     if a.lenh in ("dau", "sinh", "giai") and not (a.nut or a.ms): a.nut = 10000
@@ -79,6 +80,7 @@ def main():
     elif a.lenh == "matrix":
         from . import matrix
         print(matrix.ghi())
+    elif a.lenh == "hieu-chuan": hieu_chuan(Path(a.bang), Path(a.bo))
     elif a.lenh == "bao-cao":
         from . import bao_cao
         print(bao_cao.ghi())
@@ -99,6 +101,20 @@ def kiem_jqe(cac):
             t.di(n["m"], v.di(n["m"])["l"])
             if (x := t.so(v)): loi.append(f"ván {bg.get('id')} lượt {len(v.nuoc)}: {x}"); break
     return loi
+
+
+def hieu_chuan(bang, bo):
+    """Điểm Tốt của mỗi engine to nhỏ khác nhau, nên p phải tính theo thang riêng. Chỉ đổi p; nước đi, quân lật, điểm gốc giữ nguyên."""
+    import hashlib
+    thang = {e: x["thang"] for e, x in json.loads(bang.read_text("utf-8"))["thang_diem"].items() if x["mau"] >= 2000}; tk = json.loads((bo / "tong-ket.json").read_text("utf-8"))
+    for t in tk["tep"]:
+        cac = list(ky_pho.doc_kho(bo / t["tep"]))
+        for v in cac:
+            for i, n in enumerate(v["nuoc"]):
+                e = v["do"] if i % 2 == 0 else v["den"]
+                if "s" in n and e in thang: n["p"] = round(dong_co.xac_suat_thang(n["s"], thang[e]), 3)
+        ky_pho.ghi_kho(bo / t["tep"], cac); t["sha256"] = hashlib.sha256((bo / t["tep"]).read_bytes()).hexdigest()
+    tk["thang_xac_suat"] = thang; (bo / "tong-ket.json").write_text(json.dumps(tk, ensure_ascii=False, indent=1) + "\n", "utf-8"); (GOC / "engine/co-up/thang.json").write_text(json.dumps(thang, indent=1) + "\n", "utf-8"); in_ra(thang)
 
 
 def gop(a):

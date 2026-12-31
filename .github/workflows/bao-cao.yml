@@ -16,8 +16,10 @@ jobs:
         with: { python-version: "3.13" }
       - run: |
           pip install -q -r dau_truong/requirements.txt
-          python3 -m dau_truong kiem ky-pho/co-up/$(jq -r .bo ky-pho/co-up/yeu-cau.json)
+          b=ky-pho/co-up/$(jq -r .bo ky-pho/co-up/yeu-cau.json); g=ky-pho/co-up/$(jq -r .giai ky-pho/co-up/yeu-cau.json)
+          python3 -m dau_truong hieu-chuan "$g/bang-elo.json" "$b"
+          python3 -m dau_truong kiem "$b"
           python3 -m dau_truong matrix && python3 -m dau_truong bao-cao
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ky-pho/co-up docs/BAO-CAO-QA.md; git commit -qm "Cập nhật Master Matrix và báo cáo QA" || exit 0
+          git add ky-pho/co-up docs/BAO-CAO-QA.md engine/co-up/thang.json; git commit -qm "Cập nhật Master Matrix và báo cáo QA" || exit 0
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1

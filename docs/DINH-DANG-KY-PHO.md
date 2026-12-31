@@ -16,7 +16,7 @@
 | `m` | Nước đi |
 | `l`, `x` | Quân lật ra và xác suất ra đúng quân đó, theo mắt người đi |
 | `b`, `bu` | Quân bị bắt; `bu` nghĩa là lúc bị bắt còn úp |
-| `s`, `p`, `d` | Điểm engine (phần trăm Tốt, theo bên đang đi; chiếu hết là ±(30000 trừ số lượt)), xác suất được điểm, độ sâu |
+| `s`, `p`, `d` | Điểm engine (phần trăm Tốt, theo bên đang đi; chiếu hết là ±(30000 trừ số lượt)), xác suất được điểm (thắng 1, hòa 0,5; đổi từ `s` theo thang trong `engine/co-up/thang.json`), độ sâu |
 
 Kho lớn là `.jsonl.gz`, mỗi dòng một ván.
 

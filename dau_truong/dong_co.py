@@ -11,6 +11,7 @@ from pathlib import Path
 GOC = Path(__file__).resolve().parent.parent
 KHO = Path(os.environ.get("KHO_ENGINE", GOC / ".cache/engine"))
 _ds = GOC / "engine/co-up/engines.json"; DS = json.loads(_ds.read_text("utf-8"))["engine"] if _ds.exists() else {}
+_th = GOC / "engine/co-up/thang.json"; THANG = json.loads(_th.read_text("utf-8")) if _th.exists() else {}      # thang đổi điểm sang xác suất, khớp từ giải đấu
 _t = lambda s: str(s).replace("{k}", str(KHO / "co-up")).replace("{kho}", str(GOC))
 
 
@@ -31,7 +32,7 @@ def xac_suat_thang(diem, thang=400):
 
 class DongCo:
     def __init__(self, ma, luong=1, bo_nho=32, lenh=None, tuy_chon=None):
-        c = DS.get(ma, {}); self.ma, self.dem, self.chi_ms, self.thang = ma, c.get("dem", False), c.get("chi_ms", False), c.get("thang", 400)
+        c = DS.get(ma, {}); self.ma, self.dem, self.chi_ms, self.thang = ma, c.get("dem", False), c.get("chi_ms", False), THANG.get(ma, 400)
         self.lenh = [_t(x) for x in (lenh or c["lenh"])]; self.dat = {"Threads": luong, "Hash": bo_nho, **{k: _t(v) for k, v in (tuy_chon or c.get("tuy_chon", {})).items()}}
         self.mt = {**os.environ, **{k: _t(v) for k, v in c.get("moi_truong", {}).items()}}; self.p = None; self.mo()
 
