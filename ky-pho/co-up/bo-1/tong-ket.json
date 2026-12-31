@@ -1,0 +1,166 @@
+{
+ "bo": "bo-1",
+ "van": 10000,
+ "luot": 809998,
+ "bo_quan_khac_nhau": 10000,
+ "luat": "viet-nam",
+ "gioi_han": "nodes 50000",
+ "ket_qua": {
+  "1-0": 5341,
+  "0-1": 4361,
+  "1/2-1/2": 298
+ },
+ "ly_do": {
+  "chiếu bí": 8790,
+  "hết nước đi": 465,
+  "chiếu dai": 445,
+  "lặp thế ba lần": 258,
+  "120 lượt không bắt quân": 40,
+  "đuổi dai": 2
+ },
+ "cap_engine": {
+  "abjchess gặp abjchess": 1111,
+  "abjchess gặp jqe": 1111,
+  "abjchess gặp maskfish": 1111,
+  "jqe gặp abjchess": 1111,
+  "jqe gặp jqe": 1112,
+  "jqe gặp maskfish": 1111,
+  "maskfish gặp abjchess": 1111,
+  "maskfish gặp jqe": 1111,
+  "maskfish gặp maskfish": 1111
+ },
+ "lan_lat_quan": 228248,
+ "quan_lat": {
+  "P": 75459,
+  "R": 31022,
+  "C": 30882,
+  "N": 30440,
+  "A": 30258,
+  "B": 30187
+ },
+ "quan_up_bi_bat": 41565,
+ "co_diem": 804085,
+ "loi": 0,
+ "tep": [
+  {
+   "tep": "phan-000.jsonl.gz",
+   "tu": 0,
+   "den": 499,
+   "sha256": "a2c157db73cdee9cbe0bb789da85d687467a0c9d14ce9e91803a641d42773eb9"
+  },
+  {
+   "tep": "phan-001.jsonl.gz",
+   "tu": 500,
+   "den": 999,
+   "sha256": "0c263ae45032a1341beac7f9620a87ed403a25338e1ac37c9e468644a1793730"
+  },
+  {
+   "tep": "phan-002.jsonl.gz",
+   "tu": 1000,
+   "den": 1499,
+   "sha256": "c8badcbef3946eedffe280bbab4d6cd387b04c08b4b41bc4aa2714b9a844801c"
+  },
+  {
+   "tep": "phan-003.jsonl.gz",
+   "tu": 1500,
+   "den": 1999,
+   "sha256": "b3aa7bbb8f27b50048df732f0947cc2ae1871a1c511066ee6f89e983943b4abb"
+  },
+  {
+   "tep": "phan-004.jsonl.gz",
+   "tu": 2000,
+   "den": 2499,
+   "sha256": "344308504aa16827b1d954559416a822ccd6023afb4a01c98166ea0f7cb0ff01"
+  },
+  {
+   "tep": "phan-005.jsonl.gz",
+   "tu": 2500,
+   "den": 2999,
+   "sha256": "2c51477a017332a486ef378f8714df825552af7caa34ad54d84482461ef1a6e3"
+  },
+  {
+   "tep": "phan-006.jsonl.gz",
+   "tu": 3000,
+   "den": 3499,
+   "sha256": "5bc5ea717fff175cbbd7347bb9d76e94d4df33363e5a85beb4b8ca0ab20bf63b"
+  },
+  {
+   "tep": "phan-007.jsonl.gz",
+   "tu": 3500,
+   "den": 3999,
+   "sha256": "374e20503cd64d2fb632798d8c612a0b5e95fd09ad526e8fbce74e4db3bc9313"
+  },
+  {
+   "tep": "phan-008.jsonl.gz",
+   "tu": 4000,
+   "den": 4499,
+   "sha256": "a537de77ce811a58e4fdb0d11b747e90da0561120d4c9e43245035aa909268a1"
+  },
+  {
+   "tep": "phan-009.jsonl.gz",
+   "tu": 4500,
+   "den": 4999,
+   "sha256": "d24418fa7592c926e439b91c48a6991f00d8bc89b681f13f201831efa6a7b9e7"
+  },
+  {
+   "tep": "phan-010.jsonl.gz",
+   "tu": 5000,
+   "den": 5499,
+   "sha256": "f01278517503cf00a3b95f9fb329af025ea47bc4e20cb0c15c52f2214b06a341"
+  },
+  {
+   "tep": "phan-011.jsonl.gz",
+   "tu": 5500,
+   "den": 5999,
+   "sha256": "ecdacd9843478d6fbb72d166b3a02d8792a86a9000ba3091e96024454526bd11"
+  },
+  {
+   "tep": "phan-012.jsonl.gz",
+   "tu": 6000,
+   "den": 6499,
+   "sha256": "b2cb3c6244bfc4459557b79f2d66719a92125ca1731761b227638779c5bd4fc2"
+  },
+  {
+   "tep": "phan-013.jsonl.gz",
+   "tu": 6500,
+   "den": 6999,
+   "sha256": "ccf077f7a3bf18eb5e7009146a81c22b67e30939a957ced877bce2d67b4b249d"
+  },
+  {
+   "tep": "phan-014.jsonl.gz",
+   "tu": 7000,
+   "den": 7499,
+   "sha256": "2ac88079f562b9e8b32517e4fa7365745a4b1866fc0986ba54bd1c820b2bc753"
+  },
+  {
+   "tep": "phan-015.jsonl.gz",
+   "tu": 7500,
+   "den": 7999,
+   "sha256": "8bd7ba9fa7c7bf2ee820c5effe549448eab2bdcee826fad805215bda4e6252d4"
+  },
+  {
+   "tep": "phan-016.jsonl.gz",
+   "tu": 8000,
+   "den": 8499,
+   "sha256": "6baee0d66652b29703be69b71013540bbfa81efdaa5cace31440a0d2ea5aa25e"
+  },
+  {
+   "tep": "phan-017.jsonl.gz",
+   "tu": 8500,
+   "den": 8999,
+   "sha256": "91d3f0798d5db530202f6fddadfa286262bcce0527d2b90b00956c0d0104b47e"
+  },
+  {
+   "tep": "phan-018.jsonl.gz",
+   "tu": 9000,
+   "den": 9499,
+   "sha256": "f11beda2e35f422ab6b94f300e3c0d2351fa03e32d7843650e9ad395c6ffbb4b"
+  },
+  {
+   "tep": "phan-019.jsonl.gz",
+   "tu": 9500,
+   "den": 9999,
+   "sha256": "255d86ff7a374b2d1213a83508b586c0888e5c883c4fb7bb5586697060359cca"
+  }
+ ]
+}

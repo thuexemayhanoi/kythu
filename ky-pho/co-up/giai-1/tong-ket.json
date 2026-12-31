@@ -1,0 +1,133 @@
+{
+ "bo": "giai-1",
+ "van": 4200,
+ "luot": 264410,
+ "bo_quan_khac_nhau": 100,
+ "luat": "viet-nam",
+ "gioi_han": "movetime 100",
+ "ket_qua": {
+  "1-0": 2188,
+  "0-1": 1960,
+  "1/2-1/2": 52
+ },
+ "ly_do": {
+  "chiếu bí": 3991,
+  "hết nước đi": 108,
+  "lặp thế ba lần": 48,
+  "chiếu dai": 48,
+  "120 lượt không bắt quân": 4,
+  "đuổi dai": 1
+ },
+ "cap_engine": {
+  "abjchess gặp jqe": 100,
+  "abjchess gặp maskfish": 100,
+  "abjchess gặp mistboard": 100,
+  "abjchess gặp musesfish": 100,
+  "abjchess gặp pikaenh": 100,
+  "abjchess gặp pikafish": 100,
+  "jqe gặp abjchess": 100,
+  "jqe gặp maskfish": 100,
+  "jqe gặp mistboard": 100,
+  "jqe gặp musesfish": 100,
+  "jqe gặp pikaenh": 100,
+  "jqe gặp pikafish": 100,
+  "maskfish gặp abjchess": 100,
+  "maskfish gặp jqe": 100,
+  "maskfish gặp mistboard": 100,
+  "maskfish gặp musesfish": 100,
+  "maskfish gặp pikaenh": 100,
+  "maskfish gặp pikafish": 100,
+  "mistboard gặp abjchess": 100,
+  "mistboard gặp jqe": 100,
+  "mistboard gặp maskfish": 100,
+  "mistboard gặp musesfish": 100,
+  "mistboard gặp pikaenh": 100,
+  "mistboard gặp pikafish": 100,
+  "musesfish gặp abjchess": 100,
+  "musesfish gặp jqe": 100,
+  "musesfish gặp maskfish": 100,
+  "musesfish gặp mistboard": 100,
+  "musesfish gặp pikaenh": 100,
+  "musesfish gặp pikafish": 100,
+  "pikaenh gặp abjchess": 100,
+  "pikaenh gặp jqe": 100,
+  "pikaenh gặp maskfish": 100,
+  "pikaenh gặp mistboard": 100,
+  "pikaenh gặp musesfish": 100,
+  "pikaenh gặp pikafish": 100,
+  "pikafish gặp abjchess": 100,
+  "pikafish gặp jqe": 100,
+  "pikafish gặp maskfish": 100,
+  "pikafish gặp mistboard": 100,
+  "pikafish gặp musesfish": 100,
+  "pikafish gặp pikaenh": 100
+ },
+ "lan_lat_quan": 87083,
+ "quan_lat": {
+  "P": 28809,
+  "R": 12011,
+  "C": 11787,
+  "N": 11693,
+  "A": 11402,
+  "B": 11381
+ },
+ "quan_up_bi_bat": 15999,
+ "co_diem": 238456,
+ "loi": 0,
+ "tep": [
+  {
+   "tep": "phan-000.jsonl.gz",
+   "tu": "abjchess-mistboard-0-abjchess",
+   "den": "abjchess-pikaenh-53-pikaenh",
+   "sha256": "634b1d669c166453b71b4b90520b3f32c9213175fdbae39a1fcb2cdbbabb5fdb"
+  },
+  {
+   "tep": "phan-001.jsonl.gz",
+   "tu": "abjchess-pikaenh-54-abjchess",
+   "den": "jqe-abjchess-99-jqe",
+   "sha256": "5b44a3f7e8e01d334b0d8a6c9c881de4fcccf92a59e39d3495f6743f3a8d5858"
+  },
+  {
+   "tep": "phan-002.jsonl.gz",
+   "tu": "jqe-maskfish-0-jqe",
+   "den": "jqe-musesfish-53-musesfish",
+   "sha256": "363574f668a5b57bb7e047ca2100fa359865ebaf3ccf9a54a6ae5ec3d2e6e211"
+  },
+  {
+   "tep": "phan-003.jsonl.gz",
+   "tu": "jqe-musesfish-54-jqe",
+   "den": "jqe-pikafish-99-pikafish",
+   "sha256": "21e2cc6a61facb492ec2e20c4be5100914cda68ec365a99b4c74ca262702f963"
+  },
+  {
+   "tep": "phan-004.jsonl.gz",
+   "tu": "maskfish-abjchess-0-abjchess",
+   "den": "maskfish-musesfish-53-musesfish",
+   "sha256": "d7f40a8e6b1d6be08bdbdf169ed99b1a1126465dcfd7b7941a6814bdca43d350"
+  },
+  {
+   "tep": "phan-005.jsonl.gz",
+   "tu": "maskfish-musesfish-54-maskfish",
+   "den": "maskfish-pikafish-99-pikafish",
+   "sha256": "a8f4656713cbe1654d3329441fc54f7df66da546a7937d4ace9ae713df740e2c"
+  },
+  {
+   "tep": "phan-006.jsonl.gz",
+   "tu": "mistboard-musesfish-0-mistboard",
+   "den": "pikaenh-musesfish-53-pikaenh",
+   "sha256": "bf1c033b5d84e627acd91015bc0507b9ff3fec5ed13bce51f7d542a5c1ace3ab"
+  },
+  {
+   "tep": "phan-007.jsonl.gz",
+   "tu": "pikaenh-musesfish-54-musesfish",
+   "den": "pikafish-musesfish-99-pikafish",
+   "sha256": "eba58f10a8263ba17f5c24cc0086eec0241366ebd50519dd480d9fc66cf3534a"
+  },
+  {
+   "tep": "phan-008.jsonl.gz",
+   "tu": "pikafish-pikaenh-0-pikaenh",
+   "den": "pikafish-pikaenh-99-pikafish",
+   "sha256": "fdfab29adf1fc6f78db3a49a394b039fa37a126aeb38b2ab4ebbb9ff9940045d"
+  }
+ ]
+}
