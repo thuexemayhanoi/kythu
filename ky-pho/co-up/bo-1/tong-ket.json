@@ -1,0 +1,174 @@
+{
+ "bo": "bo-1",
+ "van": 10000,
+ "luot": 809998,
+ "bo_quan_khac_nhau": 10000,
+ "luat": "viet-nam",
+ "gioi_han": "nodes 50000",
+ "ket_qua": {
+  "1-0": 5341,
+  "0-1": 4361,
+  "1/2-1/2": 298
+ },
+ "ly_do": {
+  "chiếu bí": 8790,
+  "hết nước đi": 465,
+  "chiếu dai": 445,
+  "lặp thế ba lần": 258,
+  "120 lượt không bắt quân": 40,
+  "đuổi dai": 2
+ },
+ "cap_engine": {
+  "abjchess gặp abjchess": 1111,
+  "abjchess gặp jqe": 1111,
+  "abjchess gặp maskfish": 1111,
+  "jqe gặp abjchess": 1111,
+  "jqe gặp jqe": 1112,
+  "jqe gặp maskfish": 1111,
+  "maskfish gặp abjchess": 1111,
+  "maskfish gặp jqe": 1111,
+  "maskfish gặp maskfish": 1111
+ },
+ "lan_lat_quan": 228248,
+ "quan_lat": {
+  "P": 75459,
+  "R": 31022,
+  "C": 30882,
+  "N": 30440,
+  "A": 30258,
+  "B": 30187
+ },
+ "quan_up_bi_bat": 41565,
+ "co_diem": 804085,
+ "loi": 0,
+ "tep": [
+  {
+   "tep": "phan-000.jsonl.gz",
+   "tu": 0,
+   "den": 499,
+   "sha256": "5177d6b6f5f6a1e5be79a0400aea4f8bbac8a250b6738a9bfff6268331253f94"
+  },
+  {
+   "tep": "phan-001.jsonl.gz",
+   "tu": 500,
+   "den": 999,
+   "sha256": "f3cacdc9b0ec13f592e72aee3b015f08c18662eb873a596d1708a155be1e209e"
+  },
+  {
+   "tep": "phan-002.jsonl.gz",
+   "tu": 1000,
+   "den": 1499,
+   "sha256": "1380b4e441aefa74948f4853814b988b679fad1ea1a6b02c910ad82a275e9f9f"
+  },
+  {
+   "tep": "phan-003.jsonl.gz",
+   "tu": 1500,
+   "den": 1999,
+   "sha256": "121558e4df054fb4b10c9f84298414135a6940d5b6c5c029d7b8e83fdf67afb9"
+  },
+  {
+   "tep": "phan-004.jsonl.gz",
+   "tu": 2000,
+   "den": 2499,
+   "sha256": "49e3babca4e5e804655a50a67d4b887aad8bd253834c6714933a42cc14830173"
+  },
+  {
+   "tep": "phan-005.jsonl.gz",
+   "tu": 2500,
+   "den": 2999,
+   "sha256": "04b9988eb3993adb63bf22e3d643c3564d22f8c543dfadf375df793a7b801a40"
+  },
+  {
+   "tep": "phan-006.jsonl.gz",
+   "tu": 3000,
+   "den": 3499,
+   "sha256": "fb858c4ec8d82c46482cba93a907d51e77107294e9749bec16f87283ada9d1f0"
+  },
+  {
+   "tep": "phan-007.jsonl.gz",
+   "tu": 3500,
+   "den": 3999,
+   "sha256": "87873df36ad9039dba18b923578be3708c6164f2fddad77a25bced551d632742"
+  },
+  {
+   "tep": "phan-008.jsonl.gz",
+   "tu": 4000,
+   "den": 4499,
+   "sha256": "759eaf235f41c90cced5763b8de9073b18e417d7f3d369b4827b62aab6222352"
+  },
+  {
+   "tep": "phan-009.jsonl.gz",
+   "tu": 4500,
+   "den": 4999,
+   "sha256": "eef1a8e9c3ad49a8c17f4a9e3dd971c82c272c271ba1f0e833c213df606463f4"
+  },
+  {
+   "tep": "phan-010.jsonl.gz",
+   "tu": 5000,
+   "den": 5499,
+   "sha256": "6891970264fdbc36aca342dd9d7dba0c5c00a9bab592f8551835fb2ab6778a9b"
+  },
+  {
+   "tep": "phan-011.jsonl.gz",
+   "tu": 5500,
+   "den": 5999,
+   "sha256": "346c38f9347d5ef60fc31ec68c699969f39e5e4afc813c063666db7d64e3a033"
+  },
+  {
+   "tep": "phan-012.jsonl.gz",
+   "tu": 6000,
+   "den": 6499,
+   "sha256": "c548fe40e2db57c98c4be759d2ab3fbbd3c72e99c16b6be5c5e3b4e16a7638c7"
+  },
+  {
+   "tep": "phan-013.jsonl.gz",
+   "tu": 6500,
+   "den": 6999,
+   "sha256": "7e8bf97136aaf7ce5d2cef8840800aed909fcfbe5c202484f0c1a9a9cf6a0924"
+  },
+  {
+   "tep": "phan-014.jsonl.gz",
+   "tu": 7000,
+   "den": 7499,
+   "sha256": "855f0baff612b219ca3ee033f2bd32a04fdd3e1148272b4349354e002fc43957"
+  },
+  {
+   "tep": "phan-015.jsonl.gz",
+   "tu": 7500,
+   "den": 7999,
+   "sha256": "0fdf4c1c4034d63066ab050a81438b74c2237dc5d617cdfc7b639042115b778d"
+  },
+  {
+   "tep": "phan-016.jsonl.gz",
+   "tu": 8000,
+   "den": 8499,
+   "sha256": "94de967ca7788f3a7585a4b27c8ff5a974753106fc947c9c61b1df738dac89a2"
+  },
+  {
+   "tep": "phan-017.jsonl.gz",
+   "tu": 8500,
+   "den": 8999,
+   "sha256": "c547ef0bbfc3a241c14a50013c7b801593ea0ceea1acda9f1705077d69260070"
+  },
+  {
+   "tep": "phan-018.jsonl.gz",
+   "tu": 9000,
+   "den": 9499,
+   "sha256": "449e403747fe90dc51a10f601a131c9da0cb6ddef9065bb337cc0f914494cbc4"
+  },
+  {
+   "tep": "phan-019.jsonl.gz",
+   "tu": 9500,
+   "den": 9999,
+   "sha256": "b88ebe9dc6ef0be725c0a21b1e09cb0d2e83ea03d028e8c19c41a301a4ed5e77"
+  }
+ ],
+ "thang_xac_suat": {
+  "abjchess": 386,
+  "mistboard": 668,
+  "pikaenh": 623,
+  "pikafish": 647,
+  "jqe": 394,
+  "maskfish": 361
+ }
+}

@@ -1,44 +1,45 @@
 {
  "dat": true,
- "luc": "2026-12-31 17:37 UTC",
+ "luc": "2026-12-31 18:08 UTC",
  "may": "x86_64, Python 3.13.18",
  "nut_moi_nuoc": 10000,
- "giay": 133,
+ "giay": 130,
  "muc": [
   {
-   "muc": "100 ván engine thật, mọi nước đúng luật",
+   "muc": "200 ván engine thật, mọi nước đúng luật",
    "dat": true,
    "chi_tiet": {
-    "van": 100,
-    "luot": 6593,
+    "van": 200,
+    "luot": 12997,
     "sai_luat": 0,
     "ket_qua": {
-     "1-0": 63,
-     "0-1": 35,
+     "1-0": 118,
+     "0-1": 80,
      "1/2-1/2": 2
     },
     "ly_do": {
-     "chiếu bí": 92,
-     "chiếu dai": 3,
+     "chiếu bí": 191,
+     "chiếu dai": 2,
      "lặp thế ba lần": 2,
-     "hết nước đi": 3
+     "hết nước đi": 5
     },
     "engine": [
      "jqe",
      "maskfish",
+     "abjchess",
      "pikafish",
      "mistboard",
      "pikaenh"
     ],
-    "giay_moi_van": 0.54
+    "giay_moi_van": 0.32
    },
-   "giay": 54.2
+   "giay": 63.7
   },
   {
    "muc": "Tái hiện từng ván từ hạt giống: nước, quân lật, xác suất, kết quả",
    "dat": true,
    "chi_tiet": {
-    "van": 100,
+    "van": 200,
     "loi": 0
    },
    "giay": 0.1
@@ -47,11 +48,11 @@
    "muc": "Trọng tài C++ độc lập (jqe, MIT) xử lại, so ở mọi lượt",
    "dat": true,
    "chi_tiet": {
-    "van": 100,
-    "luot": 6593,
+    "van": 200,
+    "luot": 12997,
     "lech": 0
    },
-   "giay": 3.6
+   "giay": 6.3
   },
   {
    "muc": "Hai trọng tài đấu ván ngẫu nhiên nhiều thế lặp, chiếu dai",
@@ -68,20 +69,21 @@
     },
     "lech": 0
    },
-   "giay": 21.5
+   "giay": 19.4
   },
   {
    "muc": "Chạy lại engine ra đúng ván đã ghi",
    "dat": true,
    "chi_tiet": {
-    "van": 6,
+    "van": 8,
     "engine": [
      "jqe",
-     "maskfish"
+     "maskfish",
+     "abjchess"
     ],
     "ghi_chu": "cùng hạt, cùng số nút thì ra đúng ván cũ"
    },
-   "giay": 6.9
+   "giay": 10.7
   },
   {
    "muc": "Ngắt giữa chừng rồi chạy tiếp từ điểm dừng",
@@ -90,7 +92,7 @@
     "cat_o_van": 15,
     "noi_lai_du": 40
    },
-   "giay": 45.9
+   "giay": 29.0
   },
   {
    "muc": "Xuất rồi nhập lại JSON, PGN, WXF không mất gì",
@@ -103,7 +105,7 @@
      "wxf"
     ]
    },
-   "giay": 0.7
+   "giay": 0.6
   }
  ]
 }

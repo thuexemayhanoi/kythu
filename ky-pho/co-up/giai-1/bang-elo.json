@@ -1,0 +1,232 @@
+{
+ "van": 4200,
+ "gioi_han": [
+  "movetime 100"
+ ],
+ "bang": [
+  {
+   "engine": "maskfish",
+   "elo": 315,
+   "tu": 291,
+   "den": 341,
+   "van": 1200
+  },
+  {
+   "engine": "abjchess",
+   "elo": 297,
+   "tu": 269,
+   "den": 317,
+   "van": 1200
+  },
+  {
+   "engine": "jqe",
+   "elo": 233,
+   "tu": 209,
+   "den": 256,
+   "van": 1200
+  },
+  {
+   "engine": "pikafish",
+   "elo": -80,
+   "tu": -103,
+   "den": -59,
+   "van": 1200
+  },
+  {
+   "engine": "mistboard",
+   "elo": -82,
+   "tu": -104,
+   "den": -59,
+   "van": 1200
+  },
+  {
+   "engine": "pikaenh",
+   "elo": -83,
+   "tu": -106,
+   "den": -59,
+   "van": 1200
+  },
+  {
+   "engine": "musesfish",
+   "elo": -600,
+   "tu": -657,
+   "den": -561,
+   "van": 1200
+  }
+ ],
+ "doi_dau": {
+  "abjchess gặp jqe": {
+   "cap": 100,
+   "diem": 0.595,
+   "elo": 67,
+   "tu": 25,
+   "den": 110
+  },
+  "abjchess gặp maskfish": {
+   "cap": 100,
+   "diem": 0.47,
+   "elo": -21,
+   "tu": -72,
+   "den": 29
+  },
+  "abjchess gặp mistboard": {
+   "cap": 100,
+   "diem": 0.8925,
+   "elo": 368,
+   "tu": 298,
+   "den": 470
+  },
+  "abjchess gặp musesfish": {
+   "cap": 100,
+   "diem": 0.9925,
+   "elo": 849,
+   "tu": 691,
+   "den": 2400
+  },
+  "abjchess gặp pikaenh": {
+   "cap": 100,
+   "diem": 0.9,
+   "elo": 382,
+   "tu": 317,
+   "den": 474
+  },
+  "abjchess gặp pikafish": {
+   "cap": 100,
+   "diem": 0.9225,
+   "elo": 430,
+   "tu": 350,
+   "den": 566
+  },
+  "jqe gặp maskfish": {
+   "cap": 100,
+   "diem": 0.4,
+   "elo": -70,
+   "tu": -118,
+   "den": -25
+  },
+  "jqe gặp mistboard": {
+   "cap": 100,
+   "diem": 0.8625,
+   "elo": 319,
+   "tu": 255,
+   "den": 407
+  },
+  "jqe gặp musesfish": {
+   "cap": 100,
+   "diem": 0.985,
+   "elo": 727,
+   "tu": 602,
+   "den": 2400
+  },
+  "jqe gặp pikaenh": {
+   "cap": 100,
+   "diem": 0.865,
+   "elo": 323,
+   "tu": 265,
+   "den": 399
+  },
+  "jqe gặp pikafish": {
+   "cap": 100,
+   "diem": 0.8575,
+   "elo": 312,
+   "tu": 252,
+   "den": 391
+  },
+  "maskfish gặp mistboard": {
+   "cap": 100,
+   "diem": 0.93,
+   "elo": 449,
+   "tu": 374,
+   "den": 572
+  },
+  "maskfish gặp musesfish": {
+   "cap": 100,
+   "diem": 0.985,
+   "elo": 727,
+   "tu": 602,
+   "den": 2400
+  },
+  "maskfish gặp pikaenh": {
+   "cap": 100,
+   "diem": 0.9375,
+   "elo": 470,
+   "tu": 386,
+   "den": 620
+  },
+  "maskfish gặp pikafish": {
+   "cap": 100,
+   "diem": 0.895,
+   "elo": 372,
+   "tu": 309,
+   "den": 462
+  },
+  "mistboard gặp musesfish": {
+   "cap": 100,
+   "diem": 0.97,
+   "elo": 604,
+   "tu": 499,
+   "den": 871
+  },
+  "mistboard gặp pikaenh": {
+   "cap": 100,
+   "diem": 0.4725,
+   "elo": -19,
+   "tu": -64,
+   "den": 26
+  },
+  "mistboard gặp pikafish": {
+   "cap": 100,
+   "diem": 0.52,
+   "elo": 14,
+   "tu": -29,
+   "den": 58
+  },
+  "musesfish gặp pikaenh": {
+   "cap": 100,
+   "diem": 0.0425,
+   "elo": -541,
+   "tu": -742,
+   "den": -446
+  },
+  "musesfish gặp pikafish": {
+   "cap": 100,
+   "diem": 0.025,
+   "elo": -636,
+   "tu": -980,
+   "den": -525
+  },
+  "pikaenh gặp pikafish": {
+   "cap": 100,
+   "diem": 0.49,
+   "elo": -7,
+   "tu": -56,
+   "den": 42
+  }
+ },
+ "thang_diem": {
+  "abjchess": {
+   "thang": 386,
+   "mau": 20000
+  },
+  "mistboard": {
+   "thang": 668,
+   "mau": 20000
+  },
+  "pikaenh": {
+   "thang": 623,
+   "mau": 20000
+  },
+  "pikafish": {
+   "thang": 647,
+   "mau": 20000
+  },
+  "jqe": {
+   "thang": 394,
+   "mau": 20000
+  },
+  "maskfish": {
+   "thang": 361,
+   "mau": 20000
+  }
+ }
+}
