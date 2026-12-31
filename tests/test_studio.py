@@ -221,6 +221,11 @@ class GiongVaYeuCau(unittest.TestCase):
     def test_bam_nut_tren_github(s):
         b = {"mon": "co-tuong", "van": "TH02 TH03", "so": "1", "kho": "ca-hai", "kieu": "shorts-50-59", "fps": "60", "chat_luong": "cao", "phong_cach": "thanh", "muc": "deep", "giong": "kenh", "qa": "nhanh", "may": "99"}; g = TAM / "gh"; v = loat.yeu_cau(GOC / "studio/yeu-cau.json", TAM / "yc.json", json.dumps(b), g); s.assertEqual(len(v), 4); s.assertEqual(len({x["ten"] for x in v}), 4); s.assertIn("may=6\n", g.read_text()); y = studio.doc(TAM / "yc.json")["video"][0]; s.assertEqual((y["fps"], y["muc"], y["chat_luong"], y["qa"]), (60, "deep", "cao", "nhanh"))
         s.assertRaises(LoiStudio, loat.yeu_cau, GOC / "studio/yeu-cau.json", TAM / "yc.json", json.dumps(b | {"van": "KHONG_CO"}))
+    def test_co_phieu_moi_thi_cham_lai(s):
+        from unittest import mock
+        o = TAM / "xong"; (o / "lam").mkdir(parents=True, exist_ok=True); tl = {"cau": [], "tong": 5}; studio.ghi(o / "lam/timeline-day-du.json", tl); d = TAM / "duyet"; d.mkdir(exist_ok=True); dat = lambda t: studio.ghi(o / "manifest.json", {"trang_thai": t, "van_tay": "cu"})
+        with mock.patch.object(kiem, "DUYET", d):
+            dat("PASS"); s.assertTrue(loat._da_xong(o, "x")); dat("CHỜ DUYỆT HÌNH"); s.assertTrue(loat._da_xong(o, "x")); studio.ghi(d / "x.json", {"van_tay": "khac"}); s.assertTrue(loat._da_xong(o, "x")); studio.ghi(d / "x.json", {"van_tay": dung_hinh.dau_van_tay(tl)}); s.assertFalse(loat._da_xong(o, "x")); dat("HOLD"); s.assertFalse(loat._da_xong(o, "x"))
     def test_yeu_cau_mau_la_sau_video(s): s.assertEqual(len(loat.yeu_cau(GOC / "studio/yeu-cau.json", TAM / "yc.json")), 6)
 
 

@@ -114,7 +114,10 @@ def _da_xong(o, ma):
     from .kiem import DUYET
     f, p = o / "manifest.json", DUYET / f"{ma}.json"
     if not f.exists(): return False
-    m = doc(f); return m["trang_thai"] == "PASS" or m["trang_thai"] == "CHỜ DUYỆT HÌNH" and not (p.exists() and doc(p)["van_tay"] == m["van_tay"])
+    m = doc(f); t = o / "lam/timeline-day-du.json"
+    if m["trang_thai"] != "CHỜ DUYỆT HÌNH": return m["trang_thai"] == "PASS"
+    from .dung_hinh import dau_van_tay
+    return not (p.exists() and t.exists() and doc(p)["van_tay"] == dau_van_tay(doc(t)))          # tính lại từ timeline, không tin dấu ghi trong manifest cũ
 
 
 def chay(yc, ra, manh=None, lai=2):
