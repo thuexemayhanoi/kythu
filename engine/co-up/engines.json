@@ -1,0 +1,225 @@
+{
+ "ghi_chu": "Danh sách engine cờ úp. cai.py đọc file này: lấy đúng commit, dựng, kiểm. {k} là .cache/engine/co-up, {j} là số luồng dựng, {kho} là gốc kho. Bản chạy và mạng không đưa vào Git. on_dinh: cùng hạt giống và cùng số nút thì đi ra đúng ván cũ; kho ván chỉ dùng engine ổn định.",
+ "engine": {
+  "jqe": {
+   "ten": "jqe",
+   "tac_gia": "Devin O'Keefe",
+   "nguon": "https://github.com/devinokeefe/jieqi",
+   "commit": "331a6e612a038c4a04cf980f7b9482910fd50078",
+   "giay_phep": "MIT",
+   "giay_phep_mang": "MIT",
+   "danh_gia": "NNUE",
+   "mang": "it014.jqn (kèm trong kho nguồn)",
+   "dem": false,
+   "hoa_goc": 80,
+   "dung": [
+    "cmake -S . -B build/release -DCMAKE_BUILD_TYPE=Release -DJIEQI_SANITIZERS=OFF -DBUILD_TESTING=ON",
+    "cmake --build build/release -j{j}",
+    "ctest --test-dir build/release --output-on-failure",
+    "cmake -S engine -B engine/build -DCMAKE_BUILD_TYPE=Release -DJQE_NATIVE=OFF -DCMAKE_CXX_FLAGS=-march=x86-64-v3",
+    "cmake --build engine/build -j{j} --target jqe"
+   ],
+   "kiem": {
+    "lenh": "bench",
+    "cho": "Nodes searched: 45315"
+   },
+   "sua_luat": "engine/src/position.h",
+   "lenh": [
+    "{k}/jqe/engine/build/jqe"
+   ],
+   "tuy_chon": {
+    "EvalFile": "{k}/jqe/engine/nets/it014.jqn"
+   },
+   "on_dinh": true
+  },
+  "maskfish": {
+   "ten": "Maskfish",
+   "tac_gia": "Nguyễn Hưng (nguyenhungitc)",
+   "nguon": "https://github.com/nguyenhungitc/maskfish",
+   "commit": "cde58483a13a86adaeffca272bf72fabb0c05f75",
+   "giay_phep": "GPL-3.0",
+   "giay_phep_mang": "GPL-3.0 (theo kho nguồn)",
+   "danh_gia": "NNUE",
+   "mang": "maskfish.nnue (nhánh ẩn refs/assets/net của kho nguồn)",
+   "dem": false,
+   "hoa_goc": 80,
+   "dung": [
+    "git fetch -q --depth 1 origin refs/assets/net",
+    "mkdir -p nets",
+    "git show FETCH_HEAD:maskfish.nnue > nets/maskfish.nnue",
+    "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DMASKFISH_NATIVE=OFF",
+    "cmake --build build -j{j} --target maskfish"
+   ],
+   "tep": {
+    "nets/maskfish.nnue": "24dba30eb2dd8fcdbfe96b1705873264759fd175b8c3e1dfc768af73661cbc5b"
+   },
+   "kiem": {
+    "lenh": "bench",
+    "cho": "Nodes searched: 60612"
+   },
+   "sua_luat": "src/position.h",
+   "lenh": [
+    "{k}/maskfish/build/maskfish"
+   ],
+   "tuy_chon": {
+    "EvalFile": "{k}/maskfish/nets/maskfish.nnue"
+   },
+   "on_dinh": true
+  },
+  "abjchess": {
+   "ten": "AB-JChess",
+   "tac_gia": "Huorongrong, Laoxu (Kouza)",
+   "nguon": "https://github.com/lxsgx23/AB-JChess",
+   "commit": "a231caae033a26ebc4a493f3a6e604bc105761f0",
+   "giay_phep": "GPL-3.0",
+   "giay_phep_mang": "GPL-3.0 (theo kho nguồn)",
+   "danh_gia": "NNUE",
+   "mang": "abjchess-20261215.nnue (chỉ có trong Release AB-JChess-20261215)",
+   "dem": false,
+   "hoa_goc": 80,
+   "dung": [
+    "mkdir -p mang",
+    "gh release download AB-JChess-20261215 -R lxsgx23/AB-JChess -D mang --clobber",
+    "cd mang && for f in *; do case $f in *.zip|*.7z|*.rar) 7z x -y \"$f\" >/dev/null || true;; *.tar.*|*.tgz) tar xf \"$f\" || true;; esac; done",
+    "cd mang && t=$(find . -name '*.nnue' -size +1M ! -name mang.nnue | sort | tail -1) && test -n \"$t\" && cp \"$t\" mang.nnue && ls -la \"$t\" && sha256sum mang.nnue",
+    "cd abjchess/src && g++ -std=c++20 -O3 -DNDEBUG -pthread -ffp-contract=off -march=x86-64-v3 -I. *.cpp -o ../../abjchess-bin"
+   ],
+   "sua_luat": "abjchess/src/position.h",
+   "dung_sau_sua": [
+    "cd abjchess/src && g++ -std=c++20 -O3 -DNDEBUG -pthread -ffp-contract=off -march=x86-64-v3 -I. *.cpp -o ../../abjchess-bin"
+   ],
+   "lenh": [
+    "{k}/abjchess/abjchess-bin"
+   ],
+   "tuy_chon": {
+    "EvalFile": "{k}/abjchess/mang/mang.nnue"
+   },
+   "on_dinh": true
+  },
+  "pikafish": {
+   "ten": "Pikafish jieqi_old",
+   "tac_gia": "The Pikafish developers",
+   "nguon": "https://github.com/official-pikafish/Pikafish",
+   "commit": "23b9466c981f0f3a1133f92de1a6f86406c4eccc",
+   "giay_phep": "GPL-3.0",
+   "giay_phep_mang": "Không dùng mạng (mạng Pikafish cấm thương mại)",
+   "danh_gia": "Cổ điển",
+   "mang": "",
+   "dem": true,
+   "hoa_goc": null,
+   "dung": [
+    "make -C src -j{j} build ARCH=x86-64-bmi2 COMP=gcc"
+   ],
+   "lenh": [
+    "{k}/pikafish/src/PikaJieQi"
+   ],
+   "tuy_chon": {},
+   "on_dinh": false
+  },
+  "mistboard": {
+   "ten": "Mistboard PikaJieQi",
+   "tac_gia": "Brian Liou, trên nền Pikafish",
+   "nguon": "https://github.com/brianhliou/pikafish-jieqi-wasm",
+   "commit": "6398d4c191274a8f6ad43c9ce3b2d418a84da5c3",
+   "giay_phep": "GPL-3.0",
+   "giay_phep_mang": "Không dùng mạng",
+   "danh_gia": "Cổ điển",
+   "mang": "",
+   "dem": true,
+   "hoa_goc": null,
+   "dung": [
+    "make -C src -j{j} build ARCH=x86-64-bmi2 COMP=gcc"
+   ],
+   "lenh": [
+    "{k}/mistboard/src/PikaJieQi"
+   ],
+   "tuy_chon": {},
+   "on_dinh": false
+  },
+  "pikaenh": {
+   "ten": "PikaJieQi Enhanced",
+   "tac_gia": "CoderYiXin, trên nền Pikafish",
+   "nguon": "https://github.com/CoderYiXin/pikajieqi-enhanced",
+   "commit": "7d5ca267f23c9c5cb57315607a18a55de17808b1",
+   "giay_phep": "GPL-3.0 (theo Pikafish, kho nguồn không kèm tệp giấy phép)",
+   "giay_phep_mang": "Không dùng mạng",
+   "danh_gia": "Cổ điển",
+   "mang": "",
+   "dem": true,
+   "hoa_goc": null,
+   "dung": [
+    "make -C src -j{j} build ARCH=x86-64-bmi2 COMP=gcc"
+   ],
+   "lenh": [
+    "{k}/pikaenh/src/PikaJieQi"
+   ],
+   "tuy_chon": {},
+   "on_dinh": false
+  },
+  "musesfish": {
+   "ten": "Musesfish",
+   "tac_gia": "Miao Si (miaosiSari)",
+   "nguon": "https://github.com/miaosiSari/Jieqi",
+   "commit": "3de6c17ae6dafa035b5eea5ec7d6b7f39118aab6",
+   "giay_phep": "GPL-3.0",
+   "giay_phep_mang": "Không dùng mạng",
+   "danh_gia": "Cổ điển, Python",
+   "mang": "",
+   "dem": false,
+   "hoa_goc": null,
+   "chi_ms": true,
+   "can": [
+    "jqe"
+   ],
+   "dung": [
+    "python3 {k}/jqe/tools/package_musesfish.py"
+   ],
+   "lenh": [
+    "{k}/jqe/adapters/musesfish_uci/run.sh"
+   ],
+   "tuy_chon": {},
+   "moi_truong": {
+    "MUSESFISH_DIR": "{k}/musesfish",
+    "JIEQI_NATIVE_LIBRARY": "{k}/jqe/build/release/lib/libjieqi_rules.so"
+   },
+   "on_dinh": false
+  }
+ },
+ "xem_xet_khong_dung": [
+  {
+   "ten": "Taida (jun-cui/jieqi)",
+   "nguon": "https://github.com/jun-cui/jieqi",
+   "commit": "7ee99c70c57d476b3dbffe9bfabac9946e4cd8df",
+   "giay_phep": "MIT",
+   "ly_do": "Mã tốt, có NNUE, nhưng tác giả chưa công bố mạng; không có mạng thì gần như đi bừa. Theo dõi tiếp."
+  },
+  {
+   "ten": "universe-st/Jieqi",
+   "nguon": "https://github.com/universe-st/Jieqi",
+   "commit": "07d368fad17277eae796a10deee4a1a7330512de",
+   "giay_phep": "GPL-3.0",
+   "ly_do": "Yếu nhất trong bảng công bố của jqe (thua 817 Elo), cần Node.js."
+  },
+  {
+   "ten": "cmjjm2/jieqi",
+   "nguon": "https://github.com/cmjjm2/jieqi",
+   "commit": "ab0f1b029ebaa9460f4565f1d1eadb0dbc0c44a7",
+   "giay_phep": "MIT",
+   "ly_do": "Bản sao của jqe thêm giao diện tiếng Trung, không phải engine khác."
+  },
+  {
+   "ten": "JieqiBox, JieqiArena (Velithia)",
+   "nguon": "https://github.com/Velithia/JieqiBox",
+   "commit": "3958989f",
+   "giay_phep": "MIT",
+   "ly_do": "Giao diện và đấu trường, không phải engine. Phần xử hết ván của JieqiArena không khớp luật Việt Nam."
+  },
+  {
+   "ten": "Stonefish (nguyenhungitc)",
+   "nguon": "https://github.com/nguyenhungitc/stonefish",
+   "commit": "",
+   "giay_phep": "",
+   "ly_do": "Biến thể khác luật, không phải cờ úp."
+  }
+ ]
+}

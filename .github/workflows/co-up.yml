@@ -1,0 +1,108 @@
+# Xưởng cờ úp: dựng engine, chạy cổng QA, sinh kho ván và đấu giải song song, gộp, kiểm lại rồi tự commit.
+# Bắt đầu bằng cách sửa ky-pho/co-up/yeu-cau.json rồi push, hoặc bấm Run workflow trong tab Actions.
+# Ngắt giữa chừng: chạy lại là làm tiếp từ điểm dừng. Máy nào hỏng thì luồng tự gọi lại, tối đa 3 lượt.
+name: co-up
+on:
+  push: { branches: [main], paths: [ky-pho/co-up/yeu-cau.json] }
+  workflow_dispatch: { inputs: { luot: { description: "Lượt cứu thứ mấy, để nguyên khi bấm tay", default: "1" } } }
+permissions: { contents: write, actions: write }
+concurrency: { group: co-up, cancel-in-progress: false }
+env: { PYTHONUNBUFFERED: "1", GH_TOKEN: "${{ github.token }}" }
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    outputs:
+      yc: ${{ steps.yc.outputs.yc }}
+      sinh: ${{ steps.yc.outputs.sinh }}
+      giai: ${{ steps.yc.outputs.giai }}
+      on: ${{ steps.e.outputs.on }}
+      het: ${{ steps.e.outputs.het }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - id: yc
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'P'
+          import json
+          y = json.load(open("ky-pho/co-up/yeu-cau.json")); print("yc=" + json.dumps(y)); print("sinh=" + json.dumps(list(range(y["may_sinh"])))); print("giai=" + json.dumps(list(range(y["may_giai"]))))
+          P
+      - uses: actions/cache@v6
+        with: { path: .cache/engine/co-up, key: "engine-co-up-${{ hashFiles('engine/co-up/engines.json', 'engine/co-up/cai.py') }}" }
+      - run: pip install -q -r dau_truong/requirements.txt && python3 engine/co-up/cai.py && python3 -m dau_truong engine
+      - id: e
+        run: python3 -c "from dau_truong.dong_co import *; s = san_co(); print('het=' + ','.join(s)); print('on=' + ','.join(m for m in s if DS[m]['on_dinh']))" | tee -a "$GITHUB_OUTPUT"
+      - run: python3 -m unittest discover -s tests -v
+      - name: Đi lại toàn bộ JQE Results
+        run: python3 -m dau_truong jqe .cache/engine/co-up/jqe/results | tee bao-cao-jqe.json
+      - name: Cổng QA 200 ván
+        run: python3 -m dau_truong.qa --van 200
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: qa, path: "bao-cao/qa-co-up.json\nbao-cao-jqe.json", overwrite: true }
+
+  sinh:
+    needs: qa
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy: { fail-fast: false, matrix: { m: "${{ fromJson(needs.qa.outputs.sinh) }}" } }
+    env: { YC: "${{ needs.qa.outputs.yc }}", M: "${{ matrix.m }}", ENG: "${{ needs.qa.outputs.on }}" }
+    steps: &chay
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - uses: actions/cache/restore@v6
+        with: { path: .cache/engine/co-up, key: "engine-co-up-${{ hashFiles('engine/co-up/engines.json', 'engine/co-up/cai.py') }}", fail-on-cache-miss: true }
+      - name: Lấy điểm dừng cũ
+        uses: actions/cache/restore@v6
+        with: { path: manh, key: "x", restore-keys: "manh-${{ github.job }}-${{ hashFiles('ky-pho/co-up/yeu-cau.json') }}-${{ matrix.m }}-" }
+      - name: Chạy, tự nối lại khi hỏng
+        run: |
+          for l in 1 2 3; do bash .github/manh.sh "${{ github.job }}" && exit 0; echo "lần $l chưa xong, làm tiếp"; sleep 5; done; exit 1
+      - name: Cất điểm dừng
+        if: always()
+        uses: actions/cache/save@v6
+        with: { path: manh, key: "manh-${{ github.job }}-${{ hashFiles('ky-pho/co-up/yeu-cau.json') }}-${{ matrix.m }}-${{ github.run_id }}-${{ github.run_attempt }}" }
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: "${{ github.job }}-${{ matrix.m }}", path: manh, overwrite: true, retention-days: 14 }
+
+  giai:
+    needs: qa
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy: { fail-fast: false, matrix: { m: "${{ fromJson(needs.qa.outputs.giai) }}" } }
+    env: { YC: "${{ needs.qa.outputs.yc }}", M: "${{ matrix.m }}", ENG: "${{ needs.qa.outputs.het }}" }
+    steps: *chay
+
+  gop:
+    needs: [qa, sinh, giai]
+    if: ${{ !cancelled() && needs.qa.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env: { YC: "${{ needs.qa.outputs.yc }}", HET: "${{ needs.qa.outputs.het }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v8
+        with: { path: vao }
+      - name: Máy nào hỏng thì gọi lại cả luồng, làm tiếp từ điểm dừng
+        if: needs.sinh.result != 'success' || needs.giai.result != 'success'
+        run: |
+          n="${{ inputs.luot || 1 }}"; [ "$n" -lt 3 ] && gh workflow run co-up.yml -f luot=$((n + 1)); echo "còn mảnh chưa xong, lượt $n"; exit 1
+      - name: Gộp, kiểm từng ván
+        run: |
+          pip install -q -r dau_truong/requirements.txt
+          b=$(jq -r .bo <<< "$YC"); g=$(jq -r .giai <<< "$YC"); e=$(tr ',' '\n' <<< "$HET" | wc -l)
+          python3 -m dau_truong gop vao/sinh-* --ra "ky-pho/co-up/$b" --can "$(jq .so_van <<< "$YC")"
+          python3 -m dau_truong gop vao/giai-* --ra "ky-pho/co-up/$g" --can "$((e * (e - 1) * $(jq .cap <<< "$YC")))" --giai
+          mkdir -p bao-cao && cp vao/qa/bao-cao/qa-co-up.json bao-cao/ && cp vao/qa/bao-cao-jqe.json bao-cao/jqe-results.json
+          python3 -m dau_truong matrix
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ky-pho/co-up bao-cao && git diff --cached --quiet && exit 0
+          git commit -qm "Kho ván cờ úp và bảng Elo từ lượt chạy ${{ github.run_id }}"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1

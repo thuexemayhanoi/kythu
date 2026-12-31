@@ -1,0 +1,109 @@
+{
+ "dat": true,
+ "luc": "2026-12-31 17:37 UTC",
+ "may": "x86_64, Python 3.13.18",
+ "nut_moi_nuoc": 10000,
+ "giay": 133,
+ "muc": [
+  {
+   "muc": "100 ván engine thật, mọi nước đúng luật",
+   "dat": true,
+   "chi_tiet": {
+    "van": 100,
+    "luot": 6593,
+    "sai_luat": 0,
+    "ket_qua": {
+     "1-0": 63,
+     "0-1": 35,
+     "1/2-1/2": 2
+    },
+    "ly_do": {
+     "chiếu bí": 92,
+     "chiếu dai": 3,
+     "lặp thế ba lần": 2,
+     "hết nước đi": 3
+    },
+    "engine": [
+     "jqe",
+     "maskfish",
+     "pikafish",
+     "mistboard",
+     "pikaenh"
+    ],
+    "giay_moi_van": 0.54
+   },
+   "giay": 54.2
+  },
+  {
+   "muc": "Tái hiện từng ván từ hạt giống: nước, quân lật, xác suất, kết quả",
+   "dat": true,
+   "chi_tiet": {
+    "van": 100,
+    "loi": 0
+   },
+   "giay": 0.1
+  },
+  {
+   "muc": "Trọng tài C++ độc lập (jqe, MIT) xử lại, so ở mọi lượt",
+   "dat": true,
+   "chi_tiet": {
+    "van": 100,
+    "luot": 6593,
+    "lech": 0
+   },
+   "giay": 3.6
+  },
+  {
+   "muc": "Hai trọng tài đấu ván ngẫu nhiên nhiều thế lặp, chiếu dai",
+   "dat": true,
+   "chi_tiet": {
+    "van": 200,
+    "luot": 40971,
+    "ket_qua": {
+     "lặp thế ba lần": 100,
+     "chiếu bí": 53,
+     "120 lượt không bắt quân": 33,
+     "hết nước đi": 9,
+     "chiếu dai": 5
+    },
+    "lech": 0
+   },
+   "giay": 21.5
+  },
+  {
+   "muc": "Chạy lại engine ra đúng ván đã ghi",
+   "dat": true,
+   "chi_tiet": {
+    "van": 6,
+    "engine": [
+     "jqe",
+     "maskfish"
+    ],
+    "ghi_chu": "cùng hạt, cùng số nút thì ra đúng ván cũ"
+   },
+   "giay": 6.9
+  },
+  {
+   "muc": "Ngắt giữa chừng rồi chạy tiếp từ điểm dừng",
+   "dat": true,
+   "chi_tiet": {
+    "cat_o_van": 15,
+    "noi_lai_du": 40
+   },
+   "giay": 45.9
+  },
+  {
+   "muc": "Xuất rồi nhập lại JSON, PGN, WXF không mất gì",
+   "dat": true,
+   "chi_tiet": {
+    "van": 30,
+    "dinh_dang": [
+     "json",
+     "pgn",
+     "wxf"
+    ]
+   },
+   "giay": 0.7
+  }
+ ]
+}

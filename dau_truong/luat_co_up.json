@@ -1,0 +1,4 @@
+{
+ "viet-nam": {"hoa_khong_an": 120, "cam_duoi_dai": true, "ghi_chu": "Thông lệ Việt Nam: hòa sau 120 lượt không bắt quân. Mặc định của kho."},
+ "thien-thien-80": {"hoa_khong_an": 80, "cam_duoi_dai": true, "ghi_chu": "Hồ sơ của jqe, Pikafish: hòa sau 80 lượt không bắt quân. Dùng khi đọc kho ván JQE Results."}
+}
