@@ -1,0 +1,222 @@
+﻿ma,loai,tien,hau,nam,giai,ket_qua,luot,chieu_bi,nguon
+CT01,co-tuong,Đường Xương,Chung Trân,,Ván thành danh của Chung Trân ở Quảng Châu,0-1,40,,https://www.sohu.com/a/242211419_495634 https://www.xqipu.com/qipu/68b8cba8-13e5-41a2-a034-7b6fba8a58d5
+CT02,co-tuong,Chung Trân,Chu Đức Dụ,1938,"Trận gây quỹ ở trà lâu Cao Thăng, Hồng Kông",1-0,127,,https://www.sohu.com/a/230019970_495634 https://www.xqipu.com/qipu/4f04c80a-1efa-4fbd-b462-4f6a3c227259
+CT03,co-tuong,Chung Trân,Lý Quý,,Ván ăn tiền với Lý Quý ở Quảng Châu,1-0,45,,https://www.sohu.com/a/230273507_495634 https://www.xqipu.com/qipu/e697dc28-8757-4c45-beb0-bdd33edeb478
+CT04,co-tuong,Chung Trân,Đổng Văn Uyên,1939,Ván biểu diễn thứ nhất trước giải Tam Vương Kim Bài,1-0,47,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54424/
+CT05,co-tuong,Chu Đức Dụ,Chung Trân,1938,"Trận gây quỹ mua công trái, Hồng Kông",1/2-1/2,114,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54425/
+LD01,co-tuong,Lâm Dịch Tiên,Vương Hạo Nhiên,,"Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",1-0,39,có,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54471/ https://m.xqdao.com/qipu/show/68151/
+LD02,co-tuong,Thẩm Văn Huỳnh,Lâm Dịch Tiên,,"Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",0-1,50,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54508/ https://m.xqdao.com/qipu/show/68107/
+LD03,co-tuong,Liên Học Chính,Lâm Dịch Tiên,1950,Ván năm 1950 ở Thượng Hải (kỳ phổ xqdao ghi là trận cờ từ thiện quyên áo ấm),0-1,82,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/31507/
+LD04,co-tuong,Lâm Dịch Tiên,Lý Khánh Toàn,,"Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",0-1,124,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54463/
+TH01,co-tuong,Dương Quan Lân,Hồ Vinh Hoa,1960,Giải cá nhân toàn quốc Trung Quốc năm 1960,0-1,152,,https://www.xqipu.com/qipu/1da318a5-f42d-432f-959a-44c2977c6e87 https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.bilibili.com/opus/715731818739925063
+TH02,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1962,Ván giao hữu năm 1962,0-1,56,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12571.html
+TH03,co-tuong,Vương Gia Lương,Dương Quan Lân,1956,Giải cá nhân toàn quốc Trung Quốc năm 1956,1-0,147,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xqipu.com/qipu/3ea0a91c-1cce-428d-954e-841a1617ff3a
+TH04,co-tuong,Dương Quan Lân,Hồ Vinh Hoa,1962,"Ván đấu năm 1962, kho kỳ phổ không ghi tên giải",1/2-1/2,118,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12575.html
+TH05,co-tuong,Dương Quan Lân,Hồ Vinh Hoa,1964,"Giải mời sáu danh thủ hàng đầu toàn quốc, Quảng Châu cuối năm 1964 (theo sách)",1-0,103,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12516.html
+TH06,co-tuong,Hồ Vinh Hoa,Vương Gia Lương,1960,Giải cá nhân toàn quốc Trung Quốc năm 1960,0-1,66,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xqipu.com/qipu/75eba47a-73e6-4186-8840-532cecfd97ea https://www.xiangqiqipu.com/Category/View-12581.html http://www.xiangqiqipu.com/Category/View-9269.html
+TH07,co-tuong,Hồ Vinh Hoa,Dương Quan Lân,1962,Giải cá nhân toàn quốc Trung Quốc năm 1962,1/2-1/2,67,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/66510/
+TH08,co-tuong,Hồ Vinh Hoa,Dương Quan Lân,1964,Giải cá nhân toàn quốc Trung Quốc năm 1964,1-0,97,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xqipu.com/qipu/93fa98ca-1411-40eb-8541-72f9ae1b6be1
+TH09,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1964,Giải cá nhân toàn quốc Trung Quốc năm 1964,1-0,127,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12518.html
+TH10,co-tuong,Dương Quan Lân,Hồ Vinh Hoa,1973,Ván tại Quảng Châu đầu năm 1973 (theo sách),0-1,90,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12464.html
+TH11,co-tuong,Vương Gia Lương,Dương Quan Lân,1965,Giải cá nhân toàn quốc Trung Quốc năm 1965,1-0,91,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xqipu.com/qipu/36a8532b-b8fb-4035-92d4-281a00ce8536
+TH12,co-tuong,Dương Quan Lân,Hồ Vinh Hoa,1974,Giải cá nhân toàn quốc Trung Quốc năm 1974,1/2-1/2,135,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12452.html
+TH13,co-tuong,Hồ Vinh Hoa,Dương Quan Lân,1975,Ván tại Thượng Hải tháng 3 năm 1975 (theo sách),1/2-1/2,90,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12413.html
+TH14,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1974,Giải cá nhân toàn quốc Trung Quốc năm 1974,1-0,59,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12430.html
+TH15,co-tuong,Hồ Vinh Hoa,Dương Quan Lân,1975,"Đại hội Thể thao toàn quốc lần thứ 3, năm 1975",1-0,137,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12402.html
+TH16,co-tuong,Hồ Vinh Hoa,Vương Gia Lương,1977,Giải cá nhân toàn quốc Trung Quốc năm 1977,1-0,107,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12318.html
+TH17,co-tuong,Hồ Vinh Hoa,Dương Quan Lân,1977,Ván tại Manila đầu năm 1977 (theo sách),0-1,98,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12349.html
+TH18,co-tuong,Dương Quan Lân,Hồ Vinh Hoa,1979,Giải cá nhân toàn quốc Trung Quốc năm 1979,0-1,172,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xqipu.com/qipu/9907c6bd-4bf4-47f8-bc08-b9bd4bb4668c
+TH19,co-tuong,Hồ Vinh Hoa,Dương Quan Lân,1981,"Cúp Ngũ Dương lần thứ nhất, năm 1981",1-0,77,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-8556.html
+TH20,co-tuong,Hồ Vinh Hoa,Dương Quan Lân,1984,"Cúp Ngũ Dương lần thứ tư, năm 1984",1/2-1/2,67,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xqipu.com/qipu/23567739-b08c-4d76-b055-89a55723ba0f
+TH21,co-tuong,Hồ Vinh Hoa,Vương Gia Lương,1980,Giải cá nhân toàn quốc Trung Quốc năm 1980,1/2-1/2,70,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH22,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1960,Giải mời 5 tỉnh thành ở Hàng Châu năm 1960,0-1,66,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH23,co-tuong,Hồ Vinh Hoa,Vương Gia Lương,1965,Giải cá nhân toàn quốc Trung Quốc năm 1965,1-0,151,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH24,co-tuong,Hồ Vinh Hoa,Vương Gia Lương,1963,"Ván đấu năm 1963, kho kỳ phổ không ghi tên giải",0-1,68,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH25,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1963,"Ván đấu năm 1963, kho kỳ phổ ghi nhãn giải đồng đội",1-0,69,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH26,co-tuong,Hồ Vinh Hoa,Vương Gia Lương,1964,"Ván đấu năm 1964, kho kỳ phổ ghi nhãn giải 5 tỉnh thành",0-1,128,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH27,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1977,Giải đồng đội toàn quốc Trung Quốc năm 1977,1-0,73,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH28,co-tuong,Hồ Vinh Hoa,Vương Gia Lương,1979,Đại hội Thể thao toàn quốc Trung Quốc năm 1979,1-0,103,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH29,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1980,Giải đồng đội toàn quốc Trung Quốc năm 1980,0-1,50,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH30,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1981,Giải đồng đội toàn quốc Trung Quốc năm 1981,0-1,102,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH31,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1982,Cúp Thượng Hải năm 1982,0-1,82,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH32,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1982,Giải đồng đội toàn quốc Trung Quốc năm 1982,0-1,60,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH33,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1982,Giải cá nhân toàn quốc Trung Quốc năm 1982,0-1,70,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH34,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1978,Giải đồng đội toàn quốc Trung Quốc năm 1978,1/2-1/2,101,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH35,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1982,Cúp Tam Sở năm 1982,1/2-1/2,141,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH36,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1985,Giải đồng đội toàn quốc Trung Quốc năm 1985,1/2-1/2,139,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH37,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1986,Giải đồng đội toàn quốc Trung Quốc năm 1986,1/2-1/2,93,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+TH38,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1987,Đối kháng Nam Bắc năm 1987,1/2-1/2,67,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+AMS1889_LASBAU,co-vua,Emanuel Lasker,Johann Bauer,1889,Amsterdam 1889,1-0,75,,
+AVRO1938_BOTCAP,co-vua,Mikhail Botvinnik,José Raúl Capablanca,1938,"AVRO 1938, vòng 11",1-0,81,,
+BAD1925_RETALE,co-vua,Richard Réti,Alexander Alekhine,1925,"Baden-Baden 1925, vòng 8",0-1,84,,
+BRES1912_LEVMAR,co-vua,Stepan Levitsky,Frank Marshall,1912,"Breslau 1912, vòng 6",0-1,46,,
+CAND1965_TALLAR,co-vua,Mikhail Tal,Bent Larsen,1965,"Bán kết Ứng viên 1965, ván 10",1-0,73,,
+CAND1971_FISPET,co-vua,Bobby Fischer,Tigran Petrosian,1971,"Chung kết Ứng viên 1971, ván 7",1-0,67,,
+CAND1991_IVAYUS,co-vua,Vassily Ivanchuk,Artur Yusupov,1991,"Tứ kết Ứng viên 1991, ván 9 (phân định)",0-1,78,,
+CAP2010_KARSON,co-vua,Anatoly Karpov,Nguyễn Ngọc Trường Sơn,2010,"Cúp CCAS Cap d'Agde, vòng 5",0-1,148,,
+CHN2017_BAIDIN,co-vua,Bai Jinshi,Đinh Lập Nhân (Ding Liren),2017,"Giải Đồng đội Trung Quốc, vòng 18",0-1,64,,
+COP1923_SAMNIM,co-vua,Friedrich Sämisch,Aron Nimzowitsch,1923,Copenhagen 1923,0-1,50,,
+DORT2010_LEKLE,co-vua,Peter Leko,Lê Quang Liêm,2010,"Sparkassen Dortmund, vòng 5",0-1,118,,
+DORT2010_LEPON,co-vua,Lê Quang Liêm,Ruslan Ponomariov,2010,"Sparkassen Dortmund, vòng 4",1-0,104,,
+GIB2012_HOUPOL,co-vua,Hầu Dật Phàm (Hou Yifan),Judit Polgar,2012,"Gibraltar Masters, vòng 7",1-0,93,,
+GIB2017_IDEHOU,co-vua,Borya Ider,Hầu Dật Phàm (Hou Yifan),2017,"Gibraltar Masters, vòng 7",0-1,104,,
+HAST1895_STEBAR,co-vua,Wilhelm Steinitz,Curt von Bardeleben,1895,Hastings 1895,1-0,49,,
+HAST1922_BOGALE,co-vua,Efim Bogoljubow,Alexander Alekhine,1922,"Hastings 1922, vòng 10",0-1,106,,
+HAST1931_MENEUW,co-vua,Vera Menchik,Max Euwe,1931,"Hastings 1931/32, vòng 2",1-0,111,,
+HAST1932_KHAMEN,co-vua,Mir Sultan Khan,Vera Menchik,1932,"Hastings 1931/32, vòng 6",0-1,80,,
+HIST_CENTURY,co-vua,Donald Byrne,Bobby Fischer,1956,"Rosenwald Memorial, vòng 8",0-1,82,có,
+HIST_EVERGREEN,co-vua,Adolf Anderssen,Jean Dufresne,1852,Ván giao hữu Berlin,1-0,47,có,
+HIST_IMMORTAL,co-vua,Adolf Anderssen,Lionel Kieseritzky,1851,Ván giao hữu bên lề giải London 1851,1-0,45,có,
+HIST_LASKER_THOMAS,co-vua,Edward Lasker,George Thomas,1912,Ván giao hữu London,1-0,35,có,
+LIN1998_TOPSHI,co-vua,Veselin Topalov,Alexei Shirov,1998,"Linares 1998, vòng 10",0-1,106,,
+LODZ1907_ROTRUB,co-vua,Gersz Rotlewi,Akiba Rubinstein,1907,Łódź 1907,0-1,50,,
+LON1883_ZUKBLA,co-vua,Johannes Zukertort,Joseph Blackburne,1883,London 1883,1-0,65,,
+LS02,co-vua,Paul Morphy,Duke Karl / Count Isouard,1858,Paris opera house,1-0,33,có,
+LS05,co-vua,Richard Reti,Savielly Tartakower,1910,Vienna,1-0,21,có,
+LS07,co-vua,Legall de Kermeur,Saint Brie,1750,Paris,1-0,13,có,
+MC1968_BOTPOR,co-vua,Mikhail Botvinnik,Lajos Portisch,1968,"Monte Carlo, vòng 7",1-0,51,,
+MM1996_G1,co-vua,Deep Blue,Garry Kasparov,1996,"Trận người và máy 1996, ván 1",1-0,73,,
+MM1997_G2,co-vua,Deep Blue,Garry Kasparov,1997,"Trận người và máy 1997, ván 2",1-0,90,,
+MM1997_G6,co-vua,Deep Blue,Garry Kasparov,1997,"Trận người và máy 1997, ván 6",1-0,37,,
+MM2006_G2,co-vua,Deep Fritz,Vladimir Kramnik,2006,"Trận người và máy 2006, ván 2",1-0,69,có,
+MOS1925_TORLAS,co-vua,Carlos Torre,Emanuel Lasker,1925,"Moskva 1925, vòng 12",1-0,85,,
+NICE1974_KARUNZ,co-vua,Anatoly Karpov,Wolfgang Unzicker,1974,Olympiad Nice 1974,1-0,87,,
+NOR2025_GUKCAR,co-vua,Gukesh Dommaraju,Magnus Carlsen,2025,"Norway Chess, vòng 6",1-0,123,,
+NY1857_PAUMOR,co-vua,Louis Paulsen,Paul Morphy,1857,"Đại hội Cờ Mỹ lần 1, chung kết ván 6",0-1,56,,
+NY1918_CAPMAR,co-vua,José Raúl Capablanca,Frank Marshall,1918,New York 1918,1-0,71,,
+NY1924_CAPTAR,co-vua,José Raúl Capablanca,Savielly Tartakower,1924,"New York 1924, vòng 6",1-0,103,,
+OSLO2022_CARLE,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"Oslo Esports Cup, vòng 2 ván 1",0-1,78,,
+QL20120709_10,co-vua,Lê Quang Liêm,Magnus Carlsen,2012,"Vô địch cờ chớp thế giới, vòng 10",0-1,112,,
+QL20120710_25,co-vua,Magnus Carlsen,Lê Quang Liêm,2012,"Vô địch cờ chớp thế giới, vòng 25",1-0,80,,
+QL20140619_71,co-vua,Magnus Carlsen,Lê Quang Liêm,2014,"Vô địch cờ chớp thế giới, vòng 7",1-0,205,,
+QL20191227_101,co-vua,Magnus Carlsen,Lê Quang Liêm,2019,"Vô địch cờ nhanh thế giới, vòng 10",1-0,63,,
+QL20200515_22,co-vua,Lê Quang Liêm,Magnus Carlsen,2020,"Steinitz Memorial, vòng 2",0-1,120,,
+QL20200516_112,co-vua,Magnus Carlsen,Lê Quang Liêm,2020,"Steinitz Memorial, vòng 11",1-0,125,,
+QL20201123_68,co-vua,Hikaru Nakamura,Lê Quang Liêm,2020,"Skilling Open, vòng 6",0-1,92,,
+QL20201124_126,co-vua,Lê Quang Liêm,Magnus Carlsen,2020,"Skilling Open, vòng 12",1/2-1/2,71,,
+QL20201124_155,co-vua,Alireza Firouzja,Lê Quang Liêm,2020,"Skilling Open, vòng 15",0-1,160,,
+QL20210424_25,co-vua,Lê Quang Liêm,Magnus Carlsen,2021,"New In Chess Classic, vòng 2",0-1,104,,
+QL20210828_37,co-vua,Magnus Carlsen,Lê Quang Liêm,2021,"Aimchess US Rapid, vòng 3",1-0,85,,
+QL20220221_95,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Airthings Masters, vòng 9",0-1,124,,
+QL20220223_111,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"Airthings Masters, vòng loại trực tiếp ván 1",1-0,93,,
+QL20220223_112,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Airthings Masters, vòng loại trực tiếp ván 2",1/2-1/2,93,,
+QL20220223_113,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"Airthings Masters, vòng loại trực tiếp ván 3",1/2-1/2,178,,
+QL20220223_114,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Airthings Masters, vòng loại trực tiếp ván 4",1/2-1/2,57,,
+QL20220322_135,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Charity Cup, vòng 13",1/2-1/2,177,,
+QL20220423_22,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Oslo Esports Cup, vòng 2 ván 2",1/2-1/2,99,,
+QL20220423_23,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"Oslo Esports Cup, vòng 2 ván 3",1-0,67,,
+QL20220423_24,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Oslo Esports Cup, vòng 2 ván 4",1-0,83,,
+QL20220818_41,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"FTX Crypto Cup, vòng 4 ván 1",1/2-1/2,73,,
+QL20220818_42,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"FTX Crypto Cup, vòng 4 ván 2",1/2-1/2,73,,
+QL20220818_43,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"FTX Crypto Cup, vòng 4 ván 3",1-0,67,,
+QL20220818_44,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"FTX Crypto Cup, vòng 4 ván 4",0-1,74,,
+QL20220918_42,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Julius Baer Generation Cup, vòng 4",0-1,86,,
+QL20221118_51,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"Chung kết Champions Chess Tour, vòng 5 ván 1",1-0,107,,
+QL20221118_52,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Chung kết Champions Chess Tour, vòng 5 ván 2",1-0,101,,
+QL20221118_53,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"Chung kết Champions Chess Tour, vòng 5 ván 3",1/2-1/2,96,,
+QL20221118_54,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Chung kết Champions Chess Tour, vòng 5 ván 4",1/2-1/2,169,,
+QL20221118_55,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"Chung kết Champions Chess Tour, vòng 5 chớp ván 1",1-0,157,,
+QL20221118_56,co-vua,Lê Quang Liêm,Magnus Carlsen,2022,"Chung kết Champions Chess Tour, vòng 5 chớp ván 2",1-0,84,,
+QL20221118_57,co-vua,Magnus Carlsen,Lê Quang Liêm,2022,"Chung kết Champions Chess Tour, vòng 5 Armageddon",1-0,79,,
+QL20230404_11,co-vua,Magnus Carlsen,Lê Quang Liêm,2023,"Chessable Masters, vòng 1 ván 1",1/2-1/2,94,,
+QL20230404_12,co-vua,Lê Quang Liêm,Magnus Carlsen,2023,"Chessable Masters, vòng 1 ván 2",1/2-1/2,98,,
+QL20230404_13,co-vua,Lê Quang Liêm,Magnus Carlsen,2023,"Chessable Masters, vòng 1 ván 3",1/2-1/2,92,,
+QL20231107_11,co-vua,Lê Quang Liêm,Magnus Carlsen,2023,"Titled Tuesday Early 7/11, vòng 11",0-1,74,,
+QL20231121_9,co-vua,Lê Quang Liêm,Magnus Carlsen,2023,"Titled Tuesday Late 21/11, vòng 9",0-1,60,,
+QL20240220_11,co-vua,Lê Quang Liêm,Magnus Carlsen,2024,"Titled Tuesday Late, vòng 11",1-0,129,,
+QL20240916_61,co-vua,Ding Liren,Lê Quang Liêm,2024,"Olympiad cờ vua lần 45, vòng 6",0-1,124,,
+QL20240919_86,co-vua,Lê Quang Liêm,Magnus Carlsen,2024,"Olympiad cờ vua lần 45, vòng 8",0-1,90,,
+QL20241029_11,co-vua,Magnus Carlsen,Lê Quang Liêm,2024,"Titled Tuesday Early, vòng 11",1-0,59,,
+QL20250520_6,co-vua,Magnus Carlsen,Lê Quang Liêm,2025,"Titled Tuesday Late, vòng 6",1-0,65,,
+QL20250814_75,co-vua,Gukesh Dommaraju,Lê Quang Liêm,2025,"Saint Louis Rapid & Blitz, chớp vòng 7",0-1,114,,
+QL20251014_5,co-vua,Lê Quang Liêm,Magnus Carlsen,2025,"Titled Tuesday, vòng 5",0-1,84,có,
+QL20260113_9,co-vua,Lê Quang Liêm,Magnus Carlsen,2026,"Titled Tuesday, vòng 9",0-1,112,,
+QL20260127_7,co-vua,Lê Quang Liêm,Magnus Carlsen,2026,"Titled Tuesday, vòng 7",0-1,88,,
+QL20260613_21,co-vua,Magnus Carlsen,Lê Quang Liêm,2026,"ASEAN E-Sports Chess Cup, bán kết ván 1",1-0,95,,
+QL20260613_22,co-vua,Lê Quang Liêm,Magnus Carlsen,2026,"ASEAN E-Sports Chess Cup, bán kết ván 2",0-1,100,,
+QL20261222_5,co-vua,Magnus Carlsen,Lê Quang Liêm,2026,"Titled Tuesday, vòng 5",0-1,62,,
+RSFSR1958_POLNEZ,co-vua,Lev Polugaevsky,Rashid Nezhmetdinov,1958,Vô địch Nga (RSFSR) 1958,0-1,66,,
+RUSROW2002_POLKAS,co-vua,Judit Polgar,Garry Kasparov,2002,"Nga gặp Thế giới, vòng 5",1-0,84,,
+SANR1930_ALENIM,co-vua,Alexander Alekhine,Aron Nimzowitsch,1930,"San Remo 1930, vòng 3",1-0,63,,
+STP1895_LASPIL,co-vua,Emanuel Lasker,Harry Pillsbury,1895,"St. Petersburg 1895/96, vòng 1",0-1,66,,
+STP1896_PILLAS,co-vua,Harry Pillsbury,Emanuel Lasker,1896,"St. Petersburg 1895/96, vòng 10",0-1,64,có,
+STP1914_LASCAP,co-vua,Emanuel Lasker,José Raúl Capablanca,1914,"St. Petersburg 1914, vòng chung kết",1-0,83,,
+TIL1991_SHOTIM,co-vua,Nigel Short,Jan Timman,1991,"Tilburg, vòng 4",1-0,67,,
+URS1957_TALPET,co-vua,"Tal, Mihail","Petrosian, Tigran V",1957,URS-ch24,1-0,101,,pgnmentor:SovietChamp1957.pgn
+URS1958_SPATAL,co-vua,"Spassky, Boris V","Tal, Mihail",1958,URS-ch25,0-1,146,,pgnmentor:SovietChamp1958.pgn
+URS1959_PETNEZ,co-vua,"Petrosian, Tigran V","Nezhmetdinov, Rashid",1959,URS-ch26,1-0,94,,pgnmentor:SovietChamp1959.pgn
+URS1960_SPABRO,co-vua,"Spassky, Boris V","Bronstein, David I",1960,URS-ch27,1-0,45,,pgnmentor:SovietChamp1960.pgn
+URS1973_SMYSPA,co-vua,"Smyslov, Vassily","Spassky, Boris V",1973,URS-ch41,0-1,66,,pgnmentor:SovietChamp1973.pgn
+URS1976_GULKAR,co-vua,"Gulko, Boris F","Karpov, Anatoly",1976,URS-ch44,0-1,132,,pgnmentor:SovietChamp1976.pgn
+URS1981_KASBEL,co-vua,"Kasparov, Gary","Beliavsky, Alexander G",1981,URS-ch49,1-0,131,,pgnmentor:SovietChamp1981.pgn
+URS1988_KASSAL,co-vua,"Kasparov, Gary","Salov, Valery",1988,URS-ch55,1-0,115,,pgnmentor:SovietChamp1988.pgn
+URSROW1970_LARSPA,co-vua,Bent Larsen,Boris Spassky,1970,"Liên Xô gặp Thế giới, vòng 2",0-1,34,,
+USCH1963_BYRFIS,co-vua,Robert Byrne,Bobby Fischer,1963,"Vô địch Mỹ 1963/64, vòng 3",0-1,42,,
+WC2021_3P_G1,co-vua,"Fedoseev,Vl3","Carlsen,M",2021,FIDE World Cup 2021,0-1,82,,twic:twic1396g.zip/twic1396.pgn
+WC2021_3P_G2,co-vua,"Carlsen,M","Fedoseev,Vl3",2021,FIDE World Cup 2021,1-0,98,,twic:twic1396g.zip/twic1396.pgn
+WC2023_3P_G1,co-vua,"Abasov,N","Caruana,F",2023,FIDE World Cup 2023,1-0,51,,twic:twic1503g.zip/twic1503.pgn
+WC2023_3P_G2,co-vua,"Caruana,F","Abasov,N",2023,FIDE World Cup 2023,1-0,117,,twic:twic1503g.zip/twic1503.pgn
+WC2023_3P_TB2,co-vua,"Caruana,F","Abasov,N",2023,FIDE World Cup 2023,1-0,57,,twic:twic1503g.zip/twic1503.pgn
+WC2025_3P_G1,co-vua,"Esipenko,Andrey","Yakubboev,Nodirbek",2025,FIDE World Cup 2025,1-0,75,,twic:twic1620g.zip/twic1620.pgn
+WC2025_3P_G2,co-vua,"Yakubboev,Nodirbek","Esipenko,Andrey",2025,FIDE World Cup 2025,0-1,52,,twic:twic1621g.zip/twic1621.pgn
+WCH1886_G20,co-vua,"Steinitz, William","Zukertort, Johannes Hermann",1886,World Championship 1st,1-0,37,,pgnmentor:WorldChamp1886.pgn
+WCH1894_G19,co-vua,"Lasker, Emanuel","Steinitz, William",1894,World Championship 5th,1-0,103,,pgnmentor:WorldChamp1894.pgn
+WCH1907_G1,co-vua,"Marshall, Frank James","Lasker, Emanuel",1907,World Championship 7th,0-1,98,,pgnmentor:WorldChamp1907.pgn
+WCH1910LJ_G8,co-vua,"Janowsky, Dawid Markelowicz","Lasker, Emanuel",1910,World Championship 11th,0-1,176,,pgnmentor:WorldChamp1910b.pgn
+WCH1910LS_G10,co-vua,"Lasker, Emanuel","Schlechter, Carl",1910,World Championship 10th,1-0,141,,pgnmentor:WorldChamp1910a.pgn
+WCH1921_G10,co-vua,"Lasker, Emanuel","Capablanca, Jose Raul",1921,World Championship 12th,0-1,136,,pgnmentor:WorldChamp1921.pgn
+WCH1927_G11,co-vua,"Capablanca, Jose Raul","Alekhine, Alexander",1927,World Championship 13th,0-1,132,,pgnmentor:WorldChamp1927.pgn
+WCH1927_G34,co-vua,"Alekhine, Alexander","Capablanca, Jose Raul",1927,World Championship 13th,1-0,163,,pgnmentor:WorldChamp1927.pgn
+WCH1929_G8,co-vua,"Bogoljubow, Efim","Alekhine, Alexander",1929,World Championship 14th,0-1,60,có,pgnmentor:WorldChamp1929.pgn
+WCH1935_G26,co-vua,"Euwe, Max","Alekhine, Alexander",1935,World Championship 16th,1-0,93,,pgnmentor:WorldChamp1935.pgn
+WCH1937_G25,co-vua,"Euwe, Max","Alekhine, Alexander",1937,World Championship 17th,0-1,86,,pgnmentor:WorldChamp1937.pgn
+WCH1948_R2,co-vua,"Botvinnik, Mikhail","Euwe, Max",1948,World Championship 18th,1-0,63,,pgnmentor:WorldChamp1948.pgn
+WCH1951_G23,co-vua,"Botvinnik, Mikhail","Bronstein, David I",1951,World Championship 19th,1-0,113,,pgnmentor:WorldChamp1951.pgn
+WCH1954_G12,co-vua,"Botvinnik, Mikhail","Smyslov, Vassily",1954,World Championship 20th,1-0,75,,pgnmentor:WorldChamp1954.pgn
+WCH1957_G17,co-vua,"Botvinnik, Mikhail","Smyslov, Vassily",1957,World Championship 21th,0-1,138,,pgnmentor:WorldChamp1957.pgn
+WCH1958_G1,co-vua,"Smyslov, Vassily","Botvinnik, Mikhail",1958,World Championship 22th,0-1,124,,pgnmentor:WorldChamp1958.pgn
+WCH1960_G6,co-vua,"Botvinnik, Mikhail","Tal, Mihail",1960,World Championship 23th,0-1,92,,pgnmentor:WorldChamp1960.pgn
+WCH1961_G1,co-vua,"Botvinnik, Mikhail","Tal, Mihail",1961,World Championship 24th,1-0,81,,pgnmentor:WorldChamp1961.pgn
+WCH1963_G5,co-vua,"Petrosian, Tigran V","Botvinnik, Mikhail",1963,World Championship 25th,1-0,95,,pgnmentor:WorldChamp1963.pgn
+WCH1966_G10,co-vua,"Petrosian, Tigran V","Spassky, Boris V",1966,World Championship 26th,1-0,59,,pgnmentor:WorldChamp1966.pgn
+WCH1969_G19,co-vua,"Spassky, Boris V","Petrosian, Tigran V",1969,World Championship 27th,1-0,47,,pgnmentor:WorldChamp1969.pgn
+WCH1972_G13,co-vua,"Spassky, Boris V","Fischer, Robert James",1972,World Championship 28th,0-1,148,,pgnmentor:WorldChamp1972.pgn
+WCH1972_G3,co-vua,"Spassky, Boris V","Fischer, Robert James",1972,World Championship 28th,0-1,82,,pgnmentor:WorldChamp1972.pgn
+WCH1972_G6,co-vua,"Fischer, Robert James","Spassky, Boris V",1972,World Championship 28th,1-0,81,,pgnmentor:WorldChamp1972.pgn
+WCH1978_G32,co-vua,"Karpov, Anatoly","Kortschnoj, Viktor",1978,World Championship 29th,1-0,82,,pgnmentor:WorldChamp1978.pgn
+WCH1981_G9,co-vua,"Kortschnoj, Viktor","Karpov, Anatoly",1981,World Championship 30th,0-1,86,,pgnmentor:WorldChamp1981.pgn
+WCH1984_G32,co-vua,"Kasparov, Gary","Karpov, Anatoly",1984,World Championship 31th-KK1,1-0,81,,pgnmentor:WorldChamp1984.pgn
+WCH1985_G16,co-vua,"Karpov, Anatoly","Kasparov, Gary",1985,World Championship 32th-KK2,0-1,80,,pgnmentor:WorldChamp1985.pgn
+WCH1985_G24,co-vua,"Karpov, Anatoly","Kasparov, Gary",1985,World Championship 32th-KK2,0-1,84,,pgnmentor:WorldChamp1985.pgn
+WCH1986_G16,co-vua,"Kasparov, Gary","Karpov, Anatoly",1986,World Championship 33th-KK3,1-0,81,,pgnmentor:WorldChamp1986.pgn
+WCH1987_G24,co-vua,"Kasparov, Gary","Karpov, Anatoly",1987,World Championship 34th-KK4,1-0,127,,pgnmentor:WorldChamp1987.pgn
+WCH1990_G2,co-vua,"Kasparov, Gary","Karpov, Anatoly",1990,World Championship 35th-KK5,1-0,87,,pgnmentor:WorldChamp1990.pgn
+WCH1995_G10,co-vua,"Kasparov, Gary","Anand, Viswanathan",1995,PCA-World Championship,1-0,75,,pgnmentor:PCAChamp1995.pgn
+WCH2000_G2,co-vua,"Kramnik,V","Kasparov,G",2000,Braingames WCC,1-0,79,,pgnmentor:WorldChamp2000.pgn
+WCH2004_G14,co-vua,"Kramnik,V","Leko,P",2004,WCh,1-0,81,,pgnmentor:WorldChamp2004.pgn
+WCH2006_G10,co-vua,"Kramnik,V","Topalov,V",2006,WCh,1-0,85,,pgnmentor:WorldChamp2006.pgn
+WCH2008_G3,co-vua,"Kramnik,V","Anand,V",2008,WCh,0-1,82,,pgnmentor:WorldChamp2008.pgn
+WCH2008_G6,co-vua,"Anand,V","Kramnik,V",2008,WCh,1-0,93,,pgnmentor:WorldChamp2008.pgn
+WCH2010_G12,co-vua,"Topalov,V","Anand,V",2010,WCh,0-1,112,,pgnmentor:WorldChamp2010.pgn
+WCH2012_G7,co-vua,"Gelfand,B","Anand,V",2012,WCh 2012,1-0,75,,pgnmentor:WorldChamp2012.pgn
+WCH2013_G5,co-vua,"Carlsen, Magnus","Anand, Viswanathan",2013,WCh 2013,1-0,115,,pgnmentor:WorldChamp2013.pgn
+WCH2014_G6,co-vua,"Carlsen, Magnus","Anand, Viswanathan",2014,WCh 2014,1-0,75,,pgnmentor:WorldChamp2014.pgn
+WCH2016_G10,co-vua,"Carlsen, Magnus","Karjakin, Sergey",2016,WCh 2016,1-0,149,,pgnmentor:WorldChamp2016.pgn
+WCH2016_TB4,co-vua,Magnus Carlsen,Sergey Karjakin,2016,"Tranh ngôi vô địch thế giới 2016, cờ nhanh phân định ván 4",1-0,99,,
+WCH2021_G6,co-vua,"Carlsen,M","Nepomniachtchi,I",2021,WCh 2021,1-0,271,,pgnmentor:WorldChamp2021.pgn
+WCH2021_G8,co-vua,"Carlsen,M","Nepomniachtchi,I",2021,WCh 2021,1-0,91,,pgnmentor:WorldChamp2021.pgn
+WCH2023_G12,co-vua,Ding Liren,"Nepomniachtchi,I",2023,WCh 2023,1-0,75,,pgnmentor:WorldChamp2023.pgn
+WCH2023_TB4,co-vua,"Nepomniachtchi,I",Ding Liren,2023,WCh Rapid TB 2023,0-1,136,,twic:twic1486g.zip/twic1486.pgn
+WCH2024_G11,co-vua,Gukesh Dommaraju,Đinh Lập Nhân (Ding Liren),2024,"Tranh ngôi vô địch thế giới 2024, ván 11",1-0,57,,
+WCH2024_G12,co-vua,Đinh Lập Nhân (Ding Liren),Gukesh Dommaraju,2024,"Tranh ngôi vô địch thế giới 2024, ván 12",1-0,77,,
+WCH2024_G14,co-vua,Ding Liren,"Gukesh,D",2024,WCh 2024,0-1,116,,pgnmentor:WorldChamp2024.pgn
+WCH2024_G3,co-vua,"Gukesh,D",Ding Liren,2024,WCh 2024,1-0,74,,pgnmentor:WorldChamp2024.pgn
+WCH2026_G12,co-vua,"Gukesh,D","Sindarov,Javokhir",2026,WCh 2026,0-1,66,,twic:twic1675g.zip/twic1675.pgn
+WIJK1999_KASTOP,co-vua,Garry Kasparov,Veselin Topalov,1999,"Hoogovens, vòng 4",1-0,87,,
+WIJK2004_CARERN,co-vua,Magnus Carlsen,Sipke Ernst,2004,"Corus nhóm C, vòng 12",1-0,57,có,
+WIJK2013_AROANA,co-vua,Levon Aronian,Viswanathan Anand,2013,"Tata Steel, vòng 4",0-1,46,,
+WWC2021_3P_TB1,co-vua,"Muzychuk,A",Tan Zhongyi,2021,FIDE World Cup Women 2021,0-1,98,,twic:twic1396g.zip/twic1396.pgn
+WWC2023_3P_G1,co-vua,"Muzychuk,A","Tan,Zhongyi",2023,FIDE World Cup Women 2023,1-0,103,,twic:twic1502g.zip/twic1502.pgn
+WWC2025_3P_G2,co-vua,"Lei,Tingjie","Tan,Zhongyi",2025,FIDE Women's World Cup,0-1,110,,twic:twic1603g.zip/twic1603.pgn
+ZUR1953_EUWGEL,co-vua,Max Euwe,Efim Geller,1953,"Ứng viên Zürich 1953, vòng 17",0-1,126,,
+ZUR1953_GELEUW,co-vua,Efim Geller,Max Euwe,1953,"Ứng viên Zürich 1953, vòng 2",0-1,52,,

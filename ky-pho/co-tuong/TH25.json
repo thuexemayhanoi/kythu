@@ -1,0 +1,114 @@
+{
+ "id": "TH25",
+ "red": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Ván đấu năm 1963, kho kỳ phổ ghi nhãn giải đồng đội",
+ "event_zh": "1963年全国象棋团体赛",
+ "year": 1963,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "b9c7",
+  "h0g2",
+  "h9g7",
+  "i0h0",
+  "i9h9",
+  "c3c4",
+  "g6g5",
+  "h0h6",
+  "g9e7",
+  "b0c2",
+  "g7f5",
+  "e2e6",
+  "c7e6",
+  "h6e6",
+  "a9a8",
+  "a0a1",
+  "a8d8",
+  "e6e5",
+  "f5g7",
+  "b2a2",
+  "f9e8",
+  "g0e2",
+  "h7i7",
+  "c2b4",
+  "h9h2",
+  "g2e1",
+  "h2h1",
+  "e1c2",
+  "h1a1",
+  "c2a1",
+  "d8d1",
+  "a1c2",
+  "d1g1",
+  "e5e4",
+  "i7i3",
+  "f0e1",
+  "g1h1",
+  "e4i4",
+  "h1h0",
+  "e1f0",
+  "g7h5",
+  "i4i6",
+  "e7g9",
+  "a2a6",
+  "e9f9",
+  "b4c6",
+  "h0f0",
+  "e0e1",
+  "g5g4",
+  "a6a4",
+  "g4g3",
+  "i6i9",
+  "f9e9",
+  "c4c5",
+  "b7i7",
+  "i9g9",
+  "e8f9",
+  "g9g5",
+  "i3i1",
+  "a4e4",
+  "g3f3",
+  "c6e7",
+  "d9e8",
+  "e1d1",
+  "c9e7",
+  "g5d5",
+  "f0f1",
+  "d0e1"
+ ],
+ "context": [
+  {
+   "text": "Năm 1963 không có giải cờ tướng toàn quốc, các địa phương thay bằng những giải mời và giao lưu.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Bảng thành tích đồng đội toàn quốc ghi giải năm 1960, rồi tới giải năm 1977, không có dòng 1963.",
+   "url": "https://blog.sina.com.cn/s/blog_14fa234ab0102yr37.html"
+  },
+  {
+   "text": "Lối đánh mạnh, thiên về công sát, khiến Vương Gia Lương có biệt danh Đông Bắc Hổ; người cùng thời đặt ông ở phía bắc cạnh Dương Quan Lân ở phía nam.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  }
+ ],
+ "notes": [
+  "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: KHO NGHI SAI NHÃN: kho ghi đồng đội toàn quốc 1963, nhưng JI, hồi ký Vương và bảng thành tích đều không có giải đó. Một trang kỳ phổ (xqipu) cũng ghi nhãn này, ngày 5/8/1963, nhiều khả năng cùng gốc dữ liệu. Lời chỉ nói: theo kho kỳ phổ, ván đấu năm 1963; tên giải chưa kiểm được. Không nêu địa điểm, không nêu đội vô địch."
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "ends_at": 69
+  }
+ ]
+}

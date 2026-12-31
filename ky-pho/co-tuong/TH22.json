@@ -1,0 +1,115 @@
+{
+ "id": "TH22",
+ "red": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Giải mời 5 tỉnh thành ở Hàng Châu năm 1960",
+ "event_zh": "1960年五省市象棋赛",
+ "year": 1960,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "g6g5",
+  "i0h0",
+  "i9h9",
+  "h0h6",
+  "b9c7",
+  "c3c4",
+  "g7f5",
+  "b0c2",
+  "g9e7",
+  "h6h4",
+  "a9a8",
+  "h4f4",
+  "f5g7",
+  "b2a2",
+  "b7b3",
+  "e3e4",
+  "h7h3",
+  "a0b0",
+  "a8d8",
+  "g3g4",
+  "b3g3",
+  "g0i2",
+  "d8d1",
+  "f0e1",
+  "h9h4",
+  "b0b7",
+  "g5g4",
+  "f4f8",
+  "g3c3",
+  "c2e3",
+  "g4g3",
+  "e2d2",
+  "h3e3",
+  "g2e3",
+  "d1c1",
+  "c0e2",
+  "g3f3",
+  "b7c7",
+  "f3e3",
+  "e2g0",
+  "c1b1",
+  "a2c2",
+  "f9e8",
+  "d2d8",
+  "b1d1",
+  "d8a8",
+  "h4e4",
+  "a8a9",
+  "e3e2",
+  "g0e2",
+  "e4e2",
+  "e0f0",
+  "d1d5",
+  "c7e7",
+  "d5f5",
+  "f8f5",
+  "g7f5",
+  "e7c7",
+  "e2c2",
+  "c7c9",
+  "c2b2",
+  "c9c7",
+  "b2b9"
+ ],
+ "context": [
+  {
+   "text": "Năm 1960, Hàng Châu tổ chức giải mời 5 tỉnh thành: An Huy, Chiết Giang, Hắc Long Giang, Liêu Ninh và Thượng Hải.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Hồ Vinh Hoa thắng 7 ván, hòa 3 ván và vô địch giải mời 5 tỉnh thành ở Hàng Châu.",
+   "url": "https://cbgc.scol.com.cn/home/176874"
+  },
+  {
+   "text": "Hồ Vinh Hoa kể lại rằng ở giải Hàng Châu năm ấy, mình có thắng Vương Gia Lương.",
+   "url": "https://cbgc.scol.com.cn/home/176874"
+  },
+  {
+   "text": "Theo hồi ký của Vương Gia Lương, trước giải này ông Mạnh Lập Quốc giới thiệu Hồ Vinh Hoa nhận Vương Gia Lương làm thầy trên danh nghĩa; Vương Gia Lương viết vào một quyển sổ tay ở Bắc Cao Phong và chỉ cách đánh thuận pháo.",
+   "url": "https://blog.sina.com.cn/s/blog_4d68de3501000bho.html"
+  }
+ ],
+ "notes": [
+  "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Nhãn kho đáng tin: Hồ kể có thắng Vương ở giải này, khớp kết quả kho. Tháng lệch (JI ghi tháng 6, SCOL ghi tháng 5) nên không nêu tháng. Hạng của Vương ở giải này chưa kiểm được."
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "ends_at": 66
+  }
+ ]
+}
