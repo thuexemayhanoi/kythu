@@ -170,17 +170,21 @@ def _manh(viec):
     tam.replace(tep); import resource; return b - a, time.time() - t0, resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
 
 
-def dau_van_tay(tl):
-    """Đổi timeline, cấu hình hay mã vẽ thì mảnh cũ không dùng lại được."""
-    h = hashlib.sha256(json.dumps(tl, sort_keys=True, ensure_ascii=False).encode())
-    for f in sorted([*(GOC / "studio").glob("*.py"), *(GOC / "studio/cau-hinh").glob("*.json"), GOC / "ban-co/ban.py", GOC / "ban-co/quan.py"]):
-        if f.stem not in ("seo", "kiem", "loat", "bang", "tai_san", "__main__", "am_thanh", "anh_bia"): h.update(f.read_bytes())
+MA_VE = ("ve", "ban_ve", "quan_ve", "chuyen_dong", "may_quay", "chien_thuat", "hieu_ung", "hud", "dung_hinh", "van"); CH_VE = ("kho", "chuyen-dong", "giao-dien", "may-quay")
+
+
+def dau_van_tay(tl, pts=None):
+    """Dấu của hình: timeline, mã vẽ và cấu hình vẽ. Đổi một trong ba thì mảnh hình cũ và phiếu duyệt cũ hết hiệu lực. Mã viết lời, trộn âm, SEO không tính vì không đụng tới hình;
+    đường dẫn tệp tiếng cũng bỏ ra để hai máy khác nhau dựng cùng timeline thì cùng dấu. pts: kèm cửa thắng từng nước khi dùng làm khóa cho mảnh hình, vì thanh thế trận vẽ theo đó."""
+    goc = {**tl, "cau": [{k: v for k, v in c.items() if k not in ("tep", "tieng", "moc")} for c in tl["cau"]]}; h = hashlib.sha256(json.dumps(goc, sort_keys=True, ensure_ascii=False).encode())
+    for f in [GOC / f"studio/{x}.py" for x in MA_VE] + [GOC / f"studio/cau-hinh/{x}.json" for x in CH_VE] + [GOC / "ban-co/ban.py", GOC / "ban-co/quan.py"]: h.update(f.read_bytes())
+    if pts: h.update(json.dumps([[(x.get("p0"), x.get("p1")) for x in p["nuoc"]] for p in pts]).encode())
     return h.hexdigest()[:16]
 
 
 def dung(tl, vans, pts, ra, chat_luong="chuan", tien_trinh=None, giay_manh=10, in_ra=print):
     """Dựng phần hình (chưa có tiếng) vào ra/hinh.mp4, trả số đo hiệu suất. Mảnh đã xong thì bỏ qua."""
-    fps, tong = tl["fps"], tl["khung"]; n = giay_manh * fps; o = Path(ra) / "manh" / f"{dau_van_tay(tl)}-{chat_luong}"; o.mkdir(parents=True, exist_ok=True); viec = [(a, min(a + n, tong), fps, o / f"{a // n:04d}.mp4", chat_luong) for a in range(0, tong, n)]; can = [v for v in viec if not v[3].exists()]; k = min(tien_trinh or os.cpu_count() or 1, len(can) or 1); t0 = time.time(); do = []
+    fps, tong = tl["fps"], tl["khung"]; n = giay_manh * fps; o = Path(ra) / "manh" / f"{dau_van_tay(tl, pts)}-{chat_luong}"; o.mkdir(parents=True, exist_ok=True); viec = [(a, min(a + n, tong), fps, o / f"{a // n:04d}.mp4", chat_luong) for a in range(0, tong, n)]; can = [v for v in viec if not v[3].exists()]; k = min(tien_trinh or os.cpu_count() or 1, len(can) or 1); t0 = time.time(); do = []
     if can:
         with mp.get_context("spawn").Pool(k, _mo, (tl, vans, pts)) as pool:
             for x in pool.imap_unordered(_manh, can): do.append(x); in_ra(f"  dựng {sum(d[0] for d in do)}/{sum(v[1] - v[0] for v in can)} khung, {sum(d[0] for d in do) / (time.time() - t0):.1f} khung/giây", flush=True)

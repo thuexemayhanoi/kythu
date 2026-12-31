@@ -76,7 +76,7 @@ jobs:
         run: bash studio/cai-nghe.sh || echo "không cài được máy nghe, bỏ bước nghe lại"
       - name: Lấy điểm dừng cũ
         uses: actions/cache/restore@v6
-        with: { path: "ra\n.cache/studio/phan-tich\n.cache/giong/cau", key: "x", restore-keys: "xuong-${{ matrix.v.ma }}-" }
+        with: { path: "ra\n.cache/studio/phan-tich\n.cache/giong/cau", key: "khong-khop-khoa-nao", restore-keys: "xuong-${{ matrix.v.ma }}-" }          # khóa chính cũng khớp theo tiền tố, đặt "x" là vớ nhầm điểm dừng của video khác
       - name: Làm video, chạy lại tối đa hai lần khi máy trục trặc
         env: { MANH: "${{ matrix.v.i }}/${{ needs.chuan-bi.outputs.n }}" }
         run: python3 -m studio loat yc/yeu-cau-day-du.json --manh "$MANH" --lai 2

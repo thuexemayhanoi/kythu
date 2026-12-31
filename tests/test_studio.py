@@ -105,6 +105,12 @@ class Hinh(unittest.TestCase):
         v = mau("TH02"); i = 33; o = v.nuoc[i - 1].den; b, d = s._doc(v, s._di(v, i), "ngang", .62); s.assertEqual(b[o], ("C", 1)); m = d.pha[0].nuoc[0][1]; s.assertGreater(m.th, .62); s.assertLessEqual(m.th, m.t1)
     def test_bat_duoc_quan_bien_mat(s): v = mau("TH02"); b, d = s._doc(v, s._di(v, 23), "ngang", 2.0); im = d.khung(2.0); bc = d.bc["co-tuong"]; x, y = map(int, bc.tam((4, 9))); im[y - 45:y + 45, x - 45:x + 45] = (80, 120, 110); s.assertNotIn((4, 9), kiem.DocBan(bc).ban(im)); s.assertIn((4, 9), b)
     def test_khung_tat_dinh(s): v = mau("UP504"); tl = timeline(v, s._di(v, 27, tl0=1.1, tl1=1.7), "doc"); p = [{"nuoc": [{} for _ in v.nuoc]}]; s.assertTrue(np.array_equal(dung_hinh.DungHinh(tl, [v], p).khung(1.3), dung_hinh.DungHinh(tl, [v], p).khung(1.3)))
+    def test_dau_van_tay_chi_theo_hinh(s):
+        """Cùng timeline mà khác chỗ để tệp tiếng thì cùng dấu; nhích một nước 1 mili giây thì khác dấu; mọi module mà dung_hinh gọi để vẽ phải nằm trong danh sách."""
+        import copy
+        v = mau("TH02"); a = timeline(v, s._di(v, 23), "ngang", cau=[{"cau": "Thử", "dau": 0, "tep": "/a/1.wav"}]); b = copy.deepcopy(a); b["cau"][0]["tep"] = "/b/1.wav"; c = copy.deepcopy(a); c["pha"][0]["nuoc"][0]["t0"] += .001; f = dung_hinh.dau_van_tay; s.assertEqual(f(a), f(b)); s.assertNotEqual(f(a), f(c))
+        for t in dung_hinh.MA_VE:
+            for m in re.findall(r"^from \. import (.+)$", (GOC / f"studio/{t}.py").read_text("utf-8"), re.M): s.assertFalse({x.strip() for x in m.split(",")} & {p.stem for p in (GOC / "studio").glob("*.py")} - set(dung_hinh.MA_VE), t)
     def test_vung_an_toan_doc(s):
         for mon in ("co-vua", "co-tuong", "co-up"): bc = ban_ve.BoCuc(mon, "doc"); s.assertTrue(48 <= bc.x and bc.x + bc.bw <= 888 and 288 <= bc.y and bc.y + bc.bh <= 1250)
     def test_bien_gia_dinh_khac_van_that(s):

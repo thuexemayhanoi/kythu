@@ -1,7 +1,7 @@
 {
  "may": {
   "cpu": "x86_64",
-  "nhan": 2,
+  "nhan": 4,
   "gpu": "không dùng"
  },
  "cach_do": "studio do: chỉ tính khâu dựng hình và nén H.264, 1080p 30 fps, mức 'chuan'",
@@ -9,46 +9,160 @@
   {
    "kho": "ngang",
    "giay_hinh": 10,
-   "giay_dung": 12.0,
-   "khung_moi_giay": 24.9,
-   "nhanh_hon_thoi_gian_thuc": 0.83,
-   "ram_mb_moi_tien_trinh": 494,
+   "giay_dung": 18.2,
+   "khung_moi_giay": 16.4,
+   "nhanh_hon_thoi_gian_thuc": 0.55,
+   "ram_mb_moi_tien_trinh": 531,
    "tien_trinh": 1,
-   "cpu_phan_tram": 133,
-   "mb": 2.7
+   "cpu_phan_tram": 176,
+   "mb": 2.2
   },
   {
    "kho": "ngang",
    "giay_hinh": 60,
-   "giay_dung": 55.4,
-   "khung_moi_giay": 32.5,
-   "nhanh_hon_thoi_gian_thuc": 1.08,
-   "ram_mb_moi_tien_trinh": 769,
-   "tien_trinh": 2,
-   "cpu_phan_tram": 196,
-   "mb": 10.9
+   "giay_dung": 64.6,
+   "khung_moi_giay": 27.9,
+   "nhanh_hon_thoi_gian_thuc": 0.93,
+   "ram_mb_moi_tien_trinh": 753,
+   "tien_trinh": 4,
+   "cpu_phan_tram": 370,
+   "mb": 9.5
   },
   {
    "kho": "doc",
    "giay_hinh": 10,
-   "giay_dung": 10.1,
-   "khung_moi_giay": 29.8,
-   "nhanh_hon_thoi_gian_thuc": 0.99,
-   "ram_mb_moi_tien_trinh": 490,
+   "giay_dung": 13.6,
+   "khung_moi_giay": 22.0,
+   "nhanh_hon_thoi_gian_thuc": 0.73,
+   "ram_mb_moi_tien_trinh": 510,
    "tien_trinh": 1,
-   "cpu_phan_tram": 142,
-   "mb": 2.8
+   "cpu_phan_tram": 217,
+   "mb": 2.3
   },
   {
    "kho": "doc",
    "giay_hinh": 60,
-   "giay_dung": 40.6,
-   "khung_moi_giay": 44.3,
-   "nhanh_hon_thoi_gian_thuc": 1.48,
-   "ram_mb_moi_tien_trinh": 643,
-   "tien_trinh": 2,
-   "cpu_phan_tram": 197,
-   "mb": 11.5
+   "giay_dung": 51.1,
+   "khung_moi_giay": 35.2,
+   "nhanh_hon_thoi_gian_thuc": 1.17,
+   "ram_mb_moi_tien_trinh": 652,
+   "tien_trinh": 4,
+   "cpu_phan_tram": 384,
+   "mb": 9.6
+  }
+ ],
+ "may_do": [
+  {
+   "may": {
+    "cpu": "x86_64",
+    "nhan": 4,
+    "gpu": "không dùng"
+   },
+   "cach_do": "studio do: chỉ tính khâu dựng hình và nén H.264, 1080p 30 fps, mức 'chuan'",
+   "ket_qua": [
+    {
+     "kho": "ngang",
+     "giay_hinh": 10,
+     "giay_dung": 18.2,
+     "khung_moi_giay": 16.4,
+     "nhanh_hon_thoi_gian_thuc": 0.55,
+     "ram_mb_moi_tien_trinh": 531,
+     "tien_trinh": 1,
+     "cpu_phan_tram": 176,
+     "mb": 2.2
+    },
+    {
+     "kho": "ngang",
+     "giay_hinh": 60,
+     "giay_dung": 64.6,
+     "khung_moi_giay": 27.9,
+     "nhanh_hon_thoi_gian_thuc": 0.93,
+     "ram_mb_moi_tien_trinh": 753,
+     "tien_trinh": 4,
+     "cpu_phan_tram": 370,
+     "mb": 9.5
+    },
+    {
+     "kho": "doc",
+     "giay_hinh": 10,
+     "giay_dung": 13.6,
+     "khung_moi_giay": 22.0,
+     "nhanh_hon_thoi_gian_thuc": 0.73,
+     "ram_mb_moi_tien_trinh": 510,
+     "tien_trinh": 1,
+     "cpu_phan_tram": 217,
+     "mb": 2.3
+    },
+    {
+     "kho": "doc",
+     "giay_hinh": 60,
+     "giay_dung": 51.1,
+     "khung_moi_giay": 35.2,
+     "nhanh_hon_thoi_gian_thuc": 1.17,
+     "ram_mb_moi_tien_trinh": 652,
+     "tien_trinh": 4,
+     "cpu_phan_tram": 384,
+     "mb": 9.6
+    }
+   ],
+   "ten": "Máy của GitHub Actions",
+   "ghi_chu": "Đây là số dùng để tính kế hoạch. x264 chạy đúng thiết lập 'fast, crf 18'."
+  },
+  {
+   "may": {
+    "cpu": "x86_64",
+    "nhan": 2,
+    "gpu": "không dùng"
+   },
+   "cach_do": "studio do: chỉ tính khâu dựng hình và nén H.264, 1080p 30 fps, mức 'chuan'",
+   "ket_qua": [
+    {
+     "kho": "ngang",
+     "giay_hinh": 10,
+     "giay_dung": 12.0,
+     "khung_moi_giay": 24.9,
+     "nhanh_hon_thoi_gian_thuc": 0.83,
+     "ram_mb_moi_tien_trinh": 494,
+     "tien_trinh": 1,
+     "cpu_phan_tram": 133,
+     "mb": 2.7
+    },
+    {
+     "kho": "ngang",
+     "giay_hinh": 60,
+     "giay_dung": 55.4,
+     "khung_moi_giay": 32.5,
+     "nhanh_hon_thoi_gian_thuc": 1.08,
+     "ram_mb_moi_tien_trinh": 769,
+     "tien_trinh": 2,
+     "cpu_phan_tram": 196,
+     "mb": 10.9
+    },
+    {
+     "kho": "doc",
+     "giay_hinh": 10,
+     "giay_dung": 10.1,
+     "khung_moi_giay": 29.8,
+     "nhanh_hon_thoi_gian_thuc": 0.99,
+     "ram_mb_moi_tien_trinh": 490,
+     "tien_trinh": 1,
+     "cpu_phan_tram": 142,
+     "mb": 2.8
+    },
+    {
+     "kho": "doc",
+     "giay_hinh": 60,
+     "giay_dung": 40.6,
+     "khung_moi_giay": 44.3,
+     "nhanh_hon_thoi_gian_thuc": 1.48,
+     "ram_mb_moi_tien_trinh": 643,
+     "tien_trinh": 2,
+     "cpu_phan_tram": 197,
+     "mb": 11.5
+    }
+   ],
+   "ten": "Máy phát triển",
+   "ghi_chu": "Máy này tự ép x264 sang 'veryfast, crf 15', nên dung lượng và tốc độ nén không so được với bảng trên."
   }
  ]
 }
