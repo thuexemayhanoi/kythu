@@ -265,7 +265,7 @@ def doc(tep, mon=None, ma=None):
     d = json.loads(s); d = d.get("games", [d])[0] if ma is None or "games" not in d else next(g for g in d["games"] if g["id"] == ma)
     if d.get("mon") == "co-up": return _tu_up(d, r | {"id": str(d.get("id", t.stem))})
     if "moves" in d and "red" in d:          # cờ tướng của cotuong-clip và kythu/ky-pho/co-tuong
-        nam = f", năm {d['year']}" if d.get("year") else ""
+        nam = f", năm {d['year']}" if d.get("year") and str(d["year"]) not in (d.get("event") or "") else ""
         return r | {"mon": "co-tuong", "id": d.get("id", t.stem), "ben": [d["red"]["name"], d["black"]["name"]], "giai": (d.get("event") or "") + nam, "kq": d["result"], "nuoc": [_len(m) for m in d["moves"]], "ghi_chu": d.get("status")}
     m = d["mon"]; return r | {"mon": m, "ben": d.get("ben"), "giai": d.get("giai"), "kq": d.get("kq", "*"), "nuoc": [_len(x) for x in d["nuoc"]] if m == "co-tuong" and d.get("iccs") else d["nuoc"], "goc": {"fen": d["fen"]} if d.get("fen") else {}, "diem": d.get("diem"), "id": str(d.get("id", t.stem))}
 
@@ -306,7 +306,7 @@ def phan_tich(v, may=None, nut=200000, mang=None):
     b, n, e = ban_dau(v), [], mo_may(may, v["mon"], mang); tu_ghi = [x.get("p") for x in v["goc"].get("nuoc", [])] if v["mon"] == "co-up" else v["diem"] or []
 
     def cham(i):
-        if b.ket_qua: return {"wr": {"1-0": 1.0, "0-1": 0.0}.get(b.ket_qua[0], .5)}
+        if b.ket_qua and not (getattr(b.v if hasattr(b, "v") else b, "duoc_xin_hoa", False) and i < len(v["nuoc"])): return {"wr": {"1-0": 1.0, "0-1": 0.0}.get(b.ket_qua[0], .5)}
         if e:
             r = e.nghi(b.vi_tri(e.dem), nut=nut); p = cua_thang(r, e.thang); m = b.doc(r["nuoc"])
             return {"wr": p if b.ben == 0 else None if p is None else 1 - p, "tot": m, "ten_tot": b.ten(m), "bien": b.bien([b.doc(x) for x in r["bien"]])}
@@ -323,6 +323,7 @@ def phan_tich(v, may=None, nut=200000, mang=None):
             n.append({k: y for k, y in x.items() if y is not None}); truoc = sau
     finally:
         if e: e.dong()
+    if getattr(getattr(b, "v", None), "duoc_xin_hoa", False) and v["kq"] in ("1-0", "0-1"): b.v.ket_qua = None                          # được xin hòa mà không xin: kết quả thật theo kỳ phổ
     kq, ly = b.ket_qua or (v["kq"], v["ly"]); ly = {"luật kết thúc ngay": "đếm quân" if v["mon"] == "othello" else None, "lặp thế hoặc quá số lượt": "lặp thế"}.get(ly, ly)
     if b.ket_qua and v["kq"] not in ("*", kq): raise SaiLuat(f"kỳ phổ ghi {v['kq']} nhưng thế cuối là {kq}")
     pt = {"v": "phan-tich-1", "mon": v["mon"], "id": v["id"], "phe": PHE[v["mon"]], "ben": v["ben"], "may_choi": v["may"], "giai": v["giai"], "ghi_chu": v.get("ghi_chu"), "kq": kq, "ly": ly if b.ket_qua else None,                      # ly rỗng: kỳ phổ dừng giữa chừng, không đoán lý do

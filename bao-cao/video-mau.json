@@ -1,0 +1,62 @@
+[
+ {
+  "ma": "AMS1889_LASBAU_shorts-50-59_doc",
+  "mon": "co-vua",
+  "kho": "doc",
+  "giay": 58.4333,
+  "fps": 30,
+  "diem": 87.0,
+  "trang_thai": "CHỜ DUYỆT HÌNH",
+  "hold": ""
+ },
+ {
+  "ma": "AMS1889_LASBAU_shorts-50-59_ngang",
+  "mon": "co-vua",
+  "kho": "ngang",
+  "giay": 58.4333,
+  "fps": 30,
+  "diem": 87.0,
+  "trang_thai": "CHỜ DUYỆT HÌNH",
+  "hold": ""
+ },
+ {
+  "ma": "TH02_shorts-50-59_doc",
+  "mon": "co-tuong",
+  "kho": "doc",
+  "giay": 56.4667,
+  "fps": 30,
+  "diem": 86.7,
+  "trang_thai": "CHỜ DUYỆT HÌNH",
+  "hold": ""
+ },
+ {
+  "ma": "TH02_shorts-50-59_ngang",
+  "mon": "co-tuong",
+  "kho": "ngang",
+  "giay": 56.4667,
+  "fps": 30,
+  "diem": 86.7,
+  "trang_thai": "CHỜ DUYỆT HÌNH",
+  "hold": ""
+ },
+ {
+  "ma": "UP504_shorts-50-59_doc",
+  "mon": "co-up",
+  "kho": "doc",
+  "giay": 57.1,
+  "fps": 30,
+  "diem": 87.0,
+  "trang_thai": "CHỜ DUYỆT HÌNH",
+  "hold": ""
+ },
+ {
+  "ma": "UP504_shorts-50-59_ngang",
+  "mon": "co-up",
+  "kho": "ngang",
+  "giay": 57.1,
+  "fps": 30,
+  "diem": 87.0,
+  "trang_thai": "CHỜ DUYỆT HÌNH",
+  "hold": ""
+ }
+]

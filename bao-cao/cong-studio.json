@@ -1,0 +1,27 @@
+{
+ "dat": true,
+ "can": 100,
+ "mon": {
+  "co-vua": {
+   "van": 174,
+   "van_khac_nhau": 174,
+   "nuoc": 15669,
+   "loi": [],
+   "so_loi": 0
+  },
+  "co-tuong": {
+   "van": 100,
+   "van_khac_nhau": 47,
+   "nuoc": 9126,
+   "loi": [],
+   "so_loi": 0
+  },
+  "co-up": {
+   "van": 100,
+   "nuoc": 8681,
+   "lan_lat": 2279,
+   "loi": [],
+   "so_loi": 0
+  }
+ }
+}

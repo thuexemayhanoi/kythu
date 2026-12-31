@@ -5,10 +5,11 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 from scipy.ndimage import zoom
 from quan import piece
 HERE=Path(__file__).parent; FONT=str(HERE/'font')+'/'; Z=2   # Z: vẽ gấp đôi rồi thu nhỏ cho mịn
+LECH=0          # studio đẩy phông khổ dọc sang phải bấy nhiêu điểm ảnh để trăng không nằm sau tiêu đề; 0 là đúng ảnh mẫu
 def bg(ten,ngang):
     a=Image.open(HERE/f'nen/{ten}_{"ngang" if ngang else "doc"}.png').convert('RGB')
     if ngang: return a.resize((1920*Z,1080*Z),Image.LANCZOS)
-    W,H=1080*Z,1920*Z; a=a.resize((int(a.width*H/a.height),H),Image.LANCZOS); x=int(np.clip(a.width*{'co-tuong':.58,'co-up':.44,'co-vua':.56}[ten]-W/2,0,a.width-W)); return a.crop((x,0,x+W,H))
+    W,H=1080*Z,1920*Z; a=a.resize((int(a.width*H/a.height),H),Image.LANCZOS); x=int(np.clip(a.width*{'co-tuong':.58,'co-up':.44,'co-vua':.56}[ten]-W/2-LECH*Z,0,a.width-W)); return a.crop((x,0,x+W,H))
 def rr(w,h,r):
     m=Image.new('L',(w,h),0); ImageDraw.Draw(m).rounded_rectangle([0,0,w-1,h-1],r,fill=255); return m
 def shadow(img,box,r,blur,al,dy=0,ell=False):
@@ -39,14 +40,16 @@ def frame(img,x,y,bw,bh):
         o*=Z; w,h=bw+2*o,bh+2*o; s=goldgrad(w,h) if kind=='g' else Image.new('RGB',(w,h),(22,24,26)); img.paste(s,(x-o,y-o),rr(w,h,r*Z))
 def engrave(b,m,dark=(14,36,33),hi=(150,190,176)):
     b.paste(hi,(0,0),ImageChops.offset(m,2*Z,2*Z).point(lambda v:int(v*.75))); b.paste(dark,(0,0),m)
-def disc(img,cx,cy,r,face,ink,ch=None,mk=None,ring=None):
-    """quân gỗ dày: bóng đổ, cạnh gỗ, mặt vát, hai vòng khắc"""
-    shadow(img,[cx-r,cy-r,cx+r,cy+r+5*Z],0,6*Z,205,8*Z,True); d=ImageDraw.Draw(img)
+def disc(img,cx,cy,r,face,ink,ch=None,mk=None,ring=None,bong=True,van=None):
+    """quân gỗ dày: bóng đổ, cạnh gỗ, mặt vát, hai vòng khắc. bong=False: bỏ bóng; van: mảng vân gỗ cạnh 2r nhân vào mặt quân (studio dùng)"""
+    if bong: shadow(img,[cx-r,cy-r,cx+r,cy+r+5*Z],0,6*Z,205,8*Z,True)
+    d=ImageDraw.Draw(img)
     for i in range(7*Z,-1,-1):
         t=i/(7*Z); d.ellipse([cx-r,cy-r+i,cx+r,cy+r+i],fill=(int(150-82*t),int(98-60*t),int(52-34*t)))
     n=2*r; yy,xx=(np.mgrid[0:n,0:n]+.5)/r-1; q=np.hypot(xx,yy); L=-(xx*.45+yy*.9)
     wood=np.array((206,152,92),float); fc=np.array(face,float); g=1+.05*L-.05*q**3
     a=np.where((q<.885)[...,None],fc*g[...,None],wood*(1+.30*L)[...,None]); a=np.where(((q>.865)&(q<.90))[...,None],np.array((92,54,26),float)*(1-.4*L)[...,None],a)
+    if van is not None: a=a*van[...,None]
     e=Image.new('L',(n,n),0); ImageDraw.Draw(e).ellipse([0,0,n-1,n-1],fill=255); img.paste(Image.fromarray(np.clip(a,0,255).astype('uint8')),(cx-r,cy-r),e)
     m=Image.new('L',(n,n),0); q2=ImageDraw.Draw(m)
     for k,w in (((.80,2),(.745,1)) if ch else ((.80,8),(.62,2.4))): R=r*k; q2.ellipse([r-R,r-R,r+R,r+R],outline=255,width=int(w*Z*.8))
@@ -89,7 +92,7 @@ def xq(name,up,seed,ngang,BWZ=1008,XY=(36,388),st=None,mv=None):
     for t,c in(('楚',1.22),('河',1.92),('漢',6.08),('界',6.78)): d.text((X(c),Y(4.5)),t,font=f,fill=245,anchor='mm')
     swords(d,X(4),Y(4.5),u*.52)
     b.paste((14,34,32),(Z,Z),g.point(lambda v:v//2)); b.paste((232,214,164),(0,0),g); img.paste(b,(x,y),rr(bw,bh,14*Z)); r=int(u*.452); n=0
-    st=st or start(up)
+    st=start(up) if st is None else st
     if mv: arrow(img,x,y,X,Y,u,mv)
     for (c,R),(p,red,open_) in sorted(st.items(),key=lambda k:-k[0][1]):
         cx,cy=int(x+X(c)),int(y+Y(R))-3*Z; n+=1
@@ -107,7 +110,7 @@ def cv(ngang,BWZ=1008,XY=(36,448),st=None,mv=None):
     for i in range(8):
         d.text(((i+1)*u-u*.05,bw-u*.062),'abcdefgh'[i],font=F,fill=CM if i%2==0 else GR,anchor='rs'); d.text((u*.05,bw-(i+1)*u+u*.04),str(i+1),font=F,fill=CM if i%2==0 else GR,anchor='lt')
     img.paste(b,(x,y),rr(bw,bw,12*Z)); T=int(u*1.02); n=0
-    st=st or cstart()
+    st=cstart() if st is None else st
     for (c,R),(k,white) in st.items():
         p=piece(k,white,T); px,py=int(x+(c+.5)*u-T/2),int(y+bw-(R+.5)*u-T/2-u*.012); n+=1
         g=16*Z; sh=Image.new('L',(T+2*g,T+2*g),0); sh.paste(p.getchannel('A').point(lambda v:int(v*.38)),(g,g+4*Z)); img.paste((0,0,0),(px-g,py-g),sh.filter(BLUR(4*Z))); img.paste(p,(px,py),p)

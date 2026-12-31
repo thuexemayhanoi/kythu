@@ -1,0 +1,23 @@
+{
+ "_ghi_chu": "Các giọng chọn được bằng --giong. ten_may là tên giọng trong VieNeu-TTS, chỉ dùng để gọi máy đọc: không đọc lên, không hiện ra. vai: [độ biểu cảm, tốc độ]. Thêm giọng: chép khối 'kenh', đổi mã và ten_may.",
+ "mac_dinh": "kenh",
+ "giong": {
+  "kenh": {
+   "ten_may": "Hải Đăng",
+   "vai": {
+    "phan": [
+     0.6,
+     1.035
+    ],
+    "ke": [
+     0.69,
+     1.065
+    ],
+    "cao": [
+     0.76,
+     1.09
+    ]
+   }
+  }
+ }
+}

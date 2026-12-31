@@ -1,0 +1,25 @@
+# Lasker - Bauer, Amsterdam 1889. Số liệu: Stockfish 19, 1,5 triệu nút mỗi thế.
+@tieu_de: Song Tượng Phá Thành
+@bia: Thí | Hai Tượng | Phá Thành
+@bia_luot: 33
+@bia_phu: Lasker – Bauer, 1889
+@seo_tieu_de: Thí 2 Tượng phá thành: ván cờ bất hủ của Lasker năm 1889
+26|K|cao|Amsterdam, năm 1889. Hai Tượng trắng sắp lao vào chỗ chết để phá một tòa thành!|vong=d3,e5
+26|C|phan|Quân hai bên vẫn bằng nhau, nhưng Hắc Vương vừa đẩy Tốt a6, một nước quá chậm.|ho=a6
+27|CK|ke|^Mã h5. Bạch Vương thả Mã trước cổng làm mồi.
+28|CK|ke|^Hắc Vương vung đao chém liền.
+29|CK|cao|Đòn thứ nhất: ^Tượng bắt h7, chiếu!|ten=Đệ_Nhất_Tượng
+30|K|ke|^Vua đen nuốt Tượng, bước hẳn ra ngoài tường thành.
+31|CK|ke|^Hậu bắt h5, vừa chiếu vừa đòi lại Mã.
+32|K|ke|^Vua lui về g8, tưởng đã qua cơn bão.
+33|CK|cao|Đòn thứ hai: ^Tượng bắt g7! Bẻ Mũi Mở Đường, con Tượng còn lại cũng lao vào lửa.|ten=Bẻ_Mũi_Mở_Đường
+34|K|ke|^Hắc Vương nuốt nốt. Nhưng hai tấm khiên che thân đã vỡ, cổng thành mở toang.|nguy=g7,h7
+36|CK|ke|^Hậu g4 chiếu, ^Vua chạy ra h7.
+36|K|ke|Thành đã vỡ, gươm đã vào tới sân rồng.
+38|CK|ke|^Xe f3 nhập trận, ^Hắc Vương đẩy Tốt e5 mở lối cho Hậu.
+39|CK|cao|^Xe h3, chiếu nữa!
+42|C|phan|^Đen lấy Hậu ra đỡ, ^Xe bắt Hậu, ^Vua bắt Xe.
+43|CK|cao|Tưởng hết đòn, ^Hậu d7! Một gươm chĩa vào hai Tượng.|ten=Nhất_Kiếm_Song_Tượng
+45|C|phan|^Đen cứu một con, ^con ở b7 rơi vào tay Hậu.
+75|C|ke|^Bạch Vương thắng ở hiệp 38. Đòn thí hai Tượng về sau mang tên Lasker Bauer.
+75|K|ke|Là bạn, bạn có dám vứt cả hai Tượng không?

@@ -1,0 +1,102 @@
+"""Lời bình (Commentary Engine): đọc kịch bản viết tay trong studio/kich-ban/, hoặc để skill wuxia-chess-commentator tự viết rồi chấm.
+
+Mỗi dòng: lượt|loại|vai|câu|chỉ dẫn. Nhiều ván thì thêm mã ván ở đầu. Chi tiết: docs/STUDIO.md.
+  lượt       câu này nói tới nước nào; quân trên bàn chạy tới đúng nước đó
+  loại       C chuyên môn, CK nước đi kể giọng kiếm hiệp, K kiếm hiệp, X cảm xúc
+  vai        ke, phan, cao
+  dấu ^      đặt trước mệnh đề mà quân phải xuất phát; một câu nhiều nước thì nhiều dấu
+  chỉ dẫn    mui=e2-h5 thu=.. doa=.. vong=h7,g8 nguy=g7,h7 ghim=a-b-c so=a,b,c bien=nước,nước (hoặc bien=30:nước để rẽ từ thế sau nước 30) lai=29 gan=h7,g8 toan cho=5 ten=Tên_chiêu"""
+import json
+import re
+from pathlib import Path
+
+import binh_luan as bl
+import cham_qa as qa
+
+from . import GOC, LoiStudio, cau_hinh
+from .van import MON, o_so
+
+DAU = {"mui": ("mui-ten", "tan-cong"), "thu": ("mui-ten", "phong-thu"), "doa": ("duong", "de-doa"), "vong": ("vong", "muc-tieu"), "ho": ("vong", "khong-giu"), "nguy": ("nguy", "nguy"), "ghim": ("ghim", "ghim"), "so": ("so", "phoi-hop")}
+KB = GOC / "studio" / "kich-ban"
+
+
+def doc_chi_dan(s, mon):
+    """Đổi chuỗi chỉ dẫn thành danh sách lệnh, bắt lỗi ô không có trên bàn."""
+    ra = []; o = lambda x: _o(x, mon)
+    for w in s.split():
+        k, _, v = w.partition("=")
+        if k in ("mui", "thu"): ra += [{"lenh": "dau", "loai": DAU[k][0], "kieu": DAU[k][1], "tu": o(x.split("-")[0]), "den": o(x.split("-")[1])} for x in v.split(",")]
+        elif k in ("doa", "ghim"): ra += [{"lenh": "dau", "loai": DAU[k][0], "kieu": DAU[k][1], "o": [o(y) for y in x.split("-")]} for x in v.split(",")]
+        elif k in ("vong", "ho", "nguy", "so"): ra.append({"lenh": "dau", "loai": DAU[k][0], "kieu": DAU[k][1], "o": [o(x) for x in v.split(",")]})
+        elif k == "bien": tu, _, ns = v.rpartition(":"); ra.append({"lenh": "bien", "nuoc": ns.split(","), "tu": int(tu) if tu else None})
+        elif k == "cho": ra.append({"lenh": "cho", "giay": float(v)})
+        elif k == "lai": ra.append({"lenh": "lai", "luot": int(v)})
+        elif k == "gan": ra.append({"lenh": "gan", "o": [o(x) for x in v.split(",")]})
+        elif k == "toan": ra.append({"lenh": "toan"})
+        elif k == "ten": ra.append({"lenh": "ten", "ten": v.replace("_", " ")})
+        else: raise LoiStudio("lời bình", f"chỉ dẫn lạ: {w}")
+    return ra
+
+
+def _o(x, mon):
+    if not re.fullmatch(r"[a-i]\d+", x): raise LoiStudio("lời bình", f"ô lạ: {x}")
+    c, h = o_so(x, mon); C, H = (8, 8) if mon == "co-vua" else (9, 10)
+    if not (0 <= c < C and 0 <= h < H): raise LoiStudio("lời bình", f"ô ngoài bàn: {x}")
+    return c, h
+
+
+def doc_kich_ban(tep, vans):
+    """Trả danh sách câu: {'id', 'van', 'luot', 'loai', 'vai', 'cau', 'loi' (còn dấu ^), 'lenh'}, và các dòng đầu dạng '@khóa: giá trị'."""
+    ds, dau, truoc, theo = [], {}, {}, {v.id: i for i, v in enumerate(vans)}
+    for i, d in enumerate(Path(tep).read_text("utf-8").splitlines(), 1):
+        if not d.strip() or d[0] == "#": continue
+        if d[0] == "@": k, _, v = d[1:].partition(":"); dau[k.strip()] = v.strip(); continue
+        o = [x.strip() for x in d.split("|")]; van = 0
+        if o[0] in theo: van = theo[o[0]]; o = o[1:]
+        if len(o) not in (4, 5) or not o[0].isdigit() or o[1] not in ("C", "CK", "K", "X") or o[2] not in ("ke", "phan", "cao"): raise LoiStudio("lời bình", f"{tep}, dòng {i} sai mẫu: {d}")
+        luot = int(o[0]); V = vans[van]
+        if luot > len(V.nuoc) or luot < truoc.get(van, 0): raise LoiStudio("lời bình", f"dòng {i}: lượt {luot} vượt quá ván hoặc đi lùi")
+        truoc[van] = luot; ds.append({"id": f"C{len(ds) + 1:03d}", "van": van, "luot": luot, "loai": o[1], "vai": o[2], "loi": o[3], "cau": o[3].replace("^", ""), "lenh": doc_chi_dan(o[4], V.mon) if len(o) == 5 else []})
+    if not ds: raise LoiStudio("lời bình", f"{tep} không có câu nào")
+    return ds, dau
+
+
+def tu_viet(vans, pts, ra, kieu, giay, ti_le="kythu", ten=None, hat=1):
+    """Skill tự viết lời theo phân tích đã xác minh, thử nhiều hạt tới khi đạt. Trả (câu, điểm chấm của skill)."""
+    import lam_tap
+    ra = Path(ra) / "loi-tu-dong"; ra.mkdir(parents=True, exist_ok=True); so = GOC / ".cache/studio/so-cau.jsonl"; so.parent.mkdir(parents=True, exist_ok=True)
+    r = lam_tap.viet_dat([_sach(p) for p in pts], ra, "shorts" if giay <= 60 else "dai", giay, bl.TI_LE[ti_le], ten, str(so)); kb = json.loads((ra / "kich-ban.json").read_text("utf-8")); theo = {v.id: i for i, v in enumerate(vans)}
+    return [{"id": f"C{i + 1:03d}", "van": theo.get(c.get("van"), 0), "luot": c["luot"], "loai": c["loai"], "vai": c["vai"], "loi": c["cau"], "cau": c["cau"], "lenh": []} for i, c in enumerate(kb["cau"])], r
+
+
+def _sach(p): return {k: v for k, v in p.items() if k != "may"}
+
+
+def cham(ds, vans, pts, ra, kieu, ti_le="kythu"):
+    """Chấm lời bằng thước của skill: không bịa nước, không lộ quân úp, đủ mở, thân, kết."""
+    ra = Path(ra) / "cham-loi"; ra.mkdir(parents=True, exist_ok=True); ps = [_sach(p) for p in pts]; truoc, da, kb = {}, set(), []
+    for c in ds:
+        p = ps[c["van"]]; x = p["nuoc"][c["luot"] - 1] if c["luot"] else None; moi = c["luot"] and (c["van"], c["luot"]) not in da; da.add((c["van"], c["luot"]))
+        kb.append({"loai": c["loai"], "cau": c["cau"], "mau": bl.bam(c["cau"]), "luot": c["luot"], "vai": c["vai"], "cuong_do": cuong_do(c), "nhan": next((t for t in bl.THU_TU if t in x["nhan"]), "di") if moi else None, "van": p["id"]})
+    tong = bl.dat_gio(kb, bl.CAU_HINH["tu_moi_giay"]); nv = [n["ten"] for n in cau_hinh("giao-dien")["nhan_vat"][vans[0].mon]]; bl.xuat(kb, ps, ra, tong, {"kieu": kieu, "ti_le_dat": list(bl.TI_LE[ti_le]), "khung": "1920x1080", "hat": 0, "van": [p["id"] for p in ps], "nhan_vat": nv}); r = qa.cham(ra, ps, None, False); r["lo_quan_up"] = lo_quan_up(ds, vans); return r
+
+
+def lo_quan_up(ds, vans):
+    """Câu nào nêu tên quân sắp lật trước khi nó lật, hoặc gọi tên quân bị bắt lúc còn úp. Rỗng là sạch."""
+    from .hud import TEN_QUAN
+    loi = []
+    for c in ds:
+        v = vans[c["van"]]
+        if v.mon != "co-up": continue
+        s = c["cau"].casefold()
+        for m in re.finditer(r"(?:lật ra|hóa ra|hiện nguyên hình|lộ ra|té ra|thì ra)\s+(?:là\s+|một\s+|con\s+|quân\s+)*(xe|pháo|mã|tốt|sĩ|tượng)\b", s):
+            if not any(n.lat and TEN_QUAN["co-up"][n.lat].casefold() == m[1] for n in v.nuoc[:c["luot"]]): loi.append(f"{c['id']}: nói lật ra {m[1]} khi trên bàn chưa lật")
+        if re.search(r"(?:quân úp|úp)[^.,!?]{0,24}(?:thật ra|chính là|vốn là)\s+(?:một\s+|con\s+)?(xe|pháo|mã|tốt|sĩ|tượng)", s): loi.append(f"{c['id']}: gọi tên quân còn úp")
+    return loi
+
+
+def cuong_do(c): return 3 if c["vai"] == "cao" else 2 if c["luot"] and c["loai"] != "K" else 1
+
+
+def so_tu(s): return len(re.findall(r"\w+", s))
+def ten_mon(v): return MON[v.mon]

@@ -1,0 +1,11 @@
+{
+ "_ghi_chu": "Máy quay ưu tiên toàn cảnh. toi_da: phóng nhiều nhất. cach: số giây tối thiểu giữa hai lần phóng.",
+ "toi_da": {"ngang": 1.14, "doc": 1.16}, "vao": 0.9, "ve_toan_canh": 1.1, "cach": 6.0, "giu_toi_da": 7.0,
+ "mau": {
+  "toan-canh": {"ti_le": 1.0, "giay": 1.1},
+  "diem-nong": {"ti_le": 1.08, "giay": 0.9},
+  "cao-trao": {"ti_le": 1.14, "giay": 1.2},
+  "xem-lai": {"ti_le": 1.09, "giay": 0.7},
+  "bien": {"ti_le": 1.0, "giay": 0.6}
+ }
+}

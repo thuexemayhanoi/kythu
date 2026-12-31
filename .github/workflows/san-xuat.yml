@@ -1,0 +1,109 @@
+# Xưởng video KỲ THỦ STUDIO: chọn môn, mã trận, khổ hình, thời lượng rồi bấm chạy, lấy bộ video ở mục Artifacts.
+# Cách 1: tab Actions, chọn "san-xuat", bấm Run workflow (chỉ có sau khi luồng này nằm trên nhánh main).
+# Cách 2: sửa studio/yeu-cau.json rồi push, nhánh nào cũng chạy.
+# Ngắt giữa chừng thì bấm "Re-run failed jobs": đoạn hình, giọng và phân tích đã xong được lấy lại, không làm lại từ đầu.
+# Luồng này không đăng YouTube.
+name: san-xuat
+on:
+  push: { paths: [studio/yeu-cau.json] }
+  workflow_dispatch:
+    inputs:
+      mon: { description: "Môn cờ", type: choice, options: [co-vua, co-tuong, co-up], default: co-tuong }
+      van: { description: "Mã kỳ phổ, nhiều mã cách nhau dấu cách. Bỏ trống thì máy tự chọn", default: "" }
+      so: { description: "Số lượng video khi máy tự chọn kỳ phổ", default: "1" }
+      kho: { description: "Khổ hình", type: choice, options: [ngang, doc, ca-hai], default: ngang }
+      kieu: { description: "Thời lượng, kiểu video", type: choice, options: [shorts-30-45, shorts-50-59, doc-150-175, dai-8-15, dai-15-30, dai-30-60, ca-van, phan-tich-the, giai-do, tuyen-tap], default: shorts-50-59 }
+      fps: { description: "Khung hình mỗi giây", type: choice, options: ["30", "60"], default: "30" }
+      chat_luong: { description: "Chất lượng nén", type: choice, options: [nhap, chuan, cao], default: chuan }
+      phong_cach: { description: "Phong cách", type: choice, options: [kiem-hiep, thanh], default: kiem-hiep }
+      muc: { description: "Mức phân tích engine", type: choice, options: [theo-kieu, preview, standard, deep], default: theo-kieu }
+      giong: { description: "Giọng đọc", type: choice, options: [kenh, khong], default: kenh }
+      qa: { description: "Chế độ QA: day-du nghe lại giọng bằng máy, nhanh thì bỏ bước đó", type: choice, options: [day-du, nhanh], default: day-du }
+      may: { description: "Số máy chạy cùng lúc, tối đa 6", default: "3" }
+permissions: { contents: read }
+concurrency: { group: "san-xuat-${{ github.ref }}", cancel-in-progress: false }
+env: { PYTHONUNBUFFERED: "1" }
+jobs:
+  chuan-bi:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs: { viec: "${{ steps.yc.outputs.viec }}", n: "${{ steps.yc.outputs.n }}", may: "${{ steps.yc.outputs.may }}", qa: "${{ steps.yc.outputs.qa }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk ffmpeg > /dev/null && pip install -q -r studio/requirements.txt
+      - id: yc
+        name: Đọc yêu cầu, kiểm từng lựa chọn, khử trùng
+        env: { BAM: "${{ toJson(inputs) }}" }
+        run: python3 -m studio yeu-cau --goc studio/yeu-cau.json --ra yeu-cau-day-du.json --github "$GITHUB_OUTPUT"
+      - name: Cổng QA, mỗi môn ít nhất 100 ván đi lại đúng luật
+        run: python3 -m studio cong --van 100
+      - uses: actions/upload-artifact@v7
+        with: { name: yeu-cau, path: "yeu-cau-day-du.json\nbao-cao/cong-studio.json", overwrite: true }
+
+  lam:
+    needs: chuan-bi
+    name: "${{ matrix.v.ten }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy: { fail-fast: false, max-parallel: "${{ fromJson(needs.chuan-bi.outputs.may) }}", matrix: { v: "${{ fromJson(needs.chuan-bi.outputs.viec) }}" } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v8
+        with: { name: yeu-cau, path: yc }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk ffmpeg > /dev/null && pip install -q -r studio/requirements.txt && mkdir -p .cache/studio && python3 -c "import json; r = json.load(open('yc/bao-cao/cong-studio.json')); assert r['dat']; json.dump(r, open('.cache/studio/cong.json', 'w'))"
+      - id: cpu
+        run: echo "loai=$(grep -qwm1 avx512_vnni /proc/cpuinfo && echo vnni || { grep -qwm1 avx2 /proc/cpuinfo && echo avx2 || echo thuong; })" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v6
+        with: { path: "${{ matrix.v.engine }}", key: "engine-studio-${{ matrix.v.mon }}-${{ steps.cpu.outputs.loai }}-${{ hashFiles('engine/cai.sh', 'engine/co-up/engines.json', 'engine/co-up/cai.py') }}" }
+      - name: Cài engine đúng môn
+        env: { MON: "${{ matrix.v.mon }}" }
+        run: for l in 1 2; do if [ "$MON" = co-up ]; then python3 engine/co-up/cai.py jqe; else bash engine/cai.sh "$MON"; fi && exit 0; echo "lần $l dựng hỏng"; sleep 10; done; exit 1
+      - uses: actions/cache@v6
+        with: { path: .cache/giong/model, key: "giong-model-${{ hashFiles('giong/cai.sh', 'giong/model.sha256') }}" }
+      - uses: actions/cache@v6
+        with: { path: .cache/giong/codec, key: "giong-codec-${{ hashFiles('giong/cai.sh', 'giong/model.sha256') }}" }
+      - name: Cài máy đọc
+        run: for l in 1 2 3; do bash giong/cai.sh && exit 0; echo "lần $l tải hỏng"; sleep 10; done; exit 1
+      - uses: actions/cache@v6
+        if: needs.chuan-bi.outputs.qa == 'day-du'
+        with: { path: ~/.cache/huggingface, key: nghe-large-v3-turbo }
+      - name: Cài máy nghe lại
+        if: needs.chuan-bi.outputs.qa == 'day-du'
+        run: bash studio/cai-nghe.sh || echo "không cài được máy nghe, bỏ bước nghe lại"
+      - name: Lấy điểm dừng cũ
+        uses: actions/cache/restore@v6
+        with: { path: "ra\n.cache/studio/phan-tich\n.cache/giong/cau", key: "x", restore-keys: "xuong-${{ matrix.v.ma }}-" }
+      - name: Làm video, chạy lại tối đa hai lần khi máy trục trặc
+        env: { MANH: "${{ matrix.v.i }}/${{ needs.chuan-bi.outputs.n }}" }
+        run: python3 -m studio loat yc/yeu-cau-day-du.json --manh "$MANH" --lai 2
+      - name: Cất điểm dừng
+        if: always()
+        uses: actions/cache/save@v6
+        with: { path: "ra\n.cache/studio/phan-tich\n.cache/giong/cau", key: "xuong-${{ matrix.v.ma }}-${{ github.run_id }}-${{ github.run_attempt }}" }
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: "${{ matrix.v.ten }}", path: "ra/${{ matrix.v.ten }}\n!ra/${{ matrix.v.ten }}/lam/manh\n!ra/${{ matrix.v.ten }}/lam/tieng\n!ra/${{ matrix.v.ten }}/lam/*.wav\n!ra/${{ matrix.v.ten }}/lam/hinh.mp4", overwrite: true, retention-days: 30, compression-level: 0 }
+
+  tong-ket:
+    needs: [chuan-bi, lam]
+    if: ${{ !cancelled() && needs.chuan-bi.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk ffmpeg > /dev/null && pip install -q -r studio/requirements.txt
+      - uses: actions/download-artifact@v8
+        with: { path: ra }
+      - name: Bảng theo dõi và tóm tắt
+        run: python3 -m studio bang --ra ra --tom-tat "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with: { name: bang-theo-doi, path: ra/bang-theo-doi.html, overwrite: true, retention-days: 30 }
+      - name: Có video hỏng thì báo đỏ
+        if: needs.lam.result != 'success'
+        run: exit 1
