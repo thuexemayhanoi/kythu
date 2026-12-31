@@ -1,0 +1,47 @@
+{
+ "kho": {
+  "chieu-thuc": 300,
+  "giao-dau": 100,
+  "tinh-huong": 100,
+  "mau-cau": 200,
+  "mo-ket": 50,
+  "mau-kiem": 50
+ },
+ "bo_cham": {
+  "đổi tên nước đi": [
+   10,
+   8
+  ],
+  "bịa con số": [
+   10,
+   8
+  ],
+  "bịa chiếu bí hoặc lật quân": [
+   10,
+   6
+  ],
+  "mượn tên truyện có bản quyền": [
+   10,
+   7
+  ],
+  "lặp câu nguyên văn": [
+   10,
+   9
+  ]
+ },
+ "loat": {
+  "tap": 42,
+  "dat": 42,
+  "chuyen_mon": 9.95,
+  "ke_chuyen": 9.83,
+  "kich_tinh": 9.96,
+  "trung_cao_nhat": 0.244,
+  "trung_nguyen_van_nhieu_nhat": 2,
+  "mon": {
+   "co-tuong": 14,
+   "co-vua": 14,
+   "co-up": 14
+  },
+  "chua_dat": []
+ }
+}

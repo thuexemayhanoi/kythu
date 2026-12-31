@@ -1,0 +1,27 @@
+# Tên hồi cho video dài. Mỗi dòng: giai đoạn (khai, trung, tan, chien) | tên hồi. {D} và {E} là hai bên.
+khai|chiếu cờ vừa trải, hai bên dò ý
+khai|cửa trại mở then, quân ra từng bước
+khai|sương sớm chưa tan, kiếm còn trong vỏ
+khai|chén trà đầu tiên, đôi bên giữ lễ
+khai|cờ dựng đầu bến, trống chưa thúc
+khai|người xưng tên, kẻ xem thế
+trung|gươm chạm lần đầu, đất dưới chân chật lại
+trung|hai cánh cùng nổi trống, khói bay ngang sông
+trung|kẻ giăng lưới, người tìm khe hở
+trung|đường dài mới biết sức ngựa
+trung|mưa đổ giữa trận, ai cũng ướt áo
+trung|một bước lấn sân, hai bên trả giá
+trung|mũi giáo thử khiên, tiếng vang tới tận đêm
+trung|trong trướng tính kế, ngoài sân máu đổ
+chien|cửa cung rung lên, không còn chỗ lùi
+chien|trống trận dồn nhịp cuối
+chien|sát chiêu lộ mặt, hai mắt nhìn nhau
+chien|tên đã lên dây, không ai gọi lại được
+chien|lửa cháy tới bậc thềm
+chien|soái kỳ nghiêng trong gió
+tan|quân thưa dần, đèn còn mấy ngọn
+tan|tàn binh giữ lũy, từng bước một đếm
+tan|trăng xế đầu non, người chưa chịu nghỉ
+tan|bếp nguội, gươm mẻ, lòng chưa nguội
+tan|bến cũ thuyền xưa, chỉ còn một lối về
+tan|canh cuối cùng của một đêm dài

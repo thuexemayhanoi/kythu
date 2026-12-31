@@ -1,0 +1,51 @@
+# 50 câu nêu nước đi bằng giọng kiếm hiệp, dùng khi tỉ lệ kiếm hiệp đặt từ 45 phần trăm trở lên. Vẫn mang đủ dữ kiện nên vẫn bị soát như câu chuyên môn.
+khai|{A} bước ra giữa sân, thế đầu tiên là {n}.
+khai|{A} rút nửa lưỡi gươm, {n}.
+khai|Tay áo {A} khẽ động, {n}.
+khai|{A} cắm cờ dựng trại bằng {n}.
+di|{A} đổi thế chân, {n}.
+di|{A} nén hơi, lặng lẽ đi {n}.
+di|Gươm chưa ra khỏi vỏ, {A} chỉ dịch bước, {n}.
+di|{A} vòng sang sườn, {n}.
+doa|{A} đi {n}, mũi gươm chĩa thẳng vào {muc} của {B}.
+doa|{n}, sát khí phủ xuống {muc}.
+doa|{A} khóa ánh mắt vào {muc}, {n}.
+bat|{A} tung {n}, chém rụng {b} của {B}.
+bat|Một vệt sáng lóe lên, {n}, {b} của {B} ngã xuống.
+bat|{A} xuất thủ như gió, {n}, hạ gục {b}.
+bat|{b} của {B} chưa kịp kêu một tiếng, {n} đã tới.
+bat|{n}, {A} bước qua {b} mà tiến.
+doi|Hai bên cùng đổ máu, {n} lấy {b}, {B} trả đòn lấy {b2}.
+doi|{A} đổi một mạng lấy một mạng, {b2} đi theo {b}, sau {n}.
+doi|{n}, gươm chạm gươm, {b} và {b2} cùng nằm lại.
+thi|{A} ném {mat} vào lửa để mở đường, {n}.
+thi|{n}, {A} lấy {mat} làm mồi cho lưỡi đao của {B}.
+thi|{A} cắn răng bỏ {mat}, đổi lấy {n}.
+chieu|{A} phóng tới trước soái trướng, {n}, chiếu!
+chieu|{n}, mũi kiếm kề cổ {T} của {B}.
+chieu|Trống trận dồn lên, {A} đánh {n}, {T} của {B} giật mình đứng dậy.
+chieu|{n}, sát chiêu đã tới cửa cung, {B} còn {hp} đường tránh.
+het|{n}, gươm hạ xuống, {T} của {B} không còn lối thoát.
+het|{A} tung đòn cuối, {n}, soái kỳ của {B} gãy đôi.
+het|Một chiêu dứt điểm, {n}, giang sơn của {B} sụp xuống.
+lat-manh|{A} đi {n}, phong ấn vỡ tung, {l} hiện thân giữa sân!
+lat-manh|{n}, cao thủ giấu mặt bỏ nón ra, chính là {l}.
+lat-manh|{A} đi {n}, trong {xs} phần trăm cơ hội lại gọi dậy đúng một {l}.
+lat-yeu|{n}, mặt nạ rơi xuống, chỉ là {l}.
+lat-yeu|{A} mở hòm binh khí, {n}, nhặt được {l}.
+lat|{n}, người áo vải vén mũ, hóa ra {l}.
+bat-up|{A} hạ một kẻ bịt mặt bằng {n}, vén khăn lên thì là {b}.
+bat-up|{n}, một bóng đen gục xuống, riêng {A} biết đó là {b}.
+sai|{A} sẩy tay ở {n}, trong khi đường gươm đúng là {tn}.
+sai|{n}, một kẽ hở lộ ra, cửa thắng của {A} từ {p0} phần trăm chỉ còn {p1}.
+sai|{A} đánh {n} vào khoảng không, {B} đáp ngay {nt}.
+hay|{A} ra đúng chiêu trong võ phổ, {n}.
+hay|{n}, không thừa một tấc, {A} nắm {p1} phần trăm cửa thắng.
+ngoat|{n}, mặt sân nghiêng đi, {U} nắm {p} phần trăm cửa thắng.
+ngoat|Vận nước đổi chiều ở {n}, {U} bước lên thế thượng phong.
+bay|{B} vừa nuốt {b}, lưới đã sập xuống bằng {n}.
+bay|{A} chờ {B} tham {b}, rồi mới rút gươm, {n}.
+phan|{A} chống gươm đứng dậy, trả đòn bằng {n}.
+phan|Kẻ bị dồn vào góc quay đầu lại, {n}.
+thoat|{A} nghiêng vai né đòn, {n}.
+thoat|Gươm kề cổ, {A} vẫn thoát được bằng {n}.

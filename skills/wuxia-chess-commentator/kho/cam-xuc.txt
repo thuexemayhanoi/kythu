@@ -1,0 +1,61 @@
+# Câu cảm xúc và giải trí, chiếm khoảng 10 phần trăm. Mỗi dòng: thế trận (hoặc chung) | câu. Không nêu nước đi, không nêu kết quả.
+khai|Quý vị cứ rót trà đi, đoạn này còn thong thả.
+khai|Mới vào mà đã thấy hai bên nhìn nhau hơi lâu.
+khai|Ngồi cho vững, lát nữa không có chỗ nghỉ đâu.
+khai|Ai đang ăn cơm thì tranh thủ ăn nốt đi.
+trien|Êm quá, êm tới mức phải nghi ngờ.
+trien|Chưa có gì, nhưng đừng rời mắt.
+trien|Cứ từ tốn, trò hay thường tới muộn.
+trien|Nước này mà đem ra chợ thì ít người trả giá.
+bat|Mất của rồi, biết kêu ai bây giờ.
+bat|Tiễn một quân, hẹn ván sau gặp lại.
+bat|Đau chứ, đau thật.
+bat|Ăn xong còn chưa kịp lau miệng.
+bat|Món này tính tiền liền tay.
+doi|Có đi có lại, sòng phẳng.
+doi|Đổi thế này thì chẳng ai nợ ai.
+thi|Gan này không phải ai cũng có!
+thi|Tiếc đứt ruột mà vẫn phải buông.
+thi|Người yếu tim xin nhìn sang chỗ khác.
+chieu|Ối, tới tận cửa rồi!
+chieu|Đứng dậy ngay, không ngồi được nữa đâu!
+chieu|Nghe tiếng gõ cửa chưa?
+chieu|Lại chiếu, khổ thân vị {T}.
+het|Xong rồi, thật sự xong rồi.
+het|Hết đường, đành xếp bàn thôi.
+het|Đẹp! Phải nói là đẹp!
+manh|Trời ơi, lật trúng rồi!
+manh|Số ai mà đỏ thế này!
+manh|Mở hòm trúng vàng là đây chứ đâu.
+manh|Tay này chắc sáng nay ra cửa gặp toàn chuyện vui.
+yeu|Thôi, có còn hơn không.
+yeu|Lật ra mà chỉ biết cười trừ.
+yeu|Mong vàng, được thau, vẫn phải xài.
+yeu|Vận may hôm nay đi vắng rồi.
+sai|Chết thật, tay nhanh hơn não.
+sai|Giá mà được đi lại nhỉ.
+sai|Nước này về nhà nằm mơ còn thấy.
+sai|Ngồi ngoài thì ai cũng thấy, ngồi trong mới khổ.
+phan|Ơ kìa, ai mới là người đang săn đây?
+phan|Khoan đã, hình như có gì vừa đổi.
+phan|Đừng vội khóc, cũng đừng vội cười.
+bay|Biết ngay là không ai cho không cái gì mà.
+bay|Của ngon để hớ hênh, nghi lắm chứ.
+bay|Tham thì thâm, câu này cũ mà chưa bao giờ sai.
+thu|Thoát rồi, thở được rồi.
+thu|Hú vía!
+thu|Mồ hôi trán chắc phải bằng hạt đậu.
+tien|Bên này mỗi lúc một rộng, bên kia mỗi lúc một chật.
+tien|Cứ thế này thì bên kia khó ngủ.
+tan|Còn ít quân thế này mà vẫn chưa ai chịu ai.
+tan|Đoạn này ai buồn ngủ là lỡ mất đấy.
+tan|Càng ít quân càng hồi hộp, lạ thế.
+hoa|Vẫn ngang nhau, bực mình ghê.
+chung|Quý vị đoán được nước tiếp theo không?
+chung|Tới đây xin nín thở một nhịp.
+chung|Chiếu cờ nhỏ thôi mà mệt ngang đi cày.
+chung|Khán giả hàng đầu đã thôi cắn hạt dưa.
+chung|Nhìn thì hiền mà không hiền chút nào.
+chung|Có người lén đổi chỗ ngồi cho dễ xem.
+chung|Không khí này mà ai ho một tiếng là cả sân quay lại.
+chung|Đoạn này đáng xem lại hai lần.

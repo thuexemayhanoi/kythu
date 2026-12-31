@@ -1,0 +1,28 @@
+{
+ "ghi_chu": "Bảng đạo diễn. tu_moi_giay và nghi đo từ giọng của kênh kythu; đổi giọng thì đo lại. Tên tiếng là tên cảnh âm, xưởng nào cũng thay được bằng file riêng.",
+ "tu_moi_giay": {"phan": 4.3, "ke": 4.3, "cao": 4.2},
+ "nghi": {"phan": 0.28, "ke": 0.34, "cao": 0.45},
+ "nhac": {"1": "sáo trúc và gió, rất nhẹ", "2": "trống nhỏ giữ nhịp, đàn tranh", "3": "trống trận dồn, ngắt hẳn trước đòn quyết định"},
+ "may_quay_mac_dinh": {"1": {"kieu": "toan-ban", "ti_le": 1.0, "giay": 1.2}, "2": {"kieu": "day-cham", "ti_le": 1.12, "giay": 1.5, "nham": "den"}, "3": {"kieu": "can-quan", "ti_le": 1.35, "giay": 0.8, "nham": "den"}},
+ "su_kien": {
+  "mo": {"may_quay": {"kieu": "ha-tu-tren", "ti_le": 1.0, "giay": 2.0}, "tieng": [{"ten": "gio-dem", "db": -22}, {"ten": "chieng", "tre": 0.3, "db": -18}]},
+  "khai": {"may_quay": {"kieu": "toan-ban", "ti_le": 1.0, "giay": 1.0}, "tieng": [{"ten": "go-quan", "db": -15}]},
+  "doa": {"may_quay": {"kieu": "luot-theo-quan", "ti_le": 1.15, "giay": 1.0, "nham": "den"}, "tieng": [{"ten": "go-quan", "db": -15}]},
+  "bat": {"may_quay": {"kieu": "can-quan", "ti_le": 1.3, "giay": 0.7, "nham": "den"}, "tieng": [{"ten": "kiem-cham", "db": -14}, {"ten": "quan-roi", "tre": 0.25, "db": -16}]},
+  "bat-up": {"may_quay": {"kieu": "can-quan", "ti_le": 1.35, "giay": 0.8, "nham": "den"}, "tieng": [{"ten": "kiem-cham", "db": -14}, {"ten": "lat-bai", "tre": 0.4, "db": -16}]},
+  "doi": {"may_quay": {"kieu": "can-quan", "ti_le": 1.25, "giay": 0.8, "nham": "den"}, "tieng": [{"ten": "kiem-cham", "db": -14}, {"ten": "kiem-cham", "tre": 0.5, "db": -14}]},
+  "chieu": {"may_quay": {"kieu": "day-nhanh", "ti_le": 1.4, "giay": 0.5, "nham": "tuong"}, "tieng": [{"ten": "trong-don", "db": -13}, {"ten": "kiem-tuot", "tre": 0.1, "db": -15}]},
+  "het": {"may_quay": {"kieu": "day-nhanh-roi-dung", "ti_le": 1.6, "giay": 0.6, "nham": "tuong"}, "tieng": [{"ten": "im-lang", "db": 0}, {"ten": "chuong-lon", "tre": 0.6, "db": -11}]},
+  "lat-manh": {"may_quay": {"kieu": "can-quan", "ti_le": 1.5, "giay": 0.6, "nham": "den"}, "tieng": [{"ten": "lat-bai", "db": -13}, {"ten": "sam-xa", "tre": 0.3, "db": -14}]},
+  "lat-yeu": {"may_quay": {"kieu": "day-cham", "ti_le": 1.15, "giay": 1.0, "nham": "den"}, "tieng": [{"ten": "lat-bai", "db": -16}]},
+  "lat": {"may_quay": {"kieu": "day-cham", "ti_le": 1.2, "giay": 1.0, "nham": "den"}, "tieng": [{"ten": "lat-bai", "db": -15}]},
+  "thi": {"may_quay": {"kieu": "keo-ra-roi-day-vao", "ti_le": 1.45, "giay": 1.6, "nham": "den"}, "tieng": [{"ten": "trong-ngat", "db": -14}, {"ten": "lua-bung", "tre": 0.5, "db": -15}]},
+  "bay": {"may_quay": {"kieu": "keo-ra", "ti_le": 1.1, "giay": 1.4, "nham": "den"}, "tieng": [{"ten": "day-cang", "db": -16}, {"ten": "luoi-sap", "tre": 0.6, "db": -13}]},
+  "phan": {"may_quay": {"kieu": "xoay-nhe", "ti_le": 1.3, "giay": 1.0, "nham": "den"}, "tieng": [{"ten": "song-dap", "db": -14}, {"ten": "trong-don", "tre": 0.4, "db": -14}]},
+  "sai": {"may_quay": {"kieu": "rung-nhe", "ti_le": 1.2, "giay": 0.8, "nham": "den"}, "tieng": [{"ten": "day-dan-dut", "db": -15}]},
+  "ngoat": {"may_quay": {"kieu": "dung-hinh-roi-keo-ra", "ti_le": 1.25, "giay": 1.4, "nham": "den"}, "tieng": [{"ten": "im-lang", "db": 0}, {"ten": "chieng", "tre": 0.5, "db": -12}]},
+  "thoat": {"may_quay": {"kieu": "luot-theo-quan", "ti_le": 1.25, "giay": 0.8, "nham": "den"}, "tieng": [{"ten": "vut-qua", "db": -16}]},
+  "tua": {"may_quay": {"kieu": "toan-ban", "ti_le": 1.0, "giay": 1.0}, "tieng": [{"ten": "go-quan-nhanh", "db": -18}]},
+  "ket": {"may_quay": {"kieu": "bay-len", "ti_le": 0.95, "giay": 2.5}, "tieng": [{"ten": "gio-dem", "db": -20}, {"ten": "chuong-xa", "tre": 0.8, "db": -16}]}
+ }
+}

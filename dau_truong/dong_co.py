@@ -10,7 +10,7 @@ from pathlib import Path
 
 GOC = Path(__file__).resolve().parent.parent
 KHO = Path(os.environ.get("KHO_ENGINE", GOC / ".cache/engine"))
-DS = json.loads((GOC / "engine/co-up/engines.json").read_text("utf-8"))["engine"]
+_ds = GOC / "engine/co-up/engines.json"; DS = json.loads(_ds.read_text("utf-8"))["engine"] if _ds.exists() else {}
 _t = lambda s: str(s).replace("{k}", str(KHO / "co-up")).replace("{kho}", str(GOC))
 
 
@@ -58,15 +58,17 @@ class DongCo:
             if s.startswith(dau): return ra
 
     def nghi(self, vi_tri, nut=None, ms=None):
-        """Trả {'nuoc', 'diem': điểm của bên đang đi (chiếu hết là ±(30000 - số lượt)), 'sau', 'nut', 'bien'}."""
+        """Trả {'nuoc', 'diem': điểm của bên đang đi (chiếu hết là ±(30000 - số lượt)), 'sau', 'nut', 'bien', 'wdl' nếu engine có}."""
         if self.chi_ms and not ms: ms = max(50, (nut or 10000) // 100)
         self.gui(vi_tri); self.gui(f"go movetime {ms}" if ms else f"go nodes {nut}"); d = self.cho("bestmove", 120 + (ms or 0) / 1000)
-        r = {"nuoc": (d[-1].split() + ["(none)"])[1], "diem": None, "sau": None, "nut": None, "bien": []}
+        r = {"nuoc": (d[-1].split() + ["(none)"])[1], "diem": None, "sau": None, "nut": None, "bien": [], "wdl": None}
         for s in d:
             w = s.split()
             if s.startswith("info") and "score" in w and "string" not in w[:2]:
+                if "multipv" in w and w[w.index("multipv") + 1] != "1": continue
                 i = w.index("score"); n = int(w[i + 2]); r["diem"] = n if w[i + 1] == "cp" else (30000 - abs(n)) * (1 if n > 0 else -1)
                 for a, b in (("depth", "sau"), ("nodes", "nut")): r[b] = int(w[w.index(a) + 1]) if a in w else r[b]
+                r["wdl"] = [int(x) for x in w[w.index("wdl") + 1:w.index("wdl") + 4]] if "wdl" in w else None
                 r["bien"] = w[w.index("pv") + 1:] if "pv" in w else r["bien"]
         return r
 

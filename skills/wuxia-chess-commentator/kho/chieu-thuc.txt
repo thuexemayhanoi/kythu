@@ -1,0 +1,93 @@
+# 300 tên chiêu nguyên bản. Mỗi dòng: hệ | thế trận | các tên cách nhau bằng dấu chấm phẩy
+# Hệ: noi nội công, kiem kiếm pháp, chuong chưởng pháp, tran trận pháp, khinh khinh công, tri đấu trí
+# Thế trận: khai, trien, thi, hop, chieu, het, phan, thu, tan, manh, bat, sai, bay, tien, hoa (nghĩa ở references/anh-xa.md)
+noi|khai|Sương Sớm Nhập Đan; Tĩnh Thủy Quy Nguyên; Địa Mạch Khai Tâm; Bạch Lộ Ngưng Thần
+noi|trien|Xuân Triều Dẫn Khí; Vân Căn Tụ Nguyên; Thạch Nhũ Tích Thủy; Cửu Khúc Hành Khí
+noi|thi|Phần Tâm Hóa Viêm; Tán Công Đổi Mệnh; Huyết Mai Nghịch Mạch; Đốt Đèn Soi Vực
+noi|hop|Song Nguyệt Giao Hòa; Ngũ Hồ Hợp Lưu; Liên Châu Chuyển Khí
+noi|chieu|Lôi Âm Chấn Phủ; Hàn Tinh Thấu Cốt; Nhất Tức Xuyên Vân; Trống Đồng Dội Ngực
+noi|het|Tuyệt Mạch Phong Thiên; Trăm Sông Về Biển; Tắt Lửa Trường Minh
+noi|phan|Nghịch Thủy Hồi Nguyên; Hồi Phong Phản Chấn; Tàn Đăng Phục Hỏa; Ngược Dòng Vượt Thác
+noi|thu|Huyền Vũ Trấn Hải; Thiết Mộc Hộ Tâm; Băng Giáp Ngưng Thân; Cổ Tùng Bàn Căn; Trầm Chung Bế Khí; Thủy Kính Hộ Thể
+noi|tan|Tàn Tuyết Ôn Đan; Cô Nguyệt Trường Minh; Thu Tận Hoàn Đan
+noi|manh|Phong Ấn Khai Thiên; Cổ Đỉnh Xuất Quang; Long Huyệt Phá Phong
+noi|bat|Thôn Vân Nạp Vụ; Nạp Hải Thôn Triều; Nhổ Rễ Cổ Thụ
+noi|sai|Tẩu Khí Lạc Mạch; Đan Điền Hư Động
+noi|bay|Ngụy Tức Tàng Phong; Bế Khí Dụ Địch
+noi|tien|Trường Hà Bất Tức; Ngàn Cân Đè Sóng; Liệt Dương Đăng Không
+noi|hoa|Lưỡng Khí Tương Bình; Âm Dương Đồng Tịch
+kiem|khai|Sơ Nguyệt Xuất Tiêu; Thanh Trúc Vấn Lộ; Bình Minh Thí Kiếm; Mưa Phùn Rút Kiếm
+kiem|trien|Yến Vĩ Phân Thủy; Trúc Ảnh Hoành Tà; Lạc Hà Triển Dực; Liễu Rủ Đo Sông
+kiem|thi|Gãy Kiếm Nuôi Lửa; Lạc Mai Tuẫn Tuyết; Xả Kiếm Cầu Đạo; Bẻ Mũi Mở Đường
+kiem|hop|Song Yến Giao Thoa; Tam Tinh Đoạt Nguyệt; Thất Lý Liên Đăng; Kiếm Đi Người Đợi
+kiem|chieu|Nhất Tuyến Hàn Quang; Sương Phong Điểm Yết; Sương Bạc Xuyên Đình; Thu Thủy Chỉ Mi; Mũi Kim Xuyên Giáp
+kiem|het|Tịch Dương Đoạn Ảnh; Vô Thanh Lạc Nhạn; Chung Sơn Tuyệt Bút; Hạ Màn Thu Kiếm
+kiem|phan|Hồi Nhạn Trảm Phong; Cuốn Ngược Rèm Châu; Nghịch Vũ Phi Hoa; Mượn Gió Trả Kiếm
+kiem|thu|Vân Che Nguyệt Khuyết; Thùy Liên Hộ Ảnh; Hoành Giang Tỏa Sóng; Ngọc Bình Phong
+kiem|tan|Cô Đăng Dạ Vũ; Tàn Hà Thính Vũ; Độc Nhạn Quy Sơn
+kiem|manh|Cổ Kiếm Ly Uyên; Tàng Phong Lộ Nhận; Phủi Bụi Thấy Gươm
+kiem|bat|Phong Quyển Tàn Hoa; Thiết Nhận Đoạt Kỳ; Tuyết Lạc Vô Ngân
+kiem|sai|Kiếm Tẩu Thiên Phong; Trượt Vỏ Rơi Gươm
+kiem|bay|Hư Hoa Ẩn Thích; Vớt Trăng Đáy Giếng
+kiem|tien|Liên Vũ Bất Tuyệt; Trường Phong Áp Trận; Tật Vũ Đả Song
+kiem|hoa|Song Kiếm Quy Vỏ
+chuong|khai|Mở Song Đón Trăng; Khai Sơn Dẫn Lộ; Đẩy Cửa Đón Gió; Chắp Tay Mời Khách
+chuong|trien|Bình Sa Lạc Ấn; Thôi Ba Trợ Lãng; Lưu Vân Phục Địa; Trải Chiếu Bày Mâm
+chuong|thi|Phế Chưởng Thành Sơn; Dĩ Thân Tế Lãng; Nhường Vai Lấy Cổ; Đập Nồi Qua Bến
+chuong|hop|Điệp Lãng Tam Trùng; Tả Hữu Giao Phong; Lưỡng Ngạn Hợp Triều; Sấm Trước Mưa Sau
+chuong|chieu|Cự Chung Tam Hưởng; Kinh Đào Phách Ngạn; Liệt Thạch Khai Môn; Gõ Núi Gọi Hổ; Vỗ Bàn Đoạt Ấn
+chuong|het|Băng Sơn Trấn Địa; Sóng Dập Thành Vàng; Long Trời Một Chưởng
+chuong|phan|Thoái Triều Phục Dũng; Tá Lực Hoàn Sơn; Lật Thuyền Úp Sóng; Phản Thủ Càn Khôn
+chuong|thu|Thiết Bích Hồi Lan; Bão Nguyệt Quy Hoài; Đê Dài Chắn Lũ; Tường Đồng Vách Núi
+chuong|tan|Tàn Dương Nhiệt Chưởng; Đơn Thủ Kình Thiên; Lão Tùng Kháng Tuyết
+chuong|manh|Hỏa Chưởng Sơ Khai; Thạch Phá Kinh Vân; Bốc Trúng Thần Long
+chuong|bat|Cầm Vân Trích Nguyệt; Phách Không Đoạt Ấn; Mãnh Hổ Tha Mồi
+chuong|sai|Thất Thủ Phách Không; Vung Tay Hụt Bóng
+chuong|bay|Nhu Chưởng Tàng Đao; Hé Cửa Nhốt Gió
+chuong|tien|Đẩy Núi Lấn Biển; Liên Hoàn Trầm Lãng; Thừa Thắng Truy Phong
+chuong|hoa|Song Chưởng Bình Phân; Đồng Lực Tương Trì
+tran|khai|Một Dải Đê Dài; Tám Cửa Thắp Đèn; Thất Tinh Điểm Tướng; Dựng Cờ Đầu Bến
+tran|trien|Tam Tài Bố Thế; Ngũ Phương Tụ Kỳ; Lục Hoa Khai Trận; Cài Then Giữ Ngõ
+tran|thi|Khí Doanh Dụ Hổ; Đốt Thuyền Giữa Bến; Bỏ Thành Đổi Trận; Hy Sinh Tiền Quân
+tran|hop|Tứ Tượng Vây Thành; Liên Doanh Hỏa Trại; Giáp Công Lưỡng Dực; Bốn Mặt Trống Dồn
+tran|chieu|Xuyên Thành Hỏi Ấn; Khóa Môn Bức Soái; Xe Mây Áp Lũy; Trống Trận Thúc Cửa Cung
+tran|het|Lưới Sao Khóa Đất; Thập Diện Khóa Thành; Cuối Ngõ Không Đèn; Cờ Hạ Thành Vỡ
+tran|phan|Hồi Mã Khai Vây; Khách Ngồi Ghế Chủ; Cửa Chết Nở Hoa; Vòng Vây Lộn Trái
+tran|thu|Thiết Dũng Hoành Giang; Cửu Cung Hộ Soái; Lũy Tre Bảy Lớp; Kim Tỏa Giang Tâm; Thâm Hào Cao Lũy
+tran|tan|Cô Thành Tử Chiến; Tàn Binh Bối Thủy; Ba Quân Một Bếp
+tran|manh|Phục Binh Xuất Sơn; Ám Kỳ Đột Hiện; Kỳ Binh Lộ Diện
+tran|bat|Giật Cờ Trong Khói; Phá Trại Thu Lương; Nhổ Đồn Lấy Lối
+tran|sai|Loạn Kỳ Thất Tự; Hở Sườn Lạc Đội
+tran|bay|Hãm Hố Phủ Cỏ; Trống Rỗng Kêu To
+tran|tien|Cổn Địa Thôi Xa; Tầm Ăn Lấn Đất
+tran|hoa|Lưỡng Quân Đối Lũy; Bãi Binh Nghị Hòa
+khinh|khai|Dẫm Sương Tìm Lối; Chuồn Chuồn Thử Nước; Bước Nhẹ Sang Sông; Hài Cỏ Qua Cầu
+khinh|trien|Phi Yến Xuyên Liêm; Hạc Vũ Đình Tiền; Lướt Ngọn Tre Xanh; Vượt Rào Hái Nguyệt
+khinh|thi|Buông Diều Giữ Chỉ; Xả Hài Thoát Xác; Nhảy Vực Tìm Cầu
+khinh|hop|Song Hạc Đồng Phi; Yến Oanh Hoán Vị; Trước Sau Nối Gót
+khinh|chieu|Sao Băng Gọi Cửa; Tật Ảnh Bức Cung; Phi Thân Chỉ Tướng; Chim Cắt Bổ Mồi
+khinh|het|Phi Ưng Khóa Nguyệt; Bóng Trùm Đỉnh Tháp; Tuyệt Bộ Đoạt Hồn
+khinh|phan|Hồi Phong Chuyển Bộ; Lộn Cầu Đổi Bến; Đảo Bộ Xuyên Vân; Lui Một Tiến Ba
+khinh|thu|Lạc Diệp Vô Thanh; Ẩn Ảnh Tùy Phong; Du Ngư Xuyên Tảo; Trượt Sương Lánh Kiếm; Vân Bộ Di Hình
+khinh|tan|Cô Hồng Đạp Tuyết; Tàn Bộ Truy Phong; Đường Mòn Trăng Lặn
+khinh|manh|Kình Ngư Xuất Thủy; Bằng Điểu Tung Cánh; Bạch Mã Phi Sương
+khinh|bat|Thò Tay Lấy Chìa; Yến Đoạt Hoa Tâm; Ưng Vồ Bến Vắng
+khinh|sai|Thất Túc Lạc Kiều; Sẩy Chân Bến Đò; Đạp Hụt Mái Ngói
+khinh|bay|Rung Cỏ Gọi Rắn; Để Dấu Lừa Đường; Hồ Ly Quét Tuyết
+khinh|tien|Truy Tinh Cản Nguyệt; Bộ Bộ Sinh Phong; Theo Sát Như Hình
+khinh|hoa|Hai Bóng Một Trăng; Đuổi Nhau Quanh Tháp
+tri|khai|Tĩnh Quan Kỳ Biến; Ném Sỏi Hỏi Đường; Pha Trà Xem Thế; Giấu Ý Trong Tay Áo
+tri|trien|Mai Phục Tam Nhật; Ám Độ Kim Kiều; Trải Lưới Bến Sông; Từng Bước Gài Then
+tri|thi|Một Tốt Đổi Ngai; Vứt Ngọc Dẫn Gạch; Cắn Răng Mở Lối; Đổi Áo Lấy Ngai
+tri|hop|Liên Kế Trùng Trùng; Kế Trong Có Kế; Một Tên Hai Đích
+tri|chieu|Một Lời Lặng Chiếu; Hỏi Tội Trước Thềm; Gõ Cửa Lúc Canh Ba
+tri|het|Tận Cờ Lộ Kế; Khóa Lời Chặn Lối; Đáp Án Sau Cùng
+tri|phan|Lấy Bẫy Trả Bẫy; Rượu Độc Rót Lại; Trả Bài Cho Thầy; Mượn Dao Trả Chủ
+tri|thu|Thành Vắng Gảy Đàn; Giả Ngủ Nghe Mưa; Lùi Bước Nhìn Xa; Khóa Miệng Bình
+tri|tan|Đếm Hạt Còn Lại; Ngọn Nến Cuối Canh; Tính Đường Về Bến
+tri|manh|Áp Đáy Hòm Son; Thiên Cơ Sơ Lộ; Mở Túi Gấm Thứ Ba
+tri|bat|Qua Vườn Hái Quả; Chặt Cầu Giữa Nhịp; Bẻ Măng Gãy Rừng
+tri|sai|Tự Mở Cửa Thành; Ham Đèn Quên Cửa
+tri|bay|Miếng Mồi Trên Lưới; Cười Giấu Phi Đao; Rượu Ngọt Tẩm Độc; Vờ Ngủ Đợi Trộm
+tri|tien|Đặt Chân Lấn Thềm; Nắm Cán Buông Lưỡi; Ép Từng Tấc Đất
+tri|hoa|Hai Tay Một Bàn; Cờ Tàn Trà Nguội; Nâng Chén Cùng Say

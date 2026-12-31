@@ -1,0 +1,1627 @@
+{
+ "v": "phan-tich-1",
+ "mon": "co-tuong",
+ "id": "CT04",
+ "phe": [
+  "Đỏ",
+  "Đen"
+ ],
+ "ben": [
+  "Chung Trân",
+  "Đổng Văn Uyên"
+ ],
+ "may_choi": null,
+ "giai": "Ván biểu diễn thứ nhất trước giải Tam Vương Kim Bài, năm 1939",
+ "ghi_chu": "ĐỦ 2 NGUỒN",
+ "kq": "1-0",
+ "ly": null,
+ "may_cham": ".cache/engine/fairy, 200000 nút mỗi thế",
+ "nuoc": [
+  {
+   "stt": 1,
+   "ben": 0,
+   "m": "h3e3",
+   "tu": "h3",
+   "den": "e3",
+   "ten": "Pháo 2 bình 5",
+   "dang_bi_chieu": false,
+   "so_cach": 44,
+   "quan": "Pháo",
+   "chieu": false,
+   "het": false,
+   "hp": 45,
+   "doa": "Tốt",
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.544,
+   "wr1": 0.5285,
+   "tot": "b3e3",
+   "ten_tot": "Pháo 8 bình 5",
+   "bien": [
+    "Pháo 8 bình 5"
+   ],
+   "p0": 0.544,
+   "p1": 0.5285,
+   "nhan": [
+    "doa"
+   ],
+   "nang": 1.98,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 2,
+   "ben": 1,
+   "m": "h10g8",
+   "tu": "h10",
+   "den": "g8",
+   "ten": "Mã 8 tiến 7",
+   "dang_bi_chieu": false,
+   "so_cach": 45,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 35,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.5285,
+   "wr1": 0.53,
+   "tot": "h10g8",
+   "ten_tot": "Mã 8 tiến 7",
+   "bien": [
+    "Mã 8 tiến 7",
+    "Tốt 7 tiến 1",
+    "Tốt 7 tiến 1"
+   ],
+   "p0": 0.47150000000000003,
+   "p1": 0.47,
+   "nhan": [],
+   "nang": 0.51,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 3,
+   "ben": 0,
+   "m": "h1g3",
+   "tu": "h1",
+   "den": "g3",
+   "ten": "Mã 2 tiến 3",
+   "dang_bi_chieu": false,
+   "so_cach": 35,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 42,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.53,
+   "wr1": 0.5475,
+   "tot": "h1g3",
+   "ten_tot": "Mã 2 tiến 3",
+   "bien": [
+    "Mã 2 tiến 3",
+    "Xe 9 bình 8"
+   ],
+   "p0": 0.53,
+   "p1": 0.5475,
+   "nhan": [],
+   "nang": 0.59,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 4,
+   "ben": 1,
+   "m": "b10c8",
+   "tu": "b10",
+   "den": "c8",
+   "ten": "Mã 2 tiến 3",
+   "dang_bi_chieu": false,
+   "so_cach": 42,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 33,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.5475,
+   "wr1": 0.526,
+   "tot": "i10h10",
+   "ten_tot": "Xe 9 bình 8",
+   "bien": [
+    "Xe 9 bình 8",
+    "Pháo 8 bình 6",
+    "Mã 2 tiến 3"
+   ],
+   "p0": 0.4525,
+   "p1": 0.474,
+   "nhan": [],
+   "nang": 0.61,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 5,
+   "ben": 0,
+   "m": "b1c3",
+   "tu": "b1",
+   "den": "c3",
+   "ten": "Mã 8 tiến 7",
+   "dang_bi_chieu": false,
+   "so_cach": 33,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 39,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.526,
+   "wr1": 0.5085,
+   "tot": "c4c5",
+   "ten_tot": "Tốt 7 tiến 1",
+   "bien": [
+    "Tốt 7 tiến 1",
+    "Tốt 7 tiến 1",
+    "Mã 8 tiến 7"
+   ],
+   "p0": 0.526,
+   "p1": 0.5085,
+   "nhan": [],
+   "nang": 0.59,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 6,
+   "ben": 1,
+   "m": "c7c6",
+   "tu": "c7",
+   "den": "c6",
+   "ten": "Tốt 3 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 39,
+   "quan": "Tốt",
+   "chieu": false,
+   "het": false,
+   "hp": 32,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.5085,
+   "wr1": 0.511,
+   "tot": "c7c6",
+   "ten_tot": "Tốt 3 tiến 1",
+   "bien": [
+    "Tốt 3 tiến 1",
+    "Xe 1 bình 2",
+    "Xe 9 bình 8"
+   ],
+   "p0": 0.49150000000000005,
+   "p1": 0.489,
+   "nhan": [],
+   "nang": 0.51,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 7,
+   "ben": 0,
+   "m": "e4e5",
+   "tu": "e4",
+   "den": "e5",
+   "ten": "Tốt 5 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 32,
+   "quan": "Tốt",
+   "chieu": false,
+   "het": false,
+   "hp": 41,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.511,
+   "wr1": 0.505,
+   "tot": "i1h1",
+   "ten_tot": "Xe 1 bình 2",
+   "bien": [
+    "Xe 1 bình 2",
+    "Xe 9 bình 8"
+   ],
+   "p0": 0.511,
+   "p1": 0.505,
+   "nhan": [],
+   "nang": 0.53,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 8,
+   "ben": 1,
+   "m": "c10e8",
+   "tu": "c10",
+   "den": "e8",
+   "ten": "Tượng 3 tiến 5",
+   "dang_bi_chieu": false,
+   "so_cach": 41,
+   "quan": "Tượng",
+   "chieu": false,
+   "het": false,
+   "hp": 35,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.505,
+   "wr1": 0.515,
+   "tot": "i10h10",
+   "ten_tot": "Xe 9 bình 8",
+   "bien": [
+    "Xe 9 bình 8",
+    "Tốt 5 tiến 1",
+    "Sĩ 4 tiến 5"
+   ],
+   "p0": 0.495,
+   "p1": 0.485,
+   "nhan": [],
+   "nang": 0.55,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 9,
+   "ben": 0,
+   "m": "c3e4",
+   "tu": "c3",
+   "den": "e4",
+   "ten": "Mã 7 tiến 5",
+   "dang_bi_chieu": false,
+   "so_cach": 35,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 41,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.515,
+   "wr1": 0.513,
+   "tot": "c3e4",
+   "ten_tot": "Mã 7 tiến 5",
+   "bien": [
+    "Mã 7 tiến 5",
+    "Pháo 8 tiến 4",
+    "Tốt 5 tiến 1"
+   ],
+   "p0": 0.515,
+   "p1": 0.513,
+   "nhan": [],
+   "nang": 0.51,
+   "ra_tay": 2,
+   "chuoi": 0
+  },
+  {
+   "stt": 10,
+   "ben": 1,
+   "m": "g7g6",
+   "tu": "g7",
+   "den": "g6",
+   "ten": "Tốt 7 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 41,
+   "quan": "Tốt",
+   "chieu": false,
+   "het": false,
+   "hp": 35,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.513,
+   "wr1": 0.6835,
+   "tot": "h8h4",
+   "ten_tot": "Pháo 8 tiến 4",
+   "bien": [
+    "Pháo 8 tiến 4",
+    "Tốt 5 tiến 1"
+   ],
+   "p0": 0.487,
+   "p1": 0.3165,
+   "ten_dap": "Tốt 5 tiến 1",
+   "nhan": [
+    "sai",
+    "ngoat"
+   ],
+   "nang": 14.35,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 11,
+   "ben": 0,
+   "m": "e5e6",
+   "tu": "e5",
+   "den": "e6",
+   "ten": "Tốt 5 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 35,
+   "quan": "Tốt",
+   "chieu": false,
+   "het": false,
+   "hp": 42,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.6835,
+   "wr1": 0.6885,
+   "tot": "g4g5",
+   "ten_tot": "Tốt 3 tiến 1",
+   "bien": [
+    "Tốt 3 tiến 1",
+    "Sĩ 4 tiến 5"
+   ],
+   "p0": 0.6835,
+   "p1": 0.6885,
+   "nhan": [],
+   "nang": 0.53,
+   "ra_tay": 2,
+   "chuoi": 0
+  },
+  {
+   "stt": 12,
+   "ben": 1,
+   "m": "h8h6",
+   "tu": "h8",
+   "den": "h6",
+   "ten": "Pháo 8 tiến 2",
+   "dang_bi_chieu": false,
+   "so_cach": 42,
+   "quan": "Pháo",
+   "chieu": false,
+   "het": false,
+   "hp": 39,
+   "con": [
+    16,
+    16
+   ],
+   "wr0": 0.6885,
+   "wr1": 0.665,
+   "tot": "i10h10",
+   "ten_tot": "Xe 9 bình 8",
+   "bien": [
+    "Xe 9 bình 8",
+    "Xe 1 bình 2",
+    "Sĩ 4 tiến 5"
+   ],
+   "p0": 0.3115,
+   "p1": 0.33499999999999996,
+   "nhan": [],
+   "nang": 0.62,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 13,
+   "ben": 0,
+   "m": "e6e7",
+   "tu": "e6",
+   "den": "e7",
+   "ten": "Tốt 5 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 39,
+   "quan": "Tốt",
+   "bat": "Tốt",
+   "ma_bat": "P",
+   "chieu": false,
+   "het": false,
+   "hp": 43,
+   "doa": "Tượng",
+   "con": [
+    16,
+    15
+   ],
+   "wr0": 0.665,
+   "wr1": 0.6635,
+   "tot": "e6e7",
+   "ten_tot": "Tốt 5 tiến 1",
+   "bien": [
+    "Tốt 5 tiến 1",
+    "Mã 3 tiến 5"
+   ],
+   "p0": 0.665,
+   "p1": 0.6635,
+   "b2": "Tốt",
+   "nhan": [
+    "doi",
+    "doa",
+    "hay"
+   ],
+   "nang": 4.36,
+   "ra_tay": 3,
+   "chuoi": 0,
+   "yen": 12
+  },
+  {
+   "stt": 14,
+   "ben": 1,
+   "m": "c8e7",
+   "tu": "c8",
+   "den": "e7",
+   "ten": "Mã 3 tiến 5",
+   "dang_bi_chieu": false,
+   "so_cach": 43,
+   "quan": "Mã",
+   "bat": "Tốt",
+   "ma_bat": "P",
+   "chieu": false,
+   "het": false,
+   "hp": 37,
+   "con": [
+    15,
+    15
+   ],
+   "wr0": 0.6635,
+   "wr1": 0.622,
+   "tot": "c8e7",
+   "ten_tot": "Mã 3 tiến 5",
+   "bien": [
+    "Mã 3 tiến 5"
+   ],
+   "p0": 0.3365,
+   "p1": 0.378,
+   "nhan": [
+    "bat"
+   ],
+   "nang": 2.96,
+   "ra_tay": 2,
+   "chuoi": 0,
+   "yen": 0
+  },
+  {
+   "stt": 15,
+   "ben": 0,
+   "m": "e3e7",
+   "tu": "e3",
+   "den": "e7",
+   "ten": "Pháo 5 tiến 4",
+   "dang_bi_chieu": false,
+   "so_cach": 37,
+   "quan": "Pháo",
+   "bat": "Mã",
+   "ma_bat": "N",
+   "chieu": true,
+   "het": false,
+   "hp": 5,
+   "con": [
+    15,
+    14
+   ],
+   "wr0": 0.622,
+   "wr1": 0.6599999999999999,
+   "tot": "e3e7",
+   "ten_tot": "Pháo 5 tiến 4",
+   "bien": [
+    "Pháo 5 tiến 4",
+    "Mã 7 tiến 5"
+   ],
+   "p0": 0.622,
+   "p1": 0.6599999999999999,
+   "nhan": [
+    "bat",
+    "chieu",
+    "hay"
+   ],
+   "nang": 6.19,
+   "ra_tay": 2,
+   "chuoi": 1,
+   "yen": 0
+  },
+  {
+   "stt": 16,
+   "ben": 1,
+   "m": "g8e7",
+   "tu": "g8",
+   "den": "e7",
+   "ten": "Mã 7 tiến 5",
+   "dang_bi_chieu": true,
+   "so_cach": 5,
+   "quan": "Mã",
+   "bat": "Pháo",
+   "ma_bat": "C",
+   "chieu": false,
+   "het": false,
+   "hp": 38,
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.6599999999999999,
+   "wr1": 0.6635,
+   "tot": "g8e7",
+   "ten_tot": "Mã 7 tiến 5",
+   "bien": [
+    "Mã 7 tiến 5",
+    "Xe 1 bình 2"
+   ],
+   "p0": 0.3400000000000001,
+   "p1": 0.3365,
+   "nhan": [
+    "bat",
+    "thoat"
+   ],
+   "nang": 4.64,
+   "ra_tay": 2,
+   "chuoi": 0,
+   "yen": 0
+  },
+  {
+   "stt": 17,
+   "ben": 0,
+   "m": "i1h1",
+   "tu": "i1",
+   "den": "h1",
+   "ten": "Xe 1 bình 2",
+   "dang_bi_chieu": false,
+   "so_cach": 38,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 38,
+   "doa": "Pháo",
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.6635,
+   "wr1": 0.6695,
+   "tot": "i1h1",
+   "ten_tot": "Xe 1 bình 2",
+   "bien": [
+    "Xe 1 bình 2",
+    "Xe 9 bình 8"
+   ],
+   "p0": 0.6635,
+   "p1": 0.6695,
+   "nhan": [
+    "doa",
+    "hay"
+   ],
+   "nang": 3.73,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 18,
+   "ben": 1,
+   "m": "i10h10",
+   "tu": "i10",
+   "den": "h10",
+   "ten": "Xe 9 bình 8",
+   "dang_bi_chieu": false,
+   "so_cach": 38,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 40,
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.6695,
+   "wr1": 0.7145,
+   "tot": "i10h10",
+   "ten_tot": "Xe 9 bình 8",
+   "bien": [
+    "Xe 9 bình 8",
+    "Xe 2 tiến 4"
+   ],
+   "p0": 0.3305,
+   "p1": 0.2855,
+   "nhan": [],
+   "nang": 0.73,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 19,
+   "ben": 0,
+   "m": "h1h5",
+   "tu": "h1",
+   "den": "h5",
+   "ten": "Xe 2 tiến 4",
+   "dang_bi_chieu": false,
+   "so_cach": 40,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 34,
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.7145,
+   "wr1": 0.647,
+   "tot": "h1h5",
+   "ten_tot": "Xe 2 tiến 4",
+   "bien": [
+    "Xe 2 tiến 4",
+    "Xe 1 bình 3"
+   ],
+   "p0": 0.7145,
+   "p1": 0.647,
+   "nhan": [],
+   "nang": 0.84,
+   "ra_tay": 2,
+   "chuoi": 0
+  },
+  {
+   "stt": 20,
+   "ben": 1,
+   "m": "e7g8",
+   "tu": "e7",
+   "den": "g8",
+   "ten": "Mã 5 thoái 7",
+   "dang_bi_chieu": false,
+   "so_cach": 34,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 48,
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.647,
+   "wr1": 0.9785,
+   "tot": "a10c10",
+   "ten_tot": "Xe 1 bình 3",
+   "bien": [
+    "Xe 1 bình 3",
+    "Pháo 8 bình 5",
+    "Xe 3 tiến 3"
+   ],
+   "p0": 0.353,
+   "p1": 0.021499999999999964,
+   "ten_dap": "Pháo 8 bình 5",
+   "nhan": [
+    "sai"
+   ],
+   "nang": 6.16,
+   "ra_tay": 3,
+   "chuoi": 0
+  },
+  {
+   "stt": 21,
+   "ben": 0,
+   "m": "b3e3",
+   "tu": "b3",
+   "den": "e3",
+   "ten": "Pháo 8 bình 5",
+   "dang_bi_chieu": false,
+   "so_cach": 48,
+   "quan": "Pháo",
+   "chieu": false,
+   "het": false,
+   "hp": 36,
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.9785,
+   "wr1": 0.987,
+   "tot": "b3e3",
+   "ten_tot": "Pháo 8 bình 5",
+   "bien": [
+    "Pháo 8 bình 5",
+    "Xe 8 tiến 3"
+   ],
+   "p0": 0.9785,
+   "p1": 0.987,
+   "nhan": [],
+   "nang": 0.54,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 22,
+   "ben": 1,
+   "m": "b8b7",
+   "tu": "b8",
+   "den": "b7",
+   "ten": "Pháo 2 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 36,
+   "quan": "Pháo",
+   "chieu": false,
+   "het": false,
+   "hp": 40,
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.987,
+   "wr1": 0.998,
+   "tot": "h10h7",
+   "ten_tot": "Xe 8 tiến 3",
+   "bien": [
+    "Xe 8 tiến 3",
+    "Xe 9 bình 8"
+   ],
+   "p0": 0.013000000000000012,
+   "p1": 0.0020000000000000018,
+   "nhan": [],
+   "nang": 0.56,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 23,
+   "ben": 0,
+   "m": "a1b1",
+   "tu": "a1",
+   "den": "b1",
+   "ten": "Xe 9 bình 8",
+   "dang_bi_chieu": false,
+   "so_cach": 40,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 38,
+   "doa": "Pháo",
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.998,
+   "wr1": 0.999,
+   "tot": "a1b1",
+   "ten_tot": "Xe 9 bình 8",
+   "bien": [
+    "Xe 9 bình 8",
+    "Pháo 2 bình 8"
+   ],
+   "p0": 0.998,
+   "p1": 0.999,
+   "nhan": [
+    "doa",
+    "hay"
+   ],
+   "nang": 3.71,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 24,
+   "ben": 1,
+   "m": "b7h7",
+   "tu": "b7",
+   "den": "h7",
+   "ten": "Pháo 2 bình 8",
+   "dang_bi_chieu": false,
+   "so_cach": 38,
+   "quan": "Pháo",
+   "chieu": false,
+   "het": false,
+   "hp": 47,
+   "doa": "Xe",
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.999,
+   "wr1": 0.9995,
+   "tot": "b7h7",
+   "ten_tot": "Pháo 2 bình 8",
+   "bien": [
+    "Pháo 2 bình 8",
+    "Mã 5 tiến 4",
+    "Sĩ 4 tiến 5"
+   ],
+   "p0": 0.0010000000000000009,
+   "p1": 0.0004999999999999449,
+   "nhan": [
+    "doa"
+   ],
+   "nang": 1.9,
+   "ra_tay": 2,
+   "chuoi": 0
+  },
+  {
+   "stt": 25,
+   "ben": 0,
+   "m": "h5f5",
+   "tu": "h5",
+   "den": "f5",
+   "ten": "Xe 2 bình 4",
+   "dang_bi_chieu": false,
+   "so_cach": 47,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 33,
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.9995,
+   "wr1": 0.9925,
+   "tot": "e4f6",
+   "ten_tot": "Mã 5 tiến 4",
+   "bien": [
+    "Mã 5 tiến 4",
+    "Sĩ 4 tiến 5",
+    "Mã 4 tiến 3"
+   ],
+   "p0": 0.9995,
+   "p1": 0.9925,
+   "nhan": [],
+   "nang": 0.54,
+   "ra_tay": 3,
+   "chuoi": 0
+  },
+  {
+   "stt": 26,
+   "ben": 1,
+   "m": "h7e7",
+   "tu": "h7",
+   "den": "e7",
+   "ten": "Pháo sau bình 5",
+   "dang_bi_chieu": false,
+   "so_cach": 33,
+   "quan": "Pháo",
+   "chieu": false,
+   "het": false,
+   "hp": 40,
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.9925,
+   "wr1": 0.9755,
+   "tot": "h7e7",
+   "ten_tot": "Pháo sau bình 5",
+   "bien": [
+    "Pháo sau bình 5",
+    "Xe 8 tiến 6"
+   ],
+   "p0": 0.007499999999999951,
+   "p1": 0.024499999999999966,
+   "nhan": [],
+   "nang": 0.59,
+   "ra_tay": 3,
+   "chuoi": 0
+  },
+  {
+   "stt": 27,
+   "ben": 0,
+   "m": "b1b7",
+   "tu": "b1",
+   "den": "b7",
+   "ten": "Xe 8 tiến 6",
+   "dang_bi_chieu": false,
+   "so_cach": 40,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 37,
+   "con": [
+    14,
+    14
+   ],
+   "wr0": 0.9755,
+   "wr1": 0.977,
+   "tot": "b1b7",
+   "ten_tot": "Xe 8 tiến 6",
+   "bien": [
+    "Xe 8 tiến 6",
+    "Pháo 5 tiến 4"
+   ],
+   "p0": 0.9755,
+   "p1": 0.977,
+   "nhan": [],
+   "nang": 0.51,
+   "ra_tay": 2,
+   "chuoi": 0
+  },
+  {
+   "stt": 28,
+   "ben": 1,
+   "m": "e7e3",
+   "tu": "e7",
+   "den": "e3",
+   "ten": "Pháo 5 tiến 4",
+   "dang_bi_chieu": false,
+   "so_cach": 37,
+   "quan": "Pháo",
+   "bat": "Pháo",
+   "ma_bat": "C",
+   "chieu": false,
+   "het": false,
+   "hp": 49,
+   "con": [
+    13,
+    14
+   ],
+   "wr0": 0.977,
+   "wr1": 0.976,
+   "tot": "e7e3",
+   "ten_tot": "Pháo 5 tiến 4",
+   "bien": [
+    "Pháo 5 tiến 4",
+    "Tượng 7 tiến 5",
+    "Xe 1 tiến 1"
+   ],
+   "p0": 0.02300000000000002,
+   "p1": 0.02400000000000002,
+   "b2": "Pháo",
+   "nhan": [
+    "doi"
+   ],
+   "nang": 3.43,
+   "ra_tay": 4,
+   "chuoi": 0,
+   "yen": 11
+  },
+  {
+   "stt": 29,
+   "ben": 0,
+   "m": "c1e3",
+   "tu": "c1",
+   "den": "e3",
+   "ten": "Tượng 7 tiến 5",
+   "dang_bi_chieu": false,
+   "so_cach": 49,
+   "quan": "Tượng",
+   "bat": "Pháo",
+   "ma_bat": "C",
+   "chieu": false,
+   "het": false,
+   "hp": 30,
+   "con": [
+    13,
+    13
+   ],
+   "wr0": 0.976,
+   "wr1": 0.9725,
+   "tot": "c1e3",
+   "ten_tot": "Tượng 7 tiến 5",
+   "bien": [
+    "Tượng 7 tiến 5",
+    "Xe 1 tiến 2",
+    "Xe 8 bình 3"
+   ],
+   "p0": 0.976,
+   "p1": 0.9725,
+   "nhan": [
+    "bat",
+    "hay"
+   ],
+   "nang": 5.44,
+   "ra_tay": 1,
+   "chuoi": 0,
+   "yen": 0
+  },
+  {
+   "stt": 30,
+   "ben": 1,
+   "m": "d10e9",
+   "tu": "d10",
+   "den": "e9",
+   "ten": "Sĩ 4 tiến 5",
+   "dang_bi_chieu": false,
+   "so_cach": 30,
+   "quan": "Sĩ",
+   "chieu": false,
+   "het": false,
+   "hp": 52,
+   "con": [
+    13,
+    13
+   ],
+   "wr0": 0.9725,
+   "wr1": 0.9995,
+   "tot": "a10a9",
+   "ten_tot": "Xe 1 tiến 1",
+   "bien": [
+    "Xe 1 tiến 1"
+   ],
+   "p0": 0.02749999999999997,
+   "p1": 0.0004999999999999449,
+   "nhan": [],
+   "nang": 0.64,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 31,
+   "ben": 0,
+   "m": "b7g7",
+   "tu": "b7",
+   "den": "g7",
+   "ten": "Xe 8 bình 3",
+   "dang_bi_chieu": false,
+   "so_cach": 52,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 30,
+   "doa": "Mã",
+   "con": [
+    13,
+    13
+   ],
+   "wr0": 0.9995,
+   "wr1": 0.999,
+   "tot": "b7g7",
+   "ten_tot": "Xe 8 bình 3",
+   "bien": [
+    "Xe 8 bình 3",
+    "Xe 8 tiến 2"
+   ],
+   "p0": 0.9995,
+   "p1": 0.999,
+   "nhan": [
+    "doa",
+    "hay"
+   ],
+   "nang": 3.7,
+   "ra_tay": 3,
+   "chuoi": 0
+  },
+  {
+   "stt": 32,
+   "ben": 1,
+   "m": "h10h8",
+   "tu": "h10",
+   "den": "h8",
+   "ten": "Xe 8 tiến 2",
+   "dang_bi_chieu": false,
+   "so_cach": 30,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 45,
+   "con": [
+    13,
+    13
+   ],
+   "wr0": 0.999,
+   "wr1": 0.9995,
+   "tot": "h10h8",
+   "ten_tot": "Xe 8 tiến 2",
+   "bien": [
+    "Xe 8 tiến 2",
+    "Xe 4 bình 2"
+   ],
+   "p0": 0.0010000000000000009,
+   "p1": 0.0004999999999999449,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 2,
+   "chuoi": 0
+  },
+  {
+   "stt": 33,
+   "ben": 0,
+   "m": "f5h5",
+   "tu": "f5",
+   "den": "h5",
+   "ten": "Xe 4 bình 2",
+   "dang_bi_chieu": false,
+   "so_cach": 45,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 23,
+   "con": [
+    13,
+    13
+   ],
+   "wr0": 0.9995,
+   "wr1": 0.9995,
+   "tot": "f5h5",
+   "ten_tot": "Xe 4 bình 2",
+   "bien": [
+    "Xe 4 bình 2"
+   ],
+   "p0": 0.9995,
+   "p1": 0.9995,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 4,
+   "chuoi": 0
+  },
+  {
+   "stt": 34,
+   "ben": 1,
+   "m": "g8h10",
+   "tu": "g8",
+   "den": "h10",
+   "ten": "Mã 7 thoái 8",
+   "dang_bi_chieu": false,
+   "so_cach": 23,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 44,
+   "con": [
+    13,
+    13
+   ],
+   "wr0": 0.9995,
+   "wr1": 1.0,
+   "tot": "a10d10",
+   "ten_tot": "Xe 1 bình 4",
+   "bien": [
+    "Xe 1 bình 4"
+   ],
+   "p0": 0.0004999999999999449,
+   "p1": 0.0,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 4,
+   "chuoi": 0
+  },
+  {
+   "stt": 35,
+   "ben": 0,
+   "m": "g7i7",
+   "tu": "g7",
+   "den": "i7",
+   "ten": "Xe 3 bình 1",
+   "dang_bi_chieu": false,
+   "so_cach": 44,
+   "quan": "Xe",
+   "bat": "Tốt",
+   "ma_bat": "P",
+   "chieu": false,
+   "het": false,
+   "hp": 23,
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "g7i7",
+   "ten_tot": "Xe 3 bình 1",
+   "bien": [
+    "Xe 3 bình 1",
+    "Mã 8 tiến 9",
+    "Tốt 1 tiến 1"
+   ],
+   "p0": 1.0,
+   "p1": 1.0,
+   "nhan": [
+    "bat",
+    "hay"
+   ],
+   "nang": 4.55,
+   "ra_tay": 4,
+   "chuoi": 0,
+   "yen": 5
+  },
+  {
+   "stt": 36,
+   "ben": 1,
+   "m": "h10i8",
+   "tu": "h10",
+   "den": "i8",
+   "ten": "Mã 8 tiến 9",
+   "dang_bi_chieu": false,
+   "so_cach": 23,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 43,
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "h10i8",
+   "ten_tot": "Mã 8 tiến 9",
+   "bien": [
+    "Mã 8 tiến 9",
+    "Tốt 1 tiến 1",
+    "Xe 8 thoái 2"
+   ],
+   "p0": 0.0,
+   "p1": 0.0,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 5,
+   "chuoi": 0
+  },
+  {
+   "stt": 37,
+   "ben": 0,
+   "m": "i4i5",
+   "tu": "i4",
+   "den": "i5",
+   "ten": "Tốt 1 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 43,
+   "quan": "Tốt",
+   "chieu": false,
+   "het": false,
+   "hp": 21,
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "i4i5",
+   "ten_tot": "Tốt 1 tiến 1",
+   "bien": [
+    "Tốt 1 tiến 1",
+    "Xe 8 thoái 2"
+   ],
+   "p0": 1.0,
+   "p1": 1.0,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 1,
+   "chuoi": 0
+  },
+  {
+   "stt": 38,
+   "ben": 1,
+   "m": "h8h10",
+   "tu": "h8",
+   "den": "h10",
+   "ten": "Xe 8 thoái 2",
+   "dang_bi_chieu": false,
+   "so_cach": 21,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 42,
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "h8h10",
+   "ten_tot": "Xe 8 thoái 2",
+   "bien": [
+    "Xe 8 thoái 2",
+    "Tốt 1 tiến 1",
+    "Pháo 8 thoái 2"
+   ],
+   "p0": 0.0,
+   "p1": 0.0,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 3,
+   "chuoi": 0
+  },
+  {
+   "stt": 39,
+   "ben": 0,
+   "m": "i5i6",
+   "tu": "i5",
+   "den": "i6",
+   "ten": "Tốt 1 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 42,
+   "quan": "Tốt",
+   "chieu": false,
+   "het": false,
+   "hp": 22,
+   "doa": "Pháo",
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "i5i6",
+   "ten_tot": "Tốt 1 tiến 1",
+   "bien": [
+    "Tốt 1 tiến 1",
+    "Pháo 8 thoái 2",
+    "Mã 5 tiến 4"
+   ],
+   "p0": 1.0,
+   "p1": 1.0,
+   "nhan": [
+    "doa",
+    "hay"
+   ],
+   "nang": 3.7,
+   "ra_tay": 2,
+   "chuoi": 0
+  },
+  {
+   "stt": 40,
+   "ben": 1,
+   "m": "h6h8",
+   "tu": "h6",
+   "den": "h8",
+   "ten": "Pháo 8 thoái 2",
+   "dang_bi_chieu": false,
+   "so_cach": 22,
+   "quan": "Pháo",
+   "chieu": false,
+   "het": false,
+   "hp": 44,
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "h6h8",
+   "ten_tot": "Pháo 8 thoái 2",
+   "bien": [
+    "Pháo 8 thoái 2",
+    "Mã 5 tiến 4",
+    "Pháo 8 bình 6"
+   ],
+   "p0": 0.0,
+   "p1": 0.0,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 2,
+   "chuoi": 0
+  },
+  {
+   "stt": 41,
+   "ben": 0,
+   "m": "e4f6",
+   "tu": "e4",
+   "den": "f6",
+   "ten": "Mã 5 tiến 4",
+   "dang_bi_chieu": false,
+   "so_cach": 44,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 20,
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "e4f6",
+   "ten_tot": "Mã 5 tiến 4",
+   "bien": [
+    "Mã 5 tiến 4",
+    "Pháo 8 bình 6"
+   ],
+   "p0": 1.0,
+   "p1": 1.0,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 3,
+   "chuoi": 0
+  },
+  {
+   "stt": 42,
+   "ben": 1,
+   "m": "e8c10",
+   "tu": "e8",
+   "den": "c10",
+   "ten": "Tượng 5 thoái 3",
+   "dang_bi_chieu": false,
+   "so_cach": 20,
+   "quan": "Tượng",
+   "chieu": false,
+   "het": false,
+   "hp": 45,
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "h8f8",
+   "ten_tot": "Pháo 8 bình 6",
+   "bien": [
+    "Pháo 8 bình 6",
+    "Tốt 1 bình 2",
+    "Xe 1 bình 2"
+   ],
+   "p0": 0.0,
+   "p1": 0.0,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 2,
+   "chuoi": 0
+  },
+  {
+   "stt": 43,
+   "ben": 0,
+   "m": "f6g8",
+   "tu": "f6",
+   "den": "g8",
+   "ten": "Mã 4 tiến 3",
+   "dang_bi_chieu": false,
+   "so_cach": 45,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 18,
+   "doa": "Xe",
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "f6g8",
+   "ten_tot": "Mã 4 tiến 3",
+   "bien": [
+    "Mã 4 tiến 3",
+    "Xe 8 tiến 1"
+   ],
+   "p0": 1.0,
+   "p1": 1.0,
+   "nhan": [
+    "doa",
+    "hay"
+   ],
+   "nang": 3.7,
+   "ra_tay": 4,
+   "chuoi": 0
+  },
+  {
+   "stt": 44,
+   "ben": 1,
+   "m": "h10h9",
+   "tu": "h10",
+   "den": "h9",
+   "ten": "Xe 8 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 18,
+   "quan": "Xe",
+   "chieu": false,
+   "het": false,
+   "hp": 46,
+   "con": [
+    13,
+    12
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "h10h9",
+   "ten_tot": "Xe 8 tiến 1",
+   "bien": [
+    "Xe 8 tiến 1",
+    "Xe 1 tiến 1"
+   ],
+   "p0": 0.0,
+   "p1": 0.0,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 4,
+   "chuoi": 0
+  },
+  {
+   "stt": 45,
+   "ben": 0,
+   "m": "i7i8",
+   "tu": "i7",
+   "den": "i8",
+   "ten": "Xe 1 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 46,
+   "quan": "Xe",
+   "bat": "Mã",
+   "ma_bat": "N",
+   "chieu": false,
+   "het": false,
+   "hp": 19,
+   "con": [
+    13,
+    11
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "i7i8",
+   "ten_tot": "Xe 1 tiến 1",
+   "bien": [
+    "Xe 1 tiến 1",
+    "Pháo 8 tiến 1"
+   ],
+   "p0": 1.0,
+   "p1": 1.0,
+   "nhan": [
+    "bat",
+    "hay"
+   ],
+   "nang": 5.3,
+   "ra_tay": 5,
+   "chuoi": 0,
+   "yen": 9
+  },
+  {
+   "stt": 46,
+   "ben": 1,
+   "m": "h8h7",
+   "tu": "h8",
+   "den": "h7",
+   "ten": "Pháo 8 tiến 1",
+   "dang_bi_chieu": false,
+   "so_cach": 19,
+   "quan": "Pháo",
+   "chieu": false,
+   "het": false,
+   "hp": 43,
+   "con": [
+    13,
+    11
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "h8h7",
+   "ten_tot": "Pháo 8 tiến 1",
+   "bien": [
+    "Pháo 8 tiến 1",
+    "Mã trước thoái 5",
+    "Xe 8 bình 7"
+   ],
+   "p0": 0.0,
+   "p1": 0.0,
+   "nhan": [],
+   "nang": 0.5,
+   "ra_tay": 3,
+   "chuoi": 0
+  },
+  {
+   "stt": 47,
+   "ben": 0,
+   "m": "g8e7",
+   "tu": "g8",
+   "den": "e7",
+   "ten": "Mã trước thoái 5",
+   "dang_bi_chieu": false,
+   "so_cach": 43,
+   "quan": "Mã",
+   "chieu": false,
+   "het": false,
+   "hp": 23,
+   "doa": "Tốt",
+   "con": [
+    13,
+    11
+   ],
+   "wr0": 1.0,
+   "wr1": 1.0,
+   "tot": "g8e7",
+   "ten_tot": "Mã trước thoái 5",
+   "bien": [
+    "Mã trước thoái 5",
+    "Xe 8 bình 7",
+    "Xe 1 thoái 1"
+   ],
+   "p0": 1.0,
+   "p1": 1.0,
+   "nhan": [
+    "doa"
+   ],
+   "nang": 1.9,
+   "ra_tay": 5,
+   "chuoi": 0
+  }
+ ]
+}

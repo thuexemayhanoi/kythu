@@ -1,0 +1,7 @@
+# Câu giới thiệu lối võ của hai bên cho video dài. {h1} {h2} là hai hệ võ công sở trường của {A}.
+{A} xuất thân từ một phái chuyên {h1}, tay kia còn giấu {h2}.
+Người trong nghề đều biết {A} giỏi {h1}, ít ai biết còn có {h2}.
+Võ học của {A} dựa vào {h1} và {h2}.
+Thầy của {A} truyền cho đúng hai thứ, {h1} và {h2}.
+{A} đi giang hồ bằng {h1}, giữ mạng bằng {h2}.
+Bên hông {A} không đeo gì lạ, chỉ có {h1} và {h2} luyện từ nhỏ.

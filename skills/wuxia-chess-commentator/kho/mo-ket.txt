@@ -1,0 +1,52 @@
+# 50 phong cách mở đầu và kết thúc. Mỗi dòng: loại kết quả (thang hoặc hoa) | tên phong cách | câu mở | câu kết
+# {D} bên đi trước, {E} bên đi sau, {U} người thắng, {V} người thua
+thang|Đình làng đêm trăng|Trăng treo đầu ngọn tre, sân đình trải một chiếu cờ, {D} và {E} cùng ngồi xuống.|Trăng lặn sau mái đình, chiếu cờ cuộn lại, tên người ở lại là {U}.
+thang|Bến đò sương sớm|Con đò cuối cùng vừa tách bến, trên bờ còn lại {D}, {E} và một bàn cờ.|Đò quay lại đón khách, chỉ thấy {U} thong thả xếp quân vào hộp.
+thang|Quán trà ngã ba|Ấm trà vừa sôi, {D} đẩy một quân, {E} đặt chén xuống.|Trà nguội từ lúc nào chẳng hay, {V} đứng dậy trả tiền cho cả bàn.
+thang|Vào thẳng trận|Không chào hỏi, không xưng danh, {D} và {E} vào thẳng trận.|Xong. {U} thắng, không cần nói thêm.
+thang|Lời thách đấu|{E} gửi chiến thư từ hôm trước, hôm nay {D} đến đúng hẹn.|Chiến thư được trả lại, bên dưới có thêm tên {U}.
+thang|Mưa trên mái ngói|Mưa gõ từng nhịp trên mái ngói, dưới hiên {D} và {E} cũng bắt đầu gõ quân.|Mưa tạnh, nước còn nhỏ giọt, {U} đã khoác áo bước ra sân.
+thang|Tiếng trống đồng|Ba hồi trống đồng vừa dứt, {D} ở bên này, {E} ở bên kia.|Trống đồng điểm thêm một tiếng, báo tên {U} cho cả ba làng.
+thang|Người kể chuyện chợ phiên|Bà con ngồi sát lại, hôm nay kể trận {D} gặp {E}.|Chuyện tới đây là hết, ai theo {V} xin đừng buồn, phiên sau lại có trận khác.
+thang|Câu hỏi treo|Nếu chỉ được cược một người, quý vị chọn {D} hay {E}?|Ai đã chọn {U} thì hôm nay chọn đúng.
+thang|Bức thư cũ|Trong một bức thư cũ có ghi, đừng bao giờ đấu với {E} khi trời trở gió. {D} vẫn đến.|Bức thư được gấp lại, và người viết thêm dòng cuối là {U}.
+thang|Đỉnh núi|Đường lên đỉnh núi chỉ đủ một người đi, mà hôm nay có cả {D} lẫn {E}.|Xuống núi chỉ có một dấu chân, là của {U}.
+thang|Lò rèn|Lò rèn đỏ lửa, {D} và {E} mang gươm tới thử thép.|Thanh gươm của {V} được đặt lại vào lò, còn {U} tra gươm vào vỏ.
+thang|Bậc thềm cuối|Trước đại điện có chín bậc thềm, {D} và {E} đứng ở bậc thấp nhất.|{U} bước lên bậc thứ chín, phía dưới không còn ai theo.
+thang|Đếm ngược|Từ nước đầu đến nước cuối, trận này chỉ xoay quanh một khoảnh khắc. {D} và {E} chưa ai biết nó ở đâu.|Khoảnh khắc ấy đã qua, và nó thuộc về {U}.
+thang|Hai môn phái|Một bên là {D}, một bên là {E}, hai lối võ chưa từng chung chiếu.|Từ hôm nay, lối võ của {U} có thêm một trận để kể.
+thang|Bóng tối|Ngọn đèn vặn nhỏ lại, chỉ còn thấy bàn tay của {D} và {E}.|Đèn vặn lên, bàn tay đang giữ quân cuối cùng là của {U}.
+thang|Người mới và kẻ cũ|Giang hồ chưa ai nói trước được trận này, vì cả {D} lẫn {E} đều giấu nghề.|Giấu nghề tới đâu thì cuối trận cũng lộ, và nghề của {U} cao hơn một bậc.
+thang|Phiên tòa|Hôm nay bàn cờ là công đường, {D} và {E} tự đứng ra biện hộ.|Án đã tuyên, {U} được kiện.
+thang|Mùa nước nổi|Nước lên từng gang một, {D} và {E} cùng đứng trên một mảnh đất hẹp.|Nước rút, mảnh đất còn lại mang tên {U}.
+thang|Tiếng sáo|Tiếng sáo trên lưng trâu vừa ngưng, {D} đã nhấc quân, {E} vẫn nhắm mắt.|Tiếng sáo lại cất lên, lần này thổi cho {U}.
+thang|Canh ba|Trống canh ba, cả thành đã ngủ, riêng chiếu cờ của {D} và {E} còn thức.|Trống canh năm, {U} thổi tắt đèn.
+thang|Giọt nước tràn ly|Chén nước đầy tới miệng, {D} và {E} cùng đặt tay lên bàn.|Chén nước rốt cuộc tràn về phía {V}.
+thang|Đường kiếm và bức tường|{D} mang tới đường kiếm, {E} mang tới bức tường, thử xem thứ nào gãy trước.|Câu trả lời nằm ở {U}, còn mảnh vỡ thuộc về {V}.
+thang|Lời thầy dặn|Thầy từng dặn, thắng người dễ, thắng mình khó. {D} và {E} hôm nay thử cả hai.|{U} thắng người, và có lẽ cũng vừa thắng mình.
+thang|Con dấu son|Tờ giao ước đã trải ra, chỉ còn thiếu con dấu son. {D} và {E} đấu để giành quyền đóng dấu.|Dấu son đóng xuống, nét chữ của {U}.
+thang|Chợ nổi|Ghe xuồng tránh sang hai bên, chừa một khoảng nước cho {D} và {E}.|Ghe xuồng lại chen vào, chỉ khác là ai cũng gọi tên {U}.
+thang|Ngọn đèn biển|Biển đêm có một ngọn đèn, mà lại có hai con thuyền là {D} và {E}.|Thuyền vào bến trước là {U}, thuyền kia còn loay hoay ngoài sóng.
+thang|Bàn cờ đá|Bàn cờ đá trên núi đã mòn vì tay người xưa, {D} và {E} ngồi vào đúng chỗ ấy.|Mặt đá thêm một vết mòn, lần này do {U} để lại.
+thang|Khách lạ|Có người khách lạ ghé quán hỏi tên {E}. Người ấy là {D}.|Khách đi rồi chủ quán mới dám hỏi nhau, trận vừa rồi {U} thắng ở nước nào.
+thang|Mũi tên|Tên đã đặt lên dây, {D} giương cung, {E} đứng yên không tránh.|Mũi tên cắm giữa hồng tâm, người bắn là {U}.
+thang|Rừng trúc|Rừng trúc không có đường, {D} và {E} phải tự mở lối.|Rừng trúc khép lại sau lưng {U}, còn {V} vẫn chưa tìm ra lối.
+thang|Người gác cổng|Muốn qua cổng này phải thắng {E}, và {D} vừa gõ cửa.|Cổng thành hôm nay ghi tên {U}.
+thang|Lửa và nước|{D} như lửa, {E} như nước, thử xem bên nào cạn trước.|Rốt cuộc phần cạn là {V}, phần còn lại là {U}.
+thang|Sổ nợ giang hồ|Sổ nợ giang hồ mở ra trang mới, dòng trên ghi {D}, dòng dưới ghi {E}.|Trang này gạch xong, người đứng tên thắng là {U}.
+thang|Gió đổi mùa|Gió vừa đổi mùa, {D} và {E} gặp nhau đúng lúc lá bắt đầu rơi.|Chiếc lá cuối cùng chạm đất, {U} đứng dậy trước.
+thang|Cây cầu độc mộc|Cầu độc mộc bắc qua khe sâu, {D} từ bên này, {E} từ bên kia, gặp nhau ở giữa.|Người sang được bờ bên kia là {U}.
+thang|Ván cờ trong sử|Có những ván cờ đánh xong là quên, ván của {D} và {E} thì không.|Người chép lại ván này chắc sẽ khoanh đỏ tên {U}.
+thang|Lời đồn|Giang hồ đồn {E} chưa từng lùi bước. {D} muốn tự mình kiểm chứng.|Từ nay lời đồn phải sửa lại, vì đã có {U}.
+thang|Hẹn dưới gốc đa|Hẹn nhau dưới gốc đa đầu làng, {D} tới trước, {E} tới sau, không ai trễ.|Lá đa rơi đầy chiếu, {U} phủi áo đứng lên.
+thang|Tấm bản đồ|Bàn cờ là tấm bản đồ, {D} và {E} mỗi người giữ một nửa.|Hai nửa bản đồ ghép lại trong tay {U}.
+thang|Đêm hội|Hội làng đông nghẹt người, vậy mà lặng im khi {D} và {E} bước ra.|Hội tan, người ta còn nhắc mãi nước cuối của {U}.
+thang|Ba chén rượu|Chén thứ nhất mời {D}, chén thứ hai mời {E}, chén thứ ba để dành cho người thắng.|Chén thứ ba, xin mời {U}.
+hoa|Hai ngọn núi|Hai ngọn núi nhìn nhau đã lâu, hôm nay {D} và {E} mới thật sự so chiều cao.|Mây tan, hai ngọn núi vẫn cao bằng nhau.
+hoa|Đôi đũa|{D} và {E} ngồi vào bàn, mỗi người một chiếc đũa, thiếu ai cũng không thành đôi.|Đôi đũa lại nằm cạnh nhau, chẳng chiếc nào dài hơn.
+hoa|Dòng sông chung|Một dòng sông chảy giữa {D} và {E}, bên nào cũng nói nước là của mình.|Sông vẫn chảy giữa đôi bờ, chẳng về riêng bên nào.
+hoa|Kỳ phùng địch thủ|Tìm bạn thì dễ, tìm người ngang sức mới khó, {D} và {E} hôm nay tìm thấy nhau.|Hai người cúi chào, hẹn một ngày khác phân thắng bại.
+hoa|Chén trà cuối|Trà rót hai chén bằng nhau, {D} một chén, {E} một chén.|Hai chén cùng cạn, không ai hơn ai một giọt.
+hoa|Cánh cửa hai then|Cánh cửa có hai then, {D} giữ một, {E} giữ một.|Hai then vẫn cài, cửa hôm nay chưa ai mở được.
+hoa|Vầng trăng khuyết|Trăng khuyết một nửa, {D} và {E} cùng đi tìm nửa còn lại.|Mỗi người mang về một nửa, trăng vẫn chưa tròn.
+hoa|Tiếng chuông chùa|Chuông chùa ngân tiếng đầu, {D} và {E} cùng hạ quân.|Chuông ngân tiếng cuối, hai bên cùng buông tay.

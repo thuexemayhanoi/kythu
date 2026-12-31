@@ -1,0 +1,40 @@
+# Khung câu để gọi tên chiêu. Mỗi dòng: loại | câu. danh là đòn đánh ra, sai là chiêu lỗi của {A}
+# {c} là tên chiêu lấy từ chieu-thuc.txt, {A} bên ra chiêu, {B} đối phương
+danh|{A} thi triển {c}.
+danh|Giang hồ gọi thế này là {c}.
+danh|Chiêu {c} vừa ra khỏi tay áo {A}.
+danh|Đây chính là {c}, tuyệt kỹ của {A}.
+danh|{A} hạ giọng đọc tên chiêu, {c}.
+danh|Một thế {c}, gọn mà nặng.
+danh|{B} nhận ra {c} thì mũi kiếm đã ở trước mặt.
+danh|Người xem quanh chiếu thốt lên, {c}!
+danh|{c}, nghe tên đã thấy lạnh sống lưng.
+danh|{A} chuyển bộ, dùng tới {c}.
+danh|Trong võ phổ, trang này ghi hai chữ lớn, {c}.
+danh|{A} không giấu nữa, tung ra {c}.
+danh|Thế {c} này, {A} luyện đã lâu mới chịu dùng.
+danh|Bụi chưa kịp bay lên, {c} đã thành hình.
+danh|{B} từng nghe nói tới {c}, hôm nay mới được nếm.
+danh|Lão làng ngồi bên khẽ gật đầu, đúng là {c}.
+danh|{A} mượn đà bước tới, thuận tay đánh luôn {c}.
+danh|Tên của nó là {c}.
+danh|Cả sân im bặt khi {A} vận {c}.
+danh|Kiếm phổ của {A} vừa lật sang trang {c}.
+danh|Hơi thở chùng xuống một nhịp, rồi {c} bật ra.
+danh|{A} đáp lễ bằng {c}.
+danh|Chiêu này không hoa mỹ, tên nó là {c}.
+danh|Nhìn thế chân của {A} là biết, {c}.
+danh|Môn phái của {A} coi {c} là đòn giữ nhà.
+danh|{B} vừa chớp mắt, {c} đã xong một nửa.
+danh|Đêm nay chiếu cờ được thấy {c}.
+danh|{A} trầm vai, xoay cổ tay, {c}.
+danh|Có người đứng xem buột miệng gọi tên, {c}.
+danh|Từ đầu trận tới giờ {A} mới dùng {c}.
+sai|{A} vận công lệch một nhịp, thành ra {c}.
+sai|Lỗi này võ phổ gọi là {c}, thầy nào cũng dặn phải tránh.
+sai|Định ra đòn hiểm, {A} lại vướng vào {c}.
+sai|{c}, mấy chữ mà không ai muốn thấy ghi sau tên mình.
+sai|Người đứng xem lắc đầu, đúng là {c}.
+sai|Chân khí của {A} rẽ nhầm lối, giang hồ gọi là {c}.
+sai|{B} nhìn thấy {c} của {A}, và không bỏ qua.
+sai|Tay {A} nhanh hơn ý, sinh ra {c}.

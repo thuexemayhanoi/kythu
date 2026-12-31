@@ -1,0 +1,117 @@
+# Câu nối và câu giới thiệu, đều thuộc phần chuyên môn. Mỗi dòng: loại | câu
+ten|Cầm quân {pheD} là {D}, bên kia là {E} với quân {pheE}.
+ten|{D} giữ quân {pheD} và đi trước, {E} giữ quân {pheE}.
+ten|Hôm nay {D} đi trước với quân {pheD}, {E} đi sau với quân {pheE}.
+may|Ngồi sau {D} là engine {mD}, ngồi sau {E} là engine {mE}.
+may|Người đi quân thật sự là hai cỗ máy, {mD} cho {D} và {mE} cho {E}.
+may-mot|Cả hai bên đều do engine {mD} điều khiển, tự đấu với chính mình.
+giai|Ván này được ghi lại từ {giai}.
+giai|Biên bản gốc nằm ở {giai}.
+luat-co-up|Luật cờ úp, mỗi bên có mười lăm quân úp mặt, chỉ Tướng để ngửa.
+luat-co-up|Đây là cờ úp, quân úp đi theo ô nó đang đứng, đi xong mới lộ mặt thật.
+luat-co-tuong|Đây là cờ tướng, ba mươi hai quân, mọi thứ đều phơi ra trước mắt.
+luat-co-vua|Đây là cờ vua, sáu mươi tư ô, không có chỗ nào để giấu.
+luat-shogi|Đây là Shogi, quân bắt được có thể thả lại xuống bàn.
+luat-janggi|Đây là Janggi, cờ tướng của người Triều Tiên, không có dòng sông ngăn giữa.
+luat-othello|Đây là Othello, kẹp được quân nào là lật màu quân ấy.
+luat-co-vay|Đây là cờ vây, đặt quân xuống là không đi nữa, chỉ có vây hoặc bị vây.
+phu-bat|Nước ấy bắt luôn {b}.
+phu-bat|Kèm theo đó là {b} của {B} rời bàn.
+phu-bat|Tiện đường, {A} lấy thêm {b}.
+phu-chieu|Và đó là một nước chiếu.
+phu-chieu|Nước này còn chiếu {T} của {B}.
+phu-chieu|{T} của {B} bị chiếu cùng lúc.
+phu-lat|Quân vừa đi lật ra {l}.
+phu-lat|Mặt thật của nó là {l}.
+phu-lat|Lật lên thì thấy {l}.
+tua-yen|Từ lượt {x} tới lượt {y}, hai bên chỉ điều quân, không ai mất gì.
+tua-yen|{k} lượt tiếp theo trôi qua không có quân nào bị bắt.
+tua-yen|Đoạn từ lượt {x} tới lượt {y} là lúc cả hai xếp lại đội hình.
+tua-yen|Ván cờ đi thêm {k} lượt trong yên lặng, quân số vẫn giữ nguyên.
+tua-bat|Từ lượt {x} tới lượt {y}, {dem}.
+tua-bat|Trong {k} lượt kế tiếp, {dem}.
+tua-bat|Tua nhanh tới lượt {y}, {dem}.
+tua-bat|Đi qua {k} lượt, {dem}.
+chac|Máy đã nhìn thấy đường thắng cho {U}.
+chac|Tới đây máy coi như {U} thắng, vấn đề chỉ còn là bao nhiêu nước.
+chac|Theo máy, {U} không còn đường nào để thua nếu đánh đúng.
+bai-hoc|Nhìn lại thì chỗ hỏng nằm ở lượt {x}, {A} đi {n} thay vì {tn}.
+bai-hoc|Bài học của ván này ở lượt {x}, đúng ra {A} phải đi {tn}.
+bai-hoc|Nếu được chọn lại một nước, {A} hẳn chọn {tn} ở lượt {x}.
+be|Trong số quân còn úp của {A}, khả năng gặp Xe lúc này là {xe} phần trăm.
+be|{A} còn {up} quân úp trên bàn.
+be|Tính theo bể quân úp, lần lật tới của {A} có {xe} phần trăm ra Xe.
+con|Trên bàn {D} còn {cD} quân, {E} còn {cE} quân.
+con|Đếm quân, {D} {cD}, {E} {cE}.
+con|Lực lượng còn lại, {cD} quân của {D}, {cE} quân của {E}.
+phu-bat-up|Nước ấy bắt luôn một quân úp, bên trong là {b}.
+phu-bat-up|{A} còn tiện tay lấy một quân úp, xem riêng thì là {b}.
+nhay|Tới lượt {x}.
+nhay|Tua nhanh, lượt {x}.
+nhay|Dừng lại ở lượt {x}.
+nhay|Lượt {x} mới là chuyện.
+chuoi|Đây là nước chiếu thứ {k} liên tiếp của {A}.
+chuoi|{A} chiếu {k} nước liền, chưa cho {B} nghỉ lần nào.
+chuoi|Đếm tới nước này, {B} đã bị chiếu {k} lần không dứt.
+ra-tay|{q} này đã ra tay lần thứ {k} từ đầu trận.
+ra-tay|Riêng {q} ấy, đây là lần đi thứ {k}.
+ra-tay|{A} dùng lại đúng {q} ấy, lần thứ {k}.
+ra-tay|Vẫn là {q} quen mặt, đi tới lần thứ {k}.
+lau|Sau {k} lượt yên ắng mới lại có quân bị bắt.
+lau|Suốt {k} lượt trước đó không ai mất quân nào.
+gan|Máy thích {tn} hơn một chút, nhưng chênh lệch không đáng kể.
+gan|{tn} cũng đi được, và máy chấm hai nước gần như ngang nhau.
+gan|Một lựa chọn khác là {tn}, điểm số không khác mấy.
+gan|Theo máy, {tn} nhỉnh hơn chút đỉnh, không đủ để gọi là sai.
+ten|Bên {pheD} đi trước, người cầm quân là {D}, còn {E} nhận quân {pheE}.
+ten|{E} ngồi phía {pheE}, đối diện là {D} bên {pheD}.
+ten|Màu {pheD} của {D}, màu {pheE} của {E}.
+ten|Quyền đi trước thuộc về {D} bên {pheD}, {E} bên {pheE} chờ đáp trả.
+ten|Nhớ giúp hai cái tên, {D} bên {pheD} và {E} bên {pheE}.
+ten|{D} nhận quân {pheD}, {E} nhận quân {pheE}, không ai đổi chỗ.
+ten|Phía {pheD} có {D}, phía {pheE} có {E}.
+nhay|Lật nhanh sang lượt {x}.
+nhay|Ta ghé vào lượt {x}.
+nhay|Bỏ qua đoạn dạo, xem lượt {x}.
+nhay|Chuyện thật bắt đầu từ lượt {x}.
+nhay|Kim đồng hồ dừng ở lượt {x}.
+nhay|Nhảy cóc tới lượt {x}.
+nhay|Đây rồi, lượt {x}.
+nhay|Xem kỹ lượt {x} nhé.
+phu-bat|Cùng lúc ấy, {B} mất {b}.
+phu-bat|Quân bị bắt là {b}.
+phu-bat|Vừa đi vừa ăn, {b} bị nhặt khỏi bàn.
+phu-bat|Cái giá {B} phải trả ngay là {b}.
+phu-bat-up|Quân bị bắt còn úp mặt, thật ra là {b}.
+phu-bat-up|Kèm theo là một quân úp của {B}, thân phận {b}.
+phu-chieu|{T} đối phương phải chạy, vì đây là nước chiếu.
+phu-chieu|Chưa hết, nó chiếu luôn {T}.
+phu-chieu|Đi tới đâu chiếu tới đó.
+phu-chieu|Nghe rõ chưa, chiếu {T}.
+phu-lat|Mở mặt ra, đó là {l}.
+phu-lat|Danh tính vừa lộ, {l}.
+phu-lat|Hóa ra bên dưới là {l}.
+kq|{U} hạ {V} bằng {ly} ở lượt {k}.
+kq|{V} thua {ly}, trận đấu kéo dài {k} lượt.
+kq|Đếm đủ {k} lượt, {U} thắng {ly}.
+kq|Trận này khép lại bằng {ly}, {U} thắng sau {k} lượt.
+kq-dung|Kỳ phổ dừng ở lượt {k}, {U} thắng.
+kq-dung|Tới lượt {k} thì ván dừng, kết quả ghi cho {U}.
+kq-dung|Sau {k} lượt, biên bản ghi phần thắng cho {U}.
+kq-dung|Ván cờ khép lại ở lượt {k} với phần thắng của {U}.
+kq-dung|{U} được ghi tên thắng khi ván dừng ở lượt {k}.
+kq-dung|Nước cờ sau cùng là lượt {k}, và {U} thắng ván này.
+kq-dung|{V} dừng lại sau {k} lượt, {U} thắng.
+kq-dung|Hết {k} lượt, tên người thắng là {U}.
+hoa-dung|Kỳ phổ dừng ở lượt {k} với kết quả hòa.
+hoa-dung|Sau {k} lượt, hai bên chia điểm.
+hoa-dung|Biên bản ghi hòa sau {k} lượt.
+hoa-dung|Không ai thắng, ván khép lại ở lượt {k}.
+sut|Sau {n}, cửa thắng của {A} từ {p0} tụt còn {p1} phần trăm.
+sut|{A} đi {n}, và con số trên bảng rơi từ {p0} xuống {p1} phần trăm.
+sut|{n} làm {A} mất nhiều hơn tưởng tượng, từ {p0} còn {p1} phần trăm.
+sut|Điểm của {A} đổ dốc ngay sau {n}, còn {p1} phần trăm.
+vot|Sau {n}, cửa thắng của {A} từ {p0} vọt lên {p1} phần trăm.
+vot|{A} đi {n}, và con số nhảy từ {p0} lên {p1} phần trăm.
+vot|{n} kéo {A} lên hẳn, từ {p0} thành {p1} phần trăm.
+vot|Chỉ một lần đi, {n}, và {A} có trong tay {p1} phần trăm.

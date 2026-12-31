@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: short-co-tuong
+expected_outcome: |
+  Một Shorts 30 tới 60 giây có lời bình, SRT và timeline; mọi nước đi đúng với kỳ phổ.
+context:
+  scaffold_script: place-files.sh

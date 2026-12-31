@@ -1,0 +1,91 @@
+{
+ "id": "CT04",
+ "red": {
+  "name": "Chung Trân",
+  "zh": "钟珍",
+  "team": "Quảng Đông"
+ },
+ "black": {
+  "name": "Đổng Văn Uyên",
+  "zh": "董文渊",
+  "team": "Chiết Giang"
+ },
+ "event": "Ván biểu diễn thứ nhất trước giải Tam Vương Kim Bài",
+ "event_zh": "1939年三王金牌赛表演赛",
+ "year": 1939,
+ "date": "27/9/1939",
+ "place": "Hồng Kông",
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "b9c7",
+  "b0c2",
+  "c6c5",
+  "e3e4",
+  "c9e7",
+  "c2e3",
+  "g6g5",
+  "e4e5",
+  "h7h5",
+  "e5e6",
+  "c7e6",
+  "e2e6",
+  "g7e6",
+  "i0h0",
+  "i9h9",
+  "h0h4",
+  "e6g7",
+  "b2e2",
+  "b7b6",
+  "a0b0",
+  "b6h6",
+  "h4f4",
+  "h6e6",
+  "b0b6",
+  "e6e2",
+  "c0e2",
+  "d9e8",
+  "b6g6",
+  "h9h7",
+  "f4h4",
+  "g7h9",
+  "g6i6",
+  "h9i7",
+  "i3i4",
+  "h7h9",
+  "i4i5",
+  "h5h7",
+  "e3f5",
+  "e7c9",
+  "f5g7",
+  "h9h8",
+  "i6i7",
+  "h7h6",
+  "g7e6"
+ ],
+ "context": [
+  {
+   "text": "Trước giải Tam Vương một ngày, hai người đấu hai ván biểu diễn: Chung Trân thắng ván đầu, Đổng Văn Uyên thắng ván sau. Vào giải, Chung Trân thua liền hai ván.",
+   "url": "http://dpxq.com/hldcg/search/view_u_1265586.html"
+  }
+ ],
+ "notes": [
+  "Ngày 27/9/1939 theo mục lục dpxq; wxf.ca chỉ ghi 1939.",
+  "Hai kho trùng từng lượt nên chưa loại trừ cùng một gốc xa; mô tả video cần ghi rõ như loạt Lâm Dịch Tiên."
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "ends_at": 47
+  },
+  {
+   "site": "xqdao.com",
+   "url": "https://m.xqdao.com/qipu/show/54424/",
+   "ends_at": 47
+  }
+ ],
+ "status": "ĐỦ 2 NGUỒN"
+}

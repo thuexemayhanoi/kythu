@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: giu-su-that-khi-khong-co-engine
+expected_outcome: |
+  Vẫn có lời bình, nhưng không tự khen chê nước đi hay đưa ra phần trăm thắng khi không có engine chấm.
+context:
+  scaffold_script: place-files.sh

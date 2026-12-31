@@ -1,0 +1,102 @@
+# 100 tình huống: 25 cao trào, 25 phản công, 25 phục kích, 25 thoát hiểm. Mỗi dòng: nhóm | câu
+# Máy chỉ dùng một nhóm khi số liệu ván cờ xác nhận đúng tình huống ấy (điều kiện ở references/anh-xa.md). {A} là bên đang đi, {B} là đối phương.
+cao-trao|Tới đây thì không ai trong hai người còn đường quay về nguyên vẹn.
+cao-trao|Bao nhiêu nước cờ dạo đầu, rốt cuộc chỉ để dẫn tới khoảnh khắc này.
+cao-trao|{A} đặt cả cơ nghiệp lên một nước, thắng thì được giang sơn, thua thì trắng tay.
+cao-trao|Hai luồng sát khí gặp nhau giữa bàn, chỗ nào cũng có thể là chỗ kết thúc.
+cao-trao|{B} nghe tiếng chân ngoài cửa cung, mà quân cứu giá còn ở tận bên kia sông.
+cao-trao|Trận đấu bước lên đúng ngọn núi cao nhất, từ đây chỉ có một người xuống được.
+cao-trao|Mỗi nước bây giờ nặng bằng mười nước lúc đầu trận.
+cao-trao|{A} không nhìn xuống bàn nữa, vì đường đi đã nằm trọn trong đầu.
+cao-trao|Trống trận dồn tới nhịp cuối, ngừng tay lúc này là mất hết.
+cao-trao|Cả bàn cờ như chiếc cung kéo căng, chỉ chờ một ngón tay buông.
+cao-trao|{B} còn đủ quân, nhưng thứ thiếu nhất lại là thời gian.
+cao-trao|Sát cục đã lộ hình, kẻ nhìn ra trước sẽ sống.
+cao-trao|Hai vị {T} chưa từng gần cái chết tới như vậy.
+cao-trao|{A} dồn hết nội lực vào một mũi, phía sau lưng bỏ trống hoàn toàn.
+cao-trao|Đây là lúc bản lĩnh nói chuyện, còn mưu mẹo thì đã dùng hết rồi.
+cao-trao|Một bên cần đúng một nhịp để kết liễu, một bên cần đúng một nhịp để thoát thân.
+cao-trao|{B} gồng mình đỡ, mà tiếng nứt đã nghe rõ từ bên trong.
+cao-trao|Ngọn đèn trên chiếu cờ như thấp hẳn xuống, vì ai cũng cúi sát vào xem.
+cao-trao|Từ nước này trở đi, sai nửa bước là không còn dịp sửa.
+cao-trao|{A} đã thấy cửa thành, việc còn lại là đếm số bậc thềm.
+cao-trao|Đòn thế bung ra liên tiếp, bàn cờ không còn góc nào yên.
+cao-trao|Người thắng kẻ bại chỉ cách nhau đúng bề dày một quân cờ.
+cao-trao|{B} nắm chặt soái kỳ, biết rằng buông ra là cả đạo quân tan.
+cao-trao|Mưa đã đổ, và lần này không có mái hiên nào để trú.
+cao-trao|Tất cả những món nợ từ đầu trận, giờ được đòi một lượt.
+phan-cong|{A} vừa đứng dậy, mọi thứ trên sân phải xếp lại từ đầu.
+phan-cong|Kẻ bị săn đã quay đầu, và nanh vuốt vẫn còn nguyên.
+phan-cong|{B} dồn quân tới sát thành mà quên khóa cửa nhà mình.
+phan-cong|Bao nhiêu lực {B} dồn tới, {A} mượn trọn để đánh trả.
+phan-cong|Con sóng rút xa nhất chính là con sóng sắp ập vào mạnh nhất.
+phan-cong|{A} im lặng chịu đòn đã lâu, bây giờ mới lên tiếng.
+phan-cong|Thế cờ lật như lật bàn tay, chỉ có người trong cuộc mới nghe tiếng gió.
+phan-cong|{B} còn đang đếm chiến lợi phẩm thì trống trận đã nổi sau lưng.
+phan-cong|Từ chỗ tưởng là đất chết, một lối ra bỗng hiện dưới chân {A}.
+phan-cong|{A} trả lại đúng thứ {B} vừa trao, kèm thêm cả lãi.
+phan-cong|Mũi tấn công vươn quá dài, và {A} chặt đúng vào khúc giữa.
+phan-cong|Kẻ đuổi thành người chạy, chỉ trong một lần nhấc quân.
+phan-cong|{A} bỏ hẳn thế thủ, vì đã nhìn ra kẽ hở lớn hơn trước mặt.
+phan-cong|Ngọn lửa {B} nhóm lên, gió đổi chiều lại cháy về trại {B}.
+phan-cong|Người lùi ba bước hóa ra đang lấy đà.
+phan-cong|{B} chợt thấy phía sau mình trống trải lạ thường.
+phan-cong|{A} đáp lễ, và món lễ này nặng tay hơn hẳn.
+phan-cong|Lưỡi gươm tưởng đã gãy, đoạn còn lại vẫn đủ để lấy mạng.
+phan-cong|Cán cân chao một cái, rồi nghiêng hẳn về phía không ai ngờ.
+phan-cong|{A} đợi đúng lúc {B} thở ra mới đánh vào.
+phan-cong|Vòng vây siết quá tay, và nó đứt đúng chỗ mỏng nhất.
+phan-cong|Hổ rời núi đi săn, trong hang bỗng có tiếng gầm lạ.
+phan-cong|{B} đánh hay suốt nửa trận, nhưng trận đấu lại hỏi nửa còn lại.
+phan-cong|Người cầm chuôi và người đứng trước mũi kiếm vừa đổi chỗ cho nhau.
+phan-cong|{A} lấy lại quyền ra lệnh, từ đây {B} chỉ còn việc chống đỡ.
+phuc-kich|Món quà để giữa đường, {B} cúi xuống nhặt mà không nhìn lên vách núi.
+phuc-kich|{A} giăng lưới từ mấy nước trước, bây giờ chỉ việc kéo dây.
+phuc-kich|Chỗ trống ấy không phải sơ hở, chỗ ấy là cửa hang.
+phuc-kich|{B} thắng một miếng nhỏ, để rồi thấy mình đứng giữa rừng gươm.
+phuc-kich|Ngọn nến trong phòng tắt phụt, và ai đó đã đứng sẵn sau cánh cửa.
+phuc-kich|{A} để lộ một bên vai, ai tham thì cứ việc chém.
+phuc-kich|Rượu ngon rót đầy chén, vị đắng chỉ tới khi đã nuốt.
+phuc-kich|Cỏ trên hố vẫn xanh, vì mới được phủ lên lúc nãy.
+phuc-kich|{B} bước qua cây cầu, và nghe tiếng dây thừng bị chặt phía sau.
+phuc-kich|Kẻ đi săn nhìn thấy con mồi, mà không thấy người thợ săn thứ hai.
+phuc-kich|{A} chờ đúng bàn tay {B} chạm vào miếng mồi mới giật cần.
+phuc-kich|Đường quang không ai canh, vì tất cả đều nấp trong bụi rậm.
+phuc-kich|{B} tưởng vừa mở được kho báu, hóa ra vừa mở cũi hổ.
+phuc-kich|Một nước nhìn như lỡ tay, mà tính ra không thừa một ly.
+phuc-kich|Đêm nay ngoài đình có tiếng dế, bỗng nhiên tiếng dế im bặt.
+phuc-kich|{A} nhường ba phần đất, lấy về trọn cái bẫy.
+phuc-kich|Lá rơi không gió, {B} nhận ra thì mũi tên đã rời dây.
+phuc-kich|Chiếc ghế trống được kéo ra mời khách, chân ghế đã cưa sẵn từ hôm qua.
+phuc-kich|{B} nuốt mồi rất gọn, lưỡi câu cũng ngập rất sâu.
+phuc-kich|Từ sau rặng tre, cả một cánh quân đứng dậy.
+phuc-kich|{A} giả vờ chậm chân, cho {B} chạy trước vào ngõ cụt.
+phuc-kich|Món hời lớn nhất trên giang hồ thường có người trả giá thay.
+phuc-kich|Cái bẫy hay nhất là cái bẫy mà {B} tự tay cài then.
+phuc-kich|{A} không cần đuổi, vì con đường ấy chỉ dẫn về đúng một chỗ.
+phuc-kich|Kế này chẳng có gì cao siêu, chỉ là {B} nhìn thấy lợi trước khi nhìn thấy hại.
+thoat-hiem|{A} lách qua đúng khe hẹp bằng bàn tay, sau lưng cửa đá sập xuống.
+thoat-hiem|Lưỡi đao chém trúng cái áo, còn người thì đã đứng ngoài hiên.
+thoat-hiem|{B} khóa ba cửa, {A} chui ra bằng lối thứ tư.
+thoat-hiem|Sợi tóc treo ngàn cân, vậy mà sợi tóc ấy không đứt.
+thoat-hiem|{A} thở ra một hơi thật dài, mạng này coi như vừa nhặt lại.
+thoat-hiem|Lửa cháy tới chân mày mới thấy bản lĩnh giữ mình của {A}.
+thoat-hiem|Cả bàn chỉ có một nước sống, và {A} tìm ra nó.
+thoat-hiem|Cầu gãy sau lưng, may mà chân đã chạm bờ.
+thoat-hiem|{B} vung kiếm chém xuống, chỉ trúng cái bóng.
+thoat-hiem|Soái kỳ nghiêng tới tận mặt nước, rồi lại từ từ dựng lên.
+thoat-hiem|{A} lùi vào góc tối nhất, và góc ấy hóa ra là nơi an toàn nhất.
+thoat-hiem|Đã nghe tiếng then cài, vẫn còn kịp nghiêng vai lọt qua.
+thoat-hiem|Người ta chuẩn bị sẵn điếu văn, {A} lại đẩy cửa bước vào.
+thoat-hiem|{B} đánh hết ba chiêu sát thủ, ngẩng lên vẫn thấy {A} đứng đó.
+thoat-hiem|Bát thuốc đắng nhất cũng đã uống, từ đây bệnh chỉ có lui.
+thoat-hiem|{A} đổi một tấm áo giáp lấy một mạng người, cuộc đổi này không lỗ.
+thoat-hiem|Giông qua đầu ngọn tre, tre rạp xuống rồi lại thẳng.
+thoat-hiem|Vòng vây còn đó, nhưng con cá đã ở ngoài lưới.
+thoat-hiem|{A} chống đỡ không đẹp mắt, nhưng đỡ được là đủ.
+thoat-hiem|Canh bạc tưởng đã úp chén, mở ra vẫn còn cửa gỡ.
+thoat-hiem|{B} chậm đúng một nhịp, và {A} sống bằng đúng nhịp ấy.
+thoat-hiem|Con thuyền chìm nửa thân, vẫn lết được vào bến.
+thoat-hiem|Kẻ gác cửa quay đi một thoáng, một thoáng ấy đáng giá cả thành trì.
+thoat-hiem|{A} đi trên dây suốt mấy nước, tới đây mới đặt được chân xuống đất.
+thoat-hiem|Chưa thắng, nhưng còn thở là còn cầm được kiếm.

@@ -1,0 +1,102 @@
+# 100 cách miêu tả giao đấu. Mỗi dòng: cường độ 1-3 | thế trận | câu
+# Câu nào cũng chỉ tả không khí, không nêu nước đi hay kết quả, nên đặt vào đâu cũng không làm sai ván cờ.
+1|khai|Hai bên còn cách nhau ba trượng, gió mới chỉ lay vạt áo.
+1|khai|Chưa ai rút hẳn kiếm, mới nghe tiếng vỏ gươm khẽ chạm thắt lưng.
+1|khai|Sương trên sân đình chưa tan, bước chân đôi bên đã in thành vòng.
+1|khai|Một chén trà còn bốc khói, hai ánh mắt đã đo xong đường lui của nhau.
+1|khai|Bên này xoay nửa vai, bên kia lập tức đổi thế chân.
+1|khai|Trống chưa thúc, cờ chưa phất, sát khí đã nằm sẵn dưới chiếu.
+1|khai|Kẻ trước người sau, từng món binh khí được bày ra ánh trăng.
+1|trien|Nội lực dâng lên chậm rãi như nước đầu nguồn.
+1|trien|Bóng áo lướt qua hàng trúc, không một chiếc lá rơi.
+1|trien|Mỗi bước tiến đều để lại sau lưng một lối về.
+1|trien|Trận kỳ cắm thêm một ngọn, vòng vây hẹp đi một bước.
+1|trien|Đường kiếm vẽ những vòng tròn rộng, chưa chạm da thịt mà đã chật chỗ đứng.
+1|trien|Binh mã dàn ra hai cánh, im ắng như đêm trước mùa lũ.
+1|trien|Người ngoài nhìn vào tưởng múa, người trong cuộc đã thấy lạnh gáy.
+1|thu|Tấm áo choàng khép lại, bốn phía bỗng kín như bưng.
+1|thu|Chân bám xuống nền đá, thân đứng như cột mốc giữa ngã ba.
+1|thu|Lũy tre ngả nghiêng trong gió, mà rễ không nhúc nhích một phân.
+1|thu|Kiếm thu về trước ngực, chờ người ta tự bước vào tầm.
+1|thu|Hơi thở hạ xuống thật thấp, đến ngọn nến cũng thôi lay.
+1|tien|Từng bước ép tới, không nhanh, nhưng không bước nào lùi.
+1|tien|Mũi chân đặt xuống đâu, chỗ ấy thành đất của mình.
+1|tien|Thế nước đang xuôi, con thuyền chẳng cần chèo cũng trôi tới.
+1|hoa|Hai luồng chân khí gặp nhau, đẩy mãi không ai nhích.
+1|hoa|Chiêu đi chiêu lại, rốt cuộc vẫn đứng đúng chỗ ban đầu.
+1|hoa|Bụi lắng xuống, hai cái bóng vẫn dài bằng nhau trên sân.
+2|khai|Vừa chạm mặt đã so chiêu, tiếng thép vang khô khốc giữa sân vắng.
+2|trien|Tay áo cuốn gió, cát trên sân chạy thành vệt dài.
+2|trien|Kiếm quang nối nhau thành dải, trước mắt chỉ còn một dòng sáng bạc.
+2|hop|Trên đánh dưới quét, hai mũi giáp công cùng nhằm một chỗ hở.
+2|hop|Chiêu trước chưa dứt, chiêu sau đã kề vai bước tới.
+2|hop|Người bên trái ghì chặt, người bên phải mới thật sự ra đòn.
+2|hop|Ba bóng người chập làm một, tới lúc tách ra thì đã đổi hết vị trí.
+2|hop|Tiếng trống tả ngạn vừa dứt, tiếng trống hữu ngạn đã dồn lên.
+2|bat|Một ống tay áo rách bay lên, chiến lợi phẩm đã nằm gọn trong tay.
+2|bat|Đao vừa tuốt khỏi vỏ đã có kẻ lăn xuống bậc thềm.
+2|bat|Lưỡi kiếm lia ngang, một ngọn cờ rơi xuống nước.
+2|bat|Nhanh như chim cắt bổ xuống, móng vuốt khép lại rồi mới nghe tiếng gió.
+2|bat|Vệt máu đầu tiên thấm xuống nền sân, trận này hết đường nói chuyện.
+2|doi|Hai kiếm cùng gãy, mỗi người ném đi một nửa rồi lao vào bằng tay không.
+2|doi|Ta mất một tay, người cũng cụt một cánh, chẳng ai kịp than.
+2|doi|Chưởng đối chưởng, cả hai cùng lùi ba bước, miệng cùng rỉ máu.
+2|doi|Khói bụi tan ra, đôi bên cùng thiếu một người.
+2|thi|Tấm khiên cuối cùng bị ném đi, để đôi tay được rảnh mà cầm đao.
+2|thi|Lửa đốt ngay trên thuyền mình, từ đây chỉ còn đường tiến.
+2|thi|Vai trái hứng trọn một nhát, đổi lấy nửa bước áp sát.
+2|chieu|Mũi kiếm dừng cách yết hầu đúng một gang tay.
+2|chieu|Cổng thành rung lên, bụi trên xà rơi lả tả.
+2|chieu|Tiếng quát vang thẳng vào đại sảnh, ngọn đèn trên án chao đi.
+2|chieu|Bóng người đã đứng ngay ngoài rèm, chỉ còn một lớp lụa mỏng.
+2|chieu|Chuông trên tháp ngân một tiếng, lính canh nhất loạt quay đầu.
+2|phan|Mũi giáo đang chĩa tới bỗng quay ngược lại phía người cầm.
+2|phan|Kẻ vừa bị dồn sát tường đã đạp vào tường mà bật trở ra.
+2|phan|Dòng nước đang rút chợt khựng lại, rồi dựng lên thành sóng.
+2|phan|Gió đổi chiều, tàn lửa bay ngược về phía người đốt.
+2|phan|Thế thủ chưa kịp nguội, thế công đã bật ra từ đúng chỗ ấy.
+2|thu|Mưa tên trút xuống, vòng khiên khép lại không hở một khe.
+2|thu|Chiêu nào tới cũng gặp một bức tường vừa dựng xong.
+2|thu|Lui một bước, gạt một kiếm, lại lui một bước, vẫn chưa ngã.
+2|sai|Bước chân lỡ nhịp, chuỗi chuông đeo hông kêu lên một tiếng lạc lõng.
+2|sai|Kiếm đi già nửa tấc, mạng sườn đã phơi ra trước gió.
+2|sai|Một viên ngói trượt xuống, cả mái nhà bắt đầu chuyển động.
+2|sai|Chân khí vấp một cái, sắc mặt người ấy đổi ngay.
+2|bay|Mặt đất bằng phẳng quá, bằng phẳng tới mức đáng ngờ.
+2|bay|Nụ cười vừa hé, sợi dây dưới lớp lá khô đã căng lên.
+2|bay|Miếng mồi thơm nằm đó, cái bóng sau nó thì không ai để ý.
+2|manh|Lớp giấy niêm phong bong ra, ánh thép bên trong làm cả sân chói mắt.
+2|manh|Người áo vải bỏ nón xuống, hóa ra là một đại cao thủ.
+2|manh|Đáy hòm mở tung, món binh khí ngủ quên bao năm bật dậy.
+2|manh|Mặt nạ rơi xuống đất, cả sân đấu cùng nín thở.
+2|yeu|Mở nắp hòm ra, chỉ thấy một thanh đoản đao cũ.
+2|yeu|Người bí ẩn vén mũ, hóa ra là chú tiểu quét sân.
+2|yeu|Phong thư niêm kín bao lâu, bên trong vỏn vẹn một chữ nhẫn.
+2|tan|Sân đấu vắng dần, tiếng bước chân nghe rõ từng nhịp.
+2|tan|Đèn trên tháp tắt gần hết, chỉ còn vài đốm giữ hướng đi.
+2|tan|Đao đã mẻ, áo đã rách, cả hai vẫn chưa chịu ngồi xuống.
+2|tan|Từ đây mỗi hơi thở đều phải tính, không ai còn sức phí.
+2|tien|Vòng vây siết thêm một nấc, người bên trong hết chỗ xoay lưng.
+2|tien|Kiếm trước mặt, vực sau lưng, đất dưới chân mỗi lúc một ít.
+3|hop|Bốn phía cùng nổi trống, người bị vây không biết nên quay mặt về đâu.
+3|hop|Chiêu nối chiêu như sóng dồn đê vỡ, đỡ được lớp này lại ập lớp khác.
+3|hop|Liên hoàn ba thức đánh ra trong một hơi, đá xanh dưới chân nứt toác.
+3|thi|Máu nhuộm đỏ vạt áo mà người ấy vẫn cười, vì cổng thành đã mở.
+3|thi|Lấy thân làm cầu, để đồng đội giẫm lên vai mà vượt hào.
+3|thi|Cả một cánh quân ngã xuống, đổi lấy đúng một khoảng trống bằng bàn tay.
+3|chieu|Tiếng trống thúc ngay ngoài cửa cung, soái kỳ nghiêng hẳn sang một bên.
+3|chieu|Kiếm khí lướt qua vành mũ, mấy sợi tóc bạc rơi xuống án.
+3|chieu|Đòn này chưa đỡ xong, đòn kế đã nằm sẵn trên không.
+3|chieu|Người giữ thành lùi tới bậc thềm cuối, gót chân đã chạm ngạch cửa.
+3|phan|Người tưởng đã gục bỗng chống kiếm đứng lên, mắt sáng hơn lúc đầu trận.
+3|phan|Cả sân đang chờ một tiếng ngã, lại nghe tiếng gươm tuốt khỏi vỏ.
+3|phan|Bánh xe vận mệnh kẹt lại một nhịp, rồi lăn theo chiều ngược.
+3|sai|Sợi dây đàn căng nhất đứt phựt, cả khúc nhạc đổ theo.
+3|sai|Một bước hụt giữa cầu treo, dưới chân chỉ còn mây trắng.
+3|bay|Lưới sập xuống từ trên cao, lúc ngẩng đầu thì trời đã khép.
+3|manh|Sấm nổ giữa trời quang, thứ ngủ dưới đáy giếng đã thức dậy.
+3|tan|Hai bóng người dưới một ngọn đèn, ai chớp mắt trước là người ấy mất tất cả.
+3|het|Một tiếng chuông trầm, rồi trên sân không còn ai lên tiếng.
+3|het|Kiếm tra vào vỏ, lúc ấy ngọn cờ phía sau mới từ từ đổ xuống.
+3|het|Cánh cửa cuối cùng khép lại, then cài từ phía ngoài.
+3|het|Gió ngừng, bụi lắng, trên bậc thềm chỉ còn một người đứng.
