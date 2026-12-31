@@ -140,6 +140,8 @@ class Van:
         if d["p"] and stt < len(s.n):
             cu = s.nho.get("p"); 
             if not any(c["luot"] == stt and "phần trăm" in c["cau"] and "cửa thắng" in c["cau"] for c in s.ra) and (cu is None or cu[2] != d["U"] or abs(cu[1] - d["p"]) >= 6 or stt - cu[0] >= 14): ds.append(("p", noi["chac"] if x["wr1"] in (0.0, 1.0) else s.k.mau["the" if d["p"] >= 58 else "can"], d))
+        if x.get("ngoi"): ds.insert(0, ("ngoi", noi["ngoi"], d | {"ngoi": x["ngoi"]}))
+        if x["hp"] <= 2 and len(x.get("nha", [])) >= 2: ds.insert(0, ("nha", noi["nha"], d | {"nha": ", ".join(x["nha"])}))
         if x["chuoi"] >= 2: ds.append(("chuoi", noi["chuoi"], d | {"k": x["chuoi"]}))
         if d.get("bien") and x.get("tot") and xa("bien", 3): ds.append(("bien", s.k.mau["bien"], d))
         if d.get("tn") and "sai" not in x["nhan"] and not x.get("lat") and x.get("p0") is not None and x["p0"] - x["p1"] <= .06 and xa("gan", 4): ds.append(("gan", noi["gan"], d))
@@ -285,7 +287,7 @@ def srt(ds):
 def xuat(ds, pts, thu_muc, tong, thong_tin):
     o = Path(thu_muc); o.mkdir(parents=True, exist_ok=True); w = lambda t, s: (o / t).write_text(s, "utf-8"); j = lambda x: json.dumps(x, ensure_ascii=False, indent=1) + "\n"
     for i, c in enumerate(ds): c["id"] = f"C{i + 1:03d}"
-    w("kich-ban.json", j({"v": "kich-ban-1", **thong_tin, "giay": tong, "cau": ds})); w("loi-binh.txt", "".join(f"{c['vai']}|{c['cau']}\n" for c in ds)); w("phu-de.srt", srt(ds))
+    w("kich-ban.json", j({"v": "kich-ban-1", **thong_tin, "giay": tong, "cau": ds})); w("loi-binh.txt", "".join(f"{c['vai']}|{c['cau']}\n" for c in ds)); w("ban-thao.txt", "".join((f"{c['van']}|" if len(pts) > 1 else "") + f"{c['luot']}|{c['loai']}|{c['vai']}|{c['cau']}\n" for c in ds)); w("phu-de.srt", srt(ds))
     w("timeline.json", j({"v": "timeline-1", "fps": 30, "khung": thong_tin["khung"], "giay": tong, "mon": [p["mon"] for p in pts], "moc": thong_tin.get("moc", "ước tính"), "canh": dao_dien(ds, pts)}))
     w("cotuong-script.txt", "".join(f"{c['luot']}|{c['cau']}\n" for c in ds)); w("covua-script.json", j({"lines": [{"id": f"L{i + 1:03d}", "anchor": "intro" if not c["luot"] else "outro" if c["luot"] == len(next(p for p in pts if p["id"] == c["van"])["nuoc"]) and c["loai"] == "K" else "ply", "ply": c["luot"], "beat": {"C": "tactical", "CK": "tactical", "K": "story", "X": "story"}[c["loai"]] if c["cuong_do"] < 3 or c["loai"] == "C" else "epic", "text": c["cau"]} for i, c in enumerate(ds)]}))
     if any(c.get("hoi") for c in ds): h = [c for c in ds if c.get("hoi")]; w("chuong.txt", "00:00 Mở màn\n" + "".join(f"{int(c['dau'] // 60):02d}:{int(c['dau'] % 60):02d} {c['hoi']}\n" for c in h if c["dau"] >= 10))

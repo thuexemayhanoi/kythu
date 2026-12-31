@@ -14,7 +14,8 @@ JSON chung cho mọi môn:
 
 | Tệp | Dùng cho |
 |---|---|
-| `loi-binh.txt` | `vai\|câu`, đưa vào máy đọc. Đây cũng là file để sửa tay |
+| `loi-binh.txt` | `vai\|câu`, đưa vào máy đọc |
+| `ban-thao.txt` | `lượt\|loại\|vai\|câu`, để sửa tay rồi chạy `soan.py`. Loại: C chuyên môn, CK nước đi kể bằng giọng kiếm hiệp, K kiếm hiệp, X cảm xúc |
 | `loi-binh.md` | Bản đọc, có giây, lượt, loại câu |
 | `kich-ban.json` | Từng câu kèm lượt, vai, cường độ, nhãn, mốc giây |
 | `phu-de.srt` | Phụ đề, mỗi cái tối đa hai dòng 42 ký tự |

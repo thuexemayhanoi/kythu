@@ -58,3 +58,40 @@ python3 anh_mau.py
 | Mạng `xiangqi-c07e94a5c7cb.nnue` | CC0 |
 
 Phông chữ Charm và Be Vietnam Pro dùng giấy phép OFL, kèm trong `ban-co/font`.
+
+## Xưởng cờ úp
+
+Engine, trọng tài, giải đấu và kho ván cờ úp. Chạy bằng CPU, không cần GPU, không gọi API trả phí.
+
+| Có gì | Ở đâu |
+|---|---|
+| 7 engine mã nguồn mở, ghim theo commit, 3 engine có NNUE | `engine/co-up/engines.json` |
+| Luật và trọng tài theo thông lệ Việt Nam | `dau_truong/co_up.py`, `docs/LUAT-CO-UP.md` |
+| Kho ván, bảng Elo, Master Matrix | `ky-pho/co-up/` |
+| Kỳ phổ JSON, PGN, WXF mở rộng | `docs/DINH-DANG-KY-PHO.md` |
+| Kết quả kiểm định | `docs/BAO-CAO-QA.md` |
+| Giấy phép từng engine | `docs/GIAY-PHEP.md` |
+| Thêm môn cờ khác | `docs/THEM-MON-CO.md` |
+
+```sh
+pip install -r dau_truong/requirements.txt
+python3 engine/co-up/cai.py                                   # tải và dựng engine
+python3 -m dau_truong dau jqe maskfish --hat 7                # một ván, in kỳ phổ WXF
+python3 -m dau_truong giai --engine jqe,maskfish --cap 20 --ms 100 --ra ra/giai.jsonl
+python3 -m dau_truong elo ra/giai.jsonl                       # bảng Elo
+python3 -m dau_truong xuat ky-pho/co-up/bo-1/phan-000.jsonl.gz 21 van.pgn
+```
+
+AB-JChess cần `gh` đã đăng nhập để tải mạng từ Release. Thiếu thì bộ cài bỏ qua và làm tiếp các engine khác.
+
+**Chạy loạt trên GitHub.** Sửa `ky-pho/co-up/yeu-cau.json` rồi push, hoặc bấm Run workflow ở luồng `co-up`. Luồng qua cổng QA 200 ván trước, sau đó chia máy chạy song song, tự nối khi đứt, gộp, đi lại từng ván rồi mới commit.
+
+## Skill bình cờ kiếm hiệp
+
+`skills/wuxia-chess-commentator` biến kỳ phổ thành lời bình, SRT, timeline, tiếng động và máy quay. Mọi nước đi và con số bị soát lại với dữ kiện. Bản cài sẵn: `skills/goi/wuxia-chess-commentator.skill`.
+
+```sh
+python3 skills/wuxia-chess-commentator/scripts/lam_tap.py ky-pho/co-tuong/CT04.json --may .cache/engine/fairy --ti-le kythu --tieng -o ra/ct04
+```
+
+Tập mẫu đã soạn tay: `bao-cao/mau/`.

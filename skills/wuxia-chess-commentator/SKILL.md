@@ -27,16 +27,17 @@ Không có engine vẫn viết được, nhưng lời chỉ kể nước đi và
 
 ## Trau lời
 
-Bản máy viết là bản nháp đúng. Đọc `loi-binh.md` thành tiếng rồi sửa thẳng trong `loi-binh.txt` (mỗi dòng `vai|câu`, vai là `ke`, `phan`, `cao`), giữ nguyên số dòng. Những chỗ đáng sửa nhất:
+Bản máy viết là bản nháp đúng, chưa phải bản hay. Máy biết nước nào nặng nhưng không thấy *vì sao*. Việc của bạn là tìm ra điều đó:
 
-1. **Nối ý.** Hai câu ngắn cùng một nước nên thành một câu có nhân quả: bắt quân ấy để làm gì, đối phương vì sao phải lui.
-2. **Giải thích nước then chốt.** Mở `phan-tich-1.json`, đọc `bien` và `ten_tot` ở lượt đó, nói ra điều xảy ra nếu đi khác. Đây là chỗ người biết cờ chấm điểm mình.
-3. **Giữ một hình ảnh xuyên suốt.** Mở bằng bến đò thì đoạn quyết định và câu kết cũng nên thấy bến đò.
-4. **Thở.** Sau nước nặng nhất nên có một câu rất ngắn, hoặc im lặng.
+1. **Nhìn thế cờ ở lượt nặng nhất.** Bày bàn cờ ra (kythu: `CoUp(...).b`, môn khác: FEN) rồi tự hỏi: quân nào vướng, quân nào làm ngòi, lối thoát nào bị bịt? Đọc `bien` và `ten_tot` ở lượt đó trong `phan-tich-1.json` để biết nước đúng cứu được cái gì. Một chi tiết nhìn thấy được trên bàn đáng giá hơn mười câu tả gươm đao.
+2. **Chọn một chuyện để kể.** Shorts chỉ đủ chỗ cho một bước ngoặt. Bỏ các cảnh không dẫn tới nó.
+3. **Mở bằng nghịch lý của ván**, ví dụ bên hơn 99 phần trăm lại sắp thua. Câu kết trả lời đúng nghịch lý ấy.
+4. **Thở.** Trước nước quyết định nên có một câu rất ngắn.
 
-Sửa xong thì chấm lại, chưa đạt thì chưa giao:
+Viết lại trong `ban-thao.txt` (mỗi dòng `lượt|loại|vai|câu`, thêm bớt thoải mái), dựng lại rồi chấm, chưa đạt thì chưa giao. Ví dụ thật từ nháp tới bản cuối: `references/vi-du.md`.
 
 ```sh
+python3 scripts/soan.py ra/ten-tap ra/ten-tap/ban-thao.txt --pt ra/ten-tap/phan-tich-1.json
 python3 scripts/cham_qa.py ra/ten-tap --pt ra/ten-tap/phan-tich-1.json --so <sổ câu.jsonl> --ghi-so
 ```
 

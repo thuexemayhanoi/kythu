@@ -1,0 +1,18 @@
+# Kiểm nhanh mỗi lần sửa mã: luật cờ úp, che giấu quân úp, định dạng, skill bình luận.
+name: kiem
+on:
+  push: { paths: ["dau_truong/**", "tests/**", "skills/**", "engine/co-up/**", ".github/workflows/kiem.yml"] }
+  pull_request: {}
+permissions: { contents: read }
+jobs:
+  kiem:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r dau_truong/requirements.txt
+      - run: python3 -m unittest discover -s tests
+      - run: python3 skills/wuxia-chess-commentator/scripts/kiem_thu.py
+      - run: python3 skills/dong_goi.py wuxia-chess-commentator /tmp/goi

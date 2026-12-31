@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import binh_luan as bl  # noqa: E402
 import cham_qa as qa  # noqa: E402
 
-DU = {"A", "B", "D", "E", "U", "V", "T", "n", "q", "b", "b2", "l", "xs", "hp", "tn", "nt", "bien", "p", "p0", "p1", "vc", "con", "muc", "mat", "k", "ly", "pheD", "pheE", "mD", "mE", "giai", "x", "y", "dem", "up", "xe", "cD", "cE", "c", "h1", "h2"}
+DU = {"A", "B", "D", "E", "U", "V", "T", "n", "q", "b", "b2", "l", "xs", "hp", "tn", "nt", "bien", "p", "p0", "p1", "vc", "con", "muc", "mat", "k", "ly", "pheD", "pheE", "mD", "mE", "giai", "x", "y", "dem", "up", "xe", "cD", "cE", "c", "h1", "h2", "nha", "ngoi"}
 
 
 def kho():

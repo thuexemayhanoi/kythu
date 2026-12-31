@@ -39,6 +39,7 @@ def main():
     lenh("jqe", "Kiểm kho JQE Results bằng trọng tài của ta", A("thu_muc"), A("--toi-da", type=int))
     lenh("doi-chieu", "So trọng tài Python với trọng tài C++ trên ván ngẫu nhiên", A("--van", type=int, default=200), A("--hat", type=int, default=1), A("--luat", default="viet-nam", choices=list(LUAT)))
     lenh("matrix", "Ghi lại Master Matrix")
+    lenh("bao-cao", "Ghi lại docs/BAO-CAO-QA.md từ số liệu trong kho")
     a = p.parse_args()
     if a.lenh in ("dau", "sinh", "giai") and not (a.nut or a.ms): a.nut = 10000
     if a.lenh == "engine":
@@ -78,6 +79,9 @@ def main():
     elif a.lenh == "matrix":
         from . import matrix
         print(matrix.ghi())
+    elif a.lenh == "bao-cao":
+        from . import bao_cao
+        print(bao_cao.ghi())
 
 
 def bang_elo(cac):

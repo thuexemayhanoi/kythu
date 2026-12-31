@@ -1,0 +1,903 @@
+{
+ "v": "timeline-1",
+ "fps": 30,
+ "khung": "1080x1920",
+ "giay": 47.52,
+ "mon": [
+  "co-up"
+ ],
+ "moc": "tiếng thật",
+ "canh": [
+  {
+   "cau": 1,
+   "van": "1469",
+   "dau": 0.0,
+   "cuoi": 3.541,
+   "luot": 0,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 1,
+   "may_quay": {
+    "kieu": "ha-tu-tren",
+    "ti_le": 1.0,
+    "giay": 2.0
+   },
+   "tieng": [
+    {
+     "ten": "gio-dem",
+     "luc": 0.0,
+     "db": -22
+    },
+    {
+     "ten": "chieng",
+     "luc": 0.3,
+     "db": -18
+    }
+   ],
+   "nhac": "sáo trúc và gió, rất nhẹ"
+  },
+  {
+   "cau": 2,
+   "van": "1469",
+   "dau": 3.881,
+   "cuoi": 6.365,
+   "luot": 0,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 1,
+   "may_quay": {
+    "kieu": "ha-tu-tren",
+    "ti_le": 1.0,
+    "giay": 2.0
+   },
+   "tieng": [
+    {
+     "ten": "gio-dem",
+     "luc": 3.88,
+     "db": -22
+    },
+    {
+     "ten": "chieng",
+     "luc": 4.18,
+     "db": -18
+    }
+   ],
+   "nhac": "sáo trúc và gió, rất nhẹ"
+  },
+  {
+   "cau": 3,
+   "van": "1469",
+   "dau": 6.645,
+   "cuoi": 10.558,
+   "luot": 62,
+   "nuoc": [
+    {
+     "luot": 1,
+     "m": "a3a4",
+     "tu": "a3",
+     "den": "a4",
+     "lat": "Mã",
+     "bat": null
+    },
+    {
+     "luot": 2,
+     "m": "a6a5",
+     "tu": "a6",
+     "den": "a5",
+     "lat": "Tốt",
+     "bat": null
+    },
+    {
+     "luot": 3,
+     "m": "i3i4",
+     "tu": "i3",
+     "den": "i4",
+     "lat": "Xe",
+     "bat": null
+    },
+    {
+     "luot": 4,
+     "m": "i6i5",
+     "tu": "i6",
+     "den": "i5",
+     "lat": "Tốt",
+     "bat": null
+    },
+    {
+     "luot": 5,
+     "m": "i4c4",
+     "tu": "i4",
+     "den": "c4",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 6,
+     "m": "b9c7",
+     "tu": "b9",
+     "den": "c7",
+     "lat": "Sĩ",
+     "bat": null
+    },
+    {
+     "luot": 7,
+     "m": "c4c6",
+     "tu": "c4",
+     "den": "c6",
+     "lat": null,
+     "bat": "Xe"
+    },
+    {
+     "luot": 8,
+     "m": "g9e7",
+     "tu": "g9",
+     "den": "e7",
+     "lat": "Tốt",
+     "bat": null
+    },
+    {
+     "luot": 9,
+     "m": "a4c5",
+     "tu": "a4",
+     "den": "c5",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 10,
+     "m": "g6g5",
+     "tu": "g6",
+     "den": "g5",
+     "lat": "Tượng",
+     "bat": null
+    },
+    {
+     "luot": 11,
+     "m": "e3e4",
+     "tu": "e3",
+     "den": "e4",
+     "lat": "Tượng",
+     "bat": null
+    },
+    {
+     "luot": 12,
+     "m": "f9e8",
+     "tu": "f9",
+     "den": "e8",
+     "lat": "Tốt",
+     "bat": null
+    },
+    {
+     "luot": 13,
+     "m": "h2h9",
+     "tu": "h2",
+     "den": "h9",
+     "lat": "Tượng",
+     "bat": "Sĩ"
+    },
+    {
+     "luot": 14,
+     "m": "g5e3",
+     "tu": "g5",
+     "den": "e3",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 15,
+     "m": "c5d3",
+     "tu": "c5",
+     "den": "d3",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 16,
+     "m": "c9a7",
+     "tu": "c9",
+     "den": "a7",
+     "lat": "Tốt",
+     "bat": null
+    },
+    {
+     "luot": 17,
+     "m": "g3g4",
+     "tu": "g3",
+     "den": "g4",
+     "lat": "Mã",
+     "bat": null
+    },
+    {
+     "luot": 18,
+     "m": "a9c9",
+     "tu": "a9",
+     "den": "c9",
+     "lat": "Xe",
+     "bat": null
+    },
+    {
+     "luot": 19,
+     "m": "g4f6",
+     "tu": "g4",
+     "den": "f6",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 20,
+     "m": "c7d8",
+     "tu": "c7",
+     "den": "d8",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 21,
+     "m": "f6g8",
+     "tu": "f6",
+     "den": "g8",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 22,
+     "m": "e9f9",
+     "tu": "e9",
+     "den": "f9",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 23,
+     "m": "c6c9",
+     "tu": "c6",
+     "den": "c9",
+     "lat": null,
+     "bat": "Xe"
+    },
+    {
+     "luot": 24,
+     "m": "d8c9",
+     "tu": "d8",
+     "den": "c9",
+     "lat": null,
+     "bat": "Xe"
+    },
+    {
+     "luot": 25,
+     "m": "g8i9",
+     "tu": "g8",
+     "den": "i9",
+     "lat": null,
+     "bat": "Mã"
+    },
+    {
+     "luot": 26,
+     "m": "h7h3",
+     "tu": "h7",
+     "den": "h3",
+     "lat": "Pháo",
+     "bat": null
+    },
+    {
+     "luot": 27,
+     "m": "c3c4",
+     "tu": "c3",
+     "den": "c4",
+     "lat": "Tốt",
+     "bat": null
+    },
+    {
+     "luot": 28,
+     "m": "h3d3",
+     "tu": "h3",
+     "den": "d3",
+     "lat": null,
+     "bat": "Mã"
+    },
+    {
+     "luot": 29,
+     "m": "g0e2",
+     "tu": "g0",
+     "den": "e2",
+     "lat": "Sĩ",
+     "bat": null
+    },
+    {
+     "luot": 30,
+     "m": "d3d2",
+     "tu": "d3",
+     "den": "d2",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 31,
+     "m": "b2b6",
+     "tu": "b2",
+     "den": "b6",
+     "lat": "Tốt",
+     "bat": null
+    },
+    {
+     "luot": 32,
+     "m": "b7d7",
+     "tu": "b7",
+     "den": "d7",
+     "lat": "Tượng",
+     "bat": null
+    },
+    {
+     "luot": 33,
+     "m": "b0c2",
+     "tu": "b0",
+     "den": "c2",
+     "lat": "Pháo",
+     "bat": null
+    },
+    {
+     "luot": 34,
+     "m": "c9b8",
+     "tu": "c9",
+     "den": "b8",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 35,
+     "m": "d0e1",
+     "tu": "d0",
+     "den": "e1",
+     "lat": "Tốt",
+     "bat": null
+    },
+    {
+     "luot": 36,
+     "m": "e6e5",
+     "tu": "e6",
+     "den": "e5",
+     "lat": "Mã",
+     "bat": null
+    },
+    {
+     "luot": 37,
+     "m": "e2d3",
+     "tu": "e2",
+     "den": "d3",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 38,
+     "m": "e7e6",
+     "tu": "e7",
+     "den": "e6",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 39,
+     "m": "c0e2",
+     "tu": "c0",
+     "den": "e2",
+     "lat": "Tốt",
+     "bat": null
+    },
+    {
+     "luot": 40,
+     "m": "e8e7",
+     "tu": "e8",
+     "den": "e7",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 41,
+     "m": "h0f1",
+     "tu": "h0",
+     "den": "f1",
+     "lat": "Sĩ",
+     "bat": null
+    },
+    {
+     "luot": 42,
+     "m": "d9e8",
+     "tu": "d9",
+     "den": "e8",
+     "lat": "Pháo",
+     "bat": null
+    },
+    {
+     "luot": 43,
+     "m": "i0i5",
+     "tu": "i0",
+     "den": "i5",
+     "lat": "Tốt",
+     "bat": "Tốt"
+    },
+    {
+     "luot": 44,
+     "m": "e8d8",
+     "tu": "e8",
+     "den": "d8",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 45,
+     "m": "a0d0",
+     "tu": "a0",
+     "den": "d0",
+     "lat": "Xe",
+     "bat": null
+    },
+    {
+     "luot": 46,
+     "m": "e3g1",
+     "tu": "e3",
+     "den": "g1",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 47,
+     "m": "b6b7",
+     "tu": "b6",
+     "den": "b7",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 48,
+     "m": "b8a9",
+     "tu": "b8",
+     "den": "a9",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 49,
+     "m": "i5h5",
+     "tu": "i5",
+     "den": "h5",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 50,
+     "m": "d7b9",
+     "tu": "d7",
+     "den": "b9",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 51,
+     "m": "c4c5",
+     "tu": "c4",
+     "den": "c5",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 52,
+     "m": "e5g4",
+     "tu": "e5",
+     "den": "g4",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 53,
+     "m": "b7c7",
+     "tu": "b7",
+     "den": "c7",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 54,
+     "m": "a9b8",
+     "tu": "a9",
+     "den": "b8",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 55,
+     "m": "c7c8",
+     "tu": "c7",
+     "den": "c8",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 56,
+     "m": "d8d9",
+     "tu": "d8",
+     "den": "d9",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 57,
+     "m": "c8b8",
+     "tu": "c8",
+     "den": "b8",
+     "lat": null,
+     "bat": "Sĩ"
+    },
+    {
+     "luot": 58,
+     "m": "d2d1",
+     "tu": "d2",
+     "den": "d1",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 59,
+     "m": "c2d2",
+     "tu": "c2",
+     "den": "d2",
+     "lat": null,
+     "bat": null
+    },
+    {
+     "luot": 60,
+     "m": "d1f1",
+     "tu": "d1",
+     "den": "f1",
+     "lat": null,
+     "bat": "Sĩ"
+    },
+    {
+     "luot": 61,
+     "m": "d2d9",
+     "tu": "d2",
+     "den": "d9",
+     "lat": null,
+     "bat": "Pháo"
+    },
+    {
+     "luot": 62,
+     "m": "g1i3",
+     "tu": "g1",
+     "den": "i3",
+     "lat": null,
+     "bat": null
+    }
+   ],
+   "nhip_nuoc": 0.18,
+   "cuong_do": 2,
+   "may_quay": {
+    "kieu": "day-cham",
+    "ti_le": 1.12,
+    "giay": 1.5,
+    "nham": "den",
+    "o": "i3"
+   },
+   "tieng": [
+    {
+     "ten": "go-quan",
+     "luc": 6.645,
+     "db": -15
+    }
+   ],
+   "nhac": "trống nhỏ giữ nhịp, đàn tranh"
+  },
+  {
+   "cau": 4,
+   "van": "1469",
+   "dau": 10.898,
+   "cuoi": 15.86,
+   "luot": 62,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 2,
+   "may_quay": {
+    "kieu": "day-cham",
+    "ti_le": 1.12,
+    "giay": 1.5,
+    "nham": "den",
+    "o": "i3"
+   },
+   "tieng": [],
+   "nhac": "trống nhỏ giữ nhịp, đàn tranh"
+  },
+  {
+   "cau": 5,
+   "van": "1469",
+   "dau": 16.2,
+   "cuoi": 18.543,
+   "luot": 62,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 1,
+   "may_quay": {
+    "kieu": "toan-ban",
+    "ti_le": 1.0,
+    "giay": 1.2
+   },
+   "tieng": [],
+   "nhac": "sáo trúc và gió, rất nhẹ"
+  },
+  {
+   "cau": 6,
+   "van": "1469",
+   "dau": 18.883,
+   "cuoi": 20.0,
+   "luot": 63,
+   "nuoc": [
+    {
+     "luot": 63,
+     "m": "d9d4",
+     "tu": "d9",
+     "den": "d4",
+     "lat": null,
+     "bat": null
+    }
+   ],
+   "nhip_nuoc": 0.9,
+   "cuong_do": 3,
+   "may_quay": {
+    "kieu": "dung-hinh-roi-keo-ra",
+    "ti_le": 1.25,
+    "giay": 1.4,
+    "nham": "den",
+    "o": "d4"
+   },
+   "tieng": [
+    {
+     "ten": "im-lang",
+     "luc": 18.88,
+     "db": 0
+    },
+    {
+     "ten": "chieng",
+     "luc": 19.38,
+     "db": -12
+    }
+   ],
+   "nhac": "trống trận dồn, ngắt hẳn trước đòn quyết định"
+  },
+  {
+   "cau": 7,
+   "van": "1469",
+   "dau": 20.45,
+   "cuoi": 23.471,
+   "luot": 63,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 3,
+   "may_quay": {
+    "kieu": "can-quan",
+    "ti_le": 1.35,
+    "giay": 0.8,
+    "nham": "den",
+    "o": "d4"
+   },
+   "tieng": [],
+   "nhac": "trống trận dồn, ngắt hẳn trước đòn quyết định"
+  },
+  {
+   "cau": 8,
+   "van": "1469",
+   "dau": 23.921,
+   "cuoi": 27.332,
+   "luot": 63,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 2,
+   "may_quay": {
+    "kieu": "day-cham",
+    "ti_le": 1.12,
+    "giay": 1.5,
+    "nham": "den",
+    "o": "d4"
+   },
+   "tieng": [],
+   "nhac": "trống nhỏ giữ nhịp, đàn tranh"
+  },
+  {
+   "cau": 9,
+   "van": "1469",
+   "dau": 27.612,
+   "cuoi": 29.726,
+   "luot": 63,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 1,
+   "may_quay": {
+    "kieu": "toan-ban",
+    "ti_le": 1.0,
+    "giay": 1.2
+   },
+   "tieng": [],
+   "nhac": "sáo trúc và gió, rất nhẹ"
+  },
+  {
+   "cau": 10,
+   "van": "1469",
+   "dau": 30.066,
+   "cuoi": 33.076,
+   "luot": 64,
+   "nuoc": [
+    {
+     "luot": 64,
+     "m": "f1g1",
+     "tu": "f1",
+     "den": "g1",
+     "lat": null,
+     "bat": null
+    }
+   ],
+   "nhip_nuoc": 0.9,
+   "cuong_do": 3,
+   "may_quay": {
+    "kieu": "keo-ra-roi-day-vao",
+    "ti_le": 1.45,
+    "giay": 1.6,
+    "nham": "den",
+    "o": "g1"
+   },
+   "tieng": [
+    {
+     "ten": "trong-ngat",
+     "luc": 30.07,
+     "db": -14
+    },
+    {
+     "ten": "lua-bung",
+     "luc": 30.57,
+     "db": -15
+    }
+   ],
+   "nhac": "trống trận dồn, ngắt hẳn trước đòn quyết định"
+  },
+  {
+   "cau": 11,
+   "van": "1469",
+   "dau": 33.526,
+   "cuoi": 36.313,
+   "luot": 65,
+   "nuoc": [
+    {
+     "luot": 65,
+     "m": "d4g4",
+     "tu": "d4",
+     "den": "g4",
+     "lat": null,
+     "bat": "Mã"
+    }
+   ],
+   "nhip_nuoc": 0.9,
+   "cuong_do": 2,
+   "may_quay": {
+    "kieu": "can-quan",
+    "ti_le": 1.3,
+    "giay": 0.7,
+    "nham": "den",
+    "o": "g4"
+   },
+   "tieng": [
+    {
+     "ten": "kiem-cham",
+     "luc": 33.53,
+     "db": -14
+    },
+    {
+     "ten": "quan-roi",
+     "luc": 33.78,
+     "db": -16
+    }
+   ],
+   "nhac": "trống nhỏ giữ nhịp, đàn tranh"
+  },
+  {
+   "cau": 12,
+   "van": "1469",
+   "dau": 36.653,
+   "cuoi": 38.123,
+   "luot": 66,
+   "nuoc": [
+    {
+     "luot": 66,
+     "m": "g1g0",
+     "tu": "g1",
+     "den": "g0",
+     "lat": null,
+     "bat": null
+    }
+   ],
+   "nhip_nuoc": 0.9,
+   "cuong_do": 3,
+   "may_quay": {
+    "kieu": "day-nhanh-roi-dung",
+    "ti_le": 1.6,
+    "giay": 0.6,
+    "nham": "tuong",
+    "o": "tuong-truoc"
+   },
+   "tieng": [
+    {
+     "ten": "im-lang",
+     "luc": 36.65,
+     "db": 0
+    },
+    {
+     "ten": "chuong-lon",
+     "luc": 37.25,
+     "db": -11
+    }
+   ],
+   "nhac": "trống trận dồn, ngắt hẳn trước đòn quyết định"
+  },
+  {
+   "cau": 13,
+   "van": "1469",
+   "dau": 38.573,
+   "cuoi": 41.802,
+   "luot": 66,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 3,
+   "may_quay": {
+    "kieu": "can-quan",
+    "ti_le": 1.35,
+    "giay": 0.8,
+    "nham": "den",
+    "o": "g0"
+   },
+   "tieng": [],
+   "nhac": "trống trận dồn, ngắt hẳn trước đòn quyết định"
+  },
+  {
+   "cau": 14,
+   "van": "1469",
+   "dau": 42.252,
+   "cuoi": 45.2,
+   "luot": 66,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 2,
+   "may_quay": {
+    "kieu": "day-cham",
+    "ti_le": 1.12,
+    "giay": 1.5,
+    "nham": "den",
+    "o": "g0"
+   },
+   "tieng": [],
+   "nhac": "trống nhỏ giữ nhịp, đàn tranh"
+  },
+  {
+   "cau": 15,
+   "van": "1469",
+   "dau": 45.48,
+   "cuoi": 47.515,
+   "luot": 66,
+   "nuoc": [],
+   "nhip_nuoc": null,
+   "cuong_do": 1,
+   "may_quay": {
+    "kieu": "bay-len",
+    "ti_le": 0.95,
+    "giay": 2.5
+   },
+   "tieng": [
+    {
+     "ten": "gio-dem",
+     "luc": 45.48,
+     "db": -20
+    },
+    {
+     "ten": "chuong-xa",
+     "luc": 46.28,
+     "db": -16
+    }
+   ],
+   "nhac": "sáo trúc và gió, rất nhẹ"
+  }
+ ]
+}

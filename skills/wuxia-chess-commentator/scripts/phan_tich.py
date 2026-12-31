@@ -37,6 +37,21 @@ def ten_xq(b, m, ngua="NRCP"):
     return f"{ten} bình {lo(d % 9)}" if not buoc else f"{ten} {'tiến' if buoc > 0 else 'thoái'} {lo(d % 9) if v in 'NAB' else abs(buoc)}"
 
 
+def quanh_tuong(o_quan, ben, quan, ke, ngoi_o=None):
+    """Quân nhà đứng sát Tướng của bên 'ben', và quân nhà đang làm ngòi cho Pháo địch. o_quan: {ô: quân}, ke(ô) trả các ô liền kề."""
+    phe = str.isupper if ben == 0 else str.islower; t = next((o for o, p in o_quan.items() if p.upper() == "K" and phe(p)), None); la = lambda o: o in o_quan and phe(o_quan[o].strip("+"))
+    r = {"nha": [quan(o_quan[o]) for o in ke(t) if la(o)] if t is not None else []}
+    if ngoi_o is not None and la(ngoi_o): r["ngoi"] = quan(o_quan[ngoi_o])
+    return r
+
+
+def ngoi_phao(b, d, ben):
+    """Bàn 90 ô: Pháo ở ô d đang chiếu Tướng bên 'ben' thì trả ô làm ngòi."""
+    k = b.index("K" if ben == 0 else "k")
+    if b[d].upper() != "C" or (d % 9 != k % 9 and d // 9 != k // 9): return None
+    s = (9 if d // 9 != k // 9 else 1) * (1 if k > d else -1); giua = [o for o in range(d + s, k, s) if b[o] != "."]; return giua[0] if len(giua) == 1 else None
+
+
 class BanUp:
     """Cờ úp, dùng thẳng trọng tài của kho."""
     mon = "co-up"
@@ -64,6 +79,9 @@ class BanUp:
             c = b[:]; c[t], c[d] = c[d], "."; lai = any(y == t for _, y in U.cac_nuoc(c, 1 - ben)); g = GIA[s.mon]
             if not lai or g[q.upper()] > g[b[d].upper()] + 1: ra.append((g[q.upper()], s.quan(q)))
         return max(ra)[1] if ra else None
+
+    def sat_tuong(s, m): b, ben = s.v.b, s.v.ben; return quanh_tuong({o: p for o, p in enumerate(b) if p != "."}, ben, s.quan, lambda o: [t[0] for t in U.TIA[o] if t and t[0] in U.CUNG], ngoi_phao(b, U.so_o(m[2:4]), ben))
+    def the(s): return s.v.fen(s.v.ben).split()[0]
 
     def bien(s, cac):
         b, ra = s.v.b[:], []
@@ -143,6 +161,17 @@ class BanFairy:
             if not lai or g[b[t].upper()] > g[b[z].upper()] + .9: ra.append((g[b[t].upper()], s.quan(b[t])))
         return max(ra)[1] if ra else None
 
+    def sat_tuong(s, m):
+        if s.mon == "othello": return {}
+        b, ben = s.doc_ban(s.v.fen()), s.v.ben; ke4 = s.mon in ("co-tuong",); d = None
+        def ke(o): c, h = BIEN.index(o[0]), int(o[1:]); return [BIEN[c + x] + str(h + y) for x in (-1, 0, 1) for y in (-1, 0, 1) if (x or y) and not (ke4 and x and y) and c + x >= 0 and h + y > 0 and not (ke4 and (not 3 <= c + x <= 5 or 3 < h + y < 8))]
+        if s.mon == "co-tuong":
+            c = ["."] * 90
+            for o, p in b.items(): c[BIEN.index(o[0]) + 9 * (int(o[1:]) - 1)] = p
+            z = s.tu_den(m)[1]; d = ngoi_phao(c, BIEN.index(z[0]) + 9 * (int(z[1:]) - 1), ben); d = None if d is None else BIEN[d % 9] + str(d // 9 + 1)
+        return quanh_tuong(b, ben, s.quan, ke, d)
+    def the(s): return s.v.fen()
+
     def bien(s, cac):
         import pyffish as sf
         ra, f = [], s.v.fen()
@@ -198,6 +227,8 @@ class BanVay:
                 da, khi = s.nhom(k)
                 if len(khi) == 1: return f"nhóm {len(da)} quân sắp hết khí" if len(da) > 1 else "một quân sắp hết khí"
         return None
+    def sat_tuong(s, m): return {}
+    def the(s): return None
     def bien(s, cac): return [s.ten(m) for m in cac[:3]]
     def be(s, ben): return None
 
@@ -287,7 +318,8 @@ def phan_tich(v, may=None, nut=200000, mang=None):
         for i, m in enumerate(v["nuoc"]):
             ben, chieu0, hl = b.ben, b.bi_chieu(), len(b.hop_le()); a, z = b.tu_den(m); x = {"stt": i + 1, "ben": ben, "m": m, "tu": a, "den": z, "ten": b.ten(m), "dang_bi_chieu": chieu0, "so_cach": hl}
             x |= b.di(m); sau = cham(i + 1); chieu = b.bi_chieu()
-            x |= {"chieu": chieu, "het": bool(b.ket_qua and b.ket_qua[1] == "chiếu bí"), "hp": len(b.hop_le()), "doa": None if b.ket_qua or chieu else b.doa(m), "con": b.dem(), "wr0": truoc["wr"], "wr1": sau["wr"], "tot": truoc.get("tot"), "ten_tot": truoc.get("ten_tot"), "bien": truoc.get("bien"), "be": b.be(1 - ben)}
+            x |= {"chieu": chieu, "het": bool(b.ket_qua and b.ket_qua[1] == "chiếu bí"), "hp": len(b.hop_le()), "doa": None if b.ket_qua or chieu else b.doa(m), "con": b.dem(), "wr0": truoc["wr"], "wr1": sau["wr"], "tot": truoc.get("tot"), "ten_tot": truoc.get("ten_tot"), "bien": truoc.get("bien"), "be": b.be(1 - ben), "the": b.the()}
+            if chieu: x |= {k: y for k, y in b.sat_tuong(m).items() if y}
             n.append({k: y for k, y in x.items() if y is not None}); truoc = sau
     finally:
         if e: e.dong()

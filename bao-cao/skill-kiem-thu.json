@@ -30,16 +30,16 @@
   ]
  },
  "loat": {
-  "tap": 42,
-  "dat": 42,
-  "chuyen_mon": 9.95,
-  "ke_chuyen": 9.83,
-  "kich_tinh": 9.96,
-  "trung_cao_nhat": 0.244,
+  "tap": 48,
+  "dat": 48,
+  "chuyen_mon": 9.96,
+  "ke_chuyen": 9.77,
+  "kich_tinh": 9.94,
+  "trung_cao_nhat": 0.248,
   "trung_nguyen_van_nhieu_nhat": 2,
   "mon": {
    "co-tuong": 14,
-   "co-vua": 14,
+   "co-vua": 20,
    "co-up": 14
   },
   "chua_dat": []

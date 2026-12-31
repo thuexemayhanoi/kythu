@@ -3,7 +3,7 @@
 
   python3 cham_qa.py ra/tap-1 --pt ra/phan-tich.json [--so so-cau.jsonl] [--ghi-so]
 
-Sửa lời bằng tay trong loi-binh.txt cũng được: script đọc lại file đó, miễn giữ nguyên số dòng. Muốn thêm bớt dòng thì sửa kich-ban.json.
+Sửa vài chữ thì sửa loi-binh.txt, giữ nguyên số dòng. Viết lại nhiều thì sửa ban-thao.txt rồi chạy soan.py.
 Điểm do máy chấm theo quy tắc ghi ở references/qa.md. Điểm nghe hay hay không thì vẫn phải có người nghe. Thoát mã 1 nếu chưa đạt."""
 import argparse
 import json
@@ -33,7 +33,7 @@ def ten_chieu(): return {x.strip() for _, _, c in dong("chieu-thuc.txt") for x i
 def chuyen_mon(ds, pts):
     loi, n = [], {p["id"]: p["nuoc"] for p in pts}; chieu = ten_chieu()
     for c in ds:
-        x = n[c["van"]]; k = c["luot"]; quanh = x[max(0, k - 2):k + 1] if k else []; s = c["cau"]
+        x = n[c["van"]]; k = c["luot"]; quanh = x[max(0, k - 2):k + 1] if k else x; s = c["cau"]
         for t in sorted(chieu, key=len, reverse=True): s = s.replace(t, "")
         if c["loai"] in ("C", "CK") and k == len(x): quanh = x                              # câu tổng kết được nhắc lại nước bất kỳ
         duoc = {v for y in quanh for v in (y["ten"], y.get("ten_tot"), y.get("ten_dap"), *(y.get("bien") or [])) if v}
@@ -47,7 +47,7 @@ def chuyen_mon(ds, pts):
         if c["loai"] in ("C", "CK") and k and c.get("nhan") != "tua" and k < len(x):
             t = s
             for m in nuoc: t = t.replace(m, "")
-            co = " ".join(str(v) for y in quanh for v in (y["ten"], y.get("bat"), y.get("lat"), y.get("mat"), y.get("moi"), y.get("b2"), y.get("doa"), y["quan"], y.get("ten_tot"), *(y.get("bien") or [])) if v) + " Tướng Vua"
+            co = " ".join(str(v) for y in quanh for v in (y["ten"], y.get("bat"), y.get("lat"), y.get("mat"), y.get("moi"), y.get("b2"), y.get("doa"), y.get("ngoi"), *(y.get("nha") or []), y["quan"], y.get("ten_tot"), *(y.get("bien") or [])) if v) + " Tướng Vua " + " ".join(q for y in x for q in y.get("nha", []))          # quân đứng cạnh Tướng được nhắc trước để gài chuyện
             for q in re.findall("|".join(sorted(QUAN, key=len, reverse=True)), t):
                 if q not in co and not (q == "Xe" and "ra Xe" in t or "gặp Xe" in t): loi.append((1, c["id"], f"nhắc tới {q} nhưng lượt {k} không có quân ấy tham gia"))
             y = x[k - 1]
@@ -123,7 +123,7 @@ def cham(thu_muc, pts, so_tep=None, ghi=False):
     o = Path(thu_muc); kb = json.loads((o / "kich-ban.json").read_text("utf-8")); ds = kb["cau"]; loi_txt = [x.partition("|")[2].strip() for x in (o / "loi-binh.txt").read_text("utf-8").splitlines() if x.strip()]
     if len(loi_txt) == len(ds):
         for c, t in zip(ds, loi_txt): c["cau"] = t
-    else: sys.exit("loi-binh.txt khác số dòng với kich-ban.json; thêm bớt dòng thì sửa trong kich-ban.json rồi chạy dong_bo.py")
+    else: sys.exit("loi-binh.txt khác số dòng với kich-ban.json; thêm bớt dòng thì sửa ban-thao.txt rồi chạy soan.py")
     so = [json.loads(x) for x in Path(so_tep).read_text("utf-8").splitlines()] if so_tep and Path(so_tep).exists() else []
     a, la = chuyen_mon(ds, pts); b, lb, tl = ke_chuyen(ds, pts, kb); c, lc = kich_tinh(ds, pts, kb); d, ai, ng, ta, cau = trung(ds, kb, so); han = TRUNG_TOI_DA[kb["kieu"]]
     dat = a >= NGUONG["chuyen_mon"] and b >= NGUONG["ke_chuyen"] and c >= NGUONG["kich_tinh"] and d <= han

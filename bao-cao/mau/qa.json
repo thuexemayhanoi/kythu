@@ -1,0 +1,19 @@
+{
+ "dat": true,
+ "cham_boi": "máy, theo quy tắc trong references/qa.md",
+ "chuyen_mon": 10,
+ "ke_chuyen": 10,
+ "kich_tinh": 10,
+ "ti_le": [
+  20,
+  80,
+  0
+ ],
+ "trung_cao_nhat": 0,
+ "trung_voi": null,
+ "trung_toi_da": 0.25,
+ "cau_trung_nguyen_van": 0,
+ "giay": 49.85,
+ "so_cau": 15,
+ "loi": []
+}

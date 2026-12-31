@@ -115,3 +115,9 @@ vot|Sau {n}, cửa thắng của {A} từ {p0} vọt lên {p1} phần trăm.
 vot|{A} đi {n}, và con số nhảy từ {p0} lên {p1} phần trăm.
 vot|{n} kéo {A} lên hẳn, từ {p0} thành {p1} phần trăm.
 vot|Chỉ một lần đi, {n}, và {A} có trong tay {p1} phần trăm.
+nha|Đứng sát {T} của {B} lúc ấy là quân nhà, {nha}.
+nha|Quanh {T} của {B} chật người mình, {nha}, muốn tránh cũng khó xoay.
+nha|Nhìn kỹ thì {nha} của {B} đứng ngay cạnh {T}, chắn luôn lối đi.
+ngoi|Ngòi cho Pháo lại chính là {ngoi} của {B}.
+ngoi|Pháo bắn qua đầu {ngoi}, mà đó là quân của {B}.
+ngoi|{B} tự dựng ngòi cho Pháo đối phương, ngòi ấy là {ngoi}.

@@ -99,10 +99,10 @@ jobs:
           python3 -m dau_truong gop vao/sinh-* --ra "ky-pho/co-up/$b" --can "$(jq .so_van <<< "$YC")"
           python3 -m dau_truong gop vao/giai-* --ra "ky-pho/co-up/$g" --can "$((e * (e - 1) * $(jq .cap <<< "$YC")))" --giai
           mkdir -p bao-cao && cp vao/qa/bao-cao/qa-co-up.json bao-cao/ && cp vao/qa/bao-cao-jqe.json bao-cao/jqe-results.json
-          python3 -m dau_truong matrix
+          python3 -m dau_truong matrix && python3 -m dau_truong bao-cao
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ky-pho/co-up bao-cao && git diff --cached --quiet && exit 0
+          git add ky-pho/co-up bao-cao docs/BAO-CAO-QA.md && git diff --cached --quiet && exit 0
           git commit -qm "Kho ván cờ úp và bảng Elo từ lượt chạy ${{ github.run_id }}"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1
