@@ -96,7 +96,7 @@ Lấy video ở mục **Artifacts** cuối trang của lượt chạy, mỗi vid
 | `dai-15-30` | 15 tới 30 phút | ngang | máy viết, ghép nhiều ván được |
 | `dai-30-60` | 30 tới 60 phút | ngang | máy viết, ghép nhiều ván được |
 | `ca-van` | cả ván, từ 2 phút | ngang | máy viết, đi đủ mọi nước |
-| `phan-tich-the` | 40 tới 240 giây | ngang | mẫu câu dựng từ số của engine |
+| `phan-tich-the` | 30 tới 240 giây | ngang | mẫu câu dựng từ số của engine |
 | `giai-do` | 20 tới 60 giây | dọc | mẫu câu, có đếm ngược |
 | `tuyen-tap` | 1 tới 30 phút | ngang | mẫu câu, nhiều ván |
 

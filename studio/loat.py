@@ -75,14 +75,26 @@ def yeu_cau(goc, ra, bam=None, github=None):
     return viec
 
 
+def _ung_vien_up(so, bo_qua, moi=3):
+    """Lọc kho 10.000 ván cờ úp bằng điểm engine đã ghi sẵn: ván có thắng thua, 24 tới 140 lượt, thế trận đảo chiều mạnh nhất và lật ra nhiều quân mạnh. Trả vài ván cho mỗi video cần chọn."""
+    from dau_truong.ky_pho import doc_kho
+    ds = [(99.0, f, None) for f in sorted((GOC / "ky-pho/co-up/mau").glob("*.json"))]
+    for f in sorted((GOC / "ky-pho/co-up").glob("bo-*/phan-*.jsonl.gz"))[:4]:
+        for v in doc_kho(f):
+            p = [n["p"] if i % 2 == 0 else 1 - n["p"] for i, n in enumerate(v["nuoc"]) if n.get("p") is not None]; ma = f"{f.parent.name}:{v['id']}"
+            if v["kq"] not in ("1-0", "0-1") or not 24 <= len(v["nuoc"]) <= 140 or len(p) < 20 or ma in bo_qua: continue
+            thua = min(p) if v["kq"] == "1-0" else 1 - max(p); ds.append((1 - thua + (v.get("ly") == "chiếu bí") * .3 - abs(len(p) - 60) / 200, f, str(v["id"])))          # bên thắng từng lâm nguy tới đâu
+    return [(f, ma) for _, f, ma in sorted(ds, key=lambda x: (-x[0], str(x[1]), x[2] or ""))[:so * moi + 3]]
+
+
 def tu_chon(mon, so, bo_qua=()):
     """Chọn kỳ phổ đáng làm: ván có thắng thua, có nhiều đòn thật, độ dài vừa phải. Chỉ dùng luật, chưa cần engine nên rất nhanh."""
     from .don_the import nhan_don
     gia = {"chieu-het": 6, "chieu-doi": 4, "phan-sat": 6, "xien": 2, "don-doi": 1, "ma-ngoa-tao": 3, "song-phao": 3, "phong-cap": 2, "chieu-mo": 2}; ds = []
-    for f, ma in _kho(mon):
+    for f, ma in (_ung_vien_up(so, bo_qua) if mon == "co-up" else _kho(mon)):
         if f.stem in bo_qua: continue
         v = Van(f, ma)
-        if v.kq in ("1-0", "0-1") and 24 <= len(v.nuoc) <= 140: ds.append((sum(gia.get(d["don"], 0) for i in range(1, len(v.nuoc) + 1) for d in nhan_don(v, i)) / len(v.nuoc) ** .5, f.stem))
+        if v.kq in ("1-0", "0-1") and 24 <= len(v.nuoc) <= 140: ds.append((sum(gia.get(d["don"], 0) for i in range(1, len(v.nuoc) + 1) for d in nhan_don(v, i)) / len(v.nuoc) ** .5, f"{f.parent.name}:{ma}" if ma else f.stem))
     return [m for _, m in sorted(ds, key=lambda x: (-x[0], x[1]))[:so]]
 
 
@@ -97,6 +109,14 @@ def mo_rong(yc):
     return ra
 
 
+def _da_xong(o, ma):
+    """PASS thì thôi. Đang chờ duyệt mà nay đã có phiếu khớp đúng timeline đó thì chạy lại khâu chấm, hình và tiếng lấy từ cache."""
+    from .kiem import DUYET
+    f, p = o / "manifest.json", DUYET / f"{ma}.json"
+    if not f.exists(): return False
+    m = doc(f); return m["trang_thai"] == "PASS" or m["trang_thai"] == "CHỜ DUYỆT HÌNH" and not (p.exists() and doc(p)["van_tay"] == m["van_tay"])
+
+
 def chay(yc, ra, manh=None, lai=2):
     """Chạy cả loạt. manh 'i/n': chỉ làm phần việc của máy thứ i. Video đã PASS hoặc chờ duyệt với đúng yêu cầu cũ thì bỏ qua. Trả số video hỏng."""
     ds = mo_rong(yc)
@@ -105,7 +125,7 @@ def chay(yc, ra, manh=None, lai=2):
     ra = Path(ra); hong, so = 0, []
     for y in ds:
         ma = san_xuat.ma_video(y); o = ra / ma; f = o / "yeu-cau.json"
-        if f.exists() and doc(f) == y and (o / "manifest.json").exists() and doc(o / "manifest.json")["trang_thai"] in ("PASS", "CHỜ DUYỆT HÌNH"): print(f"bỏ qua {ma}: đã xong"); so.append({"ma": ma, "trang_thai": "đã có"}); continue
+        if f.exists() and doc(f) == y and _da_xong(o, ma): print(f"bỏ qua {ma}: đã xong"); so.append({"ma": ma, "trang_thai": "đã có"}); continue
         for l in range(lai + 1):
             try: m = san_xuat.lam(y, o); ghi(f, y); so.append({"ma": ma, "trang_thai": m["trang_thai"], "diem": m["diem"], "giay": m["giay"], "lan": l + 1}); hong += m["trang_thai"] in ("HOLD", "CHƯA ĐẠT"); break
             except LoiStudio as e:

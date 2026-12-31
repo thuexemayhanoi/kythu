@@ -1,21 +1,21 @@
 ﻿stt,hang_muc,tep,chuc_nang,co_ma,so_test,trang_thai
-1,Board Renderer,studio/ban_ve.py,"Vẽ bàn theo bố cục, 3 môn, 3 khổ",True,,IN_PROGRESS
-2,Piece Renderer,studio/quan_ve.py,"28 mẫu quân, mặt và bóng tách rời",True,,IN_PROGRESS
-3,Game State Manager,studio/van.py,Theo dõi từng quân bằng mã số,True,,IN_PROGRESS
-4,Rules Validator,"studio/van.py, dau_truong/",Đối chiếu trọng tài sau từng nước,True,,IN_PROGRESS
-5,Engine Analysis,studio/phan_tich.py,"3 mức, cache JSON, ghi engine và độ sâu",True,,IN_PROGRESS
-6,Move Animation,studio/chuyen_dong.py,"Đi, nhảy, ăn, lật, nhập thành, phong cấp",True,,IN_PROGRESS
-7,Camera Director,studio/may_quay.py,"Phóng trong lòng bàn, giữ ô quan trọng",True,,IN_PROGRESS
-8,Tactical Visualization,"studio/chien_thuat.py, don_the.py","Nhận đòn bằng luật, vẽ dưới quân",True,,IN_PROGRESS
-9,Visual Effects,studio/hieu_ung.py,9 hiệu ứng công thức,True,,IN_PROGRESS
-10,Audio Engine,studio/am_thanh.py,"18 tiếng, nhạc 3 mức, tự hạ khi có lời",True,,IN_PROGRESS
-11,Commentary Engine,"studio/loi_binh.py, tu_soan.py","Kịch bản tay hoặc máy viết, có chấm",True,,IN_PROGRESS
-12,Voice Synchronization,"studio/giong_khop.py, nghe_lai.py",Mốc trong câu theo quãng nghỉ thật,True,,IN_PROGRESS
-13,Timeline Director,studio/dao_dien.py,Giọng là gốc thời gian,True,,IN_PROGRESS
-14,Video Renderer,studio/dung_hinh.py,"Chia mảnh, nối lại, không ghi ảnh tạm",True,,IN_PROGRESS
-15,Thumbnail Generator,studio/anh_bia.py,Ngang và dọc,True,,IN_PROGRESS
-16,SEO Generator,studio/seo.py,"Tiêu đề, mô tả, thẻ, hồi, bình luận ghim",True,,IN_PROGRESS
-17,Automatic QA,studio/kiem.py,"Thang 100, HOLD, đọc ngược bàn từ video",True,,IN_PROGRESS
-18,Batch Production,studio/loat.py,"Cổng QA, chia mảnh, thử lại, khử trùng",True,,IN_PROGRESS
-19,Asset Library,studio/tai_san.py,Thử từng tài sản rồi mới ghi sổ,True,,IN_PROGRESS
-20,Production Dashboard,studio/bang.py,Một trang HTML,True,,IN_PROGRESS
+1,Board Renderer,studio/ban_ve.py,"Vẽ bàn theo bố cục, 3 môn, 3 khổ",True,8,QA_PASS
+2,Piece Renderer,studio/quan_ve.py,"28 mẫu quân, mặt và bóng tách rời",True,2,QA_PASS
+3,Game State Manager,studio/van.py,Theo dõi từng quân bằng mã số,True,26,QA_PASS
+4,Rules Validator,"studio/van.py, dau_truong/",Đối chiếu trọng tài sau từng nước,True,26,QA_PASS
+5,Engine Analysis,studio/phan_tich.py,"3 mức, cache JSON, ghi engine và độ sâu",True,1,QA_PASS
+6,Move Animation,studio/chuyen_dong.py,"Đi, nhảy, ăn, lật, nhập thành, phong cấp",True,2,QA_PASS
+7,Camera Director,studio/may_quay.py,"Phóng trong lòng bàn, giữ ô quan trọng",True,3,QA_PASS
+8,Tactical Visualization,"studio/chien_thuat.py, don_the.py","Nhận đòn bằng luật, vẽ dưới quân",True,0,QA_PASS
+9,Visual Effects,studio/hieu_ung.py,9 hiệu ứng công thức,True,1,QA_PASS
+10,Audio Engine,studio/am_thanh.py,"18 tiếng, nhạc 3 mức, tự hạ khi có lời",True,5,QA_PASS
+11,Commentary Engine,"studio/loi_binh.py, tu_soan.py","Kịch bản tay hoặc máy viết, có chấm",True,5,QA_PASS
+12,Voice Synchronization,"studio/giong_khop.py, nghe_lai.py",Mốc trong câu theo quãng nghỉ thật,True,4,QA_PASS
+13,Timeline Director,studio/dao_dien.py,Giọng là gốc thời gian,True,2,QA_PASS
+14,Video Renderer,studio/dung_hinh.py,"Chia mảnh, nối lại, không ghi ảnh tạm",True,6,QA_PASS
+15,Thumbnail Generator,studio/anh_bia.py,Ngang và dọc,True,1,QA_PASS
+16,SEO Generator,studio/seo.py,"Tiêu đề, mô tả, thẻ, hồi, bình luận ghim",True,1,QA_PASS
+17,Automatic QA,studio/kiem.py,"Thang 100, HOLD, đọc ngược bàn từ video",True,9,QA_PASS
+18,Batch Production,studio/loat.py,"Cổng QA, chia mảnh, thử lại, khử trùng",True,5,QA_PASS
+19,Asset Library,studio/tai_san.py,Thử từng tài sản rồi mới ghi sổ,True,0,QA_PASS
+20,Production Dashboard,studio/bang.py,Một trang HTML,True,0,QA_PASS

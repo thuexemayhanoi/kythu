@@ -7,7 +7,26 @@
   "fps": 30,
   "diem": 87.0,
   "trang_thai": "CHỜ DUYỆT HÌNH",
-  "hold": ""
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "9/15",
+   "Chuyển động": "8/12",
+   "Camera và hiệu ứng": "5/8",
+   "Phân tích chiến thuật": "10/10",
+   "Lời bình": "10/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [],
+  "giay_dung_hinh": 42.6,
+  "tong_giay": 93.1,
+  "mb": 12.3,
+  "lufs": -14.1,
+  "dinh_dbtp": -1.6,
+  "van_tay": "e5170ec4f5687872"
  },
  {
   "ma": "AMS1889_LASBAU_shorts-50-59_ngang",
@@ -17,7 +36,26 @@
   "fps": 30,
   "diem": 87.0,
   "trang_thai": "CHỜ DUYỆT HÌNH",
-  "hold": ""
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "9/15",
+   "Chuyển động": "8/12",
+   "Camera và hiệu ứng": "5/8",
+   "Phân tích chiến thuật": "10/10",
+   "Lời bình": "10/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [],
+  "giay_dung_hinh": 51.0,
+  "tong_giay": 108.1,
+  "mb": 11.5,
+  "lufs": -14.1,
+  "dinh_dbtp": -1.6,
+  "van_tay": "07b6fdac1bbeb1e2"
  },
  {
   "ma": "TH02_shorts-50-59_doc",
@@ -27,7 +65,28 @@
   "fps": 30,
   "diem": 86.7,
   "trang_thai": "CHỜ DUYỆT HÌNH",
-  "hold": ""
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "9/15",
+   "Chuyển động": "8/12",
+   "Camera và hiệu ứng": "5/8",
+   "Phân tích chiến thuật": "10/10",
+   "Lời bình": "9.7/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [
+   "Kể chuyện: 2.7/3, 9/10, thước máy của skill"
+  ],
+  "giay_dung_hinh": 36.9,
+  "tong_giay": 76.5,
+  "mb": 17.7,
+  "lufs": -14.2,
+  "dinh_dbtp": -1.6,
+  "van_tay": "023ccafce6979e0e"
  },
  {
   "ma": "TH02_shorts-50-59_ngang",
@@ -37,7 +96,28 @@
   "fps": 30,
   "diem": 86.7,
   "trang_thai": "CHỜ DUYỆT HÌNH",
-  "hold": ""
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "9/15",
+   "Chuyển động": "8/12",
+   "Camera và hiệu ứng": "5/8",
+   "Phân tích chiến thuật": "10/10",
+   "Lời bình": "9.7/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [
+   "Kể chuyện: 2.7/3, 9/10, thước máy của skill"
+  ],
+  "giay_dung_hinh": 47.7,
+  "tong_giay": 93.9,
+  "mb": 18.3,
+  "lufs": -14.2,
+  "dinh_dbtp": -1.6,
+  "van_tay": "1b9ad9207f657c86"
  },
  {
   "ma": "UP504_shorts-50-59_doc",
@@ -47,7 +127,26 @@
   "fps": 30,
   "diem": 87.0,
   "trang_thai": "CHỜ DUYỆT HÌNH",
-  "hold": ""
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "9/15",
+   "Chuyển động": "8/12",
+   "Camera và hiệu ứng": "5/8",
+   "Phân tích chiến thuật": "10/10",
+   "Lời bình": "10/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [],
+  "giay_dung_hinh": 39.0,
+  "tong_giay": 88.0,
+  "mb": 17.2,
+  "lufs": -14.1,
+  "dinh_dbtp": -1.6,
+  "van_tay": "e791ae06831c7f99"
  },
  {
   "ma": "UP504_shorts-50-59_ngang",
@@ -57,6 +156,25 @@
   "fps": 30,
   "diem": 87.0,
   "trang_thai": "CHỜ DUYỆT HÌNH",
-  "hold": ""
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "9/15",
+   "Chuyển động": "8/12",
+   "Camera và hiệu ứng": "5/8",
+   "Phân tích chiến thuật": "10/10",
+   "Lời bình": "10/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [],
+  "giay_dung_hinh": 50.0,
+  "tong_giay": 108.8,
+  "mb": 17.9,
+  "lufs": -14.1,
+  "dinh_dbtp": -1.6,
+  "van_tay": "f4baaf5a07d7f42f"
  }
 ]

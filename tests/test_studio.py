@@ -163,6 +163,10 @@ class AmThanh(unittest.TestCase):
     def test_moi_tieng_co_that_va_tat_em(s):
         for k in am_thanh.TEN: x = am_thanh.tieng(k); s.assertGreater(np.abs(x).max(), .9, k); s.assertLess(np.abs(x[:, -200:]).max(), .05, k); s.assertTrue(np.isfinite(x).all())
     def test_nhac_noi_vong(s): x = am_thanh.nhac(3, 2); s.assertLess(abs(float(x[0, 0] - x[0, -1])), .12)
+    def test_cau_dut_sat_ranh_gioi_khoi_tron(s):
+        """Lỗi từng gặp ở video 8 phút: câu kết thúc trong 0,1 giây trước mốc 20 giây làm bản trộn sập."""
+        import wave
+        o = TAM / "am2"; o.mkdir(exist_ok=True); w = wave.open(str(o / "c.wav"), "wb"); w.setparams((1, 2, 48000, 0, "NONE", "")); w.writeframes((np.sin(np.arange(48000 * 2) * .03) * 8000).astype(np.int16).tobytes()); w.close(); s.assertLessEqual(am_thanh.tron({"tong": 22, "van": ["x"], "cau": [{"dau": 17.95, "cuoi": 19.95, "cuong_do": 1, "tep": str(o / "c.wav")}], "tieng": []}, o)["dinh_that_dbtp"], -1)
     def test_nhac_ha_khi_co_loi(s): tl = {"cau": [{"dau": 1, "cuoi": 2, "cuong_do": 1}]}; c = am_thanh._co_loi(tl, 0, 48000 * 4); s.assertLess(c[24000], .01); s.assertGreater(c[72000], .99); s.assertLess(c[48000 * 3], .01)
     def test_chuan_phat_song(s):
         import wave
@@ -176,6 +180,10 @@ class LoiVaSEO(unittest.TestCase):
         for t in ("5|K|ke|Một\n3|K|ke|Hai", "999|K|ke|Quá", "3|Z|ke|Loại lạ", "3|K|ke|Ô lạ|vong=z9", "3|K|ke|Ngoài bàn|vong=a11"): f = TAM / "k.txt"; f.write_text(t); s.assertRaises(LoiStudio, loi_binh.doc_kich_ban, f, [v])
     def test_ba_kich_ban_mau_doc_duoc(s):
         for f in loi_binh.KB.glob("*.txt"): ds, d = loi_binh.doc_kich_ban(f, [mau(f.stem)]); s.assertGreater(len(ds), 8); s.assertIn("tieu_de", d)
+    def test_cau_ghep_hong_bi_bat(s):
+        c = lambda t: [{"id": "C1", "cau": t}]
+        for t in ("Nước ấy bắt luôn một quân úp, bên trong là quân úp.", "Biên bản gốc nằm ở Ván máy đấu máy.", "Cửa thắng là None phần trăm.", "{n} ra tay."): s.assertTrue(loi_binh.vo_nghia(c(t)), t)
+        for t in ("Quân bị bắt còn úp mặt, chỉ bên bắt được mới biết nó là gì.", "Sĩ úp 4 tiến 5, trở mặt là Xe."): s.assertFalse(loi_binh.vo_nghia(c(t)), t)
     def test_seo(s):
         v, tl = ThoiGian()._tap("TH02"); d = seo.viet([v], tl, {"bia_luot": "34"}, ["song-xe"], "shorts-50-59"); s.assertLessEqual(len(d["tieu_de"]), 100); s.assertIn("bên đi sau thắng sau 28 hiệp", d["mo_ta"]); s.assertNotRegex(json.dumps(d, ensure_ascii=False).lower(), "hải đăng"); s.assertTrue(all(x.startswith("#") and " " not in x for x in d["hashtag"]))
     def test_yeu_cau_sai_bi_chan(s):

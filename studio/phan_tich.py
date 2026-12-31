@@ -41,7 +41,7 @@ class _Ghi(dc.DongCo):
 def phan_tich(van, muc="standard", lam_lai=False):
     """Trả dữ liệu phân tích của cả ván, lấy từ cache nếu cùng kỳ phổ, cùng engine, cùng mức."""
     nut = MUC[muc] if co_may(van.mon) else None; khoa = hashlib.sha256(json.dumps([van.mon, van.v["nuoc"], van.fen[0], nut, 4], ensure_ascii=False).encode()).hexdigest()[:16]; tep = CACHE / "phan-tich" / f"{van.id}-{khoa}.json"
-    if tep.exists() and not lam_lai: return doc(tep) | {"giai": van.giai, "ben": van.ben}          # tên trận lấy theo kỳ phổ hiện tại, không theo cache
+    if tep.exists() and not lam_lai: return doc(tep) | {"giai": van.v.get("giai"), "ben": van.ben}          # tên trận lấy theo kỳ phổ hiện tại, không theo cache
     _Ghi.so = []; cu, pp.DongCo = pp.DongCo, _Ghi; t = time.monotonic()
     try: d = pp.phan_tich(van.v, str(MAY[van.mon]) if nut else None, nut or 0)
     finally: pp.DongCo = cu
@@ -49,7 +49,7 @@ def phan_tich(van, muc="standard", lam_lai=False):
     for i, x in enumerate(n):          # so[i] là thế trước nước i + 1
         if i < len(so): x["sau"], x["nut"], x["ms"] = so[i]["sau"], so[i]["nut"], so[i]["ms"]; x["het_trong"] = so[i]["het"]
     if nut: d["may"] = {"ten": TEN[van.mon], "phien_ban": _phien_ban(van.mon), "muc": muc, "nut_moi_the": nut, "luong": 1, "bo_nho_mb": 128, "so_the": len(so), "giay": round(time.monotonic() - t, 1), "sau_trung_binh": round(sum(s["sau"] or 0 for s in so) / max(1, len(so)), 1), "thay_quan_up": False}
-    d["may_cham"] = f"{TEN[van.mon]}, {nut} nút mỗi thế" if nut else None; d["giai"] = van.giai; ghi(tep, che(d)); return d
+    d["may_cham"] = f"{TEN[van.mon]}, {nut} nút mỗi thế" if nut else None; d["giai"] = van.v.get("giai"); ghi(tep, che(d)); return d
 
 
 def che(d):

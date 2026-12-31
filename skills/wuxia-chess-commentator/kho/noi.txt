@@ -5,8 +5,8 @@ ten|Hôm nay {D} đi trước với quân {pheD}, {E} đi sau với quân {pheE}
 may|Ngồi sau {D} là engine {mD}, ngồi sau {E} là engine {mE}.
 may|Người đi quân thật sự là hai cỗ máy, {mD} cho {D} và {mE} cho {E}.
 may-mot|Cả hai bên đều do engine {mD} điều khiển, tự đấu với chính mình.
-giai|Ván này được ghi lại từ {giai}.
-giai|Biên bản gốc nằm ở {giai}.
+giai|Sổ cờ chép trận này dưới tên {giai}.
+giai|Trên bìa biên bản đề mấy chữ, {giai}.
 luat-co-up|Luật cờ úp, mỗi bên có mười lăm quân úp mặt, chỉ Tướng để ngửa.
 luat-co-up|Đây là cờ úp, quân úp đi theo ô nó đang đứng, đi xong mới lộ mặt thật.
 luat-co-tuong|Đây là cờ tướng, ba mươi hai quân, mọi thứ đều phơi ra trước mắt.
@@ -44,8 +44,8 @@ be|Tính theo bể quân úp, lần lật tới của {A} có {xe} phần trăm 
 con|Trên bàn {D} còn {cD} quân, {E} còn {cE} quân.
 con|Đếm quân, {D} {cD}, {E} {cE}.
 con|Lực lượng còn lại, {cD} quân của {D}, {cE} quân của {E}.
-phu-bat-up|Nước ấy bắt luôn một quân úp, bên trong là {b}.
-phu-bat-up|{A} còn tiện tay lấy một quân úp, xem riêng thì là {b}.
+phu-bat-up|Nước ấy bắt luôn một quân úp, mặt vẫn che kín.
+phu-bat-up|{A} còn tiện tay lấy một quân úp, xem riêng rồi im lặng.
 nhay|Tới lượt {x}.
 nhay|Tua nhanh, lượt {x}.
 nhay|Dừng lại ở lượt {x}.
@@ -82,8 +82,8 @@ phu-bat|Cùng lúc ấy, {B} mất {b}.
 phu-bat|Quân bị bắt là {b}.
 phu-bat|Vừa đi vừa ăn, {b} bị nhặt khỏi bàn.
 phu-bat|Cái giá {B} phải trả ngay là {b}.
-phu-bat-up|Quân bị bắt còn úp mặt, thật ra là {b}.
-phu-bat-up|Kèm theo là một quân úp của {B}, thân phận {b}.
+phu-bat-up|Quân bị bắt còn úp mặt, chỉ bên bắt được mới biết nó là gì.
+phu-bat-up|Kèm theo là một quân úp của {B}, thân phận chưa ai công bố.
 phu-chieu|{T} đối phương phải chạy, vì đây là nước chiếu.
 phu-chieu|Chưa hết, nó chiếu luôn {T}.
 phu-chieu|Đi tới đâu chiếu tới đó.

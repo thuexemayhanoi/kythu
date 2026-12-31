@@ -110,13 +110,13 @@ lat|{n}, quân úp hiện nguyên hình là {l}.
 lat|Cửa ra {l} lúc đó là {xs} phần trăm, và {n} cho đúng quân ấy.
 lat|{A} lật thêm {l} vào trận, nước đi là {n}.
 lat|Mặt thật của quân vừa đi là {l}, sau {n}.
-bat-up|{A} bắt một quân úp bằng {n}, và riêng {A} biết đó là {b}.
-bat-up|{n} hạ một quân chưa lộ mặt, thân phận thật là {b}, {B} không được xem.
-bat-up|Quân úp vừa mất của {B} là {b}, chỉ người bắt mới được nhìn.
-bat-up|{A} thu một quân úp, lật xem riêng thì thấy {b}.
-bat-up|{B} mất {b} mà không hề hay, vì quân ấy còn úp khi bị {n} bắt.
-bat-up|Theo luật cờ úp, {A} biết mình vừa bắt {b}, còn {B} phải đoán.
-bat-up|{n} lấy đi một quân úp, bên trong là {b}.
+bat-up|{A} bắt một quân úp bằng {n}, và chỉ riêng {A} biết mình vừa được gì.
+bat-up|{n} hạ một quân chưa lộ mặt, {B} mất quân mà không được xem.
+bat-up|Quân úp vừa mất của {B} là gì, chỉ người bắt mới được nhìn.
+bat-up|{A} thu một quân úp, lật xem riêng rồi giữ kín trong lòng.
+bat-up|{B} mất một quân mà không hề biết mặt, vì nó còn úp khi bị {n} bắt.
+bat-up|Theo luật cờ úp, {A} biết mình vừa bắt quân gì, còn {B} phải đoán.
+bat-up|{n} lấy đi một quân úp, bí mật theo nó rời bàn.
 sai|{A} đi {n}, trong khi máy muốn {tn}.
 sai|{n} là một sai lầm, cửa thắng của {A} từ {p0} tụt còn {p1} phần trăm.
 sai|{A} bỏ lỡ {tn}, và {B} có ngay {nt}.

@@ -149,8 +149,8 @@ def _suong(w):
 @lru_cache(8)
 def _the_chu(w, h, to, nho):
     from PIL import Image, ImageDraw
-    im = Image.new("RGBA", (w, h)); g = ImageDraw.Draw(im); z = 74 if w > h else 66; f = hud.kh.fit(g, to, lambda k: hud.TT(k / 2 * 1.0), z * 2, (w - 200) // 2); ve.chu(g, w // 2, h // 2 - 50, to, f, (*hud.VANG, 255), bong=4); g.line([w // 2 - 220, h // 2 + 22, w // 2 + 220, h // 2 + 22], fill=(170, 138, 84, 255), width=2)
-    for i, t in enumerate(nho): ve.chu(g, w // 2, h // 2 + 66 + 48 * i, t, hud.B(17), (*hud.TRANG, 255), bong=2)
+    im = Image.new("RGBA", (w, h)); g = ImageDraw.Draw(im); z = 74 if w > h else 66; f = hud.kh.fit(g, to, lambda k: hud.TT(k / 2 * 1.0), z * 2, (w - 200) // 2); ve.chu(g, w // 2, h // 2 - 50, to, f, (*hud.VANG, 255), bong=4); g.line([w // 2 - 220, h // 2 + 44, w // 2 + 220, h // 2 + 44], fill=(170, 138, 84, 255), width=2)
+    for i, t in enumerate(nho): ve.chu(g, w // 2, h // 2 + 86 + 48 * i, t, hud.B(17), (*hud.TRANG, 255), bong=2)
     return ve.nhan_alpha(im)
 
 

@@ -96,12 +96,13 @@ def ghi_matrix(ra=None):
 
 
 def _video(ra):
-    v = []
-    for f in sorted(Path(ra or GOC / "ra").glob("*/manifest.json")): m = doc(f); v.append({"ma": m["ma"], "mon": m["mon"], "kho": m["kho"], "giay": m["giay"], "fps": m["fps"], "diem": m["diem"], "trang_thai": m["trang_thai"], "hold": "; ".join(m["hold"])})
-    if v: ghi_video(v)
-    k = GOC / "bao-cao/video-mau.json"; return v or (doc(k) if k.exists() else [])
-
-
-def ghi_video(v):
+    """Sáu video nghiệm thu là những mã có phiếu duyệt trong studio/duyet. Đọc số từ manifest và qa-report, ghi lại để báo cáo và bảng theo dõi dùng khi không có video trên máy."""
     from . import ghi
-    ghi(GOC / "bao-cao/video-mau.json", v)
+    from .kiem import DUYET
+    v = []; k = GOC / "bao-cao/video-mau.json"
+    for d in sorted(DUYET.glob("*.json")):
+        f = Path(ra or GOC / "ra") / d.stem / "manifest.json"
+        if not f.exists(): continue
+        m = doc(f); q = doc(f.with_name("qa-report.json")); g = m["hieu_suat"]["giay_moi_cong_doan"]; v.append({"ma": m["ma"], "mon": m["mon"], "kho": m["kho"], "giay": m["giay"], "fps": m["fps"], "diem": m["diem"], "trang_thai": m["trang_thai"], "hold": "; ".join(m["hold"]), "theo_muc": {a: f"{b['diem']:g}/{b['toi_da']}" for a, b in q["diem"].items()}, "mat_diem": [f"{c['kiem']}: {c['diem']:g}/{c['toi_da']:g}" + (f", {c['so_do']}" if c["so_do"] else "") for c in q["kiem_tra"] if c["diem"] < c["toi_da"]], "giay_dung_hinh": g.get("dựng hình"), "tong_giay": m["hieu_suat"]["tong_giay"], "mb": round(m["tep"]["video.mp4"]["byte"] / 1e6, 1), "lufs": m["am_thanh"].get("lufs"), "dinh_dbtp": m["am_thanh"].get("dinh_that_dbtp"), "van_tay": m["van_tay"]})
+    if v: ghi(k, v)
+    return [{a: b for a, b in x.items() if a in ("ma", "mon", "kho", "giay", "fps", "diem", "trang_thai", "hold")} for x in (v or (doc(k) if k.exists() else []))]

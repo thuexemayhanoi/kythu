@@ -7,7 +7,7 @@
  "dai-15-30": {"ten": "Video dài 15 tới 30 phút", "kho": "ngang", "giay": [900, 1800], "dich": 1000, "muc": "deep", "nhieu_van": true},
  "dai-30-60": {"ten": "Video dài 30 tới 60 phút", "kho": "ngang", "giay": [1800, 3600], "dich": 1950, "muc": "deep", "nhieu_van": true},
  "ca-van": {"ten": "Toàn bộ ván đấu", "kho": "ngang", "giay": [120, 3600], "dich": null, "muc": "deep", "ca_van": true},
- "phan-tich-the": {"ten": "Phân tích thế cờ", "kho": "ngang", "giay": [40, 240], "dich": null, "muc": "deep"},
+ "phan-tich-the": {"ten": "Phân tích thế cờ", "kho": "ngang", "giay": [30, 240], "dich": null, "muc": "deep"},
  "giai-do": {"ten": "Giải đố chiến thuật", "kho": "doc", "giay": [20, 60], "dich": null, "muc": "deep"},
  "tuyen-tap": {"ten": "Tuyển tập nước đi xuất sắc", "kho": "ngang", "giay": [60, 1800], "dich": null, "muc": "deep", "nhieu_van": true}
 }

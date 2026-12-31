@@ -151,7 +151,9 @@ def tron(tl, ra, manh_nhac=1.0, nhac_hat=None):
         co_ = co > .95; nl[1] += float((m[:, co_] ** 2).sum())
         for c in loi:
             i = int(round(c["dau"] * SR)); j = i + int((c["cuoi"] - c["dau"]) * SR) + SR // 10
-            if j > a and i < b: x, _ = doc_wav(c["tep"]); u, v = max(a, i), min(b, i + len(x)); y = x[u - i:v - i] * g_loi; m[:, u - a:v - a] += y; nl[0] += 2 * float((y ** 2).sum())
+            if j <= a or i >= b: continue
+            x, _ = doc_wav(c["tep"]); u, v = max(a, i), min(b, i + len(x))
+            if u < v: y = x[u - i:v - i] * g_loi; m[:, u - a:v - a] += y; nl[0] += 2 * float((y ** 2).sum())          # câu dứt ngay trước ranh giới khối thì khối sau không còn gì để trộn
         p.stdin.write(np.ascontiguousarray(m.T, np.float32).tobytes())
     p.stdin.close()
     if p.wait(): raise LoiStudio("âm thanh", "ffmpeg không ghi được bản trộn")

@@ -1,15 +1,15 @@
 {
- "tong": 100,
- "dat": 100,
+ "tong": 103,
+ "dat": 103,
  "hong": [],
  "bo_qua": [],
  "theo_tep": {
   "test_co_up": 19,
-  "test_studio": 81
+  "test_studio": 84
  },
  "theo_module": {
   "bang": 0,
-  "am_thanh": 4,
+  "am_thanh": 5,
   "may_quay": 3,
   "dao_dien": 2,
   "seo": 1,
@@ -21,28 +21,28 @@
   "san_xuat": 3,
   "anh_bia": 1,
   "quan_ve": 2,
-  "ban_ve": 7,
-  "ve": 9,
+  "ban_ve": 8,
+  "ve": 11,
   "tu_soan": 1,
   "loat": 5,
   "tai_san": 0,
-  "dung_hinh": 5,
+  "dung_hinh": 6,
   "__main__": 0,
-  "chuyen_dong": 1,
+  "chuyen_dong": 2,
   "giong_khop": 4,
   "chien_thuat": 0,
-  "loi_binh": 4,
+  "loi_binh": 5,
   "kiem": 9,
   "phan_tich": 1,
   "nghe_lai": 0
  },
  "skill_kiem_thu": "đạt",
- "giay": 241,
+ "giay": 219,
  "lau_nhat": {
-  "test_studio.CongQA.test_tai_hien_100_van_moi_mon": 167.0,
-  "test_studio.DoLech.test_bat_duoc_hinh_tre_hai_khung": 13.0,
-  "test_studio.Hinh.test_doc_nguoc_ban_ca_ba_mon_hai_kho": 10.0,
-  "test_co_up.MonKhac.test_cung_mot_khuon": 8.0,
-  "test_studio.AmThanh.test_chuan_phat_song": 4.8
+  "test_studio.CongQA.test_tai_hien_100_van_moi_mon": 150.2,
+  "test_studio.DoLech.test_bat_duoc_hinh_tre_hai_khung": 10.5,
+  "test_co_up.MonKhac.test_cung_mot_khuon": 7.9,
+  "test_studio.Hinh.test_doc_nguoc_ban_ca_ba_mon_hai_kho": 7.9,
+  "test_co_up.KyPho.test_vong_lap": 4.8
  }
 }

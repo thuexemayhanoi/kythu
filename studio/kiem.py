@@ -101,6 +101,7 @@ def kiem(ra, tl, vans, pts, dd, ds, diem, yc):
     else:
         for k, d, ten in (("chuyen_mon", 4, "Đúng chuyên môn, không bịa nước"), ("ke_chuyen", 3, "Kể chuyện"), ("kich_tinh", 3, "Kịch tính bám diễn biến")): x = round(d * diem[k] / 10, 2); D["loi_binh"] += x; C.append({"muc": "loi_binh", "kiem": ten, "dat": diem[k] >= 8, "diem": x, "toi_da": d, "so_do": f"{diem[k]}/10, thước máy của skill"})
         dung_lai(diem["chuyen_mon"] >= 8, f"Lời bình trái thế cờ: {[l['ly_do'] for l in diem['loi'] if l['tru'] >= 2][:2]}")
+    dung_lai(not diem.get("vo_nghia"), f"Lời bình ghép hỏng: {(diem.get('vo_nghia') or [])[:2]}")
     lo_loi = diem.get("lo_quan_up", []) + _noi_som(tl, vans); dung_lai(not lo_loi, f"Lời bình lộ quân úp: {lo_loi[:2]}"); C.append({"muc": "loi_binh", "kiem": "Không nói trước quân lật ra, không gọi tên quân bắt lúc còn úp", "dat": not lo_loi, "diem": 0, "toi_da": 0, "so_do": ""}); ro = _ro_du_lieu(ra, vans); dung_lai(not ro, f"Tệp đầu ra lộ danh tính quân úp: {ro}")
 
     # 7. giọng

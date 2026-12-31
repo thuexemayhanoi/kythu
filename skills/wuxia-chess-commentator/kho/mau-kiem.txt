@@ -34,8 +34,8 @@ lat-manh|{A} đi {n}, trong {xs} phần trăm cơ hội lại gọi dậy đúng
 lat-yeu|{n}, mặt nạ rơi xuống, chỉ là {l}.
 lat-yeu|{A} mở hòm binh khí, {n}, nhặt được {l}.
 lat|{n}, người áo vải vén mũ, hóa ra {l}.
-bat-up|{A} hạ một kẻ bịt mặt bằng {n}, vén khăn lên thì là {b}.
-bat-up|{n}, một bóng đen gục xuống, riêng {A} biết đó là {b}.
+bat-up|{A} hạ một kẻ bịt mặt bằng {n}, chỉ mình {A} được vén khăn lên xem.
+bat-up|{n}, một bóng đen gục xuống, riêng {A} biết đó là ai.
 sai|{A} sẩy tay ở {n}, trong khi đường gươm đúng là {tn}.
 sai|{n}, một kẽ hở lộ ra, cửa thắng của {A} từ {p0} phần trăm chỉ còn {p1}.
 sai|{A} đánh {n} vào khoảng không, {B} đáp ngay {nt}.

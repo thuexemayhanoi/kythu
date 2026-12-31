@@ -6,6 +6,7 @@ Kênh Kỳ Thủ: cờ tướng, cờ úp, cờ vua, bình luận kiểu kiếm 
 
 | Thư mục | Việc | Đọc trước |
 |---|---|---|
+| `studio/` | Làm video: hình, chuyển động, giọng, âm thanh, QA, loạt | `docs/STUDIO.md` |
 | `dau_truong/` | Luật, trọng tài, engine, kỳ phổ, Elo, chạy loạt | `docs/LUAT-CO-UP.md` |
 | `engine/co-up/` | Danh sách engine cờ úp đã ghim và bộ cài | `docs/GIAY-PHEP.md` |
 | `ky-pho/co-up/` | Kho ván, bảng Elo, Master Matrix, `yeu-cau.json` | `docs/DINH-DANG-KY-PHO.md` |
@@ -22,13 +23,19 @@ Kênh Kỳ Thủ: cờ tướng, cờ úp, cờ vua, bình luận kiểu kiếm 
 6. Giữ giấy phép và nguồn của từng engine khi thêm, bớt.
 7. Tên giọng đọc không được đọc lên hay hiện ra. Không tự đăng video.
 8. Lời bình không mượn nhân vật, võ công của tác giả nào.
+9. Phong cách hình đã chốt ở `ban-co/anh/`: bàn, quân, màu, bố cục. Muốn đổi phải hỏi chủ kênh.
+10. Video chỉ là PASS khi đã dựng thật và có phiếu duyệt hình trong `studio/duyet/` khớp dấu vân tay timeline. Máy chấm xong mà chưa ai xem thì gọi là CHỜ DUYỆT HÌNH. Người duyệt là agent thì ghi rõ là agent.
+11. Sửa phép đo trong `studio/kiem.py` thì phải kèm test cài lỗi cố ý để chứng minh phép đo còn bắt được lỗi.
 
 ## Lệnh hay dùng
 
 ```sh
 pip install -r dau_truong/requirements.txt
 python3 engine/co-up/cai.py                      # cài engine cờ úp
-python3 -m unittest discover -s tests            # kiểm luật, che giấu, định dạng
+python3 tests/chay.py                            # toàn bộ test, ghi bao-cao/test-studio.json
+python3 -m studio lam --van TH02 --kho ngang     # làm một video
+python3 -m studio cong --van 100                 # cổng QA của studio
+python3 -m studio tai-san && python3 -m studio bao-cao    # ghi lại Master Matrix và báo cáo
 python3 -m dau_truong.qa --van 100               # cổng QA
 python3 -m dau_truong kiem ky-pho/co-up/bo-1     # tái hiện cả kho
 python3 -m dau_truong matrix                     # ghi lại Master Matrix
@@ -36,6 +43,8 @@ python3 skills/wuxia-chess-commentator/scripts/kiem_thu.py
 ```
 
 Chạy loạt mới: sửa `ky-pho/co-up/yeu-cau.json` (đổi tên `bo` để không đè bộ cũ), commit, push. Luồng `co-up` tự chạy và tự commit kết quả.
+
+Làm video trên GitHub: sửa `studio/yeu-cau.json` rồi push, luồng `san-xuat` tự chạy, video nằm ở Artifacts.
 
 ## Trước khi báo xong
 

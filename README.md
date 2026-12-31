@@ -1,6 +1,23 @@
 # kythu
 Kênh 3 loại cờ: cờ tướng, cờ úp, cờ vua. Bình luận theo phong cách kiếm hiệp.
 
+## Làm video: KỲ THỦ STUDIO
+
+Đưa vào mã trận, nhận về video 1080p kèm phụ đề, ảnh bìa, SEO và báo cáo QA. Chạy bằng CPU, không gọi API trả phí, không tự đăng YouTube.
+
+```sh
+python3 -m studio lam --van TH02 --kieu shorts-50-59 --kho ngang
+```
+
+Không cần máy riêng: vào tab **Actions**, chọn **san-xuat**, bấm **Run workflow**, chọn môn cờ, mã trận, khổ hình, thời lượng. Video nằm ở mục **Artifacts**.
+
+| Cần gì | Đọc |
+|---|---|
+| Cài máy, làm một video, làm hàng loạt, viết kịch bản, thêm kỳ phổ | [`docs/STUDIO.md`](docs/STUDIO.md) |
+| Điểm từng video mẫu, test, hạn chế còn lại | [`docs/BAO-CAO-STUDIO.md`](docs/BAO-CAO-STUDIO.md) |
+| Tốc độ đo thật | [`docs/HIEU-SUAT.md`](docs/HIEU-SUAT.md) |
+| Danh sách module và tài sản | [`studio/master-matrix/MASTER-MATRIX.xlsx`](studio/master-matrix/MASTER-MATRIX.xlsx) |
+
 ## Chuẩn của kênh
 
 **Hình**

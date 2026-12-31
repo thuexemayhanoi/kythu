@@ -78,7 +78,12 @@ def cham(ds, vans, pts, ra, kieu, ti_le="kythu"):
     for c in ds:
         p = ps[c["van"]]; x = p["nuoc"][c["luot"] - 1] if c["luot"] else None; moi = c["luot"] and (c["van"], c["luot"]) not in da; da.add((c["van"], c["luot"]))
         kb.append({"loai": c["loai"], "cau": c["cau"], "mau": bl.bam(c["cau"]), "luot": c["luot"], "vai": c["vai"], "cuong_do": cuong_do(c), "nhan": next((t for t in bl.THU_TU if t in x["nhan"]), "di") if moi else None, "van": p["id"]})
-    tong = bl.dat_gio(kb, bl.CAU_HINH["tu_moi_giay"]); nv = [n["ten"] for n in cau_hinh("giao-dien")["nhan_vat"][vans[0].mon]]; bl.xuat(kb, ps, ra, tong, {"kieu": kieu, "ti_le_dat": list(bl.TI_LE[ti_le]), "khung": "1920x1080", "hat": 0, "van": [p["id"] for p in ps], "nhan_vat": nv}); r = qa.cham(ra, ps, None, False); r["lo_quan_up"] = lo_quan_up(ds, vans); return r
+    tong = bl.dat_gio(kb, bl.CAU_HINH["tu_moi_giay"]); nv = [n["ten"] for n in cau_hinh("giao-dien")["nhan_vat"][vans[0].mon]]; bl.xuat(kb, ps, ra, tong, {"kieu": kieu, "ti_le_dat": list(bl.TI_LE[ti_le]), "khung": "1920x1080", "hat": 0, "van": [p["id"] for p in ps], "nhan_vat": nv}); r = qa.cham(ra, ps, None, False); r["lo_quan_up"] = lo_quan_up(ds, vans); r["vo_nghia"] = vo_nghia(ds); return r
+
+
+def vo_nghia(ds):
+    """Câu ghép mẫu hỏng: ô trống chưa điền, hoặc điền chữ 'quân úp' vào chỗ phải là tên quân. Rỗng là sạch."""
+    return [f"{c['id']}: {c['cau']}" for c in ds if re.search(r"[{}]|\bNone\b|(?:bên trong là|thật ra là|hóa ra là?|đó là|thì là|thân phận|lật ra|hiện nguyên hình là?) quân úp|\s[,.]|\bở Ván\b", c["cau"])]
 
 
 def lo_quan_up(ds, vans):
