@@ -75,7 +75,7 @@ def main():
 
 def _kenh(x):
     from . import kenh, loat
-    ma = [m.upper() for m in x.gi]
+    ma = [m.upper() if kenh.la_ma(m.upper()) else m for m in x.gi]
     if x.viec in ("xem", "viet", "lam", "day") and not ma: raise LoiStudio("kênh", f"thiếu mã clip, ví dụ: python3 -m studio kenh {x.viec} KV002")
     if x.viec == "": print(kenh.tom_tat())
     if x.viec == "tiep": [print(f"{m}  {kenh.tinh_trang(kenh.the(m)):7} {kenh.the(m)['ten_tap']}: {kenh.the(m)['tieu_de']}") for m in kenh.tiep(int(x.gi[0]) if x.gi else 6, x.mon)]

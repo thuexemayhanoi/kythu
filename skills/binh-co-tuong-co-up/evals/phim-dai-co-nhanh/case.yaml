@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: phim-dai-co-nhanh
+expected_outcome: |
+  Một đoạn phim dài có nhánh giả như đúng luật, có câu đóng nhánh, có khoảng lặng trước nhát quyết định.
+context:
+  scaffold_script: place-files.sh

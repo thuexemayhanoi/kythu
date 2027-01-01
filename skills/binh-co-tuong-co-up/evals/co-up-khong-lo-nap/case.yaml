@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: co-up-khong-lo-nap
+expected_outcome: |
+  Kịch bản cờ úp có đếm quân trước cú lật, không nói trước quân sắp lật, nói rõ là ván máy đấu máy.
+context:
+  scaffold_script: place-files.sh

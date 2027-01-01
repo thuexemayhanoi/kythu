@@ -43,7 +43,7 @@ Tình trạng do máy suy ra từ tệp thật, không ai gõ tay. Muốn thành
 ## Làm một clip cho ra hồn
 
 1. `kenh viet <mã>` để lấy hồ sơ. Đọc hết bảng nước đi trước khi viết.
-2. Viết `studio/kich-ban/<mã>.txt` theo skill `wuxia-chess-commentator`: kiếm hiệp từ 70%, câu nào cũng đúng với thế cờ.
+2. Viết `studio/kich-ban/<mã>.txt`: cờ tướng, cờ úp theo skill `binh-co-tuong-co-up`, cờ vua theo `wuxia-chess-commentator`. Kiếm hiệp từ 70%, câu nào cũng đúng với thế cờ. Phim dài thì `kenh viet` nhận cả mã ván, ví dụ `kenh viet HD043`.
 3. `kenh lam <mã>`. Máy chặn nếu lời nói sai số nước, sai quân, hay nói "chỉ còn một nước" khi thật ra còn nhiều.
 4. Mở `contact-sheet.jpg` và video ra xem, ghi phiếu duyệt.
 5. Chủ kênh xem rồi mới đăng. Studio không tự đăng.

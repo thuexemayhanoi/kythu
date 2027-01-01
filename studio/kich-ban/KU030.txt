@@ -1,0 +1,15 @@
+# Ván máy đấu máy, kho bo-1 số 1144, bảy nước cuối. Số liệu: jqe, 200 nghìn nút mỗi thế, chỉ thấy bàn công khai.
+# Nghịch lý của ván: nắp ở góc đi được như Xe vì nằm trên ô Xe, lật ra Mã là mất luôn sức Xe. Đã thử thay quân bằng trọng tài: chỉ ra Xe mới gỡ được.
+34|K|cao|Tám phần trăm cửa sống. Và hai cái nắp chưa mở!|vong=b7,h7
+35|CK|ke|^Mã đỏ lùi một bước, chém phăng con Tượng đen.
+36|CK|ke|^Xe đen không thèm đỡ. Nó tiến 3, bước hẳn vào góc cung.
+36|K|phan|Hắc Tướng ngồi đúng lộ ấy, từ xa canh lưng cho Xe. Nhớ lấy chi tiết này.|doa=d8-d2
+37|CK|ke|^Hồng Soái mở nắp Sĩ. Ra một con Tốt, chặn luôn lối lên của chủ.
+37|X|ke|Tới lượt Hắc Tướng. Một phần ba là Pháo. Mở không?
+38|CK|cao|^Nắp bên trái bay thẳng xuống đáy... Pháo thật! Chiếu!|ten=Gõ_Cửa_Lúc_Canh_Ba
+38|K|ke|Nhưng góc thành còn một cái nắp, đi được như Xe. Nó chém được Pháo.|vong=a0
+39|CK|cao|^Nắp đỏ vồ lấy Pháo... và lật ra Mã!
+39|C|phan|Chết ở chỗ đó. Là Xe thì còn giữ được đáy. Là Mã thì đứng nhìn.
+40|CK|cao|^Xe đen tiến 2, chém nắp giữ cung. Chiếu bí!|ten=Áo_Đen_Nuốt_Đèn
+40|C|phan|Soái đỏ không dám bắt Xe. Hắc Tướng vẫn canh lộ ấy từ đầu.|doa=d8-d0
+40|K|ke|Cướp được Pháo mà mất cả thành. Là bạn, bạn có chém không?

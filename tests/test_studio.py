@@ -84,6 +84,11 @@ class CoUp(unittest.TestCase):
     def test_bang_da_bat_giu_quan_up(s): b = s.v.bat_duoc(51, 0); s.assertTrue(any(q.ma == "X" for q in b))
     def test_hai_mau_up_giong_nhau_tuyet_doi(s): a = quan_ve.mat("co-up", "X", 0, 933); s.assertIs(a, quan_ve.mat("co-up", "X", 0, 933)); r = a.shape[0] // 2; g = a[r - 30:r + 30, r - 30:r + 30, :3].astype(int); s.assertLess(g.std(axis=(0, 1)).max(), 9)
     def test_bien_dung_truoc_quan_up(s): i = 26; s.assertEqual(di_bien(s.v, i, ["f0e1"]), [])
+    def test_nhac_quan_phai_chi_dung_o(s):
+        """Câu nhắc quân mà nước đi không đụng tới: chỉ đúng ô quân ấy thì nhận, chỉ nhầm quân hoặc không chỉ thì vẫn bị trừ. Quân úp không lộ tên."""
+        v = mau("TH02"); i = next(i for i, n in enumerate(v.nuoc, 1) if n.quan.ma != "C" and not n.bat and any(q.ma == "C" for q in v.the[i].values())); o = lambda m: next(o_ten(x, v.mon) for x, q in v.the[i].items() if q.ma == m); n = v.nuoc[i - 1]
+        y = {"stt": i, "ten": n.ten, "quan": "Xe", "het": False, "nang": 1}; k = lambda cd: [x for x in loi_binh.qa.chuyen_mon([{"id": "C1", "van": "T", "luot": i, "loai": "CK", "vai": "ke", "cau": "Pháo mất ngòi."}], [{"id": "T", "mon": v.mon, "nuoc": [{**y, "stt": x + 1, "chi": loi_binh._quan_duoc_chi({"luot": i, "lenh": loi_binh.doc_chi_dan(cd, v.mon)}, v) if x == i - 1 else []} for x in range(i + 3)]}]) if "nhắc tới Pháo" in str(x)]
+        s.assertFalse(k("vong=" + o("C"))); s.assertTrue(k("vong=" + o("K"))); s.assertTrue(k("")); s.assertEqual(set(loi_binh._quan_duoc_chi({"luot": 0, "lenh": loi_binh.doc_chi_dan("vong=a0,b0", "co-up")}, s.v)), {"quân úp"})
     def test_bat_loi_lo_quan(s):
         c = lambda l, t: [{"id": "C1", "van": 0, "luot": l, "cau": t}]; s.assertTrue(loi_binh.lo_quan_up(c(26, "Quân ấy lật ra Xe rồi!"), [mau("UP504")])) if not any(n.lat == "R" for n in s.v.nuoc[:26]) else s.assertTrue(loi_binh.lo_quan_up(c(3, "Hắn lật ra Tượng!"), [s.v])); s.assertFalse(loi_binh.lo_quan_up(c(27, "Sĩ úp tiến lên, lật ra Xe."), [s.v])); s.assertTrue(loi_binh.lo_quan_up(c(28, "Quân úp vừa mất chính là Tốt."), [s.v]))
 

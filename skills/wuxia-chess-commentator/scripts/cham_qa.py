@@ -47,7 +47,7 @@ def chuyen_mon(ds, pts):
         if c["loai"] in ("C", "CK") and k and c.get("nhan") != "tua" and k < len(x):
             t = s
             for m in nuoc: t = t.replace(m, "")
-            co = " ".join(str(v) for y in quanh for v in (y["ten"], y.get("bat"), y.get("lat"), y.get("mat"), y.get("moi"), y.get("b2"), y.get("doa"), y.get("ngoi"), *(y.get("nha") or []), y["quan"], y.get("ten_tot"), *(y.get("bien") or [])) if v) + " Tướng Vua " + " ".join(q for y in x for q in y.get("nha", []))          # quân đứng cạnh Tướng được nhắc trước để gài chuyện
+            co = " ".join(str(v) for y in quanh for v in (y["ten"], y.get("bat"), y.get("lat"), y.get("mat"), y.get("moi"), y.get("b2"), y.get("doa"), y.get("ngoi"), *(y.get("nha") or []), *(y.get("chi") or []), y["quan"], y.get("ten_tot"), *(y.get("bien") or [])) if v) + " Tướng Vua " + " ".join(q for y in x for q in y.get("nha", []))          # quân đứng cạnh Tướng được nhắc trước để gài chuyện
             for q in re.findall("|".join(sorted(QUAN, key=len, reverse=True)), t):
                 if q not in co and not (q == "Xe" and "ra Xe" in t or "gặp Xe" in t): loi.append((1, c["id"], f"nhắc tới {q} nhưng lượt {k} không có quân ấy tham gia"))
             y = x[k - 1]

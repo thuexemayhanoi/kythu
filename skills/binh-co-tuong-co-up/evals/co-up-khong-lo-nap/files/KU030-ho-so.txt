@@ -1,0 +1,56 @@
+KU030 · ĐÃ DUYỆT
+  mon        Cờ úp
+  dang       Ván máy đấu máy
+  nhom       Cờ úp: Lật ngược thế cờ
+  van        bo-1:1144
+  luot_tu    34
+  luot_den   40
+  luot_chot  38
+  ten_tap    Tám Nước Đổi Mệnh
+  tieu_de    Tám nước cuối: từ 8% tới chiếu bí trong một ván cờ úp
+  moc        Tám nước nữa thôi. Ai dám bảo còn kịp?
+  bia        8 Nước | Đổi Mệnh
+  y_chinh    Ván máy đấu máy, Hắc Tướng thắng vì chiếu bí sau 40 nước. Nước 38 lật ra Pháo, cửa 33%, cửa thắng từ 40% thành 85%. Thấp nhất 8% trước nước 32.
+  tu_khoa    cờ úp
+  luot_tim   19996
+  kieu       shorts-30-45
+  goc        kho bo-1:1144
+
+Kịch bản: studio/kich-ban/KU030.txt
+
+bo-1:1144: Hồng Soái gặp Hắc Tướng. Ván máy đấu máy Kết quả 0-1, chiếu bí, 40 nước. Máy chấm: jqe, 200000 nút mỗi thế.
+Thế trước nước 32: 1BRk3a1/4p4/1x2p2xp/n8/p2r4p/6N2/4b3X/4A1B2/9/X2XKXX1X
+lượt bên   nước                     đi     cửa thắng bên đi, trước và sau
+  32 Tướng Tướng 4 tiến 1           d9d8     8 →   6  
+  33 Soái  Xe 7 thoái 3             c9c6    94 →  92  
+  34 Tướng Mã 1 thoái 3             a6c7     8 →   5  máy thích Tượng 5 thoái 7 (e3g5)
+  35 Soái  Mã 3 thoái 5             g4e3    95 →  91  bắt Tượng
+  36 Tướng Xe 4 tiến 3              d5d2     9 →   7  máy thích Xe 4 tiến 1 (d5d4)
+  37 Soái  Sĩ úp 4 tiến 5           f0e1    93 →  61  lật ra Tốt, cửa 57%; máy thích Mã 5 tiến 7 (e3c4)
+  38 Tướng Pháo úp 2 tiến 7         b7b0    39 →  85  lật ra Pháo, cửa 33%; Chiếu; Xe Pháo phối hợp
+  39 Soái  Xe úp 9 bình 8           a0b0    15 →   0  bắt Pháo; lật ra Mã, cửa 17%; Lật quân mạnh
+  40 Tướng Xe 4 tiến 2              d2d0   100 → 100  bắt quân úp; Chiếu hết; Sát cục
+lượt 33: Hồng Soái Xe 7 thoái 3
+   Hồng Soái  trên mặt: Xe 1, Mã 1, Tượng 2, Sĩ 1 · nắp còn 6, mất 1 nắp chưa rõ quân gì · lật tiếp ra Xe 14%, Pháo 14%, Mã 14%
+   Hắc Tướng  trên mặt: Xe 1, Mã 1, Tượng 1, Sĩ 1, Tốt 5 · nắp còn 2, mất 4 nắp chưa rõ quân gì · lật tiếp ra Xe 17%, Pháo 33%, Mã 17%
+lượt 34: Hắc Tướng Mã 1 thoái 3
+   Hồng Soái  trên mặt: Xe 1, Mã 1, Tượng 2, Sĩ 1 · nắp còn 6, mất 1 nắp chưa rõ quân gì · lật tiếp ra Xe 14%, Pháo 14%, Mã 14%
+   Hắc Tướng  trên mặt: Xe 1, Mã 1, Tượng 1, Sĩ 1, Tốt 5 · nắp còn 2, mất 4 nắp chưa rõ quân gì · lật tiếp ra Xe 17%, Pháo 33%, Mã 17%
+lượt 35: Hồng Soái Mã 3 thoái 5, bắt quân
+   Hồng Soái  trên mặt: Xe 1, Mã 1, Tượng 2, Sĩ 1 · nắp còn 6, mất 1 nắp chưa rõ quân gì · lật tiếp ra Xe 14%, Pháo 14%, Mã 14%
+   Hắc Tướng  trên mặt: Xe 1, Mã 1, Sĩ 1, Tốt 5 · nắp còn 2, mất 4 nắp chưa rõ quân gì · lật tiếp ra Xe 17%, Pháo 33%, Mã 17%
+lượt 36: Hắc Tướng Xe 4 tiến 3
+   Hồng Soái  trên mặt: Xe 1, Mã 1, Tượng 2, Sĩ 1 · nắp còn 6, mất 1 nắp chưa rõ quân gì · lật tiếp ra Xe 14%, Pháo 14%, Mã 14%
+   Hắc Tướng  trên mặt: Xe 1, Mã 1, Sĩ 1, Tốt 5 · nắp còn 2, mất 4 nắp chưa rõ quân gì · lật tiếp ra Xe 17%, Pháo 33%, Mã 17%
+lượt 37: Hồng Soái Sĩ úp 4 tiến 5, lật ra Tốt (cửa 57%)
+   Hồng Soái  trên mặt: Xe 1, Mã 1, Tượng 2, Sĩ 1, Tốt 1 · nắp còn 5, mất 1 nắp chưa rõ quân gì · lật tiếp ra Xe 17%, Pháo 17%, Mã 17%
+   Hắc Tướng  trên mặt: Xe 1, Mã 1, Sĩ 1, Tốt 5 · nắp còn 2, mất 4 nắp chưa rõ quân gì · lật tiếp ra Xe 17%, Pháo 33%, Mã 17%
+lượt 38: Hắc Tướng Pháo úp 2 tiến 7, lật ra Pháo (cửa 33%), chiếu
+   Hồng Soái  trên mặt: Xe 1, Mã 1, Tượng 2, Sĩ 1, Tốt 1 · nắp còn 5, mất 1 nắp chưa rõ quân gì, kẹt 4 · lật tiếp ra Xe 17%, Pháo 17%, Mã 17%
+   Hắc Tướng  trên mặt: Xe 1, Pháo 1, Mã 1, Sĩ 1, Tốt 5 · nắp còn 1, mất 4 nắp chưa rõ quân gì · lật tiếp ra Xe 20%, Pháo 20%, Mã 20%
+lượt 39: Hồng Soái Xe úp 9 bình 8, lật ra Mã (cửa 17%), bắt quân
+   Hồng Soái  trên mặt: Xe 1, Mã 2, Tượng 2, Sĩ 1, Tốt 1 · nắp còn 4, mất 1 nắp chưa rõ quân gì · lật tiếp ra Xe 20%, Pháo 20%, Mã 0%
+   Hắc Tướng  trên mặt: Xe 1, Mã 1, Sĩ 1, Tốt 5 · nắp còn 1, mất 4 nắp chưa rõ quân gì · lật tiếp ra Xe 20%, Pháo 20%, Mã 20%
+lượt 40: Hắc Tướng Xe 4 tiến 2, bắt quân, chiếu
+   Hồng Soái  trên mặt: Xe 1, Mã 2, Tượng 2, Sĩ 1, Tốt 1 · nắp còn 3, mất 2 nắp chưa rõ quân gì, kẹt 3 · lật tiếp ra Xe 20%, Pháo 20%, Mã 0%
+   Hắc Tướng  trên mặt: Xe 1, Mã 1, Sĩ 1, Tốt 5 · nắp còn 1, mất 4 nắp chưa rõ quân gì · lật tiếp ra Xe 20%, Pháo 20%, Mã 20%

@@ -141,7 +141,7 @@ Mỗi dòng là `lượt|loại|vai|câu|chỉ dẫn`.
 | `cho=1.5` | Dừng thêm 1,5 giây |
 | `ten=Tên_chiêu` | Đổi tên chiêu trên bảng |
 
-Studio chấm lời trước khi dựng: gọi sai quân, sai bên đi, bịa số, nói trước quân úp đều bị chặn.
+Studio chấm lời trước khi dựng: gọi sai quân, sai bên đi, bịa số, nói trước quân úp đều bị chặn. Muốn nhắc một quân mà nước đó không đụng tới thì chỉ đúng ô của nó bằng `vong=`, `doa=` hoặc `mui=`; chỉ nhầm ô thì vẫn bị trừ điểm.
 
 ## Thêm kỳ phổ
 

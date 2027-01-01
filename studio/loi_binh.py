@@ -72,9 +72,17 @@ def tu_viet(vans, pts, ra, kieu, giay, ti_le="kythu", ten=None, hat=1):
 def _sach(p): return {k: v for k, v in p.items() if k != "may"}
 
 
+def _quan_duoc_chi(c, v):
+    """Tên các quân đứng đúng ô mà chỉ dẫn của câu trỏ tới. Quân úp vẫn chỉ gọi là quân úp."""
+    from .hud import TEN_QUAN
+    o = [x for l in c["lenh"] if l["lenh"] == "dau" for x in (l.get("o") or [l["tu"], l["den"]])]; return [TEN_QUAN[v.mon].get(q.ma, "quân úp") for x in o if (q := v.the[c["luot"]].get(x))]
+
+
 def cham(ds, vans, pts, ra, kieu, ti_le="kythu"):
     """Chấm lời bằng thước của skill: không bịa nước, không lộ quân úp, đủ mở, thân, kết."""
     ra = Path(ra) / "cham-loi"; ra.mkdir(parents=True, exist_ok=True); ps = [_sach(p) for p in pts]; truoc, da, kb = {}, set(), []
+    for c in ds:                                                                     # quân được chỉ tận ô bằng vong=, doa=... là quân đang được nói tới, kể cả khi nước này không đụng vào nó
+        if c["luot"] and (chi := _quan_duoc_chi(c, vans[c["van"]])): i = c["luot"] - 1; n = ps[c["van"]]["nuoc"] = list(ps[c["van"]]["nuoc"]); n[i] = {**n[i], "chi": (n[i].get("chi") or []) + chi}
     for c in ds:
         p = ps[c["van"]]; x = p["nuoc"][c["luot"] - 1] if c["luot"] else None; moi = c["luot"] and (c["van"], c["luot"]) not in da; da.add((c["van"], c["luot"]))
         kb.append({"loai": c["loai"], "cau": c["cau"], "mau": bl.bam(c["cau"]), "luot": c["luot"], "vai": c["vai"], "cuong_do": cuong_do(c), "nhan": next((t for t in bl.THU_TU if t in x["nhan"]), "di") if moi else None, "van": p["id"]})

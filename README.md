@@ -116,6 +116,10 @@ AB-JChess cần `gh` đã đăng nhập để tải mạng từ Release. Thiếu
 
 ## Skill bình cờ kiếm hiệp
 
+Hai skill làm hai việc:
+
+`skills/binh-co-tuong-co-up` dạy cách **kể**: tìm nghịch lý của ván, kết cấu từ 30 giây tới 35 phút, khai cuộc thành tính cách, nhánh giả như, sổ quân và hồi hộp cờ úp, kho tên chiêu Đất Chín Bến. Rút từ 13 phim cờ tướng và 3 video cờ úp đã đọc phụ đề, chỉ học cách dựng, không chép lời. Bản cài sẵn: `skills/goi/binh-co-tuong-co-up.skill`.
+
 `skills/wuxia-chess-commentator` biến kỳ phổ thành lời bình, SRT, timeline, tiếng động và máy quay. Mọi nước đi và con số bị soát lại với dữ kiện. Bản cài sẵn: `skills/goi/wuxia-chess-commentator.skill`.
 
 ```sh

@@ -87,7 +87,8 @@ def ho_so(ma):
     """Mọi dữ kiện cần để viết lời tay cho một clip: không phải tra lại ở đâu khác. Nước ngoài khung kể vẫn in để biết bối cảnh gần đó."""
     from . import don_the, phan_tich
     from .hud import GD
-    c = the(ma); ra = [xem(ma), ""]
+    if la_ma(ma): c = the(ma); ra = [xem(ma), ""]
+    else: tim(ma); c = {"van": ma, "luot_tu": "", "luot_den": "", "mon": "", "ma": ma}; ra = [f"{ma} · ván lẻ, không có trong bảng clip", ""]      # phim dài viết thẳng từ mã ván
     if not c["van"]: return "\n".join(ra + ["Chưa có thế cờ. Soạn thế, kiểm bằng engine, ghi vào ky-pho/the trước khi viết lời."])
     f = kich_ban(c); ra += [f"Kịch bản: {f.relative_to(GOC)}" if f else f"Chưa có kịch bản. Viết vào studio/kich-ban/{ma}.txt"]
     for m in c["van"].split():

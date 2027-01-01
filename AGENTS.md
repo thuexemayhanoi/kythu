@@ -11,7 +11,8 @@ Kênh Đế Chế Cờ (@dechecocacloai): cờ tướng, cờ úp, cờ vua, bì
 | `dau_truong/` | Luật, trọng tài, engine, kỳ phổ, Elo, chạy loạt | `docs/LUAT-CO-UP.md` |
 | `engine/co-up/` | Danh sách engine cờ úp đã ghim và bộ cài | `docs/GIAY-PHEP.md` |
 | `ky-pho/co-up/` | Kho ván, bảng Elo, Master Matrix, `yeu-cau.json` | `docs/DINH-DANG-KY-PHO.md` |
-| `skills/wuxia-chess-commentator/` | Viết lời bình | `SKILL.md` trong đó |
+| `skills/binh-co-tuong-co-up/` | Viết kịch bản cờ tướng, cờ úp: chọn chuyện, kết cấu, giọng, sổ quân úp | `SKILL.md` trong đó |
+| `skills/wuxia-chess-commentator/` | Dữ kiện máy, lời nháp, chấm QA cho mọi môn | `SKILL.md` trong đó |
 | `ban-co/`, `giong/`, `engine/`, `ky-pho/` | Hình, giọng, engine và kỳ phổ cờ tướng, cờ vua | `README.md` |
 
 ## Không được phá
@@ -48,6 +49,8 @@ python3 -m dau_truong.qa --van 100               # cổng QA
 python3 -m dau_truong kiem ky-pho/co-up/bo-1     # tái hiện cả kho
 python3 -m dau_truong matrix                     # ghi lại Master Matrix
 python3 skills/wuxia-chess-commentator/scripts/kiem_thu.py
+python3 skills/binh-co-tuong-co-up/scripts/soat_loi.py studio/kich-ban/KU030.txt    # soát giọng kịch bản
+python3 skills/binh-co-tuong-co-up/scripts/so_quan.py KU030 --tu 33        # cờ úp: đếm quân chưa lộ
 ```
 
 Chạy loạt mới: sửa `ky-pho/co-up/yeu-cau.json` (đổi tên `bo` để không đè bộ cũ), commit, push. Luồng `co-up` tự chạy và tự commit kết quả.
