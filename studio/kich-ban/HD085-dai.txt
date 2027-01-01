@@ -1,0 +1,179 @@
+# nguồn: kỳ phổ ky-pho/co-tuong/HD085.json, một trang kỳ phổ. Cúp Bích Quế Viên lần 9, vòng 1, năm 2020; Triệu Quốc Vinh 59 tuổi (theo Matrix 100 ván). Kỷ luật: Triệu Hâm Hâm cấm thi đấu suốt đời (công bố 12/1/2025). Phân tích: hội đồng engine mức deep.
+@tieu_de: Hai Cây Búa
+@bia: BỎ PHÁO | HAI XE GÕ CỬA
+@bia_luot: 71
+@bia_phu: -
+@seo_tieu_de: Tuổi 59 bỏ PHÁO lấy thế, hai XE gõ cửa: Triệu Quốc Vinh gặp Triệu Hâm Hâm 2020 | Cờ tướng hay
+@tu_khoa: cờ tướng triệu quốc vinh triệu hâm hâm 2020
+0|K|cao|Lò rèn cuối làng có hai cây búa. Một cây lớn, một cây nhỏ. Cây này giơ lên thì cây kia giáng xuống. Keng, keng. Miếng sắt nằm giữa không kịp nghĩ gì.|cho=1
+0|C|phan|Năm 2020, Cúp Bích Quế Viên lần thứ 9, vòng 1. Cầm Đỏ là Triệu Quốc Vinh, năm ấy năm mươi chín tuổi. Cầm Đen là Triệu Hâm Hâm.|cho=1.0
+0|C|phan|Một câu bối cảnh. Mấy năm sau, Triệu Hâm Hâm bị cấm thi đấu suốt đời, còn ở đây ta chỉ bàn nước cờ.|cho=1.0
+0|C|phan|Kỳ phổ ván này tôi tìm được ở một trang, nói trước với bạn.|cho=1.0
+0|C|phan|Bốn mươi ba hiệp. Người lớn tuổi bỏ quân ba lần. Lần đầu ở nước 21. Khi ấy chưa ai biết ông bỏ để lấy cái gì.|cho=1.0
+0|K|ke|Hồng Soái vào lò, xắn tay áo, thổi bễ. Hắc Tướng ngồi xuống ghế, đặt trước mặt một miếng sắt rất cứng, nói cụ rèn thử xem. Ông cười, lấy búa.|cho=1
+1|CK|ke|^Tốt đỏ lộ 7 bước lên.
+1|C|phan|Con Tốt này là mồi lửa. Nhỏ bằng đầu đũa. Ít lâu nữa nó sẽ làm cho hai bên phải quay đầu nhìn.|vong=c5 cho=1.0
+2|CK|ke|^Pháo đen trái chặn đầu lộ.
+3|CK|ke|^Tượng đỏ phải lên giữa.
+3|C|phan|Hồng Soái lo nhà trước. Người làm nghề lửa bao giờ cũng quét sạch rơm rạ quanh lò rồi mới nhóm.|vong=e3 cho=1.0
+4|CK|ke|^Pháo đen phải vào giữa.
+4|C|phan|Hắc Tướng kê súng vào giữa nhà. Trẻ, khỏe, vào việc ngay. Khẩu Pháo này sẽ đi một chuyến xa, và không về.|vong=e8 cho=1.0
+5|CK|ke|^Mã đỏ trái ra.
+5|K|ke|Bễ thổi phì phò. Than chuyển từ đen sang hồng. Hồng Soái không nhìn khách, ông nhìn lửa.
+6|CK|ke|^Mã đen phải ra.
+7|CK|ke|^Pháo đỏ phải sang đứng cạnh cung.
+7|C|phan|Khẩu Pháo nép bên cung. Hãy nhìn nó một chút. Nó là thứ đầu tiên ông thợ rèn bỏ vào lửa.|vong=f3 cho=1.0
+8|CK|ke|^Xe đen phải ra lộ.
+9|CK|ke|^Mã đỏ phải ra.
+10|CK|ke|^Mã đen trái ra mép.
+10|C|phan|Con Mã này ra mép rồi ngồi luôn ở đó. Nhớ nó giúp tôi. Gần hết ván nó mới đứng dậy.|vong=a8 cho=1.0
+11|CK|ke|^Xe đỏ trái ra lộ.
+11|C|phan|Một trong hai cây búa. Cây nhỏ. Nó sẽ đứng ở cánh trái rất lâu, tưởng như không có việc gì.|vong=b1 cho=1.0
+12|CK|ke|^Xe đen trái ra lộ.
+12|C|phan|Hai bên bày quân đẹp cả. Hắc Tướng có Pháo giữa, hai Xe đã ra. Hồng Soái còn một cỗ Xe ngồi góc phải. Người trẻ nhanh hơn một chút, chuyện thường.|vong=e8,h10,b10,i1 cho=1.0
+13|CK|cao|^Pháo đỏ trái bay bốn bước, vào hàng Tốt Đen.
+13|C|phan|Một khẩu Pháo đi sâu vào nhà người, đứng trước mặt cỗ Xe đen. Chặn đường nó, và nhìn ngang cả hàng Tốt. Mắt ông già còn tinh lắm.|vong=b7,b10,g7 cho=1.0
+14|CK|ke|^Tốt đen lộ 3 lên.
+14|C|phan|Đem con Tốt ra chặn mồi lửa. Nhưng lửa gặp củi thì lại càng bén.|vong=c6,c5 cho=1.0
+15|CK|ke|^Tốt đỏ ăn, qua sông.
+16|CK|ke|^Xe đen phải lên bờ sông nhà, đuổi Tốt.|doa=h6-c6
+17|CK|cao|^Tốt đỏ rẽ ngang, nép ngay dưới Pháo nhà.
+17|C|phan|Mồi lửa cháy rồi. Con Tốt né cỗ Xe, mà né vào chỗ vừa chống cho khẩu Pháo, vừa có Xe nhà từ xa trông chừng.|cho=1.0
+17|C|phan|Hai quân dựa lưng nhau giữa nhà địch. Nước hay.|vong=b6,b7,b1 cho=1.0
+18|CK|ke|^Tốt mép đen lên, húc nó.
+19|CK|ke|^Xe đỏ phải giờ mới ra.
+19|C|phan|Cây búa lớn. Nó ra lộ 2, nhìn thẳng lên tận cỗ Pháo, tận con Mã của nhà người. Giờ thì đồ nghề đủ rồi.|vong=h1,c3,g8,g3 doa=h1-h10 cho=1.0
+20|CK|ke|^Xe đen sang lộ 6, chỉ thẳng xuống Pháo cạnh cung.|doa=f6-f3
+20|C|ke|Khẩu Pháo đỏ cạnh cung đang bị ngắm. Bạn cầm Đỏ. Bạn chạy nó, đỡ nó, hay mặc nó?|vong=f6,f3 cho=3
+21|CK|cao|^Pháo đỏ trong nhà Đen quét ngang, ăn Tốt lộ 7!|ten=Bỏ_Một_Lấy_Ba cho=1.2
+21|C|cao|Mặc nó! Khẩu kia bị ngắm thì khẩu này đi ăn. Triệu Quốc Vinh bỏ một khẩu Pháo.|vong=g7,g8,g10
+21|C|cao|Đổi lại ông được gì? Một con Tốt thôi sao? Khoan, nhìn lên phía trên con Tốt ấy đã.|vong=g7,g8,g10
+21|C|phan|Trên đầu nó là con Mã đen. Trên đầu con Mã, ở tận đáy, là con Tượng đen.|vong=g7,g8,g10,e10 cho=1.0
+21|C|phan|Mã làm ngòi, Tượng làm đích. Đích ấy lại nằm ngay cạnh cung. Hòn sắt vừa được đặt vào lửa.|vong=g7,g8,g10,e10 cho=1.0
+22|CK|cao|^Xe đen ăn luôn khẩu Pháo kia.
+22|C|phan|Ăn thì có ăn. Nhưng Hắc Tướng có một nước chắc chắn hơn, là cho con Tượng ấy bước lên trước. Có hai việc gấp, ông chọn việc ngon.|bien=21:g10i8,f1e2,f6b6 vong=f3,g10,i8 cho=2
+23|CK|ke|^Sĩ đỏ lên đuổi Xe.
+23|C|phan|Mất Pháo rồi mà không hốt hoảng. Con Sĩ bước lên một bước, mời cỗ Xe kia đi ra. Gọn như người gạt tro.|vong=e2,f3 cho=1.0
+24|CK|ke|^Xe đen rút về bờ sông.
+24|K|ke|Hắc Tướng lấy được một thứ, cầm trong tay, nhìn. Nặng đấy. Sau lưng ông, hơi nóng từ lò bắt đầu phả ra.
+25|CK|cao|^Pháo đỏ bắn qua Mã, chém Tượng, chiếu!|vong=c3,g8,g3
+25|C|cao|Cái búa nhỏ giáng xuống. Keng. Khẩu Pháo đáp xuống đáy nhà Đen, nhìn qua con Sĩ vào Tướng.|vong=g10,f10,e10
+25|C|cao|Mất một Pháo, được hai Tốt, một Tượng, và một chỗ đứng ngay trong nhà người ta.|vong=g10,f10,e10
+26|CK|ke|^Sĩ đen lên, rút ngòi.
+26|C|phan|Con Sĩ bước lên thì khẩu Pháo đáy hết chiếu. Nhớ giúp tôi con Sĩ này. Từ giờ tới cuối ván, nó sẽ lên xuống mười mấy lần.|vong=e9,g10 cho=1.0
+27|CK|ke|^Tốt đỏ lộ 8 tiến.
+27|C|phan|Con Tốt mồi lửa bước thêm một bước, vào hàng Tốt Đen. Nó làm hai cỗ Xe đen bên ấy không được yên.|vong=b7,b10 cho=1.0
+28|CK|ke|^Mã đen phải nhảy ra bờ sông.
+28|C|phan|Con Mã ra ngoài cho thoáng. Nó vừa đứng vào lộ 8, ngay trên đường của cây búa lớn.|vong=h6,h1 cho=1.0
+29|CK|ke|^Tốt đỏ lộ 3 lên.
+29|C|phan|Con Tốt bước lên bờ sông, mở chân cho con Mã phía sau. Chuẩn bị cho một cú nhảy mà lúc này nghe kể thì không ai tin.|vong=g5,g3 cho=1.0
+30|CK|cao|^Pháo đen giữa sang lộ 8, đứng sau Mã.|doa=h8-h1
+30|C|phan|Phản đòn rất khá. Khẩu Pháo mượn con Mã nhà làm ngòi, nhìn suốt xuống cỗ Xe đỏ ở đáy. Triệu Hâm Hâm đang hơn một khẩu Pháo, và chưa hề sợ.|vong=h8,h6,h1 cho=1.0
+31|CK|cao|^Mã đỏ trái nhảy vào giữa bàn.
+31|C|phan|Chưa vội cứu cỗ Xe. Ông cho con Mã thứ nhất ra giữa bàn. Khẩu Pháo đen chưa bắn ngay được, vì bắn thì mất nhiều hơn được.|vong=d5,h8,h1 cho=1.0
+32|CK|ke|^Xe đen sang, chỉ vào nó.
+32|C|ke|Cỗ Xe đỏ đang bị ngắm. Con Mã đỏ cũng đang bị ngắm. Hai thứ, một lượt đi. Bạn là Hồng Soái. Bạn cứu thứ nào?|vong=h1,d5,d6,h8 cho=3
+33|CK|cao|^Mã đỏ phải nhảy lên, đứng vào miệng Mã đen!|ten=Đút_Sắt_Vào_Lửa cho=1.2
+33|C|cao|Không cứu thứ nào. Ông đem thêm con Mã thứ hai ra cho. Con Mã này nhìn vào cỗ Xe đen.|vong=f5,d6,h6
+33|C|cao|Anh phải xử nó. Mà con Mã đen của anh ở ngay cạnh, há miệng là ăn được. Ăn đi.|vong=f5,d6,h6
+33|C|phan|Bạn nhìn con Mã đen ấy thật kỹ nhé. Nó đang làm một việc.|vong=h6,h8,h1 cho=1.0
+33|C|phan|Nó đang làm cái ngòi cho khẩu Pháo nhà. Nó mà bỏ chỗ đi ăn, thì khẩu Pháo còn bắn được ai?|vong=h6,h8,h1 cho=1.5
+34|CK|cao|^Mã đen ăn Mã đỏ.
+34|C|cao|Nó ăn! Nước phải đi là khẩu Pháo bắn ngay xuống, lấy cỗ Xe, mất gì tính sau.|bien=33:h8h1,f5d6,c8i8 vong=f5,h8,h1 cho=2
+34|C|cao|Con Mã rời chỗ, cái ngòi biến mất. Và lộ 8 bỗng thông suốt từ dưới lên trên.|bien=33:h8h1,f5d6,c8i8 vong=f5,h8,h1 cho=2
+35|CK|cao|^Xe đỏ từ đáy lao bảy bước, chém Pháo!
+35|C|cao|Người bị ngắm bắn người ngắm. Cái búa lớn đã vào lò. Từ giờ cỗ Xe này đứng trong nhà Đen, và nó không ra nữa cho tới khi xong việc.|vong=h8
+35|K|ke|Lửa bắt vào sắt. Miếng sắt từ đen chuyển sang đỏ thẫm. Hắc Tướng kéo ghế lùi ra xa một chút. Nóng.|cho=1
+36|CK|ke|^Tượng đen còn lại lên giữa, chắn hàng.
+36|C|phan|Cỗ Xe vừa vào nhà thì nhìn ngang, thấy khẩu Pháo đen cuối hàng. Con Tượng chạy ra chắn. Nó lấy thân mình làm bức vách.|vong=e8,h8,c8 cho=1.0
+37|CK|cao|^Xe đỏ ăn luôn Tượng.
+38|CK|ke|^Pháo đen sang, đứng kề mặt Xe.
+39|CK|ke|^Xe đỏ quay lại lộ 2, bỏ con Mã giữa bàn.
+39|C|phan|Lần bỏ quân thứ ba. Con Mã giữa bàn đứng đó từ nước 31, giờ ông cũng cho nốt.|vong=d5,h8,g10,b1 cho=1.0
+39|C|phan|Ông chỉ giữ lại những thứ cần cho lò rèn. Hai cỗ Xe, và khẩu Pháo ở đáy.|vong=d5,h8,g10,b1 cho=1.0
+40|CK|ke|^Xe đen ăn Mã.
+40|C|phan|Hắc Tướng nhặt được thêm một quân. Tay ông giờ đầy đồ. Người đầy tay thì khó đỡ búa.|vong=d5 cho=1.0
+41|CK|ke|^Pháo đỏ đáy dịch ra góc.
+41|C|phan|Khẩu Pháo lùi ra tận góc bàn. Xa Tướng hơn, mà lại hay hơn. Khoảng trống giữa nó với Tướng là để dành cho cây búa nhảy vào.|vong=i10,h10,e10 cho=1.0
+42|CK|cao|^Mã đen nhảy xuống, vào nhà Đỏ.
+42|C|phan|Đếm quân thì Đen hơn. Hai Xe, một Pháo, hai Mã, trước hai Xe một Pháo.|vong=d5,b10,d8,d4,a8,h8,i10 cho=1.0
+42|C|phan|Nhưng đếm mái nhà, Đen mất cả hai con Tượng, và trong nhà có hai ông khách đang đứng.|vong=d5,b10,d8,d4,a8,h8,i10 cho=1.0
+43|CK|ke|^Xe đỏ trái nhích lên.
+43|C|phan|Cây búa nhỏ nhúc nhích. Nó lên một bậc, vào hàng hai. Hàng này có con Sĩ đứng chắn ở giữa. Chưa sao. Sĩ rồi sẽ tránh.|vong=b2,e2 cho=1.0
+44|CK|ke|^Xe đen sang lộ 2, hai Xe một lộ.
+44|C|phan|Đen dồn hai cỗ Xe về một cánh, đòi ăn con Tốt mồi lửa và đuổi cây búa nhỏ.|vong=b5,b10,b7,b2 cho=1.0
+44|C|phan|Trông cũng dữ. Nhưng dồn cả về bên trái, mà nhà cháy lại ở bên phải.|vong=b5,b10,b7,b2 cho=1.0
+45|CK|ke|^Xe đỏ trái né ra mép.
+45|C|phan|Né cỗ Xe đen, bỏ luôn con Tốt mồi lửa. Nó làm xong việc rồi. Ba mươi nước cháy, đủ cho một cái lò nóng.|vong=a2,b7 cho=1.0
+46|CK|ke|^Xe đen đáy ăn Tốt.
+47|CK|cao|^Sĩ đỏ bước ra, mở hàng hai!
+47|C|phan|Một nước nhỏ rất đáng tiền. Con Sĩ tránh sang bên, và cỗ Xe ở mép trái bỗng nhìn suốt hàng hai sang tận bên phải. Cây búa thứ hai chuẩn bị đi.|vong=d3,a2,h2 doa=a2-h2 cho=1.0
+48|CK|ke|^Xe đen kia chạy về cánh phải.
+49|CK|cao|^Xe đỏ trái chạy suốt sang, hai Xe cùng một lộ!
+49|C|cao|Đủ bộ rồi. Hai cây búa xếp chung một hàng, một trên một dưới.|vong=h8,h2,i10,e10
+49|C|cao|Cái đe là cung của Hắc Tướng. Khẩu Pháo ở góc là bễ lò. Xin mời bạn bịt tai lại.|vong=h8,h2,i10,e10
+50|CK|ke|^Xe đen lùi về giữ.
+50|C|phan|Một cỗ Xe về kịp, đứng cạnh cung. Cỗ kia vẫn ở bên trái. Hai cỗ Xe của Hắc Tướng, từ đây tới cuối, không bao giờ đứng cạnh nhau nữa.|vong=f8,b7 cho=1.0
+51|CK|cao|^Xe trên lên đáy. Keng!
+52|CK|ke|^Sĩ đen lùi về che.
+53|CK|ke|^Xe ấy xuống một bước. Keng!
+54|CK|ke|^Sĩ đen lên.
+55|CK|ke|^Lại lên đáy. Keng!
+56|CK|ke|^Sĩ đen lại lùi.
+57|CK|ke|^Lại xuống. Keng!
+58|CK|ke|^Sĩ đen lại lên.
+58|C|phan|Bạn để ý khẩu Pháo ở góc không? Cỗ Xe ở đáy thì nó chiếu.|vong=i10,h9,f10,e10 cho=1.0
+58|C|phan|Cỗ Xe xuống hàng hai, thì khẩu Pháo chiếu, vì con Sĩ vừa lùi về thành cái ngòi. Một người gõ, một người đáp.|vong=i10,h9,f10,e10 cho=1.0
+59|CK|ke|^Xe trên dịch sang lộ 3, nhường chỗ.
+59|C|phan|Cây búa thứ nhất gõ bốn nhát thì lùi sang bên. Không phải mỏi. Ông nhường chỗ cho cây thứ hai vào.|vong=g9,h2 cho=1.0
+60|CK|ke|^Mã đen chạy về, muốn giúp.
+60|C|phan|Con Mã từ nhà Đỏ quay về. Nó đánh được một chuyến ra trò, nhưng chưa kịp nói câu nào thì nhà gọi.|vong=c6,e10 cho=1.0
+61|CK|cao|^Xe dưới lao tám bước lên đáy. Keng!
+61|C|cao|Cây búa thứ hai vào cuộc. Giờ thì không phải một cây lên xuống nữa.|vong=h10,g9,e10
+61|C|cao|Hai cây thay nhau. Cây này rút ra lấy đà, cây kia giáng. Sĩ đen chạy không kịp thở.|vong=h10,g9,e10
+62|CK|ke|^Sĩ đen xuống.
+63|CK|ke|^Xe lộ 2 lùi, nhường Pháo. Keng!|vong=d8,i10
+64|CK|ke|^Sĩ đen lên nữa.
+65|CK|ke|^Xe lộ 3 lên đáy. Keng!
+66|CK|ke|^Sĩ đen xuống nữa.
+67|CK|ke|^Xe lộ 3 tụt bốn bước. Keng!
+68|CK|ke|^Sĩ đen vội lên.
+69|CK|ke|^Xe lộ 3 quay lên. Keng!
+70|CK|ke|^Sĩ đen vội xuống.
+70|K|ke|Keng, keng, keng. Cả làng nghe thấy. Trẻ con chạy tới đứng ngoài cửa.
+70|K|ke|Ông già mồ hôi nhễ nhại mà mặt tỉnh như không. Năm mươi chín tuổi, tay búa chưa lạc nhịp nào.
+71|CK|cao|^Xe lộ 3 lùi hai bước, dừng đúng chỗ!
+71|C|phan|Gõ mãi để làm gì? Để tìm đúng chỗ đứng cho cỗ Xe này. Nó thử hàng hai, thử hàng giữa, rồi dừng ở đây.|vong=g8,e8 cho=1.0
+71|C|phan|Từ đây nó nhìn ngang vào trung lộ. Búa gõ là để nắn sắt, chứ không phải để nghe cho vui.|vong=g8,e8 cho=1.0
+72|CK|ke|^Con Sĩ lên lần cuối.
+73|CK|cao|^Xe lộ 2 lên đáy. Keng!
+74|CK|ke|^Xe đen phải lùi về đáy mà chắn.
+74|K|ke|Miếng sắt kêu lên một tiếng khác hẳn. Người trong nghề nghe là biết. Nó sắp chịu theo ý người.
+75|CK|cao|^Xe lộ 3 sang giữa, đứng trước mặt con Sĩ!
+75|C|phan|Cỗ Xe đen bị ghim ở đáy. Con Sĩ giữa bị nhìn. Hai cỗ Xe đỏ, một ngang một dọc, như hai lưỡi kéo.|vong=e8,h10,f10,e9 cho=1.0
+76|CK|ke|^Mã mép đen nhảy về đỡ.
+76|C|phan|Con Mã mép, ngồi yên từ nước thứ mười. Sáu mươi sáu nước nữa mới được gọi. Gọi vào đúng lúc nhà đang sập.|vong=c9,e8 cho=1.0
+77|CK|cao|^Pháo đỏ góc bắn qua Xe nhà, chém Xe đen!
+77|C|cao|Khẩu Pháo ngồi góc thổi bễ từ nước 41. Giờ nó mượn chính cây búa nhà mình làm ngòi, và lấy cỗ Xe thứ nhất.|vong=f10,h10,i10
+78|CK|ke|^Mã đen ăn lại một Xe.
+78|C|ke|Xe đổi Xe. Chưa hết đâu. Khẩu Pháo đang đứng chắn giữa cỗ Xe nhà và Tướng đen. Nó bước đi đâu thì cũng thành chiếu. Bạn cho nó bước đi đâu?|vong=f10,h10,e10 cho=3
+79|CK|cao|^Pháo đỏ rơi ba bước. Xe chiếu. Keng!
+79|C|cao|Nhìn chỗ nó đáp xuống. Cùng hàng với con Tốt giữa của Đen. Sau con Tốt ấy, tít bên trái, là cỗ Xe đen còn lại. Một búa này gõ hai miếng sắt.|vong=f7,e7,b7 doa=f7-b7
+80|CK|ke|^Sĩ đen phải về che Tướng.
+81|CK|cao|^Pháo đỏ bắn qua Tốt, chém nốt Xe kia!
+81|C|cao|Hai cỗ Xe đen, trong năm nước, một khẩu Pháo lấy hết. Khẩu Pháo ấy đi từ nhà mình từ nước 13.|vong=b7
+81|C|cao|Ăn một Tốt, một Tượng, hai Xe. Đồ nghề nhỏ nhất trong lò lại làm được nhiều việc nhất.|vong=b7
+82|CK|ke|^Tốt giữa đen lên.
+83|CK|ke|^Xe đỏ lùi ba bước, vào hàng Tốt.
+83|C|phan|Cây búa lớn cuối cùng rút ra khỏi đáy, xuống hàng Tốt. Còn đúng một nhát nữa thôi.|vong=h7,e7,e10 cho=1.0
+84|CK|ke|^Mã đen nhảy ra.
+85|CK|cao|^Xe đỏ sang giữa. Chiếu!|cho=1
+85|C|phan|Đỏ còn một Xe một Pháo. Đen còn một Pháo hai Mã, hai Sĩ đứng hai góc, trung lộ trống không. Miếng sắt đã thành hình. Triệu Hâm Hâm buông cờ.|vong=e7,b7,d8,c6,d6,e10 cho=1.0
+85|C|phan|Triệu Quốc Vinh thắng, sau bốn mươi ba hiệp.|cho=1.0
+85|C|phan|Đếm lại, ông bỏ một Pháo ở nước 21, một Mã ở nước 33, một Mã nữa ở nước 39.|cho=1.0
+85|C|phan|Mỗi lần bỏ, ông được một chỗ đứng gần Tướng đen hơn. Ông không bỏ quân cho đẹp. Ông mua đường đi.|cho=1.0
+85|K|ke|Lửa tàn. Hồng Soái nhúng miếng sắt vào nước, xèo một tiếng, rồi đưa cho Hắc Tướng.
+85|K|ke|Một con dao nhỏ, gọn, sáng. Hắc Tướng lật qua lật lại, hỏi cụ học nghề bao lâu. Ông bảo, đang học.
+85|C|phan|Mang về một điều. Khi bỏ một quân, hãy tự trả lời được câu này trước.|cho=1.0
+85|C|phan|Ba nước nữa, quân nào của mình sẽ đứng ở chỗ mà hôm nay nó chưa đứng được. Trả lời được thì bỏ.|cho=1.0
+85|K|ke|Nếu bạn ở nước 34, Mã đen của bạn có ăn con Mã kia không? Viết xuống nhé, rồi nhìn lại lộ 8 một lần nữa.
