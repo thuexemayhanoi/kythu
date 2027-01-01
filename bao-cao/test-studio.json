@@ -43,12 +43,12 @@
   "nghe_lai": 0
  },
  "skill_kiem_thu": "đạt",
- "giay": 422,
+ "giay": 484,
  "lau_nhat": {
-  "test_studio.CongQA.test_tai_hien_100_van_moi_mon": 191.2,
-  "test_studio.Kenh.test_bang_sach": 92.3,
-  "test_studio.TiengTranVaDon.test_intro": 37.5,
-  "test_studio.DoLech.test_bat_duoc_hinh_tre_hai_khung": 10.9,
-  "test_studio.LoiVaSEO.test_bo_seo_du_va_bat_loi": 8.3
+  "test_studio.CongQA.test_tai_hien_100_van_moi_mon": 216.4,
+  "test_studio.Kenh.test_bang_sach": 105.3,
+  "test_studio.TiengTranVaDon.test_intro": 39.2,
+  "test_studio.DoLech.test_bat_duoc_hinh_tre_hai_khung": 12.9,
+  "test_co_up.MonKhac.test_cung_mot_khuon": 10.6
  }
 }

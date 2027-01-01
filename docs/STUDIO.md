@@ -119,6 +119,8 @@ Sửa khoảng thời lượng ở `studio/cau-hinh/kieu.json`. Lời ngắn qu�
 31|C|phan|Đáng lẽ Đỏ nên né: ^Pháo 5 bình 7 thì còn gỡ được.|bien=30:e2c2
 ```
 
+Ghi `@bia_phu: -` thì ảnh bìa chỉ còn chữ lớn, không có dòng nhỏ.
+
 Mỗi dòng là `lượt|loại|vai|câu|chỉ dẫn`.
 
 | Cột | Ý nghĩa |
