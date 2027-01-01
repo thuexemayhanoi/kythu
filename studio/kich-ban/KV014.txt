@@ -1,0 +1,11 @@
+# HIST_IMMORTAL, Anderssen - Kieseritzky, Luân Đôn 1851, năm nước cuối. Số liệu: Stockfish 19, 200 nghìn nút mỗi thế.
+40|K|cao|Hai Xe đã mất. Giờ ông ném nốt cả Hậu!|vong=f3
+40|C|phan|Năm 1851, Anderssen cầm Trắng. Hậu đen ăn no tận góc bàn, bỏ nhà quá xa.|vong=a1
+41|CK|ke|^Mã bắt g7, chiếu! Nhát gươm mở màn.
+42|CK|ke|^Vua đen né sang d8, tưởng đã yên thân.
+43|CK|cao|^Hậu f6! Dâng Hậu giữa vòng vây!|ten=Dâng_Hậu_Đoạt_Thành
+44|CK|ke|^Mã đen chém Hậu, rồi chợt lạnh gáy.
+45|CK|cao|^Tượng e7! Chiếu hết!|ten=Ba_Mũi_Vây_Vua
+45|C|phan|Hai Mã khóa đường chạy, Tượng ra đòn cuối.|so=d5,g7,e7
+45|K|ke|Đen còn nguyên Hậu và hai Xe, mà Vua hết đường. Người đời gọi đó là ván Bất Tử.
+45|K|ke|Cho đi tất cả để thắng, bạn dám không?

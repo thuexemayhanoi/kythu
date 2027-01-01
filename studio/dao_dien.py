@@ -1,6 +1,8 @@
 """Đạo diễn thời gian (Timeline Director): ghép lời, giọng, nước đi, dấu chiến thuật, hiệu ứng, máy quay, tiếng động thành một timeline.
 
 Nguyên tắc: giọng đọc là gốc thời gian. Quân xuất phát đúng mốc ^ trong câu. Nước chưa kịp xong thì câu sau chờ, không ép giọng, không bỏ nước."""
+import hashlib
+import json
 import math
 
 from . import LoiStudio, cau_hinh, don_danh, don_the, tieng_tran
@@ -15,6 +17,11 @@ AT = cau_hinh("am-thanh")
 MANH = {"thi-quan", "xuat-sac", "chieu-het", "don-doi", "chieu-doi", "xien", "phan-sat", "sat-cuc"}
 MAU_BEN = {"co-vua": [(255, 236, 180), (170, 190, 255)], "co-tuong": [(255, 170, 90), (130, 214, 255)], "co-up": [(255, 170, 90), (130, 214, 255)]}
 LAT = {k: tuple(v) for k, v in cau_hinh("giao-dien")["lat"].items()}
+
+
+def dau_ky_pho(vans):
+    """Dấu của mọi thứ trong kỳ phổ mà hình có vẽ ra: tên người, giải, kết quả, thế đầu, từng nước. Nằm trong timeline nên sửa kỳ phổ là mảnh hình cũ và phiếu duyệt cũ hết hiệu lực."""
+    return hashlib.sha256(json.dumps([[v.id, v.mon, v.ben, v.giai, v.may, v.kq, v.loai, v.fen[0], [n.m for n in v.nuoc]] for v in vans], ensure_ascii=False).encode()).hexdigest()[:16]
 
 
 class DaoDien:
@@ -109,7 +116,7 @@ class DaoDien:
             t = t1 + NGHI[c["vai"]]
             for l in c["lenh"]:
                 if l["lenh"] == "cho": tl.setdefault("nghi_co_y", []).append([round(t1, 3), round(t + l["giay"], 3)]); [s._tieng("dat-quan", t1 + .5 + k, -12) for k in range(int(l["giay"]))]; t += l["giay"]
-        cuoi = max(tl["cau"][-1]["cuoi"] + .9, ban + .5); s._ket(cuoi); return tl
+        cuoi = max(tl["cau"][-1]["cuoi"] + .9, ban + .5); s._ket(cuoi); tl["dau_ky_pho"] = dau_ky_pho(s.vans); return tl
 
     def _cho_som(s, c, g, i):
         """Câu mới được cất lên trước khi nước cũ xong bao lâu: tối đa tới mốc đi quân đầu tiên của nó."""

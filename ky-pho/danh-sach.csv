@@ -36,7 +36,7 @@ HD029,co-tuong,Nguyễn Minh Nhật Quang,Lại Lý Huynh,2019,Giải vô địc
 HD030,co-tuong,Từ Thiên Hồng,Hứa Ngân Xuyên,1993,Cúp Ngũ Dương lần 14,0-1,76,,https://github.com/zhengguozi/qp-corpus
 HD031,co-tuong,Vương Thiên Nhất,Trịnh Duy Đồng,2016,Giải cá nhân toàn quốc Trung Quốc 2016,1-0,75,,https://github.com/zhengguozi/qp-corpus
 HD032,co-tuong,Cát Chấn Y,Doãn Thăng,2025,"Giải vô địch thế giới lần 19, Thượng Hải",0-1,68,,https://www.xiangqiqipu.com/Category/View-44070.html
-HD033,co-tuong,Nguyễn Minh Nhật Quang,Lại Lý Huynh,2012,Giải mời tại Việt Nam 2012 (kho ghi 川丽婵杯),0-1,62,,https://github.com/zhengguozi/qp-corpus
+HD033,co-tuong,Nguyễn Minh Nhật Quang,Lại Lý Huynh,2012,Giải mời tại Việt Nam 2012,0-1,62,,https://github.com/zhengguozi/qp-corpus
 HD034,co-tuong,Hồng Trí,Uông Dương,2006,Giải đại sư thế giới MMI lần 2,0-1,110,,https://github.com/zhengguozi/qp-corpus
 HD035,co-tuong,Hứa Ngân Xuyên,Lữ Khâm,2005,Giải xếp hạng siêu cấp Kỳ Thanh 2004–2005,0-1,86,,https://github.com/zhengguozi/qp-corpus
 HD036,co-tuong,Trịnh Duy Đồng,Triệu Hâm Hâm,2015,Giải cá nhân toàn quốc Trung Quốc 2015,1-0,89,,https://github.com/zhengguozi/qp-corpus
@@ -104,10 +104,10 @@ HD097,co-tuong,Thân Bằng,Triệu Hâm Hâm,2013,Giải cá nhân toàn quốc
 HD098,co-tuong,Uông Dương,Hứa Ngân Xuyên,2021,Cúp Bích Quế Viên lần 10,0-1,96,,https://www.xiangqiqipu.com/Category/View-31844.html
 HD099,co-tuong,Uông Dương Bắc,Vương Thiên Nhất,2013,"Đại hội trí tuệ tinh anh thế giới lần 3, Bắc Kinh",0-1,118,,https://github.com/zhengguozi/qp-corpus
 HD100,co-tuong,Phan Huy Hoàng,Trình Vũ Đông,2026,Cúp Phương Trang lần 8,0-1,78,,https://www.xiangqiqipu.com/Category/View-82708.html
-LD01,co-tuong,Lâm Dịch Tiên,Vương Hạo Nhiên,,"Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",1-0,39,có,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54471/ https://m.xqdao.com/qipu/show/68151/
-LD02,co-tuong,Thẩm Văn Huỳnh,Lâm Dịch Tiên,,"Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",0-1,50,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54508/ https://m.xqdao.com/qipu/show/68107/
+LD01,co-tuong,Lâm Dịch Tiên,Vương Hạo Nhiên,,Đối cục danh gia cận đại,1-0,39,có,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54471/ https://m.xqdao.com/qipu/show/68151/
+LD02,co-tuong,Thẩm Văn Huỳnh,Lâm Dịch Tiên,,Đối cục danh gia cận đại,0-1,50,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54508/ https://m.xqdao.com/qipu/show/68107/
 LD03,co-tuong,Liên Học Chính,Lâm Dịch Tiên,1950,Ván năm 1950 ở Thượng Hải (kỳ phổ xqdao ghi là trận cờ từ thiện quyên áo ấm),0-1,82,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/31507/
-LD04,co-tuong,Lâm Dịch Tiên,Lý Khánh Toàn,,"Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",0-1,124,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54463/
+LD04,co-tuong,Lâm Dịch Tiên,Lý Khánh Toàn,,Đối cục danh gia cận đại,0-1,124,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54463/
 TH01,co-tuong,Dương Quan Lân,Hồ Vinh Hoa,1960,Giải cá nhân toàn quốc Trung Quốc năm 1960,0-1,152,,https://www.xqipu.com/qipu/1da318a5-f42d-432f-959a-44c2977c6e87 https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.bilibili.com/opus/715731818739925063
 TH02,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1962,Ván giao hữu năm 1962,0-1,56,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12571.html
 TH03,co-tuong,Vương Gia Lương,Dương Quan Lân,1956,Giải cá nhân toàn quốc Trung Quốc năm 1956,1-0,147,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xqipu.com/qipu/3ea0a91c-1cce-428d-954e-841a1617ff3a

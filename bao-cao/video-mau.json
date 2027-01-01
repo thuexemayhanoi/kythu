@@ -26,11 +26,11 @@
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
   ],
   "giay_dung_hinh": 0.2,
-  "tong_giay": 35.6,
+  "tong_giay": 41.9,
   "mb": 12.9,
   "lufs": -14.0,
   "dinh_dbtp": -1.6,
-  "van_tay": "4c34aa50855612bd"
+  "van_tay": "6576f6a5d7c89db3"
  },
  {
   "ma": "AMS1889_LASBAU_shorts-50-59_ngang",
@@ -59,11 +59,11 @@
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
   ],
   "giay_dung_hinh": 0.2,
-  "tong_giay": 41.0,
+  "tong_giay": 50.9,
   "mb": 12.0,
   "lufs": -14.0,
   "dinh_dbtp": -1.6,
-  "van_tay": "a6062975d89e5dd5"
+  "van_tay": "bc2fcfca257cc96d"
  },
  {
   "ma": "KT003_shorts-30-45_doc",
@@ -95,11 +95,85 @@
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
   ],
   "giay_dung_hinh": 0.1,
-  "tong_giay": 16.5,
+  "tong_giay": 19.3,
   "mb": 10.0,
   "lufs": -14.1,
   "dinh_dbtp": -1.6,
-  "van_tay": "dc8001317718e54c"
+  "van_tay": "ef0108f7f7e66347"
+ },
+ {
+  "ma": "KT029_shorts-30-45_doc",
+  "mon": "co-tuong",
+  "kho": "doc",
+  "giay": 30.8333,
+  "fps": 30,
+  "diem": 95.3,
+  "trang_thai": "PASS",
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "13.5/15",
+   "Chuyển động": "11.5/12",
+   "Camera và hiệu ứng": "7.5/8",
+   "Phân tích chiến thuật": "9/10",
+   "Lời bình": "8.8/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [
+   "Mức phân tích: 2/3, standard",
+   "Đúng chuyên môn, không bịa nước: 3.6/4, 9/10, thước máy của skill",
+   "Kể chuyện: 2.7/3, 9/10, thước máy của skill",
+   "Kịch tính bám diễn biến: 2.46/3, 8.2/10, thước máy của skill",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 4.5/6",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 3.5/4",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
+  ],
+  "giay_dung_hinh": 0.2,
+  "tong_giay": 19.5,
+  "mb": 10.0,
+  "lufs": -14.2,
+  "dinh_dbtp": -1.6,
+  "van_tay": "02f37abaadfc0882"
+ },
+ {
+  "ma": "KT029_shorts-30-45_ngang",
+  "mon": "co-tuong",
+  "kho": "ngang",
+  "giay": 30.8333,
+  "fps": 30,
+  "diem": 96.3,
+  "trang_thai": "PASS",
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "14.5/15",
+   "Chuyển động": "11.5/12",
+   "Camera và hiệu ứng": "7.5/8",
+   "Phân tích chiến thuật": "9/10",
+   "Lời bình": "8.8/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [
+   "Mức phân tích: 2/3, standard",
+   "Đúng chuyên môn, không bịa nước: 3.6/4, 9/10, thước máy của skill",
+   "Kể chuyện: 2.7/3, 9/10, thước máy của skill",
+   "Kịch tính bám diễn biến: 2.46/3, 8.2/10, thước máy của skill",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 5.5/6",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 3.5/4",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
+  ],
+  "giay_dung_hinh": 0.2,
+  "tong_giay": 23.1,
+  "mb": 10.4,
+  "lufs": -14.2,
+  "dinh_dbtp": -1.6,
+  "van_tay": "4d6c441cdb173ffb"
  },
  {
   "ma": "KU001_shorts-50-59_doc",
@@ -131,11 +205,85 @@
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
   ],
   "giay_dung_hinh": 0.2,
-  "tong_giay": 23.0,
+  "tong_giay": 26.8,
   "mb": 17.5,
   "lufs": -14.1,
   "dinh_dbtp": -1.6,
-  "van_tay": "42f8c8cf3bc75d8c"
+  "van_tay": "66f895005311db98"
+ },
+ {
+  "ma": "KU021_shorts-30-45_doc",
+  "mon": "co-up",
+  "kho": "doc",
+  "giay": 31.0,
+  "fps": 30,
+  "diem": 95.2,
+  "trang_thai": "PASS",
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "13.5/15",
+   "Chuyển động": "11.5/12",
+   "Camera và hiệu ứng": "7.5/8",
+   "Phân tích chiến thuật": "9/10",
+   "Lời bình": "8.7/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [
+   "Mức phân tích: 2/3, standard",
+   "Đúng chuyên môn, không bịa nước: 3.2/4, 8/10, thước máy của skill",
+   "Kể chuyện: 2.7/3, 9/10, thước máy của skill",
+   "Kịch tính bám diễn biến: 2.76/3, 9.2/10, thước máy của skill",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 4.5/6",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 3.5/4",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
+  ],
+  "giay_dung_hinh": 0.1,
+  "tong_giay": 22.0,
+  "mb": 10.6,
+  "lufs": -14.1,
+  "dinh_dbtp": -1.6,
+  "van_tay": "11873ad5f84a3952"
+ },
+ {
+  "ma": "KU021_shorts-30-45_ngang",
+  "mon": "co-up",
+  "kho": "ngang",
+  "giay": 31.0,
+  "fps": 30,
+  "diem": 96.2,
+  "trang_thai": "PASS",
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "14.5/15",
+   "Chuyển động": "11.5/12",
+   "Camera và hiệu ứng": "7.5/8",
+   "Phân tích chiến thuật": "9/10",
+   "Lời bình": "8.7/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [
+   "Mức phân tích: 2/3, standard",
+   "Đúng chuyên môn, không bịa nước: 3.2/4, 8/10, thước máy của skill",
+   "Kể chuyện: 2.7/3, 9/10, thước máy của skill",
+   "Kịch tính bám diễn biến: 2.76/3, 9.2/10, thước máy của skill",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 5.5/6",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 3.5/4",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
+  ],
+  "giay_dung_hinh": 0.2,
+  "tong_giay": 26.1,
+  "mb": 11.0,
+  "lufs": -14.1,
+  "dinh_dbtp": -1.6,
+  "van_tay": "11c889238cf38c26"
  },
  {
   "ma": "KV002_shorts-30-45_doc",
@@ -167,11 +315,85 @@
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
   ],
   "giay_dung_hinh": 0.1,
-  "tong_giay": 20.6,
+  "tong_giay": 24.4,
   "mb": 8.3,
   "lufs": -14.1,
   "dinh_dbtp": -1.6,
-  "van_tay": "1fd65d7d2b1e4106"
+  "van_tay": "ca4234a48df1ea25"
+ },
+ {
+  "ma": "KV014_shorts-30-45_doc",
+  "mon": "co-vua",
+  "kho": "doc",
+  "giay": 30.2,
+  "fps": 30,
+  "diem": 95.6,
+  "trang_thai": "PASS",
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "13.5/15",
+   "Chuyển động": "11.5/12",
+   "Camera và hiệu ứng": "7.5/8",
+   "Phân tích chiến thuật": "9/10",
+   "Lời bình": "9.1/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [
+   "Mức phân tích: 2/3, standard",
+   "Đúng chuyên môn, không bịa nước: 3.6/4, 9/10, thước máy của skill",
+   "Kể chuyện: 2.7/3, 9/10, thước máy của skill",
+   "Kịch tính bám diễn biến: 2.76/3, 9.2/10, thước máy của skill",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 4.5/6",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 3.5/4",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
+  ],
+  "giay_dung_hinh": 0.1,
+  "tong_giay": 23.5,
+  "mb": 7.3,
+  "lufs": -14.1,
+  "dinh_dbtp": -1.6,
+  "van_tay": "6759634cb7f7ed56"
+ },
+ {
+  "ma": "KV014_shorts-30-45_ngang",
+  "mon": "co-vua",
+  "kho": "ngang",
+  "giay": 30.2,
+  "fps": 30,
+  "diem": 96.6,
+  "trang_thai": "PASS",
+  "hold": "",
+  "theo_muc": {
+   "Đúng luật và trạng thái bàn cờ": "20/20",
+   "Thiết kế bàn và quân": "14.5/15",
+   "Chuyển động": "11.5/12",
+   "Camera và hiệu ứng": "7.5/8",
+   "Phân tích chiến thuật": "9/10",
+   "Lời bình": "9.1/10",
+   "Giọng đọc": "8/8",
+   "Đồng bộ hình tiếng": "7/7",
+   "Âm thanh": "5/5",
+   "Kỹ thuật xuất video": "5/5"
+  },
+  "mat_diem": [
+   "Mức phân tích: 2/3, standard",
+   "Đúng chuyên môn, không bịa nước: 3.6/4, 9/10, thước máy của skill",
+   "Kể chuyện: 2.7/3, 9/10, thước máy của skill",
+   "Kịch tính bám diễn biến: 2.76/3, 9.2/10, thước máy của skill",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 5.5/6",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 3.5/4",
+   "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
+  ],
+  "giay_dung_hinh": 0.1,
+  "tong_giay": 26.1,
+  "mb": 6.9,
+  "lufs": -14.1,
+  "dinh_dbtp": -1.6,
+  "van_tay": "62542e64f6041051"
  },
  {
   "ma": "TH02_shorts-50-59_doc",
@@ -201,11 +423,11 @@
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
   ],
   "giay_dung_hinh": 0.2,
-  "tong_giay": 27.8,
+  "tong_giay": 34.9,
   "mb": 18.2,
   "lufs": -14.2,
   "dinh_dbtp": -1.6,
-  "van_tay": "f1a8c479d6975acd"
+  "van_tay": "bd5fc8d9f12f1a58"
  },
  {
   "ma": "TH02_shorts-50-59_ngang",
@@ -234,12 +456,12 @@
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 3.5/4",
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
   ],
-  "giay_dung_hinh": 0.2,
-  "tong_giay": 32.7,
+  "giay_dung_hinh": 0.3,
+  "tong_giay": 40.5,
   "mb": 18.7,
   "lufs": -14.2,
   "dinh_dbtp": -1.6,
-  "van_tay": "f991bfa41cdf8ffb"
+  "van_tay": "445a9c8d6b67f5ab"
  },
  {
   "ma": "UP504_shorts-50-59_doc",
@@ -268,11 +490,11 @@
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
   ],
   "giay_dung_hinh": 0.2,
-  "tong_giay": 33.1,
+  "tong_giay": 41.9,
   "mb": 17.5,
   "lufs": -14.1,
   "dinh_dbtp": -1.6,
-  "van_tay": "dc81c950c344324d"
+  "van_tay": "6ea844fbe8f52206"
  },
  {
   "ma": "UP504_shorts-50-59_ngang",
@@ -300,11 +522,11 @@
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 3.5/4",
    "Duyệt bằng mắt, Claude, máy xem khung hình, chưa có người xem: 2.5/3"
   ],
-  "giay_dung_hinh": 0.2,
-  "tong_giay": 41.5,
+  "giay_dung_hinh": 0.3,
+  "tong_giay": 51.0,
   "mb": 18.1,
   "lufs": -14.1,
   "dinh_dbtp": -1.6,
-  "van_tay": "7665ded482160d5f"
+  "van_tay": "4fcffaa0461d8c0d"
  }
 ]

@@ -32,14 +32,20 @@ Máy này tự ép x264 sang 'veryfast, crf 15', nên dung lượng và tốc đ
 
 | Video | Dựng hình | Cả dây chuyền |
 |---|---|---|
-| Cờ vua dọc | 0.2 giây | 36 giây |
-| Cờ vua ngang | 0.2 giây | 41 giây |
-| Cờ tướng dọc | 0.1 giây | 16 giây |
-| Cờ úp dọc | 0.2 giây | 23 giây |
-| Cờ vua dọc | 0.1 giây | 21 giây |
-| Cờ tướng dọc | 0.2 giây | 28 giây |
-| Cờ tướng ngang | 0.2 giây | 33 giây |
-| Cờ úp dọc | 0.2 giây | 33 giây |
-| Cờ úp ngang | 0.2 giây | 42 giây |
+| Cờ vua dọc | 0.2 giây | 42 giây |
+| Cờ vua ngang | 0.2 giây | 51 giây |
+| Cờ tướng dọc | 0.1 giây | 19 giây |
+| Cờ tướng dọc | 0.2 giây | 20 giây |
+| Cờ tướng ngang | 0.2 giây | 23 giây |
+| Cờ úp dọc | 0.2 giây | 27 giây |
+| Cờ úp dọc | 0.1 giây | 22 giây |
+| Cờ úp ngang | 0.2 giây | 26 giây |
+| Cờ vua dọc | 0.1 giây | 24 giây |
+| Cờ vua dọc | 0.1 giây | 24 giây |
+| Cờ vua ngang | 0.1 giây | 26 giây |
+| Cờ tướng dọc | 0.2 giây | 35 giây |
+| Cờ tướng ngang | 0.3 giây | 40 giây |
+| Cờ úp dọc | 0.2 giây | 42 giây |
+| Cờ úp ngang | 0.3 giây | 51 giây |
 
 Số này là khi phân tích engine và giọng đọc đã có trong cache. Làm lần đầu trên GitHub, một video cờ tướng một phút mất 234 giây, trong đó phân tích mức `deep` 120 giây và đọc giọng 22 giây.

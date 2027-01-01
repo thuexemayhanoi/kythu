@@ -1,0 +1,11 @@
+# LD01, Lâm Dịch Tiên - Vương Hạo Nhiên, năm nước cuối. Kỳ phổ không ghi năm, giải, nơi đấu. Số liệu: Fairy-Stockfish, 200 nghìn nút mỗi thế.
+34|K|cao|Năm nước nữa, cung Tướng này sẽ sập!|vong=e10
+34|C|phan|Lâm Dịch Tiên cầm Đỏ. Hai Xe chồng một lộ, hai Pháo dồn trung lộ.|vong=f3,f2,e4,e3
+35|CK|cao|^Pháo sau tiến 5! Nổ tung Tượng đen, chiếu thẳng mặt Tướng!|ten=Pháo_Nổ_Cửa_Cung
+36|CK|ke|^Mã đen nhảy lên chém Pháo. Cửa nhà bỏ trống!
+37|CK|ke|^Mã đỏ xông vào chém Mã, lấy thân mình mở đường.|doa=f3-f10
+38|CK|ke|^Tượng đen ăn nốt Mã đỏ. Hắc Tướng tưởng đã thoát.
+39|CK|cao|^Xe trước tiến 7! Một đường gươm xuyên thẳng vào cung. Chiếu bí!|ten=Nhất_Kiếm_Xuyên_Cung
+39|C|phan|Sĩ giữa không dám bắt Xe. Nó rời chỗ là Pháo đỏ nổ ngay.|doa=e4-e10
+39|C|phan|Mới hiệp 20, ván cờ đã hạ màn.
+39|K|ke|Bỏ Pháo, bỏ Mã, đổi lấy một nhát gươm. Bạn dám không?

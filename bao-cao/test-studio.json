@@ -1,20 +1,18 @@
 {
- "tong": 125,
- "dat": 124,
- "hong": [
-  "test_studio.LoiVaSEO.test_ba_kich_ban_mau_doc_duoc"
- ],
+ "tong": 126,
+ "dat": 126,
+ "hong": [],
  "bo_qua": [],
  "theo_tep": {
   "test_co_up": 19,
-  "test_studio": 106
+  "test_studio": 107
  },
  "theo_module": {
   "bang": 4,
   "mo_dau": 3,
   "am_thanh": 6,
   "may_quay": 3,
-  "dao_dien": 2,
+  "dao_dien": 3,
   "seo": 4,
   "hud": 0,
   "hieu_ung": 2,
@@ -30,7 +28,7 @@
   "tu_soan": 1,
   "loat": 9,
   "tai_san": 0,
-  "dung_hinh": 9,
+  "dung_hinh": 10,
   "__main__": 0,
   "tieng_tran": 4,
   "chuyen_dong": 2,
@@ -44,12 +42,12 @@
   "nghe_lai": 0
  },
  "skill_kiem_thu": "đạt",
- "giay": 337,
+ "giay": 489,
  "lau_nhat": {
-  "test_studio.CongQA.test_tai_hien_100_van_moi_mon": 133.5,
-  "test_studio.Kenh.test_bang_sach": 89.7,
-  "test_studio.TiengTranVaDon.test_intro": 35.0,
-  "test_studio.DoLech.test_bat_duoc_hinh_tre_hai_khung": 8.8,
-  "test_studio.Hinh.test_doc_nguoc_ban_ca_ba_mon_hai_kho": 7.8
+  "test_studio.CongQA.test_tai_hien_100_van_moi_mon": 195.9,
+  "test_studio.Kenh.test_bang_sach": 136.9,
+  "test_studio.TiengTranVaDon.test_intro": 51.9,
+  "test_studio.Hinh.test_doc_nguoc_ban_ca_ba_mon_hai_kho": 11.5,
+  "test_studio.DoLech.test_bat_duoc_hinh_tre_hai_khung": 11.1
  }
 }
