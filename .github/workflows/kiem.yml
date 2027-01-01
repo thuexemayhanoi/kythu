@@ -1,7 +1,7 @@
 # Kiểm mỗi lần sửa mã: luật cờ úp, che giấu quân úp, định dạng, skill bình luận, và toàn bộ studio (dựng khung thật rồi đọc ngược bàn cờ).
 name: kiem
 on:
-  push: { paths: ["dau_truong/**", "tests/**", "skills/**", "engine/co-up/**", "engine/co-tuong/**", "ky-pho/co-tuong-giai/**", "kenh/**", "studio/**", "ban-co/**", "giong/**", ".github/workflows/kiem.yml"] }
+  push: { paths: ["dau_truong/**", "tests/**", "skills/**", "engine/co-up/**", "engine/co-tuong/**", "ky-pho/co-tuong-giai/**", "kenh/**", "studio/**", "ban-co/**", "giong/**", ".github/workflows/kiem.yml", "!studio/kich-ban/**", "!studio/duyet/**", "!kenh/seo/**", "!kenh/*.xlsx", "!studio/yeu-cau.json"] }
   pull_request: {}
 permissions: { contents: read }
 jobs:

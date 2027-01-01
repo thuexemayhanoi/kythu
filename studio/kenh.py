@@ -10,6 +10,7 @@
 
 Cột và quy ước: docs/LENH-KENH.md. Tình trạng không ghi tay: suy từ kịch bản, phiếu duyệt hình và cột link."""
 import csv
+import json
 import re
 from functools import lru_cache
 from pathlib import Path
