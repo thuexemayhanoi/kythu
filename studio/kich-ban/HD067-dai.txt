@@ -116,8 +116,8 @@
 77|CK|ke|^Pháo đỏ đáy về lại lộ 4.
 77|C|phan|Cùng lộ với cỗ Xe đang đứng bên con Sĩ. Xe ở trên, Pháo ở dưới, tám bước chân ở giữa không có ai.|vong=f1,f9 cho=1.0
 78|CK|cao|^Tượng đen giữa nhảy ra bờ sông!
-78|C|cao|Nước rất hay, ngay giữa lúc bị ép. Con Tượng bước ra, trung lộ thông suốt, cỗ Xe giữa của Đen bỗng nhìn được từ đầu tới cuối.|vong=g6,e7
-78|C|cao|Nhớ con Tượng ấy đang đứng ở đâu. Chính nó là mâm cỗ.|vong=g6,e7
+78|C|cao|Nước rất hay, ngay giữa lúc bị ép. Con Tượng nãy giờ cản chân con Mã nhà. Nó bước đi, con Mã với tới ngay cỗ Xe đỏ bên con Sĩ.|vong=g6,d8,f9
+78|C|cao|Nhớ con Tượng ấy đang đứng ở đâu. Chính nó là mâm cỗ.|vong=g6
 79|CK|ke|^Xe đỏ hàng hai lùi ba bước, liếc sang nó.|doa=f6-g6
 79|C|phan|Khách quay người, và khách nhìn thấy mâm cỗ rồi. Cùng một hàng ngang, cách nhau đúng một bước. Bạn nghĩ con Tượng này có ai trông không?|vong=f6,g6 cho=1.5
 80|CK|ke|^Mã đen nhảy lên giữa, đứng chen vào.
