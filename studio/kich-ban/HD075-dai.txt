@@ -1,0 +1,159 @@
+# nguồn: kỳ phổ ky-pho/co-tuong/HD075.json, một kho (dpxq ván 27881, qp-corpus). Cúp Bích Quế Viên lần 7, 3/12/2018. Kỷ luật: Trịnh Duy Đồng cấm thi đấu suốt đời (công bố 12/1/2025), Từ Siêu cấm thi đấu suốt đời (công bố 13/4/2026). Phân tích: hội đồng engine mức deep.
+@tieu_de: Bỏ Cửa Đuổi Ngựa
+@bia: BỎ CỬA | ĐUỔI NGỰA
+@bia_luot: 46
+@bia_phu: -
+@seo_tieu_de: Bỏ cửa nhà đi đuổi con MÃ, 6 hiệp sau trả giá: Trịnh Duy Đồng gặp Từ Siêu 2018 | Cờ tướng hay
+@tu_khoa: cờ tướng trịnh duy đồng từ siêu 2018
+0|K|cao|Đêm ấy có người gác cổng rất giỏi. Ông đứng đó thì không ai dám vào.
+0|K|cao|Rồi một con ngựa chạy qua trước mặt. Ông nhìn theo. Ông bước theo. Cái cổng còn lại một mình.|cho=1
+0|C|phan|Ngày 3 tháng 12 năm 2018, Cúp Bích Quế Viên lần thứ 7. Cầm Đỏ là Trịnh Duy Đồng. Cầm Đen là Từ Siêu.|cho=1.0
+0|C|phan|Một câu bối cảnh. Những năm sau, cả hai kỳ thủ này đều bị cấm thi đấu suốt đời, còn ở đây ta chỉ bàn nước cờ của năm 2018.|cho=1.0
+0|C|phan|Kỳ phổ ván này chỉ có ở một kho, tôi nói trước với bạn.|cho=1.0
+0|C|phan|Hai mươi chín hiệp. Nửa ván đầu, bên Đen nắm phần hơn. Có lúc Đỏ bị đánh tới tận đáy nhà. Người gác cổng tôi vừa kể, là một cỗ Xe đen.|cho=1.0
+0|K|ke|Trời không trăng. Hồng Soái đứng dưới gốc cây, nghe tiếng chó sủa xa xa. Hắc Tướng cài then, soi đèn, rồi cài thêm một lần nữa. Hai bên đều thức.|cho=1
+1|CK|ke|^Tốt đỏ lộ 7 bước lên.
+1|C|phan|Một nước thăm dò, như người đi đêm khẽ hắng giọng. Xem bên trong có ai lên tiếng không, và lên tiếng kiểu gì.|vong=c5,a1,i1,a10 cho=1.0
+2|CK|ke|^Pháo đen trái sang chặn đầu lộ.
+2|C|phan|Có người. Khẩu Pháo đứng sau con Tốt nhà, nhìn thẳng vào con Tốt đỏ vừa lên. Câu trả lời rất nhanh và khá gắt.|vong=c8,c7,c5 cho=1.0
+3|CK|ke|^Pháo đỏ phải vào giữa.
+3|C|phan|Vừa hắng giọng xong đã kê súng vào giữa. Đường lối có vẻ hiền mà không hiền. Nòng Pháo nhìn vào con Tốt giữa của Đen.|vong=e3,e7 cho=1.0
+4|CK|ke|^Tượng đen trái lên giữa.
+4|C|phan|Đen lên Tượng đỡ trung lộ. Nhưng con Tượng này từ cánh trái mà lên. Cánh trái mỏng đi một người từ nước thứ tư. Ghi vào sổ giúp tôi.|vong=e8,c10 cho=1.0
+5|CK|ke|^Sĩ đỏ khép cung.
+5|C|phan|Khép cửa từ nước thứ năm. Người này đi đêm mà vẫn nhớ khóa nhà mình trước. Con Sĩ ấy về sau sẽ có lúc vô tình làm ngòi cho người ta.|vong=e2 cho=1.0
+6|CK|ke|^Mã đen trái bước lên, đứng ngay cửa cung.
+6|C|phan|Chỗ đứng hơi lạ. Con Mã không ra ngoài sân mà đứng nép bên trong. Nó sẽ đi vòng phía trong nhà, rồi xuất hiện ở một chỗ không ai ngờ.|vong=d9 cho=1.0
+7|CK|ke|^Pháo đỏ trái sang đứng cạnh cung.
+7|C|phan|Đối diện con Mã cửa cung. Anh để Mã ở cửa, tôi để Pháo ở cửa. Cửa nhà ai cũng có người đứng.|vong=d3,d9 cho=1.0
+8|CK|ke|^Xe đen trái ra lộ.
+8|C|phan|Cỗ Xe ra lộ 2. Lộ ấy chính là cái cổng của câu chuyện. Hôm nay nó đi, ở, rồi về, đều quanh quẩn một lộ này.|vong=b10 doa=b10-b1 cho=1.0
+9|CK|ke|^Mã đỏ trái ra.
+9|C|phan|Hai khẩu Pháo đỏ đứng kề nhau, con Mã ra đứng bên cạnh. Ba quân nối thành một hàng, che được cho nhau. Nước này nhẹ mà chuẩn.|vong=c3,d3,e3 cho=1.0
+10|CK|ke|^Tốt đen lộ 7 lên.
+10|K|ke|Chó thôi sủa. Im lặng một lúc lâu. Người đi đêm nào cũng biết, lúc chó thôi sủa mới là lúc phải cẩn thận.
+11|CK|ke|^Mã đỏ phải ra.
+11|K|ke|Trong nhà có tiếng kéo ghế. Ngoài sân có tiếng lá khô. Hai bên lắng nghe nhau, đoán xem người kia đang đứng ở phòng nào.
+12|CK|ke|^Pháo đen phải sang đứng sau Tốt.
+12|C|phan|Con Tốt phía trước, khẩu Pháo phía sau, cùng nhìn xuống một con Tốt đỏ. Bài mượn ngòi cổ điển. Ai học cờ tuần đầu cũng được dạy.|vong=g8,g6,g4 cho=1.0
+13|CK|ke|^Tốt mép đỏ lên.
+13|C|phan|Chậm một nhịp. Khẩu Pháo đen bên phải đã lên đạn, nhìn suốt xuống con Tốt đỏ bên ấy. Hồng Soái thì đi lo chuyện ở mép trái.|vong=g8,g6,g4 cho=1.0
+14|CK|cao|^Pháo đen bắn qua Tốt nhà, ăn Tốt đỏ.
+14|C|phan|Món đầu tiên về tay Hắc Tướng. Khẩu Pháo đậu luôn ở hàng Tốt của Đỏ, ngay trên đầu con Mã.|vong=g4,g3 cho=1.0
+14|C|phan|Ban đêm mà có người ngồi trên mái nhà mình, thì khó ngủ.|vong=g4,g3 cho=1.0
+15|CK|ke|^Mã đỏ trái nhảy lên giữa bàn.
+15|C|phan|Con ngựa của câu chuyện đây. Từ giờ bạn để mắt tới nó. Nó sẽ đứng ở chỗ này rất lâu, rồi chạy qua trước mặt người gác cổng.|vong=d5 cho=1.0
+16|CK|ke|^Xe đen góc phải nhích lên.
+16|C|phan|Cỗ Xe thứ hai không ra theo lộ của mình mà leo lên hàng hai. Nó muốn đi được cả hai cánh. Mười mấy nước nữa bạn sẽ thấy cái lợi.|vong=i9 cho=1.0
+17|CK|ke|^Pháo đỏ cạnh cung lùi về đáy.
+17|C|phan|Khẩu Pháo lùi xuống ngồi cạnh Soái. Ở đó nó làm được một việc thầm lặng. Nó bịt hàng đáy. Lúc nó đứng dậy là lúc có chuyện.|vong=d1,e1 cho=1.0
+18|CK|ke|^Xe đen ấy bước sang, vào lộ 8.
+19|CK|ke|^Pháo đỏ giữa sang đứng trên đầu bạn.
+19|C|phan|Hai khẩu Pháo cùng một lộ, một ở đáy, một ở trên, phía trước còn con Mã. Ba quân đỏ xếp hàng dọc. Một mũi tên, chưa biết bắn đi đâu.|vong=d1,d3,d5 cho=1.0
+20|CK|ke|^Mã đen cửa cung vòng ra cánh phải.
+20|C|phan|Đúng như tôi nói, con Mã đi lối trong nhà mà sang. Nhưng nó đi rồi thì cánh trái lại mỏng thêm một người nữa. Dòng thứ hai trong sổ.|vong=f8,b10 cho=1.0
+21|CK|ke|^Tượng đỏ lên giữa.
+21|C|phan|Con Tượng lên chặn trung lộ, che cho Soái. Nhà Đỏ có Sĩ, có Tượng, tạm yên. Nhưng đáy nhà thì mỏng dần.|vong=e3 cho=1.0
+22|CK|ke|^Tốt đen lộ 7 qua sông.
+22|C|phan|Con Tốt này qua sông là để bị ăn. Đổi lại con Tượng đỏ phải rời giữa nhà mà ra ngoài. Một đồng mua một cánh cửa hé.|vong=g5,e3 cho=1.0
+23|CK|ke|^Tượng đỏ nhảy ra ăn.
+23|C|phan|Đòi lại được một con Tốt. Con Tượng ra đứng ngoài bờ sông. Nhà Đỏ hơi thoáng, mà thoáng ban đêm thì lạnh.|vong=g5 cho=1.0
+24|CK|cao|^Pháo đen trái bắn qua Tốt, ăn Tốt ở bờ sông.
+24|C|phan|Thêm một món nữa. Đen hơn Tốt, lại có hai khẩu Pháo ở bên đất Đỏ.|vong=c5,g4,b10 cho=1.0
+24|C|phan|Nhưng khẩu này vừa rời cánh trái. Dòng thứ ba trong sổ, cánh ấy giờ chỉ còn một cỗ Xe.|vong=c5,g4,b10 cho=1.0
+25|CK|ke|^Tượng đỏ còn lại lên giữa.
+25|C|phan|Con Tượng bên trái bước lên lấp chỗ bạn. Kín ở giữa, nhưng hàng đáy bên trái từ nay trống. Cái cổng thành hình từ đây, chưa ai để ý.|vong=e3,c1,b1 cho=1.0
+26|CK|ke|^Pháo đen tránh, lọt xuống một bước.
+27|CK|ke|^Xe đỏ góc phải nhích lên.
+27|C|phan|Cỗ Xe ngồi góc từ đầu, giờ mới nhúc nhích. Nhích lên đúng vào hàng hai. Nó không biết là hàng ấy sắp có người ghé.|vong=i2 cho=1.0
+28|CK|cao|^Pháo đen ấy luồn sâu thêm hai bước, sát đáy nhà Đỏ!|doa=c2-i2
+28|C|phan|Khẩu Pháo đi một mạch từ nhà mình xuống tận hàng hai nhà người.|vong=c2,e2,i2 cho=1.0
+28|C|phan|Nó mượn con Sĩ đỏ làm ngòi, nhìn ngang sang cỗ Xe đỏ vừa nhích lên. Một bóng đen trong vườn.|vong=c2,e2,i2 cho=1.0
+28|C|ke|Bạn cầm Đỏ. Cỗ Xe bị ngắm. Bạn chắn đường đạn, hay rút cái ngòi đi?|cho=3
+29|CK|cao|^Pháo đỏ đáy nhích lên, chắn ngang.
+29|C|cao|Chắn là chưa ổn! Rút con Sĩ ra thì khẩu Pháo kia câm ngay, mà nhà vẫn kín.|bien=28:e2f3,c2c4,a5a6 vong=d2,e2,f3,b1 cho=2
+29|C|cao|Chắn bằng Pháo thì hàng đáy bỗng trống. Hàng đáy mà trống, thì cái cổng bên trái không có ai canh.|bien=28:e2f3,c2c4,a5a6 vong=d2,e2,f3,b1 cho=2
+30|CK|cao|^Xe đen phải chạy suốt hàng hai, sang lộ 2.
+30|C|cao|Người ta thấy ngay. Hai cỗ Xe đen giờ chồng nhau trên một lộ, cùng nhìn xuống cái cổng ấy. Bây giờ thì nhà Đỏ mới là nhà mất ngủ.|vong=b9,b10,b1
+31|CK|ke|^Xe đỏ phải lùi về góc.
+31|C|phan|Đi lên rồi đi xuống, mất toi hai nhịp. Trong hai nhịp đó, Đen đã xếp xong đội hình phá cổng.|vong=i1,b9,b10 cho=1.0
+32|CK|ke|^Mã đen phải giờ mới ra.
+32|C|phan|Chưa vội đánh. Hắc Tướng gọi nốt con Mã cuối cùng ra khỏi nhà. Đông đủ rồi mới gõ cửa. Cách làm của người biết mình đang hơn.|vong=g8 cho=1.0
+33|CK|ke|^Xe đỏ góc phải ra lộ.
+33|C|phan|Không đỡ được cổng, Hồng Soái tìm đường ra cửa khác.|vong=h1 cho=1.0
+33|C|phan|Cỗ Xe này là người duy nhất của ông còn đi lại được tự do. Ông cho nó ra ngoài trước khi cổng sập.|vong=h1 cho=1.0
+34|CK|cao|^Xe đen lao tám bước xuống đáy. Chiếu!
+34|C|phan|Cổng mở. Cỗ Xe đứng ở đáy, ngay cạnh cỗ Xe đỏ trong góc.|vong=b1,a1,c1,d1,e1 cho=1.0
+34|C|phan|Đường từ nó tới Soái không có một ai. Con Tượng đã lên giữa, khẩu Pháo đã bước khỏi đáy.|vong=b1,a1,c1,d1,e1,g4,d3,c2 cho=1.0
+35|CK|cao|^Xe đỏ trong góc ăn Xe.
+35|C|phan|Không ăn thì nó ăn mình. Nhưng ăn xong thì biết trước chuyện gì sẽ tới. Trên lộ ấy vẫn còn một người nữa.|vong=b1,b10 cho=1.0
+36|CK|cao|^Xe đen thứ hai lao xuống, ăn lại Xe, vẫn chiếu!
+36|K|ke|Một người ngã trước cổng, người thứ hai bước qua vai bạn mình mà vào. Hồng Soái nghe tiếng chân ngay ngoài vách.
+37|CK|ke|^Pháo đỏ lùi về che.
+37|C|phan|Kiểm quân nhanh. Mỗi bên mất một Xe. Nhưng cỗ Xe còn lại của Đen đang ở ngay trong nhà Đỏ.|vong=b1,d1,e1,h1 cho=1.0
+37|C|phan|Khẩu Pháo che phải dán lưng vào Soái, không nhúc nhích được. Đen đang hơn rõ.|vong=b1,d1,e1,h1 cho=1.0
+38|CK|ke|^Mã đen nhảy lên bờ sông nhà.
+38|C|cao|Hụt một nhịp. Nhà mình chưa khép. Con Sĩ bên trái phải bước lên trước đã, rồi đánh gì thì đánh.|bien=37:d10e9,d5e7,f8e6 vong=g6,d10,e9 cho=2
+38|C|cao|Đang ở nhà người ta mà quên nhà mình chưa cài cửa, chuyện này lát nữa sẽ quay lại.|bien=37:d10e9,d5e7,f8e6 vong=g6,d10,e9 cho=2
+39|CK|cao|^Xe đỏ phóng lên sáu bước, vào hàng Tốt Đen.
+39|C|phan|Cỗ Xe duy nhất của Hồng Soái bỏ nhà mà đi. Ở nhà cũng bị nhốt thôi.|vong=h7,b1 cho=1.0
+39|C|phan|Ra ngoài thì còn có chuyện. Từ giờ mỗi người có một cỗ Xe ở nhà người kia.|vong=h7,b1 cho=1.0
+40|CK|ke|^Pháo đen dưới đáy dịch sang, đứng trước mặt khẩu Pháo che.
+40|C|phan|Ngồi chồm hỗm ngay cửa phòng Soái. Dữ thì dữ. Nhưng bạn để ý, quân Đen giờ toàn ở nhà người. Cánh trái nhà mình thì sổ đã ghi ba dòng rồi.|vong=d2,d1,b1 cho=1.0
+41|CK|ke|^Pháo đỏ trên sang lộ 7.
+41|C|phan|Khẩu Pháo này thoát khỏi hàng dọc, đứng ở lộ bên trái. Nhìn lên phía trên.|vong=c3,c10,b10,a10 cho=1.0
+41|C|phan|Cửa bên trái của nhà Đen, chỗ con Mã, con Tượng và cỗ Xe từng đứng, giờ không còn ai.|vong=c3,c10,b10,a10 cho=1.0
+42|CK|ke|^Tốt giữa đen lên.
+42|C|phan|Con Tốt né miệng cỗ Xe đỏ và chuẩn bị qua sông. Nó đi rồi thì hàng ngang trống, và cỗ Xe đỏ nhìn suốt được sang trái.|vong=e6,h7,c7 cho=1.0
+43|CK|cao|^Xe đỏ quét ngang, ăn Tốt lộ 3.
+43|C|phan|Xe trên, Pháo dưới, cùng một lộ. Cùng nhìn lên cái cửa bên trái ấy.|vong=c7,c3,c10 cho=1.0
+43|C|phan|Hồng Soái đi vòng ra sau nhà người ta rồi. Mà người ta còn đang ở trong nhà ông.|vong=c7,c3,c10 cho=1.0
+43|K|ke|Hai người, hai cái đèn, soi nhà của nhau. Ngoài ngõ gió nổi lên. Không biết cửa nhà ai sập trước.|cho=1
+44|CK|ke|^Xe đen từ đáy rút lên bờ sông, đuổi Mã.|doa=b5-d5
+44|C|phan|Cỗ Xe lùi lại, đứng ở lộ 2. Chỗ này được việc lắm. Vừa dòm con Mã đỏ, vừa canh cái lộ bên trái.|vong=b5,d5,c3,b10 cho=1.0
+44|C|phan|Khẩu Pháo đỏ mà thò sang đó thì gặp ngay nó. Đây, người gác cổng.|vong=b5,d5,c3,b10 cho=1.0
+45|CK|cao|^Mã đỏ nhảy qua trước mặt.
+45|C|phan|Con ngựa chạy. Từ giữa bàn, nó nhảy xuống bên phải, đứng trơ giữa sân, không ai giữ. Trông béo lắm. Bạn là người gác cổng. Bạn có bước theo không?|vong=f4,b5 cho=1.5
+45|C|ke|Nghĩ kỹ nhé. Con Tốt giữa của Đen có thể qua sông, giục người ta đổi quân. Hoặc cỗ Xe đi bắt ngựa.|cho=4
+46|CK|cao|^Xe đen bỏ lộ 2, sang đuổi Mã.|doa=f5-f4 ten=Người_Gác_Bước_Theo cho=1.2
+46|C|cao|Ông bước theo! Đẩy con Tốt giữa qua sông thì hai bên còn đổi chác, mà cái cổng vẫn có người.|bien=45:e6e5,e4e5,g6e5 vong=f5,b5,b10 cho=2
+46|C|cao|Cỗ Xe vừa rời lộ 2, thì cả một con đường từ dưới lên trên, từ nhà Đỏ tới đáy nhà Đen, trống trơn.|bien=45:e6e5,e4e5,g6e5 vong=f5,b5,b10 cho=2
+47|CK|cao|^Pháo đỏ bước sang đúng con đường ấy!|doa=b3-b10
+47|C|cao|Chỉ một bước ngang. Không đỡ con Mã. Không nhìn con Mã. Trịnh Duy Đồng nhìn cái cổng.|vong=b3,b10,c7
+47|C|cao|Bước sau khẩu Pháo sẽ lên tận đáy nhà Đen, và cỗ Xe ở cạnh đang đợi nó.|vong=b3,b10,c7
+48|CK|ke|^Sĩ đen vội bước lên.
+48|C|phan|Con Sĩ mà lúc nãy tôi bảo nên lên trước đấy. Mười nước sau nó mới lên. Cài cửa khi nghe tiếng chân rồi, thì tay hay run, chốt hay trượt.|vong=e9 cho=1.0
+49|CK|cao|^Pháo đỏ bay bảy bước, lên đáy.
+49|C|phan|Khẩu Pháo nằm ở đáy, im. Chưa chiếu được, vì từ nó tới Tướng không có ai làm ngòi.|vong=b10,c7,c10,e10 cho=1.0
+49|C|phan|Nhưng cỗ Xe đỏ chỉ cần bước lên một cái, là chính nó thành ngòi.|vong=b10,c7,c10,e10 cho=1.0
+49|C|ke|Hắc Tướng vẫn còn một cơ hội. Người gác cổng quay lại kịp không? Bạn thử tìm nước ấy xem.|cho=2
+50|CK|ke|^Sĩ đen giữa bước ra.
+50|C|cao|Không quay lại. Cỗ Xe về ngay lộ 2 thì vẫn đuổi được khẩu Pháo ở đáy đi chỗ khác.|bien=49:f5b5,b10a10,g6f8 vong=f5,b5,b10 cho=2
+50|C|cao|Con ngựa kia có chạy đi đâu đâu. Vậy mà ông vẫn ngó nó.|bien=49:f5b5,b10a10,g6f8 vong=f5,b5,b10 cho=2
+51|CK|cao|^Pháo đỏ đáy nhà dịch sang lộ 7!
+51|C|cao|Nhìn con Mã đỏ đi. Nó đang nằm ngay trước mũi cỗ Xe đen. Chạm tay là bắt được.|vong=f4,f5,c1,c7
+51|C|cao|Hồng Soái không thèm gỡ. Ông đem nốt khẩu Pháo cuối cùng nhắm lên cái cổng ấy. Con ngựa, cho anh đấy.|vong=f4,f5,c1,c7
+51|K|ke|Con ngựa đứng yên giữa sân, dưới ánh đèn, lông bóng mượt. Nó không chạy nữa. Nó nhìn người gác cổng, và khẽ hí lên một tiếng.|cho=1
+51|C|ke|Cơ hội cuối cùng thật sự. Bắt ngựa, hay về cổng?|cho=3
+52|CK|cao|^Xe đen chộp lấy con Mã!
+52|C|cao|Bắt được rồi. Một con Mã béo, không mất đồng nào. Và cũng đúng lúc đó, sau lưng ông, cái cổng kêu đánh kẹt.|bien=51:f5b5,b10a10,b5b6 vong=f4,c7,c10 cho=2
+53|CK|cao|^Xe đỏ lên đáy. Chiếu!
+53|C|phan|Đứng chen giữa khẩu Pháo với Tướng đen. Xe chiếu.|vong=c10,b10,e10 cho=1.0
+53|C|phan|Ai muốn chen vào che thì phía sau còn khẩu Pháo đang chờ. Hai người đứng nối nhau ở một cái cửa.|vong=c10,b10,e10 cho=1.0
+54|CK|ke|^Tướng đen bước lên.
+54|C|phan|Bước lên cho thoát. Ở tầng hai còn ngó được sang hai bên. Nếu cho ông đứng yên ở đó, chuyện còn dài.|vong=e9 cho=1.0
+55|CK|cao|^Xe đỏ lùi một bước, chiếu nữa!
+55|C|phan|Nước duy nhất, và chính xác tới từng ly. Không cho Tướng đứng ở tầng hai. Ở đó nó còn trốn được. Phải dồn nó trở lại đáy, chỗ khẩu Pháo đang nằm.|vong=c9,e9 cho=1.0
+56|CK|ke|^Tướng đen lùi xuống.
+56|K|ke|Người gác cổng quay phắt lại. Dây cương còn trong tay. Con đường từ giữa sân về tới cổng, chưa bao giờ dài như thế.
+57|CK|cao|^Pháo đỏ cuối cùng bay lên bảy bước, đứng sát sau lưng Xe.|cho=1
+57|C|cao|Xe, Pháo, Pháo. Ba quân đỏ tụ lại ở một góc trái nhà Đen.|vong=b10,c9,c8,f4,d2,g4,g6,f8
+57|C|cao|Hắc Tướng có một Xe, một Pháo, hai Mã. Tất cả đều ở bên kia, hoặc ở bên phải. Không ai về kịp.|vong=b10,c9,c8,f4,d2,g4,g6,f8
+57|C|phan|Từ Siêu buông cờ. Tới đây thì đường nào cũng là đường hết, chỉ còn nhanh hay chậm vài nhịp.|cho=1.0
+57|C|phan|Trịnh Duy Đồng thắng, sau hai mươi chín hiệp.|cho=1.0
+57|C|phan|Nói cho công bằng, hai phần ba ván này bên Đen đánh hay hơn. Lẻn vào sâu, mở được cổng nhà người, đổi được Xe mà vẫn giữ thế.|cho=1.0
+57|C|phan|Cái hỏng chỉ nằm ở ba nước, 46, 50 và 52. Cả ba đều là nhìn theo con ngựa.|cho=1.0
+57|K|ke|Sáng ra, người ta thấy người gác cổng đứng giữa sân, tay nắm dây cương. Con ngựa tốt thật. Cái cổng sau lưng ông mở toang, nắng chiếu vào tới tận giường.
+57|C|phan|Mang về một điều. Mỗi quân của bạn có hai việc. Việc nó đang đánh, và việc nó đang giữ.|cho=1.0
+57|C|phan|Trước khi cho nó đi đánh, hãy tự hỏi xem nó đi rồi thì việc kia giao cho ai.|cho=1.0
+57|K|ke|Nước 46, nếu là bạn, bạn có bước theo con ngựa không? Viết xuống xem. Tôi thì thú thật, lần đầu xem, tôi cũng bước theo.
