@@ -3,11 +3,11 @@
  "shorts-30-45": {"ten": "Shorts 30 tới 45 giây", "kho": "doc", "giay": [30, 45.5], "dich": 40, "muc": "standard"},
  "shorts-50-59": {"ten": "Shorts 50 tới 59 giây", "kho": "doc", "giay": [50, 60.0], "dich": 55, "muc": "standard"},
  "doc-150-175": {"ten": "Video dọc 150 tới 175 giây", "kho": "doc", "giay": [150, 176], "dich": 160, "muc": "standard"},
- "dai-8-15": {"ten": "Video dài 8 tới 15 phút", "kho": "ngang", "giay": [480, 900], "dich": 560, "muc": "deep"},
- "dai-15-30": {"ten": "Video dài 15 tới 30 phút", "kho": "ngang", "giay": [900, 1800], "dich": 1000, "muc": "deep", "nhieu_van": true},
- "dai-30-60": {"ten": "Video dài 30 tới 60 phút", "kho": "ngang", "giay": [1800, 3600], "dich": 1950, "muc": "deep", "nhieu_van": true},
- "ca-van": {"ten": "Toàn bộ ván đấu", "kho": "ngang", "giay": [120, 3600], "dich": null, "muc": "deep", "ca_van": true},
+ "dai-8-15": {"ten": "Video dài 8 tới 15 phút", "kho": "ngang", "giay": [480, 900], "dich": 560, "muc": "deep", "intro": true},
+ "dai-15-30": {"ten": "Video dài 15 tới 30 phút", "kho": "ngang", "giay": [900, 1800], "dich": 1000, "muc": "deep", "nhieu_van": true, "intro": true},
+ "dai-30-60": {"ten": "Video dài 30 tới 60 phút", "kho": "ngang", "giay": [1800, 3600], "dich": 1950, "muc": "deep", "nhieu_van": true, "intro": true},
+ "ca-van": {"ten": "Toàn bộ ván đấu", "kho": "ngang", "giay": [120, 3600], "dich": null, "muc": "deep", "ca_van": true, "intro": true},
  "phan-tich-the": {"ten": "Phân tích thế cờ", "kho": "ngang", "giay": [30, 240], "dich": null, "muc": "deep"},
  "giai-do": {"ten": "Giải đố chiến thuật", "kho": "doc", "giay": [20, 60], "dich": null, "muc": "deep"},
- "tuyen-tap": {"ten": "Tuyển tập nước đi xuất sắc", "kho": "ngang", "giay": [60, 1800], "dich": null, "muc": "deep", "nhieu_van": true}
+ "tuyen-tap": {"ten": "Tuyển tập nước đi xuất sắc", "kho": "ngang", "giay": [60, 1800], "dich": null, "muc": "deep", "nhieu_van": true, "intro": true}
 }

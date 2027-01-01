@@ -1,0 +1,23 @@
+{
+ "mon": "co-tuong",
+ "id": "KT023",
+ "ben": null,
+ "giai": "Thế cuối ván Chung Trân – Chu Đức Dụ",
+ "loai": "the",
+ "ten": "Hết Nước Là Thua",
+ "nguon": "thế cuối ky-pho/co-tuong/CT02.json; đường sát do Fairy-Stockfish tìm, 1,5 triệu nút",
+ "fen": "9/3k5/4P4/5R3/3r5/9/9/4pp3/4A4/3A1K3 b - - 4 64",
+ "kq": "1-0",
+ "nuoc": [
+  "e3e2",
+  "d1e2",
+  "f3e3",
+  "f7f9",
+  "d9d10",
+  "e8e9",
+  "d6d1",
+  "e2d1",
+  "e3e2",
+  "d1e2"
+ ]
+}

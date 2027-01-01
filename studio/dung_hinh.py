@@ -34,7 +34,7 @@ class Pha:
 
 
 def _doi(van, n, x, t0, t1):
-    o = n.tu[1] * 9 + n.tu[0]; return {"quan": n.quan.ma, "vai": U.VAI.get(o) if n.quan.ma == "X" else None, "bat": n.bat, "tu": n.tu, "den": n.den, "o_bat": n.o_bat, "co": set(t1), "t0": x["t0"], "t1": x["t1"], "tl0": x.get("tl0"), "tl1": x.get("tl1"), "loai": "lat" if n.lat else "phong", "xe": n.xe and (n.xe[0], n.xe[1], n.xe[2], t1[n.xe[2]])}
+    o = n.tu[1] * 9 + n.tu[0]; return {"quan": n.quan.ma, "vai": U.VAI.get(o) if n.quan.ma == "X" else None, "bat": n.bat, "danh": None if x.get("nhip") == "tua" or not n.bat else n.quan.ma, "tu": n.tu, "den": n.den, "o_bat": n.o_bat, "co": set(t1), "t0": x["t0"], "t1": x["t1"], "tl0": x.get("tl0"), "tl1": x.get("tl1"), "loai": "lat" if n.lat else "phong", "xe": n.xe and (n.xe[0], n.xe[1], n.xe[2], t1[n.xe[2]])}
 
 
 class DungHinh:
@@ -102,10 +102,10 @@ class DungHinh:
         return next((x["tieu_de"] for x in reversed(s.tl["hud"]) if x["t0"] <= t < x["t1"]), s.tl["tieu_de"]), hud.VANG
 
     def _hud(s, img, bc, p, t):
-        q, i, da_bat, da_lat = s.cong_khai(t); van = q.van; b = s.bang[van.mon]; td, mau = s._tieu_de(p, t); dang = van.nuoc[i - 1].ben if i else None; xong = i == len(van.nuoc) and da_bat; hiep = f"{_ten_mon(van.mon)} · Hiệp {max(1, (i + 1) // 2)}"
+        q, i, da_bat, da_lat = s.cong_khai(t); van = q.van; b = s.bang[van.mon]; td, mau = s._tieu_de(p, t); dang = 1 - van.toi_luot(i); xong = i == len(van.nuoc) and da_bat; hiep = _ten_mon(van.mon) + ("" if van.loai == "the" else f" · Hiệp {max(1, (i + 1) // 2)}")
         for ben in (0, 1):
             j = next((j for j in range(i, 0, -1) if van.nuoc[j - 1].ben == ben), 0); n = van.nuoc[j - 1] if j else None; moi = j == i; bat = van.bat_duoc(i if da_bat else i - 1, ben)
-            kq = {"1-0": 0, "0-1": 1}.get(van.kq); d = {"tieu_de": hiep if ben == 0 else td, "mau_tieu_de": hud.VANG if ben == 0 else tuple(mau), "phu": (van.giai or "") if ben == 0 else _giai_doan(van, i), "nguoi": van.ben[ben] if van.ben else "", "on": dang == ben if i else ben == 0, "luot": not xong and (ben == 0 if not i else dang != ben) and p.loai == "chinh", "nuoc": n.ten if n else "Chưa đi",
+            kq = {"1-0": 0, "0-1": 1}.get(van.kq); d = {"tieu_de": hiep if ben == 0 else td, "mau_tieu_de": hud.VANG if ben == 0 else tuple(mau), "phu": (van.giai or "") if ben == 0 else _giai_doan(van, i), "nguoi": van.ben[ben] if van.ben else "", "on": dang == ben if i else dang != ben, "luot": not xong and dang != ben and p.loai == "chinh", "nuoc": n.ten if n else "Chưa đi",
                  "ghi": hud.ghi_nuoc(van, n, da_bat or not moi, da_lat or not moi) if n else "", "bat": tuple((x.ma, x.ben) for x in bat)}
             if xong and kq == ben and not n.het: d["ghi"] = "Thắng"
             elif xong and kq is None and van.kq == "1/2-1/2": d["ghi"] = "Hòa"
@@ -135,7 +135,7 @@ def _ten_mon(m): return {"co-vua": "Cờ vua", "co-tuong": "Cờ tướng", "co-
 def _giai_doan(van, i):
     from .phan_tich import giai_doan
     return giai_doan(van, i).capitalize()
-def _phu_doc(van, i): return f"{_ten_mon(van.mon)} · Hiệp {max(1, (i + 1) // 2)}" + (f" · {van.giai}" if van.giai else "")
+def _phu_doc(van, i): return _ten_mon(van.mon) + ("" if van.loai == "the" else f" · Hiệp {max(1, (i + 1) // 2)}") + (f" · {van.giai}" if van.giai else "")          # thế cuối ván không có số hiệp thật nên không ghi
 
 
 @lru_cache(2)
@@ -170,7 +170,7 @@ def _manh(viec):
     tam.replace(tep); import resource; return b - a, time.time() - t0, resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
 
 
-MA_VE = ("ve", "ban_ve", "quan_ve", "chuyen_dong", "may_quay", "chien_thuat", "hieu_ung", "hud", "dung_hinh", "van"); CH_VE = ("kho", "chuyen-dong", "giao-dien", "may-quay")
+MA_VE = ("ve", "ban_ve", "quan_ve", "chuyen_dong", "may_quay", "chien_thuat", "hieu_ung", "don_danh", "hud", "dung_hinh", "van"); CH_VE = ("kho", "chuyen-dong", "giao-dien", "may-quay")
 
 
 def dau_van_tay(tl, pts=None):

@@ -1,0 +1,25 @@
+{
+ "mon": "co-tuong",
+ "id": "KT048",
+ "ben": null,
+ "giai": "Thế cuối ván Vương Gia Lương – Hồ Vinh Hoa",
+ "loai": "the",
+ "ten": "Pháo Vào Trung Lộ",
+ "nguon": "thế cuối ky-pho/co-tuong/TH32.json; đường sát do Fairy-Stockfish tìm, 1,5 triệu nút",
+ "fen": "3k1aR2/1c3P3/2n1bR3/p3p3p/9/4r4/P2r4P/9/4A4/2B1K4 w - - 1 31",
+ "kq": "0-1",
+ "nuoc": [
+  "g10f10",
+  "d10d9",
+  "f9e9",
+  "b9e9",
+  "c1e3",
+  "e5e3",
+  "f10d10",
+  "c8d10",
+  "e1f1",
+  "e3e2",
+  "f8f2",
+  "d4d1"
+ ]
+}

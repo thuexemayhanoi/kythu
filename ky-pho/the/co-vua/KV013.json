@@ -1,0 +1,15 @@
+{
+ "mon": "co-vua",
+ "id": "KV013",
+ "ben": null,
+ "giai": "Thế minh họa luật",
+ "loai": "the",
+ "ten": "Tốt đen đi hai ô, tốt trắng bắt chéo",
+ "nguon": "https://rcc.fide.com/wp-content/uploads/2022/11/Laws_of_Chess-2023.pdf",
+ "fen": "4k3/3p4/8/4P3/8/8/8/4K3 b - - 0 1",
+ "kq": "*",
+ "nuoc": [
+  "d7d5",
+  "e5d6"
+ ]
+}

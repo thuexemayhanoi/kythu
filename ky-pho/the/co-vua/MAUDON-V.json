@@ -1,0 +1,19 @@
+{
+ "mon": "co-vua",
+ "id": "MAUDON-V",
+ "ben": null,
+ "giai": "Thế mẫu thử đòn",
+ "loai": "the",
+ "ten": "Chuỗi ăn quân đủ loại quân, máy dò ra để thử tiếng và hiệu ứng",
+ "nguon": "studio/mau_don.py",
+ "fen": "2b1kb2/r1pp1p1r/n5p1/pp2p1q1/P1BPPP1p/1P2n2N/2PNQBPP/R3KR2 w - - 0 23",
+ "kq": "*",
+ "nuoc": [
+  "f4e5",
+  "e3f1",
+  "e1f1",
+  "g5e5",
+  "f2h4",
+  "h7h4"
+ ]
+}

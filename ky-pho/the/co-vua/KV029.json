@@ -1,0 +1,23 @@
+{
+ "mon": "co-vua",
+ "id": "KV029",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Soi Gương Mất Hậu",
+ "nguon": "https://en.wikipedia.org/wiki/Petrov%27s_Defence",
+ "kq": "*",
+ "nuoc": [
+  "e2e4",
+  "e7e5",
+  "g1f3",
+  "g8f6",
+  "f3e5",
+  "f6e4",
+  "d1e2",
+  "e4f6",
+  "e5c6",
+  "d8e7",
+  "c6e7"
+ ]
+}

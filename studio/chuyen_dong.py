@@ -1,7 +1,7 @@
 """Chuyển động quân cờ (Move Animation). Mọi hàm chỉ phụ thuộc thời điểm t, nên dựng lại khung nào cũng ra đúng khung đó, chia mảnh song song được."""
 import math
 
-from . import cau_hinh, quan_ve
+from . import cau_hinh, don_danh, quan_ve
 
 CD = cau_hinh("chuyen-dong")
 giay = lambda k: CD[k]["dung"] / 1000
@@ -41,7 +41,8 @@ class NuocDi:
         n, bc = s.n, s.bc; p = kep((t - s.t0) / (s.t1 - s.t0)); f = di(p); x, y = s.a[0] + (s.b[0] - s.a[0]) * f, s.a[1] + (s.b[1] - s.a[1]) * f
         if q_bat is not None:
             ox, oy = bc.tam(n["o_bat"]); k = kep((t - s.th) / giay("bi-loai"))
-            if k < 1:          # bị đánh bật theo hướng ra đòn, xoay nhẹ, mờ dần; trước lúc chạm vẫn đứng nguyên
+            if 0 < k < 1 and n.get("danh"): don_danh.ve_vo(img, bc, q_bat, ox, oy, k, s.van, n["danh"], math.degrees(math.atan2(s.b[1] - s.a[1], s.b[0] - s.a[0])) + 64)          # vỡ đúng theo đòn của quân đánh
+            elif k < 1:          # bị đánh bật theo hướng ra đòn, xoay nhẹ, mờ dần; trước lúc chạm vẫn đứng nguyên
                 e = ra(k); hx, hy = s.van; quan_ve.ve_quan(img, bc, q_bat, ox + hx * bc.u * .55 * e, oy + hy * bc.u * .55 * e - bc.u * .18 * math.sin(math.pi * k), 1 - .30 * e, .5 * k, 1 - k ** 1.6, 1.0, 26 * e * (1 if hx >= 0 else -1))
         if n.get("xe"):
             so, a, b, qx = n["xe"]; f2 = di(kep((t - s.t0 - .10) / (s.t1 - s.t0 - .10))); a, b = bc.tam(a), bc.tam(b); quan_ve.ve_quan(img, bc, qx, a[0] + (b[0] - a[0]) * f2, a[1] + (b[1] - a[1]) * f2, 1, .9 * math.sin(math.pi * f2))

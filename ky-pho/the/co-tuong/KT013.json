@@ -1,0 +1,19 @@
+{
+ "mon": "co-tuong",
+ "id": "KT013",
+ "ben": null,
+ "giai": "Thế cuối ván Hồ Vinh Hoa – Dương Quan Lân",
+ "loai": "the",
+ "ten": "Mã Lùi Khóa Cung",
+ "nguon": "thế cuối ky-pho/co-tuong/TH15.json; đường sát do Fairy-Stockfish tìm, 1,5 triệu nút",
+ "fen": "1R3a1c1/r2ka4/3PN4/8p/p8/9/9/8B/9/4K4 b - - 31 69",
+ "kq": "1-0",
+ "nuoc": [
+  "d9d8",
+  "b10b8",
+  "d8d9",
+  "e8c7",
+  "d9d10",
+  "b8b10"
+ ]
+}

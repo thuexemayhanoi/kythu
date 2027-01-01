@@ -53,7 +53,7 @@ class DocBan:
 
 def _nghi(tl, vans, bcs):
     """Các thời điểm bàn đứng yên trong ván thật, kèm thế phải thấy."""
-    ra = []; tranh = [(e["t0"] - .05, e["t1"] + .05) for e in tl["hieu_ung"] if e["ten"] in ("ket-tran", "bui-muc", "vet-chem", "nguoi-toi", "cot-sang")]
+    ra = []; tranh = [(e["t0"] - .05, e["t1"] + .05) for e in tl["hieu_ung"] if e["ten"] in ("ket-tran", "bui-muc", "vet-chem", "nguoi-toi", "cot-sang") or e["ten"][:4] == "don-"]
     for i, p in enumerate(tl["pha"]):
         if p["loai"] != "chinh": continue
         sau = tl["pha"][i + 1]["t0"] if i + 1 < len(tl["pha"]) else tl["tong"] - tl["dong"]; moc = [p["t0"] + .35] + [max(x.get("tl1", x["t1"]), x["t1"]) + .36 for x in p["nuoc"]]; ket = [x["t0"] for x in p["nuoc"]] + [sau]

@@ -10,7 +10,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import LoiStudio, cau_hinh
+from . import LoiStudio, cau_hinh, tieng_tran
 from .giong_khop import doc_wav
 
 AT = cau_hinh("am-thanh"); SR = 48000
@@ -85,9 +85,13 @@ def _cho(x, *them):
     return o
 
 
+TEN |= tieng_tran.TEN
+
+
 @lru_cache(64)
-def tieng(ten):
-    """Một tiếng động, mảng (2, n) đã chuẩn đỉnh về 1."""
+def tieng(ten, hat=0):
+    """Một tiếng động, mảng (2, n) đã chuẩn đỉnh về 1. hat: bản thứ mấy, chỉ tiếng trận có nhiều bản."""
+    if ten in tieng_tran.TEN: return tieng_tran.tao(ten, hat)
     G = AT["nhac"]["chu_am_hz"]; not_ = lambda b: G * 2 ** (b / 12)
     x = {"dat-quan": lambda: _vang(_go(), .10, .7), "an-quan": lambda: _vang(_cho(_go(1.5, 5), (.035, _go(.8, 6), .55), (0, _trong(.3, 170, 80), .8), (0, _xoet(.16, 1800, 5200, 9), .5)), .16, .9),
          "lat-quan": lambda: _vang(_cho(_xoet(.26, 700, 3600, 7), (.20, _go(.5, 8), .5)), .14, .8), "lo-R": lambda: _vang(_cho(np.zeros(1), *[(i * .055, _day(not_(b), 1.6, .8, b), .8) for i, b in enumerate((12, 19, 24, 27))], (0, _trong(.7), .8), (.04, _thep(1.4, 1870), .16)), .34, 2.0),
@@ -145,7 +149,7 @@ def tron(tl, ra, manh_nhac=1.0, nhac_hat=None):
     for a in range(0, n, khoi):
         b = min(a + khoi, n); m = np.zeros((2, b - a), np.float32); co = _co_loi(tl, a, b) if loi else np.zeros(b - a, np.float32)
         for e in tl["tieng"]:
-            x = tieng(e["ten"]); i = int(round(e["t"] * SR)); u, v = max(a, i), min(b, i + x.shape[1])
+            x = tieng(e["ten"], e.get("hat", 0)); i = int(round((e["t"] - tieng_tran.LECH.get(e["ten"], 0)) * SR)); u, v = max(a, i), min(b, i + x.shape[1])
             if u < v: m[:, u - a:v - a] += x[:, u - i:v - i] * db(AT["tieng_db"] + e["db"])
         m *= db(AT["tieng_khi_co_loi_db"] * co); c = _duong_cang(tl, a, b); vi = np.arange(a, b) % N; nh = sum(vong[k][:, vi] * np.clip(1 - np.abs(c - k), 0, 1) for k in (1, 2, 3)); t = np.arange(a, b) / SR; bao = np.clip(t / 1.2, 0, 1) * np.clip((tl["tong"] - t) / 1.6, 0, 1); m += nh * bao * db(AT["nhac_db"] + 9 + AT["nhac_khi_co_loi_db"] * co) * manh_nhac
         co_ = co > .95; nl[1] += float((m[:, co_] ** 2).sum())
@@ -157,12 +161,18 @@ def tron(tl, ra, manh_nhac=1.0, nhac_hat=None):
         p.stdin.write(np.ascontiguousarray(m.T, np.float32).tobytes())
     p.stdin.close()
     if p.wait(): raise LoiStudio("âm thanh", "ffmpeg không ghi được bản trộn")
-    dich, dinh = AT["chuan"]["lufs"], AT["chuan"]["dinh_that_dbtp"] - .6; g = dich - do_am(tho)["lufs"]; ket = ra / "tieng.wav"
+    d = chuan_am(tho, ra / "tieng.wav")
+    return d | {"loi_tren_nen_db": round(10 * math.log10((nl[0] + 1e-9) / nl[1]), 1)}
+
+
+def chuan_am(tho, ket):
+    """Đưa một bản trộn thô về -14 LUFS, đỉnh thật dưới trần. Xong thì xóa bản thô, trả số đo."""
+    dich, dinh = AT["chuan"]["lufs"], AT["chuan"]["dinh_that_dbtp"] - .6; g = dich - do_am(tho)["lufs"]
     for _ in range(4):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tho), "-af", f"volume={g:.3f}dB,aresample=192000,alimiter=limit={db(dinh):.4f}:attack=4:release=80:level=false,aresample={SR}", "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s16le", str(ket)], check=True); d = do_am(ket)
         if abs(d["lufs"] - dich) <= .3: break
         g += dich - d["lufs"]
-    tho.unlink(); return d | {"loi_tren_nen_db": round(10 * math.log10((nl[0] + 1e-9) / nl[1]), 1)}
+    Path(tho).unlink(); return d
 
 
 def _muc_loi(loi):

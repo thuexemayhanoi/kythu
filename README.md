@@ -1,5 +1,16 @@
 # kythu
-Kênh 3 loại cờ: cờ tướng, cờ úp, cờ vua. Bình luận theo phong cách kiếm hiệp.
+Kênh [Đế Chế Cờ](https://www.youtube.com/@dechecocacloai), 3 loại cờ: cờ tướng, cờ úp, cờ vua. Bình luận theo phong cách kiếm hiệp.
+
+## Lệnh kênh
+
+Bảng của kênh có 243 clip ngắn cho ba môn và 407 đề tài video dài. Xem kênh tới đâu, làm clip nào tiếp:
+
+```sh
+python3 -m studio kenh              # tình trạng và clip nên làm tiếp
+python3 -m studio kenh lam KV007    # làm một clip
+```
+
+Cách nói với agent và ý nghĩa từng cột: [`docs/LENH-KENH.md`](docs/LENH-KENH.md).
 
 ## Làm video: KỲ THỦ STUDIO
 
@@ -60,7 +71,7 @@ python3 anh_mau.py
 |---|---|---|
 | `giong/` | Giọng đọc của kênh, kiểu "Phim chưởng hùng hồn", chạy CPU, không cần mạng khi đọc | `bash giong/cai.sh`, rồi `.cache/giong/venv/bin/python giong/doc.py giong/mau.txt ra/mau` |
 | `engine/` | Fairy-Stockfish cho cờ tướng, Stockfish 19 cho cờ vua, `luat.py` kiểm luật và đọc nước đi tiếng Việt | `bash engine/cai.sh`, rồi `python3 engine/may.py co-tuong` |
-| `ky-pho/` | 47 ván cờ tướng, 174 ván cờ vua, tra ở `danh-sach.csv` | `python3 ky-pho/kiem.py` |
+| `ky-pho/` | 147 ván cờ tướng, 174 ván cờ vua, tra ở `danh-sach.csv` | `python3 ky-pho/kiem.py` |
 
 - Tên giọng chỉ là cấu hình: không đọc, không hiện trên hình, phụ đề hay mô tả. `doc.py` tự chặn.
 - Ván có thật thì giữ nguyên từng nước, máy chỉ chấm điểm và nêu biến.

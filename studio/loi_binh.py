@@ -86,6 +86,55 @@ def vo_nghia(ds):
     return [f"{c['id']}: {c['cau']}" for c in ds if re.search(r"[{}]|\bNone\b|(?:bên trong là|thật ra là|hóa ra là?|đó là|thì là|thân phận|lật ra|hiện nguyên hình là?) quân úp|\s[,.]|\bở Ván\b", c["cau"])]
 
 
+_SO = {"một": 1, "hai": 2, "ba": 3, "bốn": 4, "năm": 5, "sáu": 6, "bảy": 7}
+
+
+def _hop_le(v, i):
+    """Mọi nước hợp lệ tại thế i, trả [(nước, có phải chiếu hết không)]. Cờ úp: chỉ xét bàn công khai, nước lật quân tính là không biết trước."""
+    from dau_truong import co_up as U
+
+    from .don_the import _ban90
+    if v.mon == "co-up":
+        ben = v.toi_luot(i); b = _ban90(v.the[i]); return [((a, z), _het_up(U, b, a, z, ben)) for a, z in U.cac_nuoc(b, ben)]
+    return _hop_le_fen("xiangqi" if v.mon == "co-tuong" else "chess", v.fen[i])
+
+
+def _het_up(U, b, a, z, ben):
+    if b[a] in "Xx": return False
+    c = b[:]; c[z], c[a] = c[a], "."; return U.bi_chieu(c, 1 - ben) and next(U.cac_nuoc(c, 1 - ben), None) is None
+
+
+def _hop_le_fen(bt, fen):
+    import pyffish as sf
+    return [(m, bool(sf.gives_check(bt, f, [])) and not sf.legal_moves(bt, f, [])) for m in sf.legal_moves(bt, fen, []) for f in [sf.get_fen(bt, fen, [m])]]
+
+
+def _doa_het(v, i):
+    """Tại thế i có bên nào chiếu hết được ngay không: bên tới lượt, hoặc bên kia nếu bên tới lượt bỏ trống một nước."""
+    if any(h for _, h in _hop_le(v, i)): return True
+    if v.mon == "co-up":
+        from dau_truong import co_up as U
+
+        from .don_the import _ban90
+        ben = v.toi_luot(i); b = _ban90(v.the[i]); return not U.bi_chieu(b, ben) and any(_het_up(U, b, a, z, 1 - ben) for a, z in U.cac_nuoc(b, 1 - ben))
+    import pyffish as sf
+    bt = "xiangqi" if v.mon == "co-tuong" else "chess"; p = v.fen[i].split(); p[1] = "b" if p[1] == "w" else "w"; p[3] = "-"; return not sf.gives_check(bt, v.fen[i], []) and any(h for _, h in _hop_le_fen(bt, " ".join(p)))
+
+
+def noi_qua(ds, vans, pts=None):
+    """Câu khẳng định điều kiểm được bằng luật mà sai: 'chỉ còn một đường', 'một nước nữa là chiếu bí', 'hai nước nữa là chiếu hết'. Rỗng là sạch."""
+    loi = []
+    for c in ds:
+        v, i, s = vans[c["van"]], c["luot"], c["cau"].casefold(); so = lambda w: int(w) if w.isdigit() else _SO[w]
+        if re.search(r"chỉ còn (?:đúng |duy nhất )?(?:một|1) (?:đường|nước|lối)\b", s):
+            n = len(_hop_le(v, i - 1 if "^" in c["loi"] and i else i))
+            if n != 1: loi.append(f"{c['id']} nói chỉ còn một đường, thật ra có {n} nước đi được: {c['cau']}")
+        if m := re.search(rf"\b({'|'.join(_SO)}|\d) nước nữa[^.!?]{{0,30}}(?:chiếu (?:bí|hết)|hết ván|kết liễu)", s):
+            n = so(m[1]); x = pts[c["van"]]["nuoc"] if pts and pts[c["van"]].get("may") else []; het = x[i].get("het_trong") if i < len(x) else None
+            if not (n == 1 and _doa_het(v, i) or het and abs(het) <= n): loi.append(f"{c['id']} nói {m[1]} nước nữa là hết, máy không thấy đòn đó: {c['cau']}")
+    return loi
+
+
 def lo_quan_up(ds, vans):
     """Câu nào nêu tên quân sắp lật trước khi nó lật, hoặc gọi tên quân bị bắt lúc còn úp. Rỗng là sạch."""
     from .hud import TEN_QUAN

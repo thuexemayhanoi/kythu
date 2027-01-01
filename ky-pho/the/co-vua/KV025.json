@@ -1,0 +1,28 @@
+{
+ "mon": "co-vua",
+ "id": "KV025",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Mã Nấp Sau Tượng",
+ "nguon": "https://en.wikipedia.org/wiki/Budapest_Gambit",
+ "kq": "0-1",
+ "nuoc": [
+  "d2d4",
+  "g8f6",
+  "c2c4",
+  "e7e5",
+  "d4e5",
+  "f6g4",
+  "c1f4",
+  "b8c6",
+  "g1f3",
+  "f8b4",
+  "b1d2",
+  "d8e7",
+  "a2a3",
+  "g4e5",
+  "a3b4",
+  "e5d3"
+ ]
+}

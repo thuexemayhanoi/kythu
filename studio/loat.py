@@ -1,14 +1,15 @@
 """Sản xuất hàng loạt (Batch Production): cổng QA, chia mảnh, chạy lại có giới hạn, không làm trùng, đo hiệu suất.
 
 Tệp yêu cầu: {"ten": "...", "chung": {tùy chọn chung}, "video": [{"van": "TH02", "kho": "ngang", ...}, ...]}
-hoặc {"tu_dong": {"mon": "co-tuong", "so": 5, "bo_qua": [...]}} để máy tự chọn kỳ phổ."""
+hoặc {"tu_dong": {"mon": "co-tuong", "so": 5, "bo_qua": [...]}} để máy tự chọn kỳ phổ.
+Lấy từ bảng kênh: {"video": [{"clip": "KV002"}]}, hoặc {"kenh": {"tiep": 6, "mon": ""}} để làm các clip kế tiếp."""
 import json
 import re
 import resource
 import time
 from pathlib import Path
 
-from . import CACHE, GOC, LoiStudio, cau_hinh, doc, ghi, phan_tich, san_xuat
+from . import CACHE, GOC, LoiStudio, cau_hinh, doc, ghi, kenh, phan_tich, san_xuat
 from .van import Van, tim
 
 CONG = CACHE / "cong.json"
@@ -61,9 +62,12 @@ def yeu_cau(goc, ra, bam=None, github=None):
     """Đọc yêu cầu (tệp trong kho, hoặc các ô đã bấm trên GitHub), kiểm từng lựa chọn, khử trùng, chia việc cho từng máy."""
     b = json.loads(bam) if bam else None; yc = doc(goc)
     if b:          # bấm tay: dựng yêu cầu từ các ô
-        c = {k: b[k] for k in ("mon", "kieu", "chat_luong", "phong_cach", "giong", "qa")} | {"fps": int(b["fps"])} | ({"muc": b["muc"]} if b["muc"] != "theo-kieu" else {}); van = b["van"].split(); kho = ["ngang", "doc"] if b["kho"] == "ca-hai" else [b["kho"]]; so = max(1, min(30, int(b["so"] or 1)))
+        c = {k: b[k] for k in ("mon", "kieu", "chat_luong", "phong_cach", "giong", "qa", "intro") if k in b} | {"fps": int(b["fps"])} | ({"muc": b["muc"]} if b["muc"] != "theo-kieu" else {}); van = b["van"].split(); clip = [v for v in van if kenh.la_ma(v)]; kho = ["ngang", "doc"] if b["kho"] == "ca-hai" else [b["kho"]]; so = max(1, min(30, int(b["so"] or 1)))
+        if not van and b["kieu"].startswith("shorts"): clip = van = kenh.tiep(so, b["mon"])          # bỏ trống mã: lấy clip kế tiếp của môn đó trong bảng kênh
         if not van: van = tu_chon(b["mon"], so)
-        gop = san_xuat.KIEU[b["kieu"]].get("nhieu_van") and len(van) > 1; yc = {"ten": "bấm tay", "may": b["may"], "chung": c, "video": [{"van": v, "kho": k} for v in ([van] if gop else van) for k in kho]}
+        if clip and len(clip) != len(van): raise LoiStudio("yêu cầu", "một lượt bấm chỉ dùng toàn mã clip hoặc toàn mã kỳ phổ")
+        if clip: c = {k: v for k, v in c.items() if k not in ("mon", "kieu")}          # môn và kiểu đã ghi trong bảng kênh
+        gop = not clip and san_xuat.KIEU[b["kieu"]].get("nhieu_van") and len(van) > 1; yc = {"ten": "bấm tay", "may": b["may"], "chung": c, "video": [{"clip" if clip else "van": v, "kho": k} for v in ([van] if gop else van) for k in kho]}
     ds = mo_rong(yc)
     if not ds: raise LoiStudio("yêu cầu", "không có video nào để làm")
     if len(ds) > 60: raise LoiStudio("yêu cầu", f"{len(ds)} video một lượt là quá nhiều, tối đa 60")
@@ -94,13 +98,15 @@ def tu_chon(mon, so, bo_qua=()):
     for f, ma in (_ung_vien_up(so, bo_qua) if mon == "co-up" else _kho(mon)):
         if f.stem in bo_qua: continue
         v = Van(f, ma)
+        if v.tam_giu: continue          # ván chủ kênh bảo để lại
         if v.kq in ("1-0", "0-1") and 24 <= len(v.nuoc) <= 140: ds.append((sum(gia.get(d["don"], 0) for i in range(1, len(v.nuoc) + 1) for d in nhan_don(v, i)) / len(v.nuoc) ** .5, f"{f.parent.name}:{ma}" if ma else f.stem))
     return [m for _, m in sorted(ds, key=lambda x: (-x[0], x[1]))[:so]]
 
 
 def mo_rong(yc):
     """Danh sách video cần làm, đã khử trùng theo mã."""
-    c = yc.get("chung", {}); ds = [c | v for v in yc.get("video", [])]; t = yc.get("tu_dong")
+    c = yc.get("chung", {}); ds = [c | v for v in yc.get("video", [])]; t, k = yc.get("tu_dong"), yc.get("kenh")
+    if k: ds += [c | {"clip": m} | {x: k[x] for x in ("kho",) if k.get(x)} for m in kenh.tiep(int(k.get("tiep", 3)), k.get("mon"))]
     if t: ds += [c | {"van": m, "mon": t["mon"]} for m in tu_chon(t["mon"], int(t.get("so", 1)), t.get("bo_qua", []))]
     ra, da = [], set()
     for v in ds:
@@ -109,15 +115,17 @@ def mo_rong(yc):
     return ra
 
 
-def _da_xong(o, ma):
-    """PASS thì thôi. Đang chờ duyệt mà nay đã có phiếu khớp đúng timeline đó thì chạy lại khâu chấm, hình và tiếng lấy từ cache."""
+def _da_xong(o, ma, y):
+    """PASS thì thôi, trừ khi kịch bản, nước đi hay dòng trong bảng kênh đã sửa. Đang chờ duyệt thì làm lại nếu mã vẽ đổi, hoặc chạy lại khâu chấm nếu nay đã có phiếu khớp; hình và tiếng lấy từ cache."""
     from .kiem import DUYET
     f, p = o / "manifest.json", DUYET / f"{ma}.json"
     if not f.exists(): return False
     m = doc(f); t = o / "lam/timeline-day-du.json"
+    if m.get("dau_vao") and m["dau_vao"] != san_xuat.dau_vao(y): return False
     if m["trang_thai"] != "CHỜ DUYỆT HÌNH": return m["trang_thai"] == "PASS"
     from .dung_hinh import dau_van_tay
-    return not (p.exists() and t.exists() and doc(p)["van_tay"] == dau_van_tay(doc(t)))          # tính lại từ timeline, không tin dấu ghi trong manifest cũ
+    if not t.exists(): return True          # bản nhận về từ GitHub không kèm phần làm dở
+    vt = dau_van_tay(doc(t)); return m.get("dau_vao") is not None and m["van_tay"] == vt and not (p.exists() and doc(p)["van_tay"] == vt)
 
 
 def chay(yc, ra, manh=None, lai=2):
@@ -128,7 +136,7 @@ def chay(yc, ra, manh=None, lai=2):
     ra = Path(ra); hong, so = 0, []
     for y in ds:
         ma = san_xuat.ma_video(y); o = ra / ma; f = o / "yeu-cau.json"
-        if f.exists() and doc(f) == y and _da_xong(o, ma): print(f"bỏ qua {ma}: đã xong"); so.append({"ma": ma, "trang_thai": "đã có"}); continue
+        if f.exists() and doc(f) == y and _da_xong(o, ma, y): print(f"bỏ qua {ma}: đã xong"); so.append({"ma": ma, "trang_thai": "đã có"}); continue
         for l in range(lai + 1):
             try: m = san_xuat.lam(y, o); ghi(f, y); so.append({"ma": ma, "trang_thai": m["trang_thai"], "diem": m["diem"], "giay": m["giay"], "lan": l + 1}); hong += m["trang_thai"] in ("HOLD", "CHƯA ĐẠT"); break
             except LoiStudio as e:

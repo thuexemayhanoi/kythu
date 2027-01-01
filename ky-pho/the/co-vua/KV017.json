@@ -1,0 +1,27 @@
+{
+ "mon": "co-vua",
+ "id": "KV017",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Điệu Hổ Ly Sơn",
+ "nguon": "https://en.wikipedia.org/wiki/Tennison_Gambit",
+ "kq": "*",
+ "nuoc": [
+  "g1f3",
+  "d7d5",
+  "e2e4",
+  "d5e4",
+  "f3g5",
+  "g8f6",
+  "d2d3",
+  "e4d3",
+  "f1d3",
+  "h7h6",
+  "g5f7",
+  "e8f7",
+  "d3g6",
+  "f7g6",
+  "d1d8"
+ ]
+}

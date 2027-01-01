@@ -1,0 +1,23 @@
+{
+ "mon": "co-tuong",
+ "id": "KT028",
+ "ben": null,
+ "giai": "Thế cuối ván Lâm Dịch Tiên – Lý Khánh Toàn",
+ "loai": "the",
+ "ten": "Năm Bước Tới Cung",
+ "nguon": "thế cuối ky-pho/co-tuong/LD04.json; đường sát do Fairy-Stockfish tìm, 1,5 triệu nút",
+ "fen": "4k4/4a4/3an4/3P5/8R/6r2/9/9/3K1p2c/2B6 w - - 10 63",
+ "kq": "0-1",
+ "nuoc": [
+  "d2d3",
+  "e8f6",
+  "i6i10",
+  "e9f10",
+  "i10f10",
+  "e10f10",
+  "d7c7",
+  "g5d5",
+  "d3e3",
+  "f6g4"
+ ]
+}

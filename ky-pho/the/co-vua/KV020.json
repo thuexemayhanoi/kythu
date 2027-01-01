@@ -1,0 +1,28 @@
+{
+ "mon": "co-vua",
+ "id": "KV020",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Gươm Giấu Ô C1",
+ "nguon": "https://en.wikipedia.org/wiki/Englund_Gambit",
+ "kq": "0-1",
+ "nuoc": [
+  "d2d4",
+  "e7e5",
+  "d4e5",
+  "b8c6",
+  "g1f3",
+  "d8e7",
+  "c1f4",
+  "e7b4",
+  "f4d2",
+  "b4b2",
+  "d2c3",
+  "f8b4",
+  "d1d2",
+  "b4c3",
+  "d2c3",
+  "b2c1"
+ ]
+}

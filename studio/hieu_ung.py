@@ -7,7 +7,7 @@ from functools import lru_cache
 import cv2
 import numpy as np
 
-from . import ve
+from . import don_danh, ve
 from .chuyen_dong import kep, muot, ra
 
 DUOI = {"song-xung-kich", "tia-sang", "kiem-khi", "loe-chieu"}
@@ -15,6 +15,7 @@ TEN = {"song-xung-kich": "Sóng xung kích", "tia-sang": "Tia sáng", "kiem-khi"
 
 
 def ve_hieu_ung(img, bc, e, t, lop, manh=1.0):
+    if e["ten"][:4] == "don-": return don_danh.ve_don(img, bc, e, t, lop, manh)
     if not e["t0"] <= t < e["t1"] or (lop == "duoi") != (e["ten"] in DUOI): return
     p = (t - e["t0"]) / (e["t1"] - e["t0"]); u = bc.u; mau = tuple(e.get("mau", (255, 214, 130))); x, y = bc.tam(e["o"]) if "o" in e else (0, 0); H[e["ten"]](img, bc, e, p, u, mau, x, y, manh)
 

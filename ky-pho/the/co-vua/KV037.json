@@ -1,0 +1,23 @@
+{
+ "mon": "co-vua",
+ "id": "KV037",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Ném Mã Phá Góc",
+ "nguon": "https://en.wikipedia.org/wiki/Damiano_Defence",
+ "kq": "*",
+ "nuoc": [
+  "e2e4",
+  "e7e5",
+  "g1f3",
+  "f7f6",
+  "f3e5",
+  "f6e5",
+  "d1h5",
+  "g7g6",
+  "h5e5",
+  "d8e7",
+  "e5h8"
+ ]
+}

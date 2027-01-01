@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       mon: { description: "Môn cờ", type: choice, options: [co-vua, co-tuong, co-up], default: co-tuong }
-      van: { description: "Mã kỳ phổ, nhiều mã cách nhau dấu cách. Bỏ trống thì máy tự chọn", default: "" }
+      van: { description: "Mã clip trong bảng kênh (KV002 KT003 KU001) hoặc mã kỳ phổ, cách nhau dấu cách. Bỏ trống: lấy clip kế tiếp của môn", default: "" }
       so: { description: "Số lượng video khi máy tự chọn kỳ phổ", default: "1" }
       kho: { description: "Khổ hình", type: choice, options: [ngang, doc, ca-hai], default: ngang }
       kieu: { description: "Thời lượng, kiểu video", type: choice, options: [shorts-30-45, shorts-50-59, doc-150-175, dai-8-15, dai-15-30, dai-30-60, ca-van, phan-tich-the, giai-do, tuyen-tap], default: shorts-50-59 }
@@ -19,6 +19,7 @@ on:
       muc: { description: "Mức phân tích engine", type: choice, options: [theo-kieu, preview, standard, deep], default: theo-kieu }
       giong: { description: "Giọng đọc", type: choice, options: [kenh, khong], default: kenh }
       qa: { description: "Chế độ QA: day-du nghe lại giọng bằng máy, nhanh thì bỏ bước đó", type: choice, options: [day-du, nhanh], default: day-du }
+      intro: { description: "Intro 10 giây, chỉ phim dài khổ ngang. Shorts không bao giờ có", type: choice, options: [theo-kieu, khong], default: theo-kieu }
       may: { description: "Số máy chạy cùng lúc, tối đa 6", default: "3" }
 permissions: { contents: read }
 concurrency: { group: "san-xuat-${{ github.ref }}", cancel-in-progress: false }

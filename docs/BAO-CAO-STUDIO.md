@@ -6,63 +6,65 @@ File này do `python3 -m studio bao-cao` ghi ra từ số đo trong `bao-cao/`. 
 
 | Video | Trạng thái | Điểm | Dài | Dung lượng | Độ to | Đỉnh thật |
 |---|---|---|---|---|---|---|
-| Cờ vua, dọc (`AMS1889_LASBAU_shorts-50-59_doc`) | PASS | 97.5 | 59.1 giây | 10.8 MB | -14.0 LUFS | -1.6 dBTP |
-| Cờ vua, ngang (`AMS1889_LASBAU_shorts-50-59_ngang`) | PASS | 98 | 59.1 giây | 10.5 MB | -14.0 LUFS | -1.6 dBTP |
-| Cờ tướng, dọc (`TH02_shorts-50-59_doc`) | PASS | 97.2 | 56.7 giây | 15.6 MB | -14.0 LUFS | -1.6 dBTP |
-| Cờ tướng, ngang (`TH02_shorts-50-59_ngang`) | PASS | 97.7 | 56.7 giây | 16.5 MB | -14.0 LUFS | -1.6 dBTP |
-| Cờ úp, dọc (`UP504_shorts-50-59_doc`) | PASS | 97.5 | 58.0 giây | 15.4 MB | -14.2 LUFS | -1.6 dBTP |
-| Cờ úp, ngang (`UP504_shorts-50-59_ngang`) | PASS | 98 | 58.0 giây | 16.2 MB | -14.2 LUFS | -1.6 dBTP |
+| Cờ vua, dọc (`AMS1889_LASBAU_shorts-50-59_doc`) | PASS | 97.5 | 58.4 giây | 12.9 MB | -14.0 LUFS | -1.6 dBTP |
+| Cờ vua, ngang (`AMS1889_LASBAU_shorts-50-59_ngang`) | PASS | 98.5 | 58.4 giây | 12.0 MB | -14.0 LUFS | -1.6 dBTP |
+| Cờ tướng, dọc (`KT003_shorts-30-45_doc`) | PASS | 95.9 | 39.2 giây | 10.0 MB | -14.1 LUFS | -1.6 dBTP |
+| Cờ úp, dọc (`KU001_shorts-50-59_doc`) | PASS | 96 | 51.6 giây | 17.5 MB | -14.1 LUFS | -1.6 dBTP |
+| Cờ vua, dọc (`KV002_shorts-30-45_doc`) | PASS | 95.9 | 33.9 giây | 8.3 MB | -14.1 LUFS | -1.6 dBTP |
+| Cờ tướng, dọc (`TH02_shorts-50-59_doc`) | PASS | 97.2 | 56.5 giây | 18.2 MB | -14.2 LUFS | -1.6 dBTP |
+| Cờ tướng, ngang (`TH02_shorts-50-59_ngang`) | PASS | 98.2 | 56.5 giây | 18.7 MB | -14.2 LUFS | -1.6 dBTP |
+| Cờ úp, dọc (`UP504_shorts-50-59_doc`) | PASS | 97.5 | 57.1 giây | 17.5 MB | -14.1 LUFS | -1.6 dBTP |
+| Cờ úp, ngang (`UP504_shorts-50-59_ngang`) | PASS | 98.5 | 57.1 giây | 18.1 MB | -14.1 LUFS | -1.6 dBTP |
 
 Từng mục:
 
-| Mục | Cờ vua dọc | Cờ vua ngang | Cờ tướng dọc | Cờ tướng ngang | Cờ úp dọc | Cờ úp ngang |
-|---|---|---|---|---|---|---|
-| Đúng luật và trạng thái bàn cờ | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 |
-| Thiết kế bàn và quân | 13.5/15 | 14/15 | 13.5/15 | 14/15 | 13.5/15 | 14/15 |
-| Chuyển động | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 |
-| Camera và hiệu ứng | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 |
-| Phân tích chiến thuật | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 |
-| Lời bình | 10/10 | 10/10 | 9.7/10 | 9.7/10 | 10/10 | 10/10 |
-| Giọng đọc | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 |
-| Đồng bộ hình tiếng | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 |
-| Âm thanh | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| Kỹ thuật xuất video | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| Mục | Cờ vua dọc | Cờ vua ngang | Cờ tướng dọc | Cờ úp dọc | Cờ vua dọc | Cờ tướng dọc | Cờ tướng ngang | Cờ úp dọc | Cờ úp ngang |
+|---|---|---|---|---|---|---|---|---|---|
+| Đúng luật và trạng thái bàn cờ | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 |
+| Thiết kế bàn và quân | 13.5/15 | 14.5/15 | 13.5/15 | 13.5/15 | 13.5/15 | 13.5/15 | 14.5/15 | 13.5/15 | 14.5/15 |
+| Chuyển động | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 |
+| Camera và hiệu ứng | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 |
+| Phân tích chiến thuật | 10/10 | 10/10 | 9/10 | 9/10 | 9/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Lời bình | 10/10 | 10/10 | 9.4/10 | 9.6/10 | 9.4/10 | 9.7/10 | 9.7/10 | 10/10 | 10/10 |
+| Giọng đọc | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 |
+| Đồng bộ hình tiếng | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 |
+| Âm thanh | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| Kỹ thuật xuất video | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
 
 Mất điểm ở đâu, tính cả phần chấm bằng mắt:
 
 | Video | Máy đo | Thiết kế | Chuyển động | Hiệu ứng |
 |---|---|---|---|---|
 | Cờ vua dọc | không mất | 4.5/6 | 3.5/4 | 2.5/3 |
-| Cờ vua ngang | không mất | 5/6 | 3.5/4 | 2.5/3 |
+| Cờ vua ngang | không mất | 5.5/6 | 3.5/4 | 2.5/3 |
+| Cờ tướng dọc | Mức phân tích: 2/3, standard; Kể chuyện: 2.7/3, 9/10, thước máy của skill; Kịch tính bám diễn biến: 2.7/3, 9/10, thước máy của skill | 4.5/6 | 3.5/4 | 2.5/3 |
+| Cờ úp dọc | Mức phân tích: 2/3, standard; Kể chuyện: 2.7/3, 9/10, thước máy của skill; Kịch tính bám diễn biến: 2.85/3, 9.5/10, thước máy của skill | 4.5/6 | 3.5/4 | 2.5/3 |
+| Cờ vua dọc | Mức phân tích: 2/3, standard; Kể chuyện: 2.7/3, 9/10, thước máy của skill; Kịch tính bám diễn biến: 2.7/3, 9/10, thước máy của skill | 4.5/6 | 3.5/4 | 2.5/3 |
 | Cờ tướng dọc | Kể chuyện: 2.7/3, 9/10, thước máy của skill | 4.5/6 | 3.5/4 | 2.5/3 |
-| Cờ tướng ngang | Kể chuyện: 2.7/3, 9/10, thước máy của skill | 5/6 | 3.5/4 | 2.5/3 |
+| Cờ tướng ngang | Kể chuyện: 2.7/3, 9/10, thước máy của skill | 5.5/6 | 3.5/4 | 2.5/3 |
 | Cờ úp dọc | không mất | 4.5/6 | 3.5/4 | 2.5/3 |
-| Cờ úp ngang | không mất | 5/6 | 3.5/4 | 2.5/3 |
+| Cờ úp ngang | không mất | 5.5/6 | 3.5/4 | 2.5/3 |
 
 Người duyệt ghi:
 
-- Bàn và chữ rõ, trăng không còn nằm sau tiêu đề; phần ba dưới để trống cho nút và mô tả của Shorts nên hơi vắng.
-- Đi, ăn, lật liền mạch qua từng khung; quân bị ăn mờ nhanh.
-- Dấu tắt đúng lúc; bụi mực lướt qua quân bên cạnh chừng 0,2 giây.
-- Bàn đúng ảnh mẫu, chữ hai bảng rõ; chữ phụ và quân đã bắt còn nhỏ khi xem trên điện thoại.
 
 87 điểm do máy đo trên `video.mp4`. 13 điểm nhìn bằng mắt lấy từ phiếu trong `studio/duyet/`, người duyệt ghi trong phiếu: Claude, máy xem khung hình, chưa có người xem.
 
 ## Test
 
-105/105 test đạt. Bộ kiểm của skill bình luận: đạt.
+124/125 test đạt, hỏng: test_studio.LoiVaSEO.test_ba_kich_ban_mau_doc_duoc. Bộ kiểm của skill bình luận: đạt.
 
 ## Cổng QA trước khi chạy loạt
 
 | Môn | Ván đi lại | Nước | Lỗi |
 |---|---|---|---|
 | Cờ vua | 174, 174 ván khác nhau | 15.669 | 0 |
-| Cờ tướng | 100, 47 ván khác nhau | 9.126 | 0 |
+| Cờ tướng | 147, 147 ván khác nhau | 13.989 | 0 |
 | Cờ úp | 100, sinh ngẫu nhiên | 8.681 | 0 |
 
 ## Tài sản
 
-118/118 tài sản đạt mọi phép thử. Mỗi tài sản được vẽ hoặc phát thử thật. Danh sách: `studio/master-matrix/MASTER-MATRIX.xlsx`.
+146/146 tài sản đạt mọi phép thử. Mỗi tài sản được vẽ hoặc phát thử thật. Danh sách: `studio/master-matrix/MASTER-MATRIX.xlsx`.
 
 | Nhóm | Số lượng | Đạt |
 |---|---|---|
@@ -77,7 +79,7 @@ Người duyệt ghi:
 | Biểu tượng | 2 | 2 |
 | Hiệu ứng | 9 | 9 |
 | Chuyển cảnh | 4 | 4 |
-| Âm thanh | 21 | 21 |
+| Âm thanh | 49 | 49 |
 | Camera preset | 5 | 5 |
 | Motion preset | 11 | 11 |
 | Thumbnail template | 2 | 2 |

@@ -1,0 +1,25 @@
+{
+ "mon": "co-tuong",
+ "id": "KT043",
+ "ben": null,
+ "giai": "Thế cuối ván Vương Gia Lương – Hồ Vinh Hoa",
+ "loai": "the",
+ "ten": "Mã Lùi Xe Kết Liễu",
+ "nguon": "thế cuối ky-pho/co-tuong/TH25.json; đường sát do Fairy-Stockfish tìm, 1,5 triệu nút",
+ "fen": "4ka3/4a4/4b3c/9/2PR3n1/4C4/P3Pp3/2N1B4/3KAr2c/2B6 b - - 3 35",
+ "kq": "1-0",
+ "nuoc": [
+  "f2e2",
+  "d2d1",
+  "e2e1",
+  "d1d2",
+  "e1e2",
+  "d2d1",
+  "e2e1",
+  "d1d2",
+  "e1d1",
+  "c3d1",
+  "h6g8",
+  "d6d10"
+ ]
+}

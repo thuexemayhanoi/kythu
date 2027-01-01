@@ -1,0 +1,30 @@
+{
+ "mon": "co-vua",
+ "id": "KV011",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Voi Nấp Sau Màn",
+ "nguon": "https://en.wikipedia.org/wiki/Elephant_Trap",
+ "kq": "*",
+ "nuoc": [
+  "d2d4",
+  "d7d5",
+  "c2c4",
+  "e7e6",
+  "b1c3",
+  "g8f6",
+  "c1g5",
+  "b8d7",
+  "c4d5",
+  "e6d5",
+  "c3d5",
+  "f6d5",
+  "g5d8",
+  "f8b4",
+  "d1d2",
+  "b4d2",
+  "e1d2",
+  "e8d8"
+ ]
+}

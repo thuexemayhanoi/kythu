@@ -1,0 +1,13 @@
+# Bẫy Học giả, biến lý thuyết. Số liệu: Stockfish 19, 200 nghìn nút mỗi thế.
+0|K|cao|Bốn nước, một tòa thành sụp đổ!|vong=f7
+1|CK|ke|^Tốt e4. Bạch Vương mở cổng, trông rất hiền lành.
+2|CK|ke|^Hắc Vương đáp Tốt e5.
+3|CK|ke|^Tượng c4. Mũi gươm đầu tiên đã chĩa về f7.|doa=c4-f7
+4|CK|ke|^Mã đen ra c6, chưa ngửi thấy sát khí.
+5|CK|cao|^Hậu h5! Mũi gươm thứ hai cũng nhắm đúng chỗ ấy.|doa=h5-f7 ten=Song_Kiếm_Chĩa_Thành
+5|C|phan|Ô f7 chỉ có Vua đứng giữ. Hai quân cùng đánh, một mình Vua đỡ.|nguy=f7
+6|CK|ke|^Hắc Vương nhảy Mã f6 đuổi Hậu. Nghe hợp lý lắm, phải không?
+7|CK|cao|^Hậu bắt f7! Chiếu hết!|ten=Nhất_Kiếm_Phá_Thành
+7|C|phan|Vua không dám chém Hậu, vì Tượng c4 đang canh phía sau.|doa=c4-f7
+7|C|phan|Muốn sống, hãy quay lại nước thứ ba: ^Tốt g6, Hậu phải chạy.|bien=5:g7g6
+7|K|ke|Ngày mới học cờ, bạn đã mất thành kiểu này chưa?

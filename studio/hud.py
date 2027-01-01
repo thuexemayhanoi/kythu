@@ -81,9 +81,10 @@ class Bang:
     def _doc(s, ben, d):
         im, m = s._nen(ben, d["on"]); w, h = im.width // Z, im.height // Z; nv = s.nv[ben]; s._tuong(im, 50, h / 2 - 2, 32, ben); g = ImageDraw.Draw(im); T = lambda x, y, t, f, c, neo: g.text((x * Z, y * Z), t, font=f, fill=c, anchor=neo)
         T(96, 27, nv["ten"], TT(40), tuple(nv["mau"]), "lm"); ten = (d["nguoi"] or nv["phe"]) + (" · tới lượt" if d["luot"] else ""); T(96, 69, ten, kh.fit(g, ten, R, 25, 296), VANG if d["luot"] else MO, "lm")
-        T(w - 24, 30, d["nuoc"], kh.fit(g, d["nuoc"], B, 32, 330), TRANG, "rm"); n = len(d["bat"])
-        if d["ghi"]: T(w - 24, 67, d["ghi"], kh.fit(g, d["ghi"], R, 26, 215 if n > 8 else 270), MO, "rm")
-        if n: s._quan_bat(im, d["bat"], 402 if n > 5 else 420, 26 if n > 5 else 44, 14 if n > 5 else 17, 31 if n > 5 else 37, 8)
+        n = len(d["bat"]); hang = 5 if n <= 5 else 6 if n <= 12 else 8; het = 402 + 31 * (hang - 1) + 14 if n > 5 else 0          # dãy quân đã bắt dừng ở đâu thì tên nước đi bắt đầu sau đó, không chồng chữ
+        T(w - 24, 30, d["nuoc"], kh.fit(g, d["nuoc"], B, 32, min(330, w - 24 - het - 14)), TRANG, "rm")
+        if d["ghi"]: T(w - 24, 67, d["ghi"], kh.fit(g, d["ghi"], R, 26, min(270, w - 24 - het - 14) if n > 6 else 270), MO, "rm")
+        if n: s._quan_bat(im, d["bat"], 402 if n > 5 else 420, 26 if n > 5 else 44, 14 if n > 5 else 17, 31 if n > 5 else 37, hang)
         return s._xong(im, m)
 
     @lru_cache(60)

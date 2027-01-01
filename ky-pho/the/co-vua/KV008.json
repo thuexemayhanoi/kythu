@@ -1,0 +1,26 @@
+{
+ "mon": "co-vua",
+ "id": "KV008",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Mồi Độc Ở E5",
+ "nguon": "https://en.wikipedia.org/wiki/Blackburne_Shilling_Gambit",
+ "kq": "0-1",
+ "nuoc": [
+  "e2e4",
+  "e7e5",
+  "g1f3",
+  "b8c6",
+  "f1c4",
+  "c6d4",
+  "f3e5",
+  "d8g5",
+  "e5f7",
+  "g5g2",
+  "h1f1",
+  "g2e4",
+  "c4e2",
+  "d4f3"
+ ]
+}

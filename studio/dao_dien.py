@@ -3,7 +3,7 @@
 Nguyên tắc: giọng đọc là gốc thời gian. Quân xuất phát đúng mốc ^ trong câu. Nước chưa kịp xong thì câu sau chờ, không ép giọng, không bỏ nước."""
 import math
 
-from . import LoiStudio, cau_hinh, don_the
+from . import LoiStudio, cau_hinh, don_danh, don_the, tieng_tran
 from .chuyen_dong import CD, giay
 from .loi_binh import cuong_do
 from .may_quay import MQ
@@ -11,6 +11,7 @@ from .van import di_bien
 
 NGHI = {"phan": .28, "ke": .32, "cao": .42}
 UU = ["phan-sat", "song-phao", "ma-ngoa-tao", "song-xe", "xe-phao", "chieu-doi", "chieu-mo", "xien", "don-doi", "ghim", "thi-xe", "thi-phao", "thi-ma", "thi-quan", "bay-khai-cuoc", "phao-dau", "nhap-thanh", "phong-cap", "qua-duong"]
+AT = cau_hinh("am-thanh")
 MANH = {"thi-quan", "xuat-sac", "chieu-het", "don-doi", "chieu-doi", "xien", "phan-sat", "sat-cuc"}
 MAU_BEN = {"co-vua": [(255, 236, 180), (170, 190, 255)], "co-tuong": [(255, 170, 90), (130, 214, 255)], "co-up": [(255, 170, 90), (130, 214, 255)]}
 LAT = {k: tuple(v) for k, v in cau_hinh("giao-dien")["lat"].items()}
@@ -44,9 +45,9 @@ class DaoDien:
         t1 = t + d; x = {"luot": n.stt, "t0": round(t, 4), "t1": round(t1, 4), "nhip": nhip}
         if a: x["tl0"], x["tl1"] = round(t1 + a - lat, 4), round(t1 + a, 4)
         pha["nuoc"].append(x); s.hat += 1; cham = t + d * .93 if n.bat else t1; yeu = -7 if nhip == "tua" else 0; mau = MAU_BEN[van.mon][n.ben]; dons = [] if gia else s.don[iv].get(n.stt, []); ten = {k["don"]: k for k in dons}
-        s._tieng("an-quan" if n.bat else "dat-quan", cham, yeu); xong = x.get("tl1", t1)
+        s._tieng_quan(van, n, t, cham, nhip, yeu, gia); xong = x.get("tl1", t1)
         if n.xe: s._tieng("dat-quan", t1 + .05, -3)
-        if n.bat and nhip != "tua": h = math.degrees(math.atan2(n.tu[1] - n.den[1], n.den[0] - n.tu[0])); s._hu("vet-chem", cham - .04, .34, o=n.o_bat, mau=mau, huong=h + 62); s._hu("bui-muc", cham, .62, o=n.o_bat, mau=mau, huong=h)
+        if n.bat and nhip != "tua": h = math.degrees(math.atan2(n.tu[1] - n.den[1], n.den[0] - n.tu[0])); s._hu(f"don-{n.quan.ma}", t, cham - t + don_danh.SAU, o=n.o_bat, tu=n.tu, den=n.o_bat if n.o_bat != n.den else n.den, cham=round(cham, 4), mau=mau)
         if nhip == "manh": s._hu("kiem-khi", t, d + .28, tu=n.tu, den=n.den, mau=mau); s._tieng("kiem", t + .02, -4)
         if n.lat: lo = (x["tl0"] + x["tl1"]) / 2; s._lat(n, lo, nhip == "tua")
         if n.phong: s._hu("cot-sang", x["tl0"], .9, o=n.den, mau=(255, 226, 140)); s._tieng("hoa-quan", x["tl0"], -2)
@@ -73,13 +74,19 @@ class DaoDien:
 
     def _lat(s, n, t, tua):
         """Mỗi quân lật ra một kiểu sáng và một cao độ riêng: Xe rực vàng, Pháo đỏ lửa, Mã lam, Tốt nhạt, Sĩ lục, Tượng tím."""
-        m = LAT[n.lat]; s._tieng("lat-quan", t - .16, -8 if tua else -2); s._tieng(f"lo-{n.lat}", t, -10 if tua else -3)
+        m = LAT[n.lat]; s._tieng("lat-quan", t - .16, -8 if tua else -2); s._tieng(f"lo-{n.lat}", t, -10 if tua else -5); tua or s._tieng(f"hien-{n.lat}", t, AT["hien_db"], s.hat % tieng_tran.BAN)
         if tua: return s._hu("loe-chieu", t - .02, .4, o=n.den, mau=m)
         if n.lat in "RCN": s._hu("tia-sang", t - .05, 1.15 if n.lat == "R" else .9, o=n.den, mau=m); s._hu("song-xung-kich", t, .8 if n.lat == "R" else .6, o=n.den, mau=m)
         elif n.lat in "AB": s._hu("cot-sang", t - .10, .8, o=n.den, mau=m)
         else: s._hu("loe-chieu", t - .04, .6, o=n.den, mau=m); s._hu("bui-muc", t, .5, o=n.den, mau=m)
 
-    def _tieng(s, ten, t, db=0): s.tl["tieng"].append({"ten": ten, "t": round(max(t, 0), 4), "db": db})
+    def _tieng_quan(s, van, n, t, cham, nhip, yeu, gia):
+        """Tiếng của đúng quân đang đi. Tua nhanh và biến thử thì chỉ tiếng gỗ. Quân còn úp thì tiếng chung, không để tai đoán ra quân."""
+        if nhip == "tua" or gia: return s._tieng("an-quan" if n.bat else "dat-quan", cham, yeu - (3 if gia else 0))
+        if n.bat: ten = tieng_tran.ten_an(van.mon, n.quan.ma); s._tieng(ten, cham, AT["tran_db"] + tieng_tran.BU.get(ten, 0), s.hat % tieng_tran.BAN); return s._tieng("dat-quan", cham, -6)
+        s._tieng("dat-quan", cham, yeu); n.quan.ma != "X" and s._tieng(f"di-{n.quan.ma}", t, AT["buoc_db"], s.hat % tieng_tran.BAN)
+
+    def _tieng(s, ten, t, db=0, hat=0): s.tl["tieng"].append({"ten": ten, "t": round(max(t, 0), 4), "db": db, **({"hat": hat} if hat else {})})
     def _hu(s, ten, t, dai, **k): s.tl["hieu_ung"].append({"ten": ten, "t0": round(t, 4), "t1": round(t + dai, 4), "hat": s.hat, **k})
     def _dau(s, loai, kieu, t, dai, **k): s.tl["dau"].append({"loai": loai, "kieu": kieu, "t0": round(t, 4), "t1": round(t + dai, 4), **k})
 

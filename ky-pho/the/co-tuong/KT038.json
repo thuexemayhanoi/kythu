@@ -1,0 +1,23 @@
+{
+ "mon": "co-tuong",
+ "id": "KT038",
+ "ben": null,
+ "giai": "Thế cuối ván Hồ Vinh Hoa – Vương Gia Lương",
+ "loai": "the",
+ "ten": "Lưới Trời Năm Nước",
+ "nguon": "thế cuối ky-pho/co-tuong/TH06.json; đường sát do Fairy-Stockfish tìm, 1,5 triệu nút",
+ "fen": "4kab2/4a4/1Rn1b4/p1p1pR2p/6r2/2P6/P3P3P/4B4/4r4/3K2C2 w - - 0 34",
+ "kq": "0-1",
+ "nuoc": [
+  "f7f10",
+  "e9f10",
+  "g1g10",
+  "e8g10",
+  "b8b10",
+  "c8b10",
+  "c5c6",
+  "g6c6",
+  "a4a5",
+  "c6d6"
+ ]
+}

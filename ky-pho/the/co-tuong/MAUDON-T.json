@@ -1,0 +1,22 @@
+{
+ "mon": "co-tuong",
+ "id": "MAUDON-T",
+ "ben": null,
+ "giai": "Thế mẫu thử đòn",
+ "loai": "the",
+ "ten": "Chuỗi ăn quân đủ loại quân, máy dò ra để thử tiếng và hiệu ứng",
+ "nguon": "studio/mau_don.py",
+ "fen": "rcbaka1nr/9/4b4/p1pC4p/2n3pc1/2P1pRC2/P3P1P1P/3pB4/4A4/1N2KABNR w - - 0 1",
+ "kq": "*",
+ "nuoc": [
+  "g5e5",
+  "c6e5",
+  "e4e5",
+  "g6g5",
+  "f5f10",
+  "e10f10",
+  "e3g5",
+  "a10a8",
+  "e2d3"
+ ]
+}

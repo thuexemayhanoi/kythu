@@ -1,0 +1,24 @@
+{
+ "mon": "co-vua",
+ "id": "KV041",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Dâng Hậu Mở Cột",
+ "nguon": "https://en.wikipedia.org/wiki/From%27s_Gambit",
+ "kq": "0-1",
+ "nuoc": [
+  "f2f4",
+  "e7e5",
+  "f4e5",
+  "d7d6",
+  "e5d6",
+  "f8d6",
+  "b1c3",
+  "d8h4",
+  "g2g3",
+  "h4g3",
+  "h2g3",
+  "d6g3"
+ ]
+}

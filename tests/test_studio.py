@@ -10,7 +10,7 @@ import numpy as np
 
 import studio
 from dau_truong.tro_choi import SaiLuat
-from studio import GOC, LoiStudio, am_thanh, anh_bia, ban_ve, cau_hinh, chien_thuat, chuyen_dong, dao_dien, don_the, dung_hinh, giong_khop, hieu_ung, kiem, loat, loi_binh, may_quay, quan_ve, san_xuat, seo, tu_soan
+from studio import GOC, LoiStudio, am_thanh, anh_bia, ban_ve, cau_hinh, chien_thuat, chuyen_dong, dao_dien, don_danh, don_the, dung_hinh, giong_khop, hieu_ung, kenh, kiem, loat, loi_binh, mau_don, may_quay, mo_dau, quan_ve, san_xuat, seo, tieng_tran, tu_soan
 from studio.van import Van, di_bien, o_so, o_ten, tim
 
 TAM = Path(tempfile.mkdtemp()); XQ = "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
@@ -185,7 +185,7 @@ class LoiVaSEO(unittest.TestCase):
         v = mau("TH02")
         for t in ("5|K|ke|Một\n3|K|ke|Hai", "999|K|ke|Quá", "3|Z|ke|Loại lạ", "3|K|ke|Ô lạ|vong=z9", "3|K|ke|Ngoài bàn|vong=a11"): f = TAM / "k.txt"; f.write_text(t); s.assertRaises(LoiStudio, loi_binh.doc_kich_ban, f, [v])
     def test_ba_kich_ban_mau_doc_duoc(s):
-        for f in loi_binh.KB.glob("*.txt"): ds, d = loi_binh.doc_kich_ban(f, [mau(f.stem)]); s.assertGreater(len(ds), 8); s.assertIn("tieu_de", d)
+        for f in loi_binh.KB.glob("*.txt"): ck = kenh.the(f.stem) if kenh.la_ma(f.stem) else None; ds, d = loi_binh.doc_kich_ban(f, [Van(*tim(m, ck["mon"])) for m in ck["van"].split()] if ck else [mau(f.stem)]); s.assertGreater(len(ds), 8); s.assertTrue(d.get("tieu_de") or kenh.dau_de(f.stem).get("tieu_de") if ck else d.get("tieu_de"), f.stem)          # clip kênh lấy tiêu đề từ bảng
     def test_cau_ghep_hong_bi_bat(s):
         c = lambda t: [{"id": "C1", "cau": t}]
         for t in ("Nước ấy bắt luôn một quân úp, bên trong là quân úp.", "Biên bản gốc nằm ở Ván máy đấu máy.", "Cửa thắng là None phần trăm.", "{n} ra tay."): s.assertTrue(loi_binh.vo_nghia(c(t)), t)
@@ -222,11 +222,107 @@ class GiongVaYeuCau(unittest.TestCase):
         b = {"mon": "co-tuong", "van": "TH02 TH03", "so": "1", "kho": "ca-hai", "kieu": "shorts-50-59", "fps": "60", "chat_luong": "cao", "phong_cach": "thanh", "muc": "deep", "giong": "kenh", "qa": "nhanh", "may": "99"}; g = TAM / "gh"; v = loat.yeu_cau(GOC / "studio/yeu-cau.json", TAM / "yc.json", json.dumps(b), g); s.assertEqual(len(v), 4); s.assertEqual(len({x["ten"] for x in v}), 4); s.assertIn("may=6\n", g.read_text()); y = studio.doc(TAM / "yc.json")["video"][0]; s.assertEqual((y["fps"], y["muc"], y["chat_luong"], y["qa"]), (60, "deep", "cao", "nhanh"))
         s.assertRaises(LoiStudio, loat.yeu_cau, GOC / "studio/yeu-cau.json", TAM / "yc.json", json.dumps(b | {"van": "KHONG_CO"}))
     def test_co_phieu_moi_thi_cham_lai(s):
+        """Bỏ qua việc đã xong, nhưng không được bỏ qua khi kịch bản, mã vẽ hay phiếu duyệt đã đổi."""
         from unittest import mock
-        o = TAM / "xong"; (o / "lam").mkdir(parents=True, exist_ok=True); tl = {"cau": [], "tong": 5}; studio.ghi(o / "lam/timeline-day-du.json", tl); d = TAM / "duyet"; d.mkdir(exist_ok=True); dat = lambda t: studio.ghi(o / "manifest.json", {"trang_thai": t, "van_tay": "cu"})
-        with mock.patch.object(kiem, "DUYET", d):
-            dat("PASS"); s.assertTrue(loat._da_xong(o, "x")); dat("CHỜ DUYỆT HÌNH"); s.assertTrue(loat._da_xong(o, "x")); studio.ghi(d / "x.json", {"van_tay": "khac"}); s.assertTrue(loat._da_xong(o, "x")); studio.ghi(d / "x.json", {"van_tay": dung_hinh.dau_van_tay(tl)}); s.assertFalse(loat._da_xong(o, "x")); dat("HOLD"); s.assertFalse(loat._da_xong(o, "x"))
+        o = TAM / "xong"; (o / "lam").mkdir(parents=True, exist_ok=True); tl = {"cau": [], "tong": 5}; studio.ghi(o / "lam/timeline-day-du.json", tl); d = TAM / "duyet"; d.mkdir(exist_ok=True); (d / "x.json").unlink(missing_ok=True); vt = dung_hinh.dau_van_tay(tl)
+        dat = lambda t, **k: studio.ghi(o / "manifest.json", {"trang_thai": t, "van_tay": vt, "dau_vao": "A"} | k); xong = lambda: loat._da_xong(o, "x", {})
+        with mock.patch.object(kiem, "DUYET", d), mock.patch.object(san_xuat, "dau_vao", lambda y: "A"):
+            dat("PASS"); s.assertTrue(xong()); dat("PASS", dau_vao="kịch bản cũ"); s.assertFalse(xong()); dat("CHỜ DUYỆT HÌNH"); s.assertTrue(xong()); dat("CHỜ DUYỆT HÌNH", van_tay="mã vẽ cũ"); s.assertFalse(xong()); dat("CHỜ DUYỆT HÌNH")
+            studio.ghi(d / "x.json", {"van_tay": "khac"}); s.assertTrue(xong()); studio.ghi(d / "x.json", {"van_tay": vt}); s.assertFalse(xong()); dat("HOLD"); s.assertFalse(xong())
     def test_yeu_cau_mau_la_sau_video(s): s.assertEqual(len(loat.yeu_cau(GOC / "studio/yeu-cau.json", TAM / "yc.json")), 6)
+
+
+class Kenh(unittest.TestCase):
+    """Bảng clip của kênh và lệnh kenh."""
+    def test_bang_sach(s): s.assertEqual(kenh.kiem(), []); s.assertGreaterEqual(len(kenh.bang()), 243)
+    def test_kiem_bat_duoc_dong_hong(s):
+        """Cài bốn lỗi: trùng tên tập, lượt vượt ván, chép tiêu đề của kênh nguồn, tiêu đề quá dài."""
+        from unittest import mock
+        h, d, *_ = kenh._csv(GOC / "kenh/nguon/co-vua-60-shorts.csv"); g = dict(zip(h, d)); tua = next(v for k, v in g.items() if k.startswith("Tiêu đề")); ds = [dict(c) for c in kenh.bang() if c["mon"] == "co-vua"][:5]
+        ds[1]["ten_tap"] = ds[0]["ten_tap"]; ds[2]["luot_den"] = "999"; ds[3]["tieu_de"] = tua; ds[4]["tieu_de"] = "Dài " * 20
+        with mock.patch.object(kenh, "bang", lambda: ds): loi = " | ".join(kenh.kiem())
+        for x in ("ten_tap trùng", "không hợp với ván", "chép y của kênh kia", "quá 70"): s.assertIn(x, loi)
+    def test_clip_ke_tiep_xoay_vong_ba_mon(s):
+        t = kenh.tiep(6); s.assertEqual(len(set(t)), 6); s.assertEqual(sorted(m[:2] for m in t), ["KT", "KT", "KU", "KU", "KV", "KV"]); s.assertTrue(all(m[:2] == "KU" for m in kenh.tiep(4, "co-up"))); s.assertTrue(all(kenh.tinh_trang(kenh.the(m)) in ("SẴN", "CÓ LỜI") for m in t))
+    def test_ma_clip_thanh_yeu_cau(s):
+        y = san_xuat.hoan_chinh({"clip": "KV002", "kho": "ngang"}); s.assertEqual((y["van"], y["kich_ban"], y["kho"]), (["KV002"], "studio/kich-ban/KV002.txt", "ngang")); s.assertTrue(san_xuat.ma_video(y).startswith("KV002_")); y = next(c for c in kenh.bang() if c["dang"] == "y-tuong"); s.assertRaises(LoiStudio, kenh.yeu_cau, y["ma"]); s.assertRaises(LoiStudio, kenh.yeu_cau, "KV999")
+    def test_yeu_cau_kenh_tren_github(s):
+        v = loat.mo_rong({"kenh": {"tiep": 3}, "chung": {"muc": "preview"}}); s.assertEqual([y["clip"] for y in v], kenh.tiep(3)); s.assertTrue(all(y["muc"] == "preview" for y in v)); b = {"mon": "co-up", "van": "KU001", "so": "1", "kho": "doc", "kieu": "shorts-50-59", "fps": "30", "chat_luong": "chuan", "phong_cach": "kiem-hiep", "muc": "theo-kieu", "giong": "kenh", "qa": "day-du", "may": "1"}
+        v = loat.yeu_cau(GOC / "studio/yeu-cau.json", TAM / "yc.json", json.dumps(b)); s.assertEqual(len(v), 1); s.assertIn("KU001", v[0]["ten"])
+    def test_tieu_de_lay_tu_bang_kich_ban_thang(s):
+        y = {"clip": "KV002"}; c = kenh.the("KV002"); d = san_xuat._tu_bang(y, {"viet_tay": True}, True); s.assertEqual((d["tieu_de"], d["seo_tieu_de"], d["dang"]), (c["ten_tap"], c["tieu_de"], "bay")); s.assertEqual(san_xuat._tu_bang(y, {"tieu_de": "Tên riêng"}, True)["tieu_de"], "Tên riêng")
+    def test_noi_qua_bi_bat(s):
+        """Cài hai câu sai từng lọt vào kịch bản thật, và hai câu đúng cùng kiểu để chắc là không bắt oan."""
+        v = mau("KT003"); c = lambda i, t: {"id": "C", "van": 0, "luot": i, "loi": t, "cau": t.replace("^", "")}
+        s.assertTrue(loi_binh.noi_qua([c(1, "^Tướng đen chỉ còn một đường.")], [v])); s.assertFalse(loi_binh.noi_qua([c(3, "^Đen chỉ còn một nước.")], [v])); s.assertFalse(loi_binh.noi_qua([c(3, "Một nước nữa là chiếu bí!")], [v])); u = mau("bo-1:7355"); s.assertTrue(loi_binh.noi_qua([c(44, "Thêm một nước nữa thôi, Hắc Tướng sẽ chiếu bí.")], [u])); s.assertFalse(loi_binh.noi_qua([c(48, "Một nước nữa là chiếu bí!")], [u]))
+    def test_moi_kich_ban_tay_khong_noi_qua(s):
+        for f in sorted((GOC / "studio/kich-ban").glob("*.txt")): ma = f.stem; v = [mau(m) for m in (kenh.the(ma)["van"].split() if kenh.la_ma(ma) else [ma])]; s.assertEqual([x for x in loi_binh.noi_qua(loi_binh.doc_kich_ban(f, v)[0], v) if "chỉ còn một đường" in x], [], f.name)
+    def test_ben_di_sau_mo_man(s):
+        """Thế bắt đầu từ bên đi sau: lượt đi, biến thử và thế không có nước nào đều phải đúng bên."""
+        v = mau("KT003"); s.assertEqual([v.toi_luot(i) for i in (0, 1, 4)], [1, 0, 1]); s.assertEqual(di_bien(v, 0, [v.nuoc[0].m])[0][0].ben, 1); s.assertEqual(mau("KV056").toi_luot(0), 0); s.assertEqual((v.loai, mau("KV002").loai, mau("TH02").loai), ("the", "bay", None)); s.assertNotIn("Hiệp", dung_hinh._phu_doc(v, 2)); s.assertNotRegex(v.giai, r"TH\d")
+    def test_bien_ly_thuyet_khong_gia_lam_van_that(s):
+        for ma, co, khong in (("KV002", "không phải ván đấu thật", "Kết quả:"), ("KT003", "do máy tính tìm ra", "Kết quả:")): v = mau(ma); x = seo.viet([v], {"tieu_de": "T", "cau": [{"van": v.id, "luot": 0, "dau": 0, "cuoi": 1, "cau": "a"}], "tong": 40, "van": [v.id], "w": 1080, "h": 1920, "pha": []}, kenh.dau_de(ma), [], "shorts-30-45"); s.assertIn(co, x["mo_ta"]); s.assertNotIn(khong, x["mo_ta"]); s.assertEqual(x["tu_khoa"][0], kenh.the(ma)["tu_khoa"])
+
+
+class TiengTranVaDon(unittest.TestCase):
+    """Mỗi quân một tiếng, một đòn khi ăn quân; cờ úp không lộ quân; intro."""
+    def test_tieng_cham_dung_luc(s):
+        """Năng lượng phải bật lên ngay tại mốc chạm đã khai, đo trên từng tiếng ăn quân của ba môn."""
+        for k in tieng_tran.LECH:
+            for hat in range(tieng_tran.BAN): x = tieng_tran.tao(k, hat); h = int(tieng_tran.LECH[k] * 48000); f = lambda d: d[h:h + 2400].mean() / d[h - 1400:h - 100].mean(); s.assertGreater(max(f((np.diff(x, axis=1) ** 2).sum(0)), f((x ** 2).sum(0))), 2, f"{k} bản {hat}")          # cú chạm là tiếng đanh hoặc tiếng trầm
+    def test_moi_quan_mot_tieng_khac_nhau(s):
+        for nhom in ("co-tuong", "co-vua"):
+            ks = [k for k in tieng_tran.LECH if nhom in k]; pho = [np.abs(np.fft.rfft(tieng_tran.tao(k).mean(0), 1 << 17))[:20000].reshape(200, -1).mean(1) for k in ks]; pho = [p / np.linalg.norm(p) for p in pho]
+            for i in range(len(ks)):
+                for j in range(i): s.assertLess(float(pho[i] @ pho[j]), .995, (ks[i], ks[j]))
+    def test_tron_dat_cham_dung_moc(s):
+        """Sự kiện ghi giờ chạm; lúc trộn phải tự lùi phần lấy đà. Cài lỗi: bỏ phần lùi thì mốc lệch hơn nửa giây."""
+        from unittest import mock
+        def moc(): d = TAM / "tran"; d.mkdir(exist_ok=True); am_thanh.tron({"tong": 6, "van": ["x"], "cau": [], "tieng": [{"ten": "an-co-vua-K", "t": 3, "db": 6}]}, d, 0.0); x = giong_khop.doc_wav(d / "tieng.wav")[0]; x = np.asarray(x, float); e = np.convolve(np.diff(x) ** 2, np.ones(480), "same"); return float(np.argmax(e[:-4800] * 0 + np.r_[e[480:], np.zeros(480)][:len(e) - 4800] - e[:len(e) - 4800]) / 48000)
+        s.assertAlmostEqual(moc(), 3, delta=.06)
+        with mock.patch.dict(tieng_tran.LECH, {"an-co-vua-K": 0}): s.assertGreater(abs(moc() - 3), .4)
+    def test_dao_dien_goi_dung_tieng_va_don(s):
+        for mon in ("co-vua", "co-tuong"):
+            tl, v, _ = mau_don.timeline(mon); an = [n.quan.ma for n in v.nuoc if n.bat]; s.assertEqual([e["ten"][-1] for e in tl["tieng"] if e["ten"][:3] == "an-"], an); s.assertEqual([e["ten"][-1] for e in tl["hieu_ung"] if e["ten"][:4] == "don-"], an); s.assertTrue(all(mon in e["ten"] for e in tl["tieng"] if e["ten"][:3] == "an-"))
+            for e in tl["hieu_ung"]:
+                if e["ten"][:4] == "don-": s.assertTrue(any(abs(t["t"] - e["cham"]) < .002 for t in tl["tieng"] if t["ten"][:3] == "an-"))
+    def test_co_up_khong_lo_quan_qua_tieng_va_hinh(s):
+        """Quân còn úp đi ăn: tiếng và đòn đều là loại chung. Tiếng riêng của quân chỉ vang sau khi mặt đã lộ."""
+        tl, v, _ = mau_don.timeline("co-up"); up = 0
+        for p in tl["pha"]:
+            for x in p["nuoc"]:
+                n = v.nuoc[x["luot"] - 1]
+                if n.quan.ma != "X": continue
+                up += 1; lo = (x["tl0"] + x["tl1"]) / 2; rieng = [e for e in tl["tieng"] if e["ten"][:3] in ("an-", "di-", "hie") and x["t0"] - .01 <= e["t"] < lo - .01]; s.assertTrue(all(e["ten"][-1] == "X" for e in rieng), rieng)
+        s.assertGreater(up, 0); a, b = (Van(*tim("UP504")) for _ in range(2)); s.assertNotIn("di-X", tieng_tran.TEN); s.assertNotIn("hien-X", tieng_tran.TEN)
+        for m1, m2 in zip(don_danh._manh("co-up", "X", 0, 980, "no", 0), don_danh._manh("co-up", "X", 0, 980, "no", 0)): s.assertTrue((m1[0] == m2[0]).all())
+    def test_chin_don_ve_dung_luc_va_tat_han(s):
+        for mon in ("co-vua", "co-tuong"):
+            bc = ban_ve.BoCuc(mon, "doc"); nen = ban_ve.nen_ban(bc)
+            for k in don_danh.TEN:
+                e = {"ten": k, "tu": (2, 2), "den": (4, 5), "o": (4, 5), "t0": 1.0, "t1": 2.2, "cham": 1.45, "mau": (255, 170, 90), "hat": 2}
+                def ve_(t): im = nen.copy(); [hieu_ung.ve_hieu_ung(im, bc, e, t, l) for l in ("duoi", "tren")]; return im
+                a = ve_(1.56); s.assertGreater((np.abs(a.astype(int) - nen).max(-1) > 20).sum(), 1500, k); s.assertTrue((a == ve_(1.56)).all()); s.assertTrue((ve_(2.21) == nen).all()); s.assertTrue((ve_(.99) == nen).all())
+    def test_intro(s):
+        """Ba môn, hai khổ: đúng khổ, dựng lại y hệt, năm cảnh khác nhau, không cảnh nào đen."""
+        for mon in mo_dau.TEN_MON:
+            for kho, (w, h) in mo_dau.KHO.items():
+                if kho == "doc" and mon != "co-up": continue
+                a = [mo_dau.khung(mon, kho, t) for t in (1.3, 2.1, 6.9, 7.7, 9.7)]; s.assertTrue(all(x.shape == (h, w, 3) for x in a)); s.assertTrue(all(x.mean() > 25 for x in a)); s.assertTrue(all(np.abs(a[i].astype(int) - a[i + 1]).mean() > 8 for i in range(4))); s.assertTrue((mo_dau.khung(mon, kho, 9.7) == a[-1]).all())
+        s.assertEqual([mo_dau._canh(i / 30) for i in (47, 48, 71, 72, 95, 96, 119, 120, 143, 144, 215, 216, 254, 255)], [0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7])          # khung nào cũng thuộc đúng một cảnh, không chồng hai cảnh
+        for mon in mo_dau.TEN_MON:
+            x = mo_dau.nhac_hieu(mon); s.assertGreaterEqual(x.shape[1], 10 * 48000); s.assertTrue(np.isfinite(x).all())
+    def test_intro_lui_phu_de_va_chuong(s):
+        s.assertEqual(mo_dau.doi_srt("1\n00:00:02,120 --> 00:59:58,000\na"), "1\n00:00:12,120 --> 01:00:08,000\na"); x = mo_dau.doi_seo({"mo_ta": "Các hồi:\n0:00 Bày trận\n3:39 Giao phong\n59:55 Kết", "chuong": [{"t": "0:00", "ten": "a"}, {"t": "3:39", "ten": "b"}]}); s.assertEqual(x["mo_ta"], "Các hồi:\n0:00 Bày trận\n3:49 Giao phong\n1:00:05 Kết"); s.assertEqual([c["t"] for c in x["chuong"]], ["0:00", "3:49"])
+        s.assertTrue(san_xuat.hoan_chinh({"van": "UP504", "kieu": "dai-8-15"})["intro"]); s.assertFalse(san_xuat.hoan_chinh({"van": "UP504", "kieu": "dai-8-15", "intro": "khong"})["intro"])
+    def test_shorts_khong_co_intro(s):
+        """Chủ kênh chốt: intro chỉ cho phim dài khổ ngang."""
+        for y in ({}, {"kho": "ngang"}, {"kho": "doc"}, {"kieu": "giai-do"}, {"kieu": "doc-150-175"}): s.assertFalse(san_xuat.hoan_chinh({"van": "UP504", **y})["intro"], y); s.assertRaises(LoiStudio, san_xuat.hoan_chinh, {"van": "UP504", "intro": "co", **y})
+        s.assertFalse(san_xuat.hoan_chinh({"van": "UP504", "kieu": "dai-8-15", "kho": "doc"})["intro"])
+    def test_ten_kenh_mot_noi(s):
+        """Tên kênh chỉ khai ở cau-hinh/kenh.json; intro, mô tả, hashtag đều lấy từ đó."""
+        k = cau_hinh("kenh"); s.assertEqual(mo_dau.TEN_KENH, k["ten"]); v, tl = ThoiGian()._tap("TH02"); d = seo.viet([v], tl, {}, [], "shorts-50-59"); s.assertIn(k["link"], d["mo_ta"]); s.assertIn(k["the"], d["hashtag"]); s.assertIn(k["ten"].lower(), d["tu_khoa"])
+        for f in (GOC / "studio").glob("*.py"): s.assertNotRegex(f.read_text("utf-8"), r'"Kỳ Thủ"', f.name)
 
 
 class DoLech(unittest.TestCase):

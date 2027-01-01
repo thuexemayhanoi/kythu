@@ -33,6 +33,7 @@ python3 -m studio lam --van TH02 --kieu shorts-50-59 --kho ngang
 | `--muc` | `preview` 20 nghìn nút, `standard` 200 nghìn, `deep` 1,5 triệu nút mỗi thế |
 | `--giong` | `kenh` là giọng của kênh; `khong` là bản nháp câm, QA sẽ giữ lại |
 | `--luot` | Nước cần phân tích hoặc ra đố, cho kiểu `phan-tich-the` và `giai-do` |
+| `--intro` | Bỏ trống thì phim dài khổ ngang có intro. `khong` để bỏ. Shorts không có intro |
 | `--tu-viet` | Bỏ qua kịch bản tay, để máy tự viết lời |
 
 Kết quả nằm ở `ra/<mã video>/`:
@@ -201,8 +202,9 @@ Mọi thứ nằm trong `studio/cau-hinh/`, không cần sửa mã:
 | `giao-dien.json` | Màu, tên nhân vật, phong cách |
 | `chuyen-dong.json` | Mili giây của từng loại nước, có khoảng cho phép |
 | `may-quay.json` | Mức phóng tối đa, khoảng cách giữa hai lần phóng |
-| `am-thanh.json` | Âm lượng, mức hạ nhạc, chuẩn LUFS |
+| `am-thanh.json` | Âm lượng, tiếng trận lúc ăn, đi, lật, mức hạ nhạc, chuẩn LUFS |
 | `kieu.json` | Mười kiểu video |
+| `kenh.json` | Tên, địa chỉ, hashtag của kênh |
 
 Giọng: `giong/cau-hinh.json`. Phát âm: `giong/tu_dien.json` theo nhóm và `giong/phien_am.json`. Tên giọng chỉ là cấu hình, không đọc lên, không hiện ra.
 
@@ -212,6 +214,8 @@ Giọng: `giong/cau-hinh.json`. Phát âm: `giong/tu_dien.json` theo nhóm và `
 |---|---|
 | Bàn, quân, thế cờ, luật | `ban_ve.py` `quan_ve.py` `van.py`, trọng tài ở `dau_truong/` |
 | Engine, nhận đòn | `phan_tich.py` `don_the.py` |
+| Đòn ăn quân, tiếng trận, intro, clip mẫu | `don_danh.py` `tieng_tran.py` `mo_dau.py` `mau_don.py` |
+| Bảng kênh | `kenh.py` |
 | Chuyển động, máy quay, dấu, hiệu ứng, bảng | `chuyen_dong.py` `may_quay.py` `chien_thuat.py` `hieu_ung.py` `hud.py` |
 | Lời, giọng, âm thanh, timeline | `loi_binh.py` `tu_soan.py` `giong_khop.py` `am_thanh.py` `dao_dien.py` |
 | Dựng hình | `dung_hinh.py`: `khung(t)` là hàm thuần theo thời gian, nên cắt đoạn và chạy song song được |

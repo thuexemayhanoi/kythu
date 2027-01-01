@@ -4,6 +4,7 @@ Van đi lại cả ván bằng đúng thư viện luật của từng môn (Fair
 theo dõi từng quân bằng mã số riêng để dựng hình. Sau mỗi nước, bàn theo mã số phải trùng bàn của trọng tài, lệch một ô là dừng.
 Cờ úp: quân chưa lật chỉ mang mã 'X'. Danh tính thật nằm trong trọng tài, không bao giờ vào Quan, Nuoc hay moves.json."""
 import re
+import json
 from dataclasses import asdict, dataclass, field, replace
 from pathlib import Path
 
@@ -66,7 +67,7 @@ class Van:
     def __init__(s, tep, ma=None, mon=None):
         s.tep = Path(tep); v = pp.doc(str(tep), mon, ma); s.v, s.mon, s.id = v, v["mon"], str(v["id"])
         if s.mon not in CO_BAN: raise LoiStudio("kỳ phổ", f"studio chưa vẽ môn {s.mon}")
-        s.cot, s.hang = CO_BAN[s.mon]; s.ben, s.may, s.giai, s.kq, s.ghi_chu = v["ben"], v["may"], v["giai"] or ("Ván máy đấu máy" if v["may"] else None), v["kq"], v.get("ghi_chu")
+        s.cot, s.hang = CO_BAN[s.mon]; s.ben, s.may, s.giai, s.kq, s.ghi_chu = v["ben"], v["may"], v["giai"] or ("Ván máy đấu máy" if v["may"] else None), v["kq"], v.get("ghi_chu"); g = json.loads(s.tep.read_text("utf-8")) if s.tep.suffix == ".json" else {}; s.tam_giu = g.get("tam_giu"); s.loai = g.get("loai") if s.tep.parent.parent.name == "the" else None          # "the", "bay" hoặc None là ván thật
         b = pp.ban_dau(v); so = 0; dau = {}
         for o, (ma_, ben) in sorted(ban_trong_tai(b).items(), key=lambda k: (k[0][1], k[0][0])): dau[o] = Quan(so, ma_, ben); so += 1
         s.the, s.nuoc, s.fen, s.ly = [dau], [], [s._fen(b)], None
@@ -99,6 +100,11 @@ class Van:
         """Những quân bên 'ben' đã bắt tới nước i. Quân bắt lúc còn úp vẫn là 'X': người xem không được biết nó là gì."""
         return [n.bat for n in s.nuoc[:i] if n.bat and n.ben == ben]
 
+    def toi_luot(s, i):
+        """Bên tới lượt tại thế i. Thế dựng sẵn có thể bắt đầu từ bên đi sau, nên không suy từ số chẵn lẻ."""
+        if i < len(s.nuoc): return s.nuoc[i].ben
+        return 1 - s.nuoc[-1].ben if s.nuoc else int(s.mon != "co-up" and s.fen[0].split()[1] == "b")
+
     def o_tuong(s, i, ben): return next(o for o, q in s.the[i].items() if q.ma == "K" and q.ben == ben)
 
     def cong_khai(s):
@@ -113,7 +119,7 @@ class Van:
 def di_bien(van, i, cac, day_du=True):
     """Đi thử một biến từ thế i của ván, trả [(Nuoc, thế sau)]. Dùng cho biến phân tích, không đụng tới ván thật.
     Cờ úp: gặp nước lật quân thì dừng ngay trước nước đó, vì lật ra gì chưa ai biết."""
-    t, ra, fen = van.the[i], [], van.fen[i]; ben = i % 2 if van.mon == "co-up" or not van.nuoc else (van.nuoc[i - 1].ben ^ 1 if i else van.nuoc[0].ben)
+    t, ra, fen = van.the[i], [], van.fen[i]; ben = van.toi_luot(i)
     for k, m in enumerate(cac):
         a, z = _tach(m, van.mon); q = t.get(a)
         if q is None or q.ben != ben: raise LoiStudio("biến phân tích", f"nước {m} không có quân để đi")

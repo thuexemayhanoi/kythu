@@ -1,0 +1,30 @@
+{
+ "mon": "co-vua",
+ "id": "KV031",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Tiểu Tốt Hóa Mã",
+ "nguon": "https://en.wikipedia.org/wiki/Lasker_Trap",
+ "kq": "*",
+ "nuoc": [
+  "d2d4",
+  "d7d5",
+  "c2c4",
+  "e7e5",
+  "d4e5",
+  "d5d4",
+  "e2e3",
+  "f8b4",
+  "c1d2",
+  "d4e3",
+  "d2b4",
+  "e3f2",
+  "e1e2",
+  "f2g1n",
+  "h1g1",
+  "c8g4",
+  "e2e1",
+  "g4d1"
+ ]
+}
