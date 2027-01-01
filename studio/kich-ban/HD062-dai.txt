@@ -128,8 +128,8 @@
 65|CK|ke|^Xe đỏ quay lại nắm gáy con Tốt biên.|doa=a7-a6
 66|CK|ke|^Mã đen nhảy lên bờ sông.
 67|CK|ke|^Tượng đỏ lên giữa.
-67|C|phan|Nhỏ thôi, mà đáng tiếc. Tượng ra lại biên thì chặn được lối về của con Mã.|bien=66:c1a3,c5b3 vong=e3,a3,c5 cho=2
-67|C|phan|Lên giữa thì Mã lại có đường. Tàn cuộc là vậy, nước nào cũng là nước lớn.|bien=66:c1a3,c5b3 vong=e3,a3,c5 cho=2
+67|C|phan|Nhỏ thôi, mà đáng tiếc. Con Tượng ra lại chỗ cũ ngoài biên thì bền hơn.|bien=66:c1a3,c5b3 vong=e3,a3,c5 cho=2
+67|C|phan|Lên giữa, nó sẽ đứng đúng nơi về sau người ta tìm tới. Tàn cuộc là vậy, nước nào cũng là nước lớn.|vong=e3 cho=1.0
 68|CK|ke|^Mã đen vòng xuống.
 69|CK|ke|^Xe đỏ ăn được con Tốt biên.
 69|C|phan|Đòi lại được một món. Đếm Tốt, Đen còn hai, Đỏ còn một. Đừng khinh con số ấy, nó là cả cái khác nhau.|vong=a6,c6,e6,i4 cho=1.0
