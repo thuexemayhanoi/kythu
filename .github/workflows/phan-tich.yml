@@ -1,0 +1,26 @@
+# Phân tích sâu nhiều ván cờ tướng cùng lúc. Sửa ky-pho/phan-tich-yeu-cau.json rồi push. Kết quả ở Artifacts, tải về ky-pho/co-tuong-phan-tich rồi commit.
+name: phan-tich
+on:
+  push: { paths: [ky-pho/phan-tich-yeu-cau.json] }
+permissions: { contents: read }
+concurrency: { group: "phan-tich-${{ github.ref }}", cancel-in-progress: false }
+env: { PYTHONUNBUFFERED: "1" }
+jobs:
+  lam:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy: { fail-fast: false, max-parallel: 12, matrix: { i: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r dau_truong/requirements.txt -r studio/requirements.txt
+      - id: cpu
+        run: echo "loai=$(grep -qwm1 avx512_vnni /proc/cpuinfo && echo vnni || { grep -qwm1 avx2 /proc/cpuinfo && echo avx2 || echo thuong; })" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v6
+        with: { path: .cache/engine, key: "engine-hoi-dong-${{ steps.cpu.outputs.loai }}-${{ hashFiles('engine/cai.sh', 'engine/co-tuong/*') }}" }
+      - run: for l in 1 2; do bash engine/cai.sh co-tuong && python3 engine/co-tuong/cai.py && exit 0; sleep 10; done; exit 1
+      - run: python3 -m dau_truong.phan_tich_loat --manh "${{ matrix.i }}/12"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: "phan-tich-${{ matrix.i }}", path: ky-pho/co-tuong-phan-tich, overwrite: true, retention-days: 7 }

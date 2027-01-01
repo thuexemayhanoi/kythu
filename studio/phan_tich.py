@@ -2,6 +2,7 @@
 
 Cờ vua: Stockfish 19. Cờ tướng: hội đồng engine (dau_truong/hoi_dong.py), Fairy-Stockfish làm chủ lực; thiếu engine phụ thì chủ lực làm một mình. Cờ úp: jqe, engine cờ úp thật sự, chỉ được thấy bàn công khai.
 Không có engine thì vẫn chạy được, nhưng không có thanh thế trận, không gắn nhãn hay dở."""
+import gzip
 import hashlib
 import json
 import os
@@ -43,6 +44,7 @@ class _Ghi(dc.DongCo):
 
 def phan_tich(van, muc="standard", lam_lai=False):
     """Trả dữ liệu phân tích của cả ván, lấy từ cache nếu cùng kỳ phổ, cùng engine, cùng mức."""
+    if van.mon == "co-tuong" and not lam_lai and (d := _trong_kho(van, muc)): return d | {"giai": van.v.get("giai"), "ben": van.ben}
     if van.mon == "co-tuong" and mt.san_co(): return _hoi_dong(van, muc, lam_lai)
     nut = MUC[muc] if co_may(van.mon) else None; khoa = hashlib.sha256(json.dumps([van.mon, van.v["nuoc"], van.fen[0], nut, 4], ensure_ascii=False).encode()).hexdigest()[:16]; tep = CACHE / "phan-tich" / f"{van.id}-{khoa}.json"
     if tep.exists() and not lam_lai: return doc(tep) | {"giai": van.v.get("giai"), "ben": van.ben}          # tên trận lấy theo kỳ phổ hiện tại, không theo cache
@@ -63,10 +65,20 @@ def _vi_tri(van):
     return ra
 
 
+KHO_PT = GOC / "ky-pho/co-tuong-phan-tich"          # kết quả mức deep của cả hội đồng, cất trong kho để máy nào cũng dựng phim được ngay
+
+
+def _khoa(van, nut, co): return hashlib.sha256(json.dumps([van.mon, van.v["nuoc"], van.fen[0], nut, "hoi-dong", hd.PB, [[m, mt.DS[m]["commit"]] for m in co], mt.THANG], ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def _trong_kho(van, muc):
+    f = KHO_PT / f"{van.id}-{_khoa(van, BA_BAC[muc], mt.HOI_DONG)}.json.gz"; return json.loads(gzip.decompress(f.read_bytes())) if f.exists() else None
+
+
 def _hoi_dong(van, muc, lam_lai=False):
     """Cờ tướng: cả hội đồng engine chấm mọi thế, chỗ bất đồng hay hệ trọng thì hỏi sâu thêm. Kỳ phổ giữ nguyên từng nước."""
     nut = BA_BAC[muc]; co = [m for m in mt.HOI_DONG if m in mt.san_co()] or mt.san_co()[:1]
-    khoa = hashlib.sha256(json.dumps([van.mon, van.v["nuoc"], van.fen[0], nut, "hoi-dong", hd.PB, [[m, mt.DS[m]["commit"]] for m in co], mt.THANG], ensure_ascii=False).encode()).hexdigest()[:16]; tep = CACHE / "phan-tich" / f"{van.id}-{khoa}.json"
+    khoa = _khoa(van, nut, co); tep = CACHE / "phan-tich" / f"{van.id}-{khoa}.json"
     if tep.exists() and not lam_lai: return doc(tep) | {"giai": van.v.get("giai"), "ben": van.ben}
     t = time.monotonic(); vts = _vi_tri(van)
     with hd.HoiDong(co) as h:
