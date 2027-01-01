@@ -2,7 +2,7 @@
 
 Xưởng làm video bình luận cờ 2D: đưa vào mã trận, nhận về bộ video hoàn chỉnh. Ba môn: cờ vua, cờ tướng, cờ úp. Chạy bằng CPU, không gọi API trả phí, không tự đăng YouTube.
 
-Mục lục: [Làm một video](#làm-một-video) · [Làm hàng loạt](#làm-hàng-loạt) · [Chạy trên GitHub](#chạy-trên-github) · [Mười kiểu video](#mười-kiểu-video) · [Viết kịch bản tay](#viết-kịch-bản-tay) · [Thêm kỳ phổ](#thêm-kỳ-phổ) · [QA 100 điểm](#qa-100-điểm) · [Điều kiện gọi tên đòn](#điều-kiện-gọi-tên-đòn) · [Đổi giao diện](#đổi-giao-diện) · [Bản đồ mã](#bản-đồ-mã) · [Khi gặp lỗi](#khi-gặp-lỗi)
+Mục lục: [Làm một video](#làm-một-video) · [Làm hàng loạt](#làm-hàng-loạt) · [Chạy trên GitHub](#chạy-trên-github) · [Các kiểu video](#các-kiểu-video) · [Viết kịch bản tay](#viết-kịch-bản-tay) · [Thêm kỳ phổ](#thêm-kỳ-phổ) · [QA 100 điểm](#qa-100-điểm) · [Điều kiện gọi tên đòn](#điều-kiện-gọi-tên-đòn) · [Đổi giao diện](#đổi-giao-diện) · [Bản đồ mã](#bản-đồ-mã) · [Khi gặp lỗi](#khi-gặp-lỗi)
 
 ## Cài máy, một lần
 
@@ -25,7 +25,7 @@ python3 -m studio lam --van TH02 --kieu shorts-50-59 --kho ngang
 | Tùy chọn | Giá trị |
 |---|---|
 | `--van` | Mã trận: `AMS1889_LASBAU`, `TH02`, `UP504`; kho cờ úp lớn ghi `bo-1:123` |
-| `--kieu` | Một trong mười kiểu ở dưới |
+| `--kieu` | Một trong các kiểu ở dưới |
 | `--kho` | `ngang` 1920x1080, `doc` 1080x1920 chừa chỗ cho nút Shorts, `doc-day` bàn rộng hết khổ |
 | `--fps` | 24, 25, 30, 50, 60. Mặc định 30 |
 | `--chat-luong` | `nhap`, `chuan`, `cao` |
@@ -33,12 +33,14 @@ python3 -m studio lam --van TH02 --kieu shorts-50-59 --kho ngang
 | `--muc` | `preview` 20 nghìn nút, `standard` 200 nghìn, `deep` 1,5 triệu nút mỗi thế |
 | `--giong` | `kenh` là giọng của kênh; `khong` là bản nháp câm, QA sẽ giữ lại |
 | `--luot` | Nước cần phân tích hoặc ra đố, cho kiểu `phan-tich-the` và `giai-do` |
-| `--intro` | Bỏ trống thì phim dài khổ ngang có intro. `khong` để bỏ. Shorts không có intro |
+| `--intro` | Để trống là đúng: phim dài khổ ngang luôn có intro, Shorts không có. Ghi ngược lại thì máy báo lỗi |
 | `--tu-viet` | Bỏ qua kịch bản tay, để máy tự viết lời |
 
 Kết quả nằm ở `ra/<mã video>/`:
 
 `video.mp4` · `subtitle.srt` · `thumbnail.jpg` · `seo.json` · `commentary.txt` · `timeline.json` · `analysis.json` · `moves.json` · `qa-report.json` · `manifest.json` · `contact-sheet.jpg`
+
+Phim dài có thêm `ban-dang.mp4`, `ban-dang.srt`, `ban-dang-seo.json`: bản đã gắn intro, dùng để đăng. Soát bộ SEO (SRT, JPG, JSON) của một video: `python3 -m studio seo ra/<mã video>`.
 
 Thư mục con `lam/` là đồ làm dở để nối lại khi ngắt giữa chừng, xóa được bằng `--don`.
 
@@ -86,20 +88,20 @@ Luồng `san-xuat`, có hai cách:
 
 Lấy video ở mục **Artifacts** cuối trang của lượt chạy, mỗi video một gói, giữ 30 ngày. Bảng tóm tắt điểm hiện ngay trên trang. Lượt chạy hỏng thì bấm **Re-run failed jobs**, phần đã xong được lấy lại.
 
-## Mười kiểu video
+## Các kiểu video
+
+Phim dài theo lệnh chủ kênh ngày 01/01/2027: mỗi ván trọn vẹn là một phim, không chia phần, không gộp ván, có intro. Thời lượng ghi ở đây đã tính 10 giây intro. Studio báo lỗi nếu lời nhảy quá 12 nước hoặc dừng trước nước cuối.
 
 | Mã | Dài | Khổ mặc định | Lời |
 |---|---|---|---|
 | `shorts-30-45` | 30 tới 45 giây | dọc | máy viết |
 | `shorts-50-59` | 50 tới 59 giây | dọc | kịch bản tay nếu có, không thì máy viết |
 | `doc-150-175` | 150 tới 175 giây | dọc | máy viết |
-| `dai-8-15` | 8 tới 15 phút | ngang | máy viết |
-| `dai-15-30` | 15 tới 30 phút | ngang | máy viết, ghép nhiều ván được |
-| `dai-30-60` | 30 tới 60 phút | ngang | máy viết, ghép nhiều ván được |
-| `ca-van` | cả ván, từ 2 phút | ngang | máy viết, đi đủ mọi nước |
+| `dai-12-40` | 12 tới 40 phút, trọn một ván | ngang | kịch bản tay `<mã ván>-dai.txt`, không có thì máy viết nháp |
+| `dai-40-60` | 40 tới 60 phút, chỉ cho ván từ 201 nước | ngang | như trên |
 | `phan-tich-the` | 30 tới 240 giây | ngang | mẫu câu dựng từ số của engine |
 | `giai-do` | 20 tới 60 giây | dọc | mẫu câu, có đếm ngược |
-| `tuyen-tap` | 1 tới 30 phút | ngang | mẫu câu, nhiều ván |
+| `tuyen-tap` | 1 tới 30 phút | ngang | mẫu câu, nhiều ván. Chỉ làm khi chủ kênh bảo |
 
 Sửa khoảng thời lượng ở `studio/cau-hinh/kieu.json`. Lời ngắn quá hay dài quá thì studio báo lỗi để thêm bớt câu, không kéo nhanh chậm giọng đọc.
 
@@ -203,7 +205,7 @@ Mọi thứ nằm trong `studio/cau-hinh/`, không cần sửa mã:
 | `chuyen-dong.json` | Mili giây của từng loại nước, có khoảng cho phép |
 | `may-quay.json` | Mức phóng tối đa, khoảng cách giữa hai lần phóng |
 | `am-thanh.json` | Âm lượng, tiếng trận lúc ăn, đi, lật, mức hạ nhạc, chuẩn LUFS |
-| `kieu.json` | Mười kiểu video |
+| `kieu.json` | Các kiểu video |
 | `kenh.json` | Tên, địa chỉ, hashtag của kênh |
 
 Giọng: `giong/cau-hinh.json`. Phát âm: `giong/tu_dien.json` theo nhóm và `giong/phien_am.json`. Tên giọng chỉ là cấu hình, không đọc lên, không hiện ra.

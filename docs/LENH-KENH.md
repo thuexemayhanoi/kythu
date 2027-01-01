@@ -15,6 +15,7 @@ Cách nói với agent, và lệnh tương ứng. Chủ kênh chỉ cần cột 
 | "Soát lại bảng" | `python3 -m studio kenh kiem` | Lỗi từng dòng, hoặc "Sạch" |
 | "Xuất Excel" | `python3 -m studio kenh xuat` | `kenh/MATRIX-KENH.xlsx` |
 | "Cho xem hiệu ứng" | `python3 -m studio don` | Ba clip ngắn đủ các đòn ăn quân, ở `ra/mau-don/` |
+| "Soát SEO video này" | `python3 -m studio seo ra/<mã video>` | Chữ ĐỦ, hoặc từng mục thiếu trong SRT, JPG, JSON |
 | "Làm intro" | `python3 -m studio intro --mon co-up` | Intro 10 giây, ở `ra/intro/` |
 | "Gắn intro vào phim này" | `python3 -m studio intro --gan ra/<mã video>` | `ban-dang.mp4`, phụ đề và chapter đã dời 10 giây |
 
@@ -71,7 +72,7 @@ Tình trạng do máy suy ra từ tệp thật, không ai gõ tay. Muốn thành
 ## Intro
 
 - Mười giây, chỉ nhạc và tiếng trận, không lời, không phụ đề.
-- Chỉ phim dài khổ ngang có intro, máy tự gắn. Shorts không có intro, vào thẳng ván cờ.
+- Phim dài khổ ngang của cả ba môn bắt buộc có intro, máy tự gắn. Shorts không có intro, vào thẳng ván cờ.
 - `video.mp4` luôn là bản chưa gắn, dùng để chấm QA. Bản đem đăng là `ban-dang.mp4`.
 - Tên kênh, địa chỉ, hashtag nằm ở `studio/cau-hinh/kenh.json`. Đổi ở đó thì intro, thẻ kết và mô tả đổi theo.
 
@@ -81,4 +82,4 @@ Excel gốc: `kenh/nguon/Matrix_100_van_co_tuong_hien_dai.xlsx`. Kỳ phổ: `ky
 
 - 72 ván chưa làm, 20 ván kênh kia đã hẹn đăng, 8 ván tạm để lại. Ván tạm để lại có cờ `tam_giu`, máy không tự chọn.
 - Kỳ thủ dính án kỷ luật thì nhắc một câu bối cảnh. Không bao giờ nói ván ấy dàn xếp.
-- Làm thử: `python3 -m studio lam --van HD037 --kieu dai-15-30`.
+- Mỗi ván một phim trọn vẹn, 12 tới 40 phút: `python3 -m studio lam --van HD037 --kieu dai-12-40`. Lời viết tay ở `studio/kich-ban/HD037-dai.txt`.

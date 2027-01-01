@@ -9,6 +9,7 @@ from pathlib import Path
 from . import GOC, PHIEN_BAN, LoiStudio, am_thanh, anh_bia, cau_hinh, dao_dien, doc, don_the, dung_hinh, ghi, giong_khop, kenh, kiem, loi_binh, phan_tich, seo, tu_soan
 from .van import MON, Van, tim
 
+KIEU_CU = {"dai-8-15": "dai-12-40", "dai-15-30": "dai-12-40", "dai-30-60": "dai-40-60", "ca-van": "dai-12-40"}          # bỏ ngày 01/01/2027 theo lệnh chủ kênh: mỗi ván một phim trọn vẹn
 KIEU = cau_hinh("kieu"); KHO = cau_hinh("kho"); TEP = ["video.mp4", "subtitle.srt", "thumbnail.jpg", "seo.json", "commentary.txt", "timeline.json", "analysis.json", "moves.json", "qa-report.json", "manifest.json", "contact-sheet.jpg"]
 MAC_DINH = {"clip": None, "mon": None, "kieu": "shorts-50-59", "kho": None, "fps": 30, "chat_luong": "chuan", "phong_cach": "kiem-hiep", "muc": None, "kich_ban": None, "tu_viet": False, "luot": None, "giay": None, "tien_trinh": None, "giong": "kenh", "qa": "day-du", "intro": None}
 
@@ -21,6 +22,7 @@ def hoan_chinh(yc):
     yc = {k: v for k, v in yc.items() if v not in (None, "")}; y = MAC_DINH | (kenh.yeu_cau(yc["clip"]) if yc.get("clip") else {}) | yc          # mã clip điền sẵn ván, kiểu, kịch bản; ghi gì thêm thì cái ghi thêm thắng
     if not y.get("van"): raise LoiStudio("yêu cầu", "thiếu mã ván hoặc mã clip")
     y["van"] = [y["van"]] if isinstance(y["van"], str) else list(y["van"])
+    if y["kieu"] in KIEU_CU: raise LoiStudio("yêu cầu", f"kiểu {y['kieu']} đã bỏ. Mỗi ván trọn vẹn là một phim dài, không chia phần, không gộp ván: dùng {KIEU_CU[y['kieu']]}")
     if y["kieu"] not in KIEU or y["kieu"][0] == "_": raise LoiStudio("yêu cầu", f"kiểu {y['kieu']!r} không có; chọn: {', '.join(k for k in KIEU if k[0] != '_')}")
     k = KIEU[y["kieu"]]; y["kho"] = y["kho"] or k["kho"]; y["muc"] = y["muc"] or k["muc"]; y["fps"] = int(y["fps"])
     if y["kho"] not in KHO or y["kho"][0] == "_": raise LoiStudio("yêu cầu", f"khổ {y['kho']!r} không có")
@@ -29,13 +31,14 @@ def hoan_chinh(yc):
     if y["chat_luong"] not in dung_hinh.CHAT_LUONG: raise LoiStudio("yêu cầu", f"chất lượng {y['chat_luong']!r} không có")
     if y["giong"] != "khong" and y["giong"] not in doc(GOC / "giong/cau-hinh.json")["giong"]: raise LoiStudio("yêu cầu", f"giọng {y['giong']!r} không có trong giong/cau-hinh.json")
     if y["intro"] in (True, "co") and not (k.get("intro") and y["kho"] == "ngang"): raise LoiStudio("yêu cầu", "intro chỉ dùng cho phim dài khổ ngang, Shorts vào thẳng ván cờ")
-    y["intro"] = bool(k.get("intro")) and y["kho"] == "ngang" if y["intro"] in (None, "theo-kieu") else y["intro"] in (True, "co")          # chủ kênh chốt 01/01/2027: Shorts không có intro
+    if y["intro"] in (False, "khong") and k.get("intro") and y["kho"] == "ngang": raise LoiStudio("yêu cầu", "phim dài bắt buộc có intro. Cần bản không intro để xem thử thì lấy video.mp4, máy luôn giữ lại tệp đó")
+    y["intro"] = bool(k.get("intro")) and y["kho"] == "ngang" if y["intro"] in (None, "theo-kieu") else y["intro"] in (True, "co")          # chủ kênh chốt 01/01/2027: phim dài bắt buộc có intro, Shorts không có
     if y["qa"] not in ("day-du", "nhanh"): raise LoiStudio("yêu cầu", "chế độ QA chỉ có day-du và nhanh")
     if len(y["van"]) > 1 and not k.get("nhieu_van") and not y["clip"]: raise LoiStudio("yêu cầu", f"kiểu {y['kieu']} chỉ nhận một ván")
     return y
 
 
-def _tep_loi(yc): return GOC / yc["kich_ban"] if yc["kich_ban"] else loi_binh.KB / f"{yc['van'][0].replace(':', '-')}.txt"
+def _tep_loi(yc): return GOC / yc["kich_ban"] if yc["kich_ban"] else loi_binh.KB / f"{yc['van'][0].replace(':', '-')}{'-dai' * bool(KIEU[yc['kieu']].get('tron_van'))}.txt"          # phim dài có kịch bản riêng: <mã ván>-dai.txt
 
 
 def dau_vao(yc):
@@ -60,6 +63,7 @@ def lam(yc, ra=None, in_ra=print):
     if len({v.mon for v in vans}) > 1: raise LoiStudio("kỳ phổ", "một video chỉ gồm một môn cờ")
     pts = buoc("phân tích", lambda: [phan_tich.phan_tich(v, yc["muc"]) for v in vans]); ds, dau, diem = buoc("lời bình", lambda: _loi(yc, k, vans, pts, ra))
     tieng = buoc("giọng đọc", lambda: giong_khop.thu(ds, ra / "lam", yc["giong"])); w, h = KHO[yc["kho"]]["w"], KHO[yc["kho"]]["h"]; ch = {"kho": yc["kho"], "w": w, "h": h, "fps": yc["fps"], "tieu_de": dau.get("tieu_de") or MON[vans[0].mon], "phong_cach": yc["phong_cach"], "ca_van": k.get("ca_van")}
+    k.get("tron_van") and _tron_van(ds, vans[0], yc["kieu"])
     dd = dao_dien.DaoDien(vans, pts, ds, tieng, ch); tl = buoc("timeline", dd.lap); a, b = k["giay"]
     if not a <= tl["tong"] <= b: raise LoiStudio("timeline", f"video dài {tl['tong']:.1f} giây, kiểu {yc['kieu']} cần {a} tới {b}. Thêm hoặc bớt câu trong kịch bản, không ép tốc độ đọc")
     if tl["tong"] > 420: _the_dai(tl, vans, dau)
@@ -71,7 +75,21 @@ def lam(yc, ra=None, in_ra=print):
     qa = buoc("QA", lambda: kiem.kiem(ra, tl, vans, pts, dd, ds, diem, yc)); m = {"v": "manifest-1", "studio": PHIEN_BAN, "ma": ma, "mon": vans[0].mon, "van": yc["van"], "kieu": yc["kieu"], "kho": yc["kho"], "kich_thuoc": f"{w}x{h}", "fps": yc["fps"], "giay": tl["tong"], "chat_luong": yc["chat_luong"], "phong_cach": yc["phong_cach"], "tieu_de": tl["tieu_de"], "phan_tich": [p.get("may") for p in pts], "loi": "viết tay" if dau.get("viet_tay") else "máy tự viết", "trang_thai": qa["trang_thai"], "diem": qa["tong"], "hold": qa["hold"],
          "hieu_suat": {"giay_moi_cong_doan": do, "tong_giay": round(time.time() - bat_dau, 1), "dung_hinh": hinh}, "am_thanh": am, "van_tay": dung_hinh.dau_van_tay(tl), "dau_vao": dau_vao(yc), "tep": {t: {"byte": (ra / t).stat().st_size, "sha256": hashlib.sha256((ra / t).read_bytes()).hexdigest()} for t in TEP if t != "manifest.json" and (ra / t).exists()}}
     if yc["intro"]: from . import mo_dau; buoc("gắn intro", lambda: (ghi(ra / "manifest.json", m), mo_dau.gan_video(ra))); m["ban_dang"] = "ban-dang.mp4"          # video.mp4 đã chấm giữ nguyên, bản để đăng là tệp riêng
-    ghi(ra / "manifest.json", m); in_ra(f"{qa['trang_thai']} {qa['tong']} điểm, {tl['tong']:.1f} giây hình, làm trong {m['hieu_suat']['tong_giay']:.0f} giây: {ra}"); return m
+    buoc("bộ SEO", lambda: _du_seo(ra, m)); ghi(ra / "manifest.json", m); in_ra(f"{qa['trang_thai']} {qa['tong']} điểm, {tl['tong']:.1f} giây hình, làm trong {m['hieu_suat']['tong_giay']:.0f} giây: {ra}"); return m
+
+
+def _tron_van(ds, van, kieu):
+    """Phim dài là trọn một ván: lời đi từ thế đầu tới nước cuối, không nhảy cóc quá 12 nước (quá mức đó bàn cờ phải cắt cảnh, người xem mất nước)."""
+    L = len(van.nuoc); moc = [0, *(c["luot"] for c in ds)]; ho = [(a, b) for a, b in zip(moc, moc[1:]) if b - a > 12]
+    if ho: raise LoiStudio("phim trọn ván", f"lời nhảy từ nước {ho[0][0]} tới nước {ho[0][1]}. Phim dài phải đi đủ mọi nước, thêm câu ở khoảng này")
+    if moc[-1] != L: raise LoiStudio("phim trọn ván", f"lời dừng ở nước {moc[-1]}, ván có {L} nước. Một ván là một phim, không để dành phần sau")
+    if L < (n := KIEU[kieu].get("tu_nuoc", 0)): raise LoiStudio("phim trọn ván", f"ván chỉ có {L} nước, kiểu {kieu} dành cho ván từ {n} nước. Dùng dai-12-40")
+
+
+def _du_seo(ra, m):
+    """Chủ kênh chốt 01/01/2027: video nào cũng phải kèm SRT, JPG và JSON SEO. Thiếu hay sai thì không có manifest, tức là chưa xong."""
+    ghi(ra / "manifest.json", m)
+    if loi := seo.kiem_bo(ra): (ra / "manifest.json").unlink(); raise LoiStudio("bộ SEO", "; ".join(loi[:4]))
 
 
 def _nghe_lai(ra):
@@ -83,17 +101,17 @@ def _nghe_lai(ra):
 
 
 def _loi(yc, k, vans, pts, ra):
-    kb = _tep_loi(yc); dung_tay = not yc["tu_viet"] and kb.exists() and (yc["kich_ban"] or yc["kieu"] == "shorts-50-59")
+    kb = _tep_loi(yc); dung_tay = not yc["tu_viet"] and kb.exists() and (yc["kich_ban"] or yc["kieu"] == "shorts-50-59" or k.get("tron_van"))
     if dung_tay: ds, dau = loi_binh.doc_kich_ban(kb, vans); dau["viet_tay"] = True
     elif yc["kieu"] == "giai-do": ds, dau = tu_soan.giai_do(vans[0], pts[0], yc["luot"])
     elif yc["kieu"] == "phan-tich-the": ds, dau = tu_soan.phan_tich_the(vans[0], pts[0], yc["luot"])
     elif yc["kieu"] == "tuyen-tap": ds, dau = tu_soan.tuyen_tap(vans, pts)
     else:
-        dich = float(yc["giay"] or k["dich"] or min(k["giay"][1], max(k["giay"][0], 5.2 * len(vans[0].nuoc)))); ten = [n["ten"] for n in dung_hinh.GD["nhan_vat"][vans[0].mon]]; ds, diem = loi_binh.tu_viet(vans, pts, ra / "lam", yc["kieu"], dich, ten=ten); dau = _tu_bang(yc, {"tieu_de": _ten_tap(vans[0], pts[0])}, False); diem["lo_quan_up"] = loi_binh.lo_quan_up(ds, vans); return ds, dau, diem
+        dich = float(yc["giay"] or k["dich"] or min(k["giay"][1] * .95, max(k["giay"][0] * 1.12, 9 * len(vans[0].nuoc)))); ten = [n["ten"] for n in dung_hinh.GD["nhan_vat"][vans[0].mon]]; ds, diem = loi_binh.tu_viet(vans, pts, ra / "lam", yc["kieu"], dich, ten=ten); dau = _tu_bang(yc, {"tieu_de": _ten_tap(vans[0], pts[0])}, False); diem["lo_quan_up"] = loi_binh.lo_quan_up(ds, vans); return ds, dau, diem
     dau = _tu_bang(yc, dau, dung_tay)
     if dung_tay and (sai := loi_binh.noi_qua(ds, vans, pts)): raise LoiStudio("lời bình", "câu nói sai với bàn cờ. " + "; ".join(sai[:3]))
     if any(v.ghi_chu and "một nguồn" in str(v.ghi_chu).lower() for v in vans): dau["mot_nguon"] = True
-    return ds, dau, loi_binh.cham(ds, vans, pts, ra / "lam", "shorts") if dung_tay else {"tu_soan": True, "lo_quan_up": loi_binh.lo_quan_up(ds, vans)}
+    return ds, dau, loi_binh.cham(ds, vans, pts, ra / "lam", "dai" if k.get("tron_van") else "shorts") if dung_tay else {"tu_soan": True, "lo_quan_up": loi_binh.lo_quan_up(ds, vans)}
 
 
 def _tu_bang(yc, dau, tay):

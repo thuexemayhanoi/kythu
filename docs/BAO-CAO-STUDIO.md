@@ -64,7 +64,7 @@ Người duyệt ghi:
 
 ## Test
 
-126/126 test đạt. Bộ kiểm của skill bình luận: đạt.
+144/144 test đạt. Bộ kiểm của skill bình luận: đạt.
 
 ## Cổng QA trước khi chạy loạt
 
@@ -97,17 +97,15 @@ Người duyệt ghi:
 | Thumbnail template | 2 | 2 |
 | Intro và outro | 2 | 2 |
 
-## Mười kiểu video đã thử tới đâu
+## Các kiểu video đã thử tới đâu
 
 | Kiểu | Đã dựng thật | Kết quả |
 |---|---|---|
 | `shorts-30-45` | có | CT04, dọc, 36,8 giây, 85,7/87 điểm máy |
 | `shorts-50-59` | có | sáu video nghiệm thu |
 | `doc-150-175` | có | AMS1889_LASBAU, dọc, 155 giây, 86/87 |
-| `dai-8-15` | có | UP504, ngang, 8 phút 41 giây, 86,9/87 |
-| `dai-15-30` | mới tới timeline | 3 ván, 299 câu, ước 16,4 phút, bàn liền mạch; chưa thu giọng, chưa dựng hình |
-| `dai-30-60` | mới tới timeline | 6 ván, 572 câu, ước 31,9 phút, bàn liền mạch; chưa thu giọng, chưa dựng hình |
-| `ca-van` | có | UP504, ngang, 239 giây, 86/87 |
+| `dai-12-40` | có | UP504 trọn 51 nước, ngang, 12 phút 33 giây cả intro, lời máy viết, 86,8/87, bộ SEO đủ. Lời máy thử thêm: AMS1889_LASBAU 75 nước ước 13,6 phút, HD043 112 nước ước 17,5 phút |
+| `dai-40-60` | chưa | chờ ván từ 201 nước; trong 100 ván hiện đại có HD004 206 nước và HD026 208 nước |
 | `phan-tich-the` | có | TH02 nước 24, ngang, 39,9 giây, 84,5/87 |
 | `giai-do` | có | AMS1889_LASBAU, dọc, 60 fps, 20,4 giây, 84,5/87 |
 | `tuyen-tap` | có | 3 ván, 8 nước, ngang, 96,3 giây, 83,5/87 |
@@ -118,7 +116,7 @@ Người duyệt ghi:
 - 87 điểm máy là các phép thử đạt hay không đạt. Được gần đủ điểm nghĩa là không dính lỗi đo được, chưa có nghĩa là video hay.
 - Giọng được kiểm bằng máy nhận tiếng nói, khớp 85 tới 92 phần trăm số chữ. Máy nghe cũng có thể nghe sai, nên những chỗ lệch cần người nghe lại.
 - Điểm lời bình do script của skill chấm theo quy tắc. Lời máy tự viết đúng dữ kiện nhưng ghép từ kho câu, nghe vài tập sẽ thấy khuôn. Tập quan trọng nên viết kịch bản tay.
-- Hai kiểu dai-15-30 và dai-30-60 mới chạy tới timeline, chưa dựng hình lần nào.
+- Phim dài theo chuẩn mới (trọn một ván, 12 tới 40 phút) mới dựng thật một phim, UP504 cờ úp, lời máy viết, chưa ai xem trọn. Lời máy ba ván dài trùng 38 tới 50 phần trăm với phim khác, nên phim dài cần kịch bản tay.
 - Từ điển phát âm mới, 160 mục, mới nghe thử bằng máy vài câu, chưa nghe từng mục.
 - Hai loại máy khác nhau đọc ra câu dài ngắn lệch nhau, cả video có thể chênh gần một giây, nên timeline khác nhau và phiếu duyệt hình chỉ có hiệu lực cho đúng bản đã xem.
 - Bản dọc chừa bàn rộng 840 thay vì 1008 điểm ảnh để nút của Shorts không che quân. Khổ doc-day giữ bàn rộng như ảnh mẫu đầu tiên.

@@ -80,6 +80,7 @@ def soat(ds, ghi, kieu=None, that=()):
     if not any("?" in c["cau"] for c in ds): xem.append("cả bài không có câu hỏi nào dành cho người xem")
     if kieu == "dai":
         nut = [c for c in ds if c["bien"] or re.search(r"\b(nếu|giả như|giả sử)\b", c["cau"].casefold())]
+        if not 710 <= giay <= 3590: xem.append(f"ước {giay / 60:.1f} phút. Phim dài của kênh kể trọn một ván, 12 tới 40 phút, ván quá dài tới 60 phút. Đang soát một đoạn thì bỏ qua dòng này")
         if len(nut) < 3: xem.append(f"mới {len(nut)} chỗ rẽ 'nếu', phim dài nên có 5 tới 12 để người xem hiểu vì sao không đi nước khác")
     return {"kieu": kieu, "cau": len(ds), "tieng": tong, "giay_uoc": round(giay, 1), "tieng_moi_phut": round(day), "kiem_hiep": round(kh, 2), "ten_chieu": len(ten), "vi_von": len(nhu), "my_tu": sum(het.values()), "sua": sua, "xem_lai": xem}
 

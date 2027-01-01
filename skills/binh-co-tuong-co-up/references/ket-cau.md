@@ -1,6 +1,6 @@
 # Kết cấu và nhịp
 
-Mục lục: [Số đo](#số-đo) · [Shorts](#shorts-30-tới-59-giây) · [8 tới 15 phút](#phim-8-tới-15-phút) · [15 tới 35 phút](#phim-15-tới-35-phút) · [Cách mở](#sáu-cách-mở) · [Nhánh giả như](#nhánh-giả-như) · [Cảnh chậm](#cảnh-chậm) · [Cách kết](#cách-kết)
+Mục lục: [Số đo](#số-đo) · [Shorts](#shorts-30-tới-59-giây) · [Phim dài](#phim-dài-trọn-một-ván-12-tới-40-phút) · [Cách mở](#sáu-cách-mở) · [Nhánh giả như](#nhánh-giả-như) · [Cảnh chậm](#cảnh-chậm) · [Cách kết](#cách-kết)
 
 ## Số đo
 
@@ -13,7 +13,7 @@ Mục lục: [Số đo](#số-đo) · [Shorts](#shorts-30-tới-59-giây) · [8 
 | Ví von có chữ "như", "tựa" | nhiều nhất 1 | khoảng 1 mỗi phút |
 | Hỏi người xem | 1 | 2 tới 4 |
 
-Phim 8 tới 15 phút của kênh hiện để máy viết thì ra tới 241 tiếng mỗi phút. Với phim ngồi nghe, như vậy là dồn dập quá: kéo về 140 tới 180 bằng cách bớt câu và thêm `cho=`, không kéo chậm giọng đọc.
+Phim dài để máy viết từng ra tới 241 tiếng mỗi phút. Với phim ngồi nghe, như vậy là dồn dập quá: kéo về 140 tới 180 bằng cách bớt câu và thêm `cho=`, không kéo chậm giọng đọc.
 
 ## Shorts 30 tới 59 giây
 
@@ -31,23 +31,42 @@ Một chuyện, một bước ngoặt, 10 tới 18 câu. Bắt đầu kể từ 
 
 Chỗ hay bỏ quên là **gài**. Không gài thì nhát cuối chỉ là tin báo; gài rồi thì nó là cái bẫy người xem thấy trước mà không cứu được.
 
-## Phim 8 tới 15 phút
+## Phim dài: trọn một ván, 12 tới 40 phút
 
-Năm hồi. Con số là tỉ lệ thời lượng.
+Luật của kênh, chủ kênh chốt ngày 01/01/2027, giống nhau cho cờ tướng, cờ úp, cờ vua:
 
-1. **Nghịch lý (5%).** Cho xem trước thế cờ ở nước quyết định, dừng ngay trước khi nó xảy ra.
-2. **Hai người (10%).** Mỗi bên một nét, lấy từ sự thật có nguồn hoặc từ cách khai cuộc. Nói rõ trận này được gì, mất gì.
-3. **Bày trận (20%).** Khai cuộc đi nhanh, gộp ba bốn nước một câu, chỉ dừng ở nước nói lên tính cách.
-4. **Giằng co (40%).** Xen kẽ đánh và nghỉ. Cứ hai phút có một mốc: hai bên ra sao, ai đang dẫn. Ba tới sáu nhánh giả như nằm cả ở đây.
-5. **Nhát cuối (25%).** Cảnh chậm, đòn, giải thích, rồi kết.
+- **Một trận là một phim.** Kể từ nước đầu tới nước cuối. Không có phần 1, phần 2. Không ghép hai trận cho đủ phút.
+- **12 tới 40 phút.** Ván quá dài, từ 201 nước, thì tối đa 60 phút.
+- **Có intro 10 giây** mang tên kênh, máy tự gắn phía trước. Nên câu đầu không chào, không nhắc lại tên kênh: vào thẳng nghịch lý.
+- Kịch bản đặt ở `studio/kich-ban/<mã ván>-dai.txt`, kiểu `dai-12-40`.
 
-## Phim 15 tới 35 phút
+Ước độ dài từ số nước, rồi mới viết:
 
-Như trên, thêm ba thứ để người xem không rời:
+| Ván | Phim | Khoảng chừng tiếng |
+|---|---|---|
+| Dưới 50 nước | Khó đủ 12 phút mà không độn. Làm Shorts | |
+| 60 tới 80 nước | 12 tới 16 phút | 1.900 tới 2.600 |
+| 90 tới 120 nước | 16 tới 24 phút | 2.600 tới 3.800 |
+| 130 tới 200 nước | 24 tới 40 phút | 3.800 tới 6.400 |
+| Từ 201 nước | 40 tới 60 phút | 6.400 tới 9.600 |
 
-- **Hai đỉnh.** Đỉnh thứ nhất ở khoảng 40% phim là một đòn hụt hoặc một lần thoát hiểm. Đỉnh thứ hai mới là nhát cuối. Ván chỉ có một đỉnh thì đừng kéo quá 15 phút.
+Bàn cờ bắt đầu ở thế đầu ván và đi đủ mọi nước, nên không cho xem trước thế cờ ở cuối. Nói trước bằng lời thì được. Lời không được nhảy quá 12 nước một lần; đoạn yên thì gộp ba bốn nước vào một câu.
+
+Năm hồi. Con số là tỉ lệ thời lượng:
+
+1. **Nghịch lý (5%).** Nói ra điều lạ sắp xảy ra, chưa nói nó xảy ra ở nước nào. Quân còn đứng ở thế đầu.
+2. **Hai người (10%).** Mỗi bên một nét, lấy từ sự thật có nguồn hoặc từ cách khai cuộc. Nói rõ trận này được gì, mất gì. Quân bắt đầu đi trong lúc kể.
+3. **Bày trận (20%).** Khai cuộc đi nhanh, chỉ dừng ở nước nói lên tính cách.
+4. **Giằng co (40%).** Xen kẽ đánh và nghỉ. Cứ hai phút có một mốc: hai bên ra sao, ai đang dẫn. Nhánh giả như nằm cả ở đây.
+5. **Nhát cuối (25%).** Cảnh chậm, đòn, giải thích, đi nốt tới nước cuối, rồi kết.
+
+Phim từ 20 phút trở lên thêm ba thứ để người xem không rời:
+
+- **Hai đỉnh.** Đỉnh thứ nhất ở khoảng 40% phim là một đòn hụt hoặc một lần thoát hiểm. Đỉnh thứ hai mới là nhát cuối.
 - **Chuyện bên lề có nguồn**, mỗi chuyện 20 tới 40 giây, đặt vào đúng lúc bàn cờ yên. Không có chuyện thật thì kể về nước cờ: thế này tên gì, ai hay dùng, vì sao người ta ngại nó.
 - **Ba câu đánh dấu thời gian**: "mười hiệp đã qua", "ván cờ bước vào nửa sau", "trên bàn chỉ còn chín quân". Người xem bấm vào giữa chừng vẫn theo được.
+
+Thiếu phút thì thêm nhánh giả như và cảnh chậm, không thêm câu múa chữ. Thừa phút thì gộp nước ở khai cuộc và tàn cuộc đã rõ, không cắt ván.
 
 ## Sáu cách mở
 
@@ -91,5 +110,5 @@ Giải thích trước thì mất hồi hộp. Không giải thích thì mất n
 - **Một câu cho người thua.** Họ đã đi đúng ở đâu, họ chỉ hụt ở một nhịp nào.
 - **Bài học nhỏ, không giảng đạo.** "Quân chưa động không có nghĩa là quân không làm gì."
 - **Câu hỏi chọn một trong hai.** "Là bạn, bạn có chém không?" dễ trả lời hơn "bạn nghĩ sao?".
-- Phim dài thêm một câu nối sang tập sau nếu tập ấy đã có. Chưa có thì đừng hứa.
+- Phim dài thêm một câu mời xem một ván khác, nếu phim ấy đã có. Chưa có thì đừng hứa. Không kết bằng "xem tiếp ở phần sau": ván này đã trọn trong phim này.
 - Kỳ phổ dừng mà không ghi lý do thì nói "ván dừng ở hiệp...", không đoán là xin thua.

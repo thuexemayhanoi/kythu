@@ -31,7 +31,70 @@ Kênh Đế Chế Cờ (@dechecocacloai): cờ tướng, cờ úp, cờ vua, bì
 12. Quân cờ úp chưa lật thì ăn quân bằng tiếng và hiệu ứng chung (`an-co-tuong-X`, `don-X`). Không đặt tiếng riêng của quân trước lúc lật.
 13. Thế cờ và biến lý thuyết trong `ky-pho/the/` không phải ván đấu thật, lời và mô tả phải nói rõ. Ván có cờ `tam_giu` thì để lại tới khi chủ kênh quyết.
 14. Ván có kỳ thủ dính án kỷ luật: nhắc một câu bối cảnh, không nói ván dàn xếp.
-15. Shorts không có intro. Chỉ phim dài khổ ngang mới gắn.
+15. Mỗi trận đấu trọn vẹn là một phim dài. Không chia phần, không gộp nhiều trận.
+16. Phim dài của cả ba môn bắt buộc có intro. Shorts không có intro.
+17. Video nào cũng phải giao kèm bộ SEO ba tệp: SRT, JPG, JSON.
+
+Ba luật 15, 16, 17 do chủ kênh chốt ngày 01/01/2027. Chi tiết ở mục dưới. Tài liệu hay skill nào nói khác thì theo mục này.
+
+## Chuẩn video của kênh
+
+Chỉ có hai loại để đăng, giống nhau cho cờ vua, cờ tướng, cờ úp:
+
+| | Shorts | Phim dài |
+|---|---|---|
+| Nội dung | Một bước ngoặt của ván | **Trọn một ván**, từ nước đầu tới nước cuối |
+| Số ván | 1 | Đúng 1 |
+| Thời lượng | 30 tới 45 hoặc 50 tới 59 giây | **12 tới 40 phút**. Ván quá dài, từ 201 nước, thì tối đa **60 phút** |
+| Kiểu | `shorts-30-45`, `shorts-50-59` | `dai-12-40`; ván quá dài dùng `dai-40-60` |
+| Khổ | Dọc 1080x1920 | Ngang 1920x1080 |
+| Intro | Không | Bắt buộc, 10 giây, đã tính trong thời lượng |
+| Kịch bản | `studio/kich-ban/<mã clip hoặc mã ván>.txt` | `studio/kich-ban/<mã ván>-dai.txt` |
+| Video đem đăng | `video.mp4` | `ban-dang.mp4` |
+| Phụ đề SRT | `subtitle.srt` | `ban-dang.srt` |
+| Ảnh bìa JPG | `thumbnail.jpg` | `thumbnail.jpg` |
+| SEO JSON | `seo.json` | `ban-dang-seo.json` |
+
+`phan-tich-the`, `giai-do`, `doc-150-175`, `tuyen-tap` là kiểu phụ, chỉ làm khi chủ kênh bảo.
+
+### Một trận, một phim
+
+- Ván dài mấy cũng nằm gọn trong một phim. Không có "phần 1, phần 2", không để dành đoạn cuối cho phim sau.
+- Một phim chỉ kể một ván. Không ghép hai ván cho đủ phút.
+- Bàn cờ đi đủ mọi nước, không nhảy cóc. Khai cuộc và đoạn yên thì gộp vài nước vào một câu, đừng bỏ.
+- Nhịp thường là 8 tới 12 giây một nước. Ván dưới 50 nước khó đủ 12 phút mà không độn lời: làm Shorts, đừng kéo cho đủ giờ.
+- Shorts lấy một đoạn hay của ván, không tính là chia nhỏ phim dài. Không cắt phim dài thành nhiều khúc rồi đăng nối nhau.
+- Lời phim dài phải viết tay theo skill `binh-co-tuong-co-up` (cờ vua theo `wuxia-chess-commentator`). Máy tự viết đúng nước nhưng lấy câu từ một kho chung: thử ba ván dài, 38 tới 50 phần trăm lời giống phim khác. Chỉ dùng làm nháp.
+- Kiểu cũ `dai-8-15`, `dai-15-30`, `dai-30-60`, `ca-van` đã bỏ. Máy báo lỗi nếu gọi lại.
+
+### Intro phim dài
+
+- Mỗi môn một intro riêng. Không lấy intro môn này gắn cho môn kia.
+- Máy tự gắn khi dựng bằng `studio lam`. `--intro khong` bị từ chối với phim dài. Phim dựng từ trước thì gắn bù: `python3 -m studio intro --gan ra/<mã video>`.
+- `video.mp4` của phim dài là bản chưa gắn, chỉ để chấm QA. Đăng nhầm tệp này là mất intro và lệch phụ đề 10 giây.
+- Intro chỉ có nhạc và tiếng trận, không giọng đọc, không phụ đề. Tên kênh lấy ở `studio/cau-hinh/kenh.json`, không gõ tay.
+- Intro đã nói tên kênh, nên câu đầu của phim không chào lại. Vào thẳng nghịch lý của ván.
+
+### Bộ SEO ba tệp
+
+| Tệp | Phải có |
+|---|---|
+| **SRT** | Phụ đề đồng bộ lời thoại: đúng từng chữ, lệch không quá 0,05 giây, không đốt vào hình |
+| **JPG** | Thumbnail đúng khổ, dưới 2 MB, chữ lớn đọc được trên điện thoại, không lộ quân úp chưa lật |
+| **JSON** | Tiêu đề (tối đa 100 ký tự), mô tả, từ khóa (cộng lại tối đa 500 ký tự), hashtag (3 tới 15), và metadata: ngôn ngữ, danh mục, danh sách phát, thời lượng, khổ hình, không dành cho trẻ em, nhãn nội dung tổng hợp bằng máy |
+
+- Máy tự ghi cả ba khi dựng, rồi tự soát. Thiếu hay sai một mục thì video không được tính là xong.
+- Tiêu đề viết tay ở dòng `@seo_tieu_de:` của kịch bản, hoặc cột `tieu_de` trong `kenh/clip.csv`: có tên môn cờ, có điểm lạ của ván, không hứa điều ván không có.
+- Câu đầu của kịch bản thành dòng đầu của mô tả, nên câu ấy vừa là móc của video vừa là móc trên trang tìm kiếm.
+- Chỉ dùng dữ kiện của chính ván. Không bịa giải, năm, kỳ thủ. Ván máy đấu máy thì mô tả nói rõ.
+
+### Trước khi giao một video
+
+```sh
+python3 -m studio seo ra/<mã video>        # phải ra chữ ĐỦ
+```
+
+Rồi mở tệp đem đăng xem: đúng môn, đúng tên Đế Chế Cờ, phim dài thì có intro và đi tới nước cuối. Gửi chủ kênh đủ bốn tệp: video, SRT, JPG, JSON.
 
 ## Lệnh hay dùng
 
@@ -41,7 +104,9 @@ python3 engine/co-up/cai.py                      # cài engine cờ úp
 python3 tests/chay.py                            # toàn bộ test, ghi bao-cao/test-studio.json
 python3 -m studio kenh                           # kênh tới đâu, clip nào làm tiếp
 python3 -m studio kenh lam KV007                 # làm một clip theo bảng kênh
-python3 -m studio lam --van TH02 --kho ngang     # làm một video từ mã trận
+python3 -m studio lam --van HD043 --kieu dai-12-40   # phim dài trọn một ván, tự gắn intro
+python3 -m studio kenh viet HD043                # hồ sơ từng nước để viết kịch bản
+python3 -m studio seo ra/<mã video>              # soát bộ SRT, JPG, JSON
 python3 -m studio don && python3 -m studio intro # clip mẫu đòn ăn quân, intro ba môn
 python3 -m studio cong --van 100                 # cổng QA của studio
 python3 -m studio tai-san && python3 -m studio bao-cao    # ghi lại Master Matrix và báo cáo

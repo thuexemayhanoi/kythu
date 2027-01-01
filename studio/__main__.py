@@ -6,6 +6,7 @@
 import argparse
 import json
 import sys
+from pathlib import Path
 
 from . import GOC, LoiStudio, cau_hinh, doc, ghi
 
@@ -13,11 +14,12 @@ from . import GOC, LoiStudio, cau_hinh, doc, ghi
 def main():
     p = argparse.ArgumentParser(prog="studio", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = p.add_subparsers(dest="lenh", required=True)
     a = s.add_parser("lam", help="làm một video"); a.add_argument("--mon", choices=["co-vua", "co-tuong", "co-up"]); a.add_argument("--van", nargs="+"); a.add_argument("--clip", help="mã trong bảng kênh, ví dụ KV002"); a.add_argument("--kieu"); a.add_argument("--kho"); a.add_argument("--fps", type=int, default=30); a.add_argument("--chat-luong", default="chuan"); a.add_argument("--phong-cach", default="kiem-hiep"); a.add_argument("--muc"); a.add_argument("--kich-ban"); a.add_argument("--tu-viet", action="store_true"); a.add_argument("--giong", default="kenh"); a.add_argument("--qa", default="day-du", choices=["day-du", "nhanh"]); a.add_argument("--intro", choices=["theo-kieu", "co", "khong"]); a.add_argument("--luot", type=int); a.add_argument("--giay", type=float); a.add_argument("--tien-trinh", type=int); a.add_argument("--ra"); a.add_argument("--don", action="store_true", help="xóa phần làm dở sau khi xong")
-    s.add_parser("kieu", help="liệt kê 10 kiểu video"); a = s.add_parser("van", help="liệt kê kỳ phổ"); a.add_argument("--mon"); a = s.add_parser("cong", help="cổng QA: đi lại nhiều ván"); a.add_argument("--van", type=int, default=100); a = s.add_parser("loat", help="sản xuất loạt theo tệp yêu cầu"); a.add_argument("tep"); a.add_argument("--manh"); a.add_argument("--ra", default=str(GOC / "ra")); a.add_argument("--lai", type=int, default=2)
+    s.add_parser("kieu", help="liệt kê các kiểu video"); a = s.add_parser("van", help="liệt kê kỳ phổ"); a.add_argument("--mon"); a = s.add_parser("cong", help="cổng QA: đi lại nhiều ván"); a.add_argument("--van", type=int, default=100); a = s.add_parser("loat", help="sản xuất loạt theo tệp yêu cầu"); a.add_argument("tep"); a.add_argument("--manh"); a.add_argument("--ra", default=str(GOC / "ra")); a.add_argument("--lai", type=int, default=2)
     a = s.add_parser("do", help="đo hiệu suất"); a.add_argument("--ra", default=str(GOC / "bao-cao/hieu-suat-studio.json")); s.add_parser("tai-san", help="ghi Master Matrix tài sản và hạng mục"); a = s.add_parser("bang", help="ghi bảng theo dõi"); a.add_argument("--ra", default=str(GOC / "ra")); a.add_argument("--tom-tat", help="ghi thêm bảng điểm dạng Markdown vào tệp này"); a = s.add_parser("bao-cao", help="viết báo cáo QA và hiệu suất từ số đã đo"); a = s.add_parser("yeu-cau", help="kiểm và mở rộng yêu cầu sản xuất cho GitHub Actions"); a.add_argument("--goc", required=True); a.add_argument("--ra", required=True); a.add_argument("--github"); a = s.add_parser("duyet", help="tạo phiếu duyệt hình cho một video đã dựng"); a.add_argument("thu_muc"); a.add_argument("--thiet-ke", type=float, required=True); a.add_argument("--chuyen-dong", type=float, required=True); a.add_argument("--hieu-ung", type=float, required=True); a.add_argument("--nguoi", required=True); a.add_argument("--ghi-chu", default="{}"); a.add_argument("--hold")
     a = s.add_parser("kenh", help="bảng clip của kênh"); a.add_argument("viec", nargs="?", default="", choices=["", "tiep", "xem", "viet", "lam", "day", "kiem", "xuat"]); a.add_argument("gi", nargs="*"); a.add_argument("--mon", choices=["co-vua", "co-tuong", "co-up"]); a.add_argument("--kho", nargs="*"); a.add_argument("--ra", default=str(GOC / "ra"))
     a = s.add_parser("don", help="clip mẫu bộ đòn ăn quân, không lời"); a.add_argument("--mon", nargs="*", default=["co-tuong", "co-up", "co-vua"]); a.add_argument("--kho", default="doc")
     a = s.add_parser("intro", help="intro 10 giây cho từng môn, hoặc gắn intro vào đầu một video"); a.add_argument("--mon", nargs="*", default=["co-tuong", "co-up", "co-vua"]); a.add_argument("--kho", nargs="*", default=["ngang"]); a.add_argument("--gan"); a.add_argument("--srt"); a.add_argument("--ra")
+    a = s.add_parser("seo", help="soát bộ SEO của video: SRT khớp lời, JPG ảnh bìa, JSON tiêu đề, mô tả, từ khóa, hashtag"); a.add_argument("thu_muc", nargs="+")
     a = s.add_parser("anh", help="xuất một ảnh thế cờ"); a.add_argument("van"); a.add_argument("luot", type=int); a.add_argument("--kho", default="ngang"); a.add_argument("-o", default="the-co.png"); x = p.parse_args()
     if x.lenh in ("lam", "loat", "kenh"): import os; os.dup2(os.open(os.devnull, os.O_RDONLY), 0)          # ffmpeg hay đọc trộm bàn phím, làm hỏng vòng lặp dòng lệnh
     if x.lenh == "intro":
@@ -34,6 +36,11 @@ def main():
         from . import san_xuat
         m = san_xuat.lam({k: getattr(x, k) for k in ("clip", "mon", "van", "kieu", "kho", "fps", "chat_luong", "phong_cach", "muc", "kich_ban", "tu_viet", "luot", "giay", "tien_trinh", "giong", "qa", "intro")}, x.ra); x.don and san_xuat.don(x.ra or GOC / "ra" / m["ma"]); [print("  HOLD:", h) for h in m["hold"]]; return m["trang_thai"] in ("HOLD", "CHƯA ĐẠT")
     if x.lenh == "kenh": return _kenh(x)
+    if x.lenh == "seo":
+        from . import seo
+        hong = 0
+        for d in x.thu_muc: l = seo.kiem_bo(d); hong += bool(l); print(f"{'THIẾU' if l else 'ĐỦ   '} {Path(d).name}"); [print("   ", t) for t in l]
+        return hong > 0
     if x.lenh == "kieu": [print(f"{k:16} {v['ten']}, {v['kho']}, {v['giay'][0]} tới {v['giay'][1]} giây") for k, v in cau_hinh("kieu").items() if k[0] != "_"]
     if x.lenh == "van":
         import csv

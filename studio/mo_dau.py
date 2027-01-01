@@ -370,11 +370,11 @@ def gan_video(nguon, ra_=None, srt=None, mon=None):
     else: v, ra_ = n, ra_ or n.with_name(n.stem + "-co-intro.mp4")
     if mon not in TEN_MON: raise am_thanh.LoiStudio("intro", "phải cho biết môn cờ bằng --mon")
     w, h = map(int, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(v)], capture_output=True, text=True, check=True).stdout.strip().split(",")); gan(kho_intro(mon, "ngang" if w > h else "doc"), v, ra_, srt)
-    if n.is_dir() and (n / "seo.json").exists(): ghi(Path(ra_).with_name(Path(ra_).stem + "-seo.json"), doi_seo(doc(n / "seo.json")))
+    if n.is_dir() and (n / "seo.json").exists(): ghi(Path(ra_).with_name(Path(ra_).stem + "-seo.json"), doi_seo(doc(n / "seo.json")) | {"tep": {"video": Path(ra_).name, "phu_de": Path(ra_).with_suffix(".srt").name, "anh_bia": "thumbnail.jpg"}})
     return ra_
 
 
 def doi_seo(x, giay=GIAY):
     """Mốc chương lùi theo intro, trừ mốc 0:00 vì YouTube bắt chương đầu phải ở đó."""
     def lui(t): g = sum(int(v) * 60 ** i for i, v in enumerate(t.split(":")[::-1])); g += giay if g else 0; return f"{g // 3600}:{g // 60 % 60:02d}:{g % 60:02d}" if g >= 3600 else f"{g // 60}:{g % 60:02d}"
-    return x | {"mo_ta": re.sub(r"(?m)^\d{1,2}(?::\d{2}){1,2}(?= )", lambda m: lui(m[0]), x["mo_ta"]), "chuong": [c | {"t": lui(c["t"])} for c in x.get("chuong", [])]}
+    return x | {"mo_ta": re.sub(r"(?m)^\d{1,2}(?::\d{2}){1,2}(?= )", lambda m: lui(m[0]), x["mo_ta"]), "chuong": [c | {"t": lui(c["t"])} for c in x.get("chuong", [])]} | ({"thoi_luong_giay": round(x["thoi_luong_giay"] + giay, 1)} if x.get("thoi_luong_giay") else {})

@@ -1,6 +1,6 @@
 ---
 name: binh-co-tuong-co-up
-description: Viết kịch bản bình cờ tướng và cờ úp giọng truyện chưởng, kiếm hiệp cho video kể chuyện, từ Shorts 30 giây tới phim dài 35 phút. Dùng khi cần kịch bản, lời bình, lời dẫn cho một ván cờ tướng hoặc cờ úp, khi bản nháp máy viết còn khô, khi muốn kể như các kênh bình cờ nhiều người xem, khi nói tới nắp, lật quân, mở quân, khai cuộc, thế trận, kỳ thủ, kênh Đế Chế Cờ, Kỳ Thủ, kythu, kể cả khi chỉ nói "bình ván này cho hay", "viết lời cho clip KT hay KU", "viết phim dài ván này". Skill này lo cách kể; skill wuxia-chess-commentator lo dữ kiện máy, bản nháp và chấm QA. Vietnamese xiangqi and jieqi storytelling commentary, wuxia voice, script structure and pacing.
+description: Viết kịch bản bình cờ tướng và cờ úp giọng truyện chưởng, kiếm hiệp cho video kể chuyện, từ Shorts 30 giây tới phim dài trọn một ván 12 tới 40 phút. Dùng khi cần kịch bản, lời bình, lời dẫn cho một ván cờ tướng hoặc cờ úp, khi bản nháp máy viết còn khô, khi muốn kể như các kênh bình cờ nhiều người xem, khi nói tới nắp, lật quân, mở quân, khai cuộc, thế trận, kỳ thủ, kênh Đế Chế Cờ, Kỳ Thủ, kythu, kể cả khi chỉ nói "bình ván này cho hay", "viết lời cho clip KT hay KU", "viết phim dài ván này". Skill này lo cách kể; skill wuxia-chess-commentator lo dữ kiện máy, bản nháp và chấm QA. Vietnamese xiangqi and jieqi storytelling commentary, wuxia voice, script structure and pacing.
 ---
 
 # Bình cờ tướng, cờ úp kiểu truyện chưởng
@@ -15,7 +15,7 @@ Cách làm ở đây rút từ 13 phim cờ tướng và 3 video cờ úp đã �
 2. **Nhìn bàn cờ ở nước nặng nhất.** Xuất ảnh (`python3 -m studio anh <mã> <lượt> -o the.png`) và nhìn thật. Hỏi: quân nào làm ngòi, quân nào vướng, lối nào bị chính quân nhà bịt, quân nào đứng xa mà vẫn canh.
 3. **Tìm nghịch lý.** Một câu có chữ "mà": *thiếu một Mã mà thắng*, *cướp được Pháo mà mất thành*, *lật ra quân mạnh mà chết*. Không có chữ "mà" thì chưa có chuyện, tìm tiếp. Câu mở hứa nghịch lý ấy, câu kết trả nó.
 4. **Thử mọi lời "vì sao" bằng trọng tài hoặc máy.** "Chạy đường nào cũng thua", "chỉ ra Xe mới sống" là lời khẳng định, phải thử. Cờ úp: thay quân ở ô ấy bằng từng loại rồi hỏi luật còn nước nào. Đây là chỗ sinh ra chi tiết hay nhất, xem `references/vi-du.md`.
-5. **Lập khung theo độ dài**, mở `references/ket-cau.md`.
+5. **Lập khung theo độ dài**, mở `references/ket-cau.md`. Chỉ có hai loại: Shorts kể một bước ngoặt, phim dài kể **trọn một ván** 12 tới 40 phút, ván quá dài tới 60 phút. Không chia phần, không gộp ván.
 6. **Viết**, mở `references/co-tuong.md` hoặc `references/co-up.md`. Hình ảnh và tên chiêu lấy ở `references/kho-kiem-hiep.md`.
 7. **Soát giọng rồi soát cờ.** `python3 scripts/soat_loi.py <kịch bản> --ten-that "<tên kỳ thủ>"` soi nhịp, lặp, mỹ từ, tên vay mượn, giai thoại thiếu nguồn. Sau đó dựng bằng studio, hoặc chấm bằng `cham_qa.py`, để bắt câu nói sai với bàn cờ. Còn dòng SỬA thì chưa giao. Dòng XEM LẠI là gợi ý, bạn quyết.
 
@@ -52,7 +52,7 @@ Chuyện hay nhất cũng mất giá nếu một người biết cờ bấm dừ
 
 | Cần | Mở |
 |---|---|
-| Khung và nhịp cho 30 giây, 1 phút, 8 tới 15 phút, 15 tới 35 phút; cách mở, nhánh giả như, cảnh chậm, cách kết | `references/ket-cau.md` |
+| Khung và nhịp cho Shorts và phim dài trọn một ván 12 tới 40 phút, tối đa 60; cách mở, nhánh giả như, cảnh chậm, cách kết | `references/ket-cau.md` |
 | Cờ tướng: khai cuộc thành tính cách, động từ từng quân, tâm lý đọc từ nước đi | `references/co-tuong.md` |
 | Cờ úp: từ vựng làng cờ, sổ quân, hồi hộp trước cú lật, may và tài | `references/co-up.md` |
 | Vũ trụ Chín Bến: khí chất, 20 môn phái, tên chiêu theo thế cờ, cảnh giới | `references/kho-kiem-hiep.md`, đủ 300 tên ở `assets/tuyet-ky-chin-ben.tsv` |

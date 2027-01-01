@@ -58,7 +58,7 @@ def yeu_cau(ma):
 def dau_de(ma):
     """Phần đầu kịch bản lấy từ bảng: tên tập, tiêu đề, chữ bìa, từ khóa. Kịch bản tay ghi dòng @ nào thì dòng đó thắng."""
     c = the(ma); phu = {"bay": "Bẫy khai cuộc" if "Khai cuộc" in c["nhom"] else "Biến lý thuyết", "the": "Luật cờ" if "Luật" in c["nhom"] else "Thế cờ"}.get(c["dang"])
-    return {k: v for k, v in {"tieu_de": c["ten_tap"], "seo_tieu_de": c["tieu_de"], "bia": c["bia"], "bia_luot": c["luot_chot"], "bia_phu": phu, "tu_khoa": c["tu_khoa"], "dang": c["dang"]}.items() if v}
+    return {k: v for k, v in {"tieu_de": c["ten_tap"], "seo_tieu_de": c["tieu_de"], "bia": c["bia"], "bia_luot": c["luot_chot"], "bia_phu": phu, "tu_khoa": c["tu_khoa"], "dang": c["dang"], "nhom": c["nhom"]}.items() if v}
 
 
 def tiep(n=6, mon=None):
