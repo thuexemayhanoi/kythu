@@ -126,7 +126,7 @@
 71|CK|ke|^Mã đỏ lùi, tìm đường khác.
 72|CK|ke|^Tượng đen về giữa.
 73|CK|ke|^Mã đỏ ra bờ sông bên phải.
-73|C|phan|Con Mã cuối cùng của Hồng Soái đi tìm việc. Trong tàn cuộc, con Mã rảnh chân quý hơn cỗ Xe bị kẹt.|vong=h5 cho=1.0
+73|C|phan|Con Mã cuối cùng của Hồng Soái đi tìm việc. Trong tàn cuộc, con Mã rảnh chân quý như cái đèn trong đêm.|vong=h5 cho=1.0
 74|CK|ke|^Pháo đen sang chặn lộ.
 75|CK|ke|^Pháo đỏ ra biên.
 75|C|phan|Đếm lại lực lượng. Đỏ hai Pháo, một Mã, một Tốt biên. Đen một Pháo, hai Mã, ba Tốt. Sĩ Tượng thì Đỏ đủ cả, Đen thiếu một Tượng.|vong=b2,i2,h5,i5,h6,c6,b4,a7,e6,i7,c1,e3,e8,c1,e3,e8 cho=1.0
@@ -146,6 +146,7 @@
 86|CK|ke|^Tốt đen tiến sát cung.
 86|C|phan|Con Tốt này là mối lo lớn của Hồng Soái. Nó đi một mình từ trung lộ tới đây. Thêm một bước là vào cung.|vong=f4,f1 cho=1.0
 87|CK|ke|^Pháo đỏ sang lộ 4, chặn từ xa.|doa=f7-f4
+87|C|phan|Pháo nhìn xuống, con Mã nhà đứng giữa làm ngòi. Hồng Soái đỡ bằng cách dọa. Con Tốt đen hết đường vào cung.|vong=f7,f6,f4 cho=1.0
 88|CK|ke|^Tốt đen quay vào giữa.
 89|CK|cao|^Mã đỏ quay đầu, bắt Tốt!
 89|C|phan|Con Mã tưởng đang đi đánh, hóa ra quay về dẹp. Mối lo lớn nhất biến mất. Ván cờ giờ cân gần như tuyệt đối.|vong=e4 cho=1.0
@@ -158,6 +159,7 @@
 95|CK|cao|^Sĩ đỏ nhích lên cao.
 95|C|phan|Một nước nhỏ. Sĩ rời ô giữa, bước lên góc trên của cung. Lúc này không sao. Nhưng ô giữa vừa trống. Xin bạn nhớ giúp, ô giữa vừa trống.|vong=d3,e2 cho=1.0
 96|CK|ke|^Pháo đen vào giữa.
+96|C|phan|Không có gì để bắn, chỉ là đi tìm chỗ. Ba nước nữa nó sẽ tìm ra, và chỗ ấy không nằm ở trung lộ.|vong=e6 cho=1.0
 97|CK|ke|^Mã đỏ nhảy qua sườn.
 98|CK|ke|^Pháo đen sang lộ Sĩ.
 98|C|phan|Pháo ra đứng cùng lộ với Soái. Ở giữa chưa có ai. Chưa có ai thì chưa bắn được. Nó đợi.|vong=f6,f1 cho=1.0
