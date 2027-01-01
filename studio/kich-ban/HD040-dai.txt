@@ -32,6 +32,7 @@
 13|CK|ke|^Xe đỏ ấy sang lộ 6.|doa=d2-d10
 13|C|phan|Nhớ cỗ Xe này. Nó đứng ở lộ 6, nhìn thẳng lên bên trái cung Đen. Chưa đầy hai mươi nước nữa, cả ván cờ sẽ xoay quanh con đường nó đang nhìn.|vong=d2,d10 cho=1.0
 14|CK|ke|^Sĩ đen lên.
+14|C|phan|Khép cung lại. Hắc Tướng như đoán được chỗ nào sẽ đau. Nhưng con Sĩ ấy lên rồi thì nách trái của cung lại hở.|vong=e9,d10
 15|CK|ke|^Tốt đỏ giữa tiến.
 15|C|phan|Đủ người rồi, Hồng Soái mở cửa giữa. Con Tốt này không định sống lâu. Nó đi để phá.|vong=e5 cho=1.0
 16|CK|ke|^Pháo đen tiến bốn bước, xuống hàng Tốt Đỏ.
@@ -205,7 +206,7 @@
 123|CK|ke|^Tốt đỏ cũng rẽ vào, đứng trước mặt Pháo.|vong=g7,g6
 124|CK|ke|^Pháo đen tránh.
 125|CK|ke|^Xe đỏ sang cánh trái.|doa=b5-b10
-126|CK|ke|^Pháo đen sang lộ 4.
+126|CK|ke|^Pháo đen quay lại lộ 4 lần nữa.
 127|CK|cao|^Xe đỏ xuống đáy, chiếu.
 127|C|phan|Giờ thì tới lượt Xe đỏ gõ cửa. Một tiếng thôi, đủ kéo con Sĩ về.|vong=b10,e10
 128|CK|ke|^Sĩ đen về đỡ.
