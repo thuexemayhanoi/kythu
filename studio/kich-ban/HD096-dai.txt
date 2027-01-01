@@ -3,7 +3,7 @@
 @bia: PHÁO LUI | LỠ MẤT GÌ?
 @bia_luot: 48
 @bia_phu: -
-@seo_tieu_de: Đang ép mà lùi PHÁO 5 bước, mất luôn thế thắng: Phan Huy Hoàng gặp Tôn Thất Nhật Tân 2026 | Cờ tướng hay
+@seo_tieu_de: Đang ép mà lùi PHÁO 5 bước, mất thế thắng: Phan Huy Hoàng gặp Tôn Thất Nhật Tân 2026 | Cờ tướng hay
 @tu_khoa: cờ tướng phan huy hoàng
 0|K|cao|Khẩu Pháo đang đứng ở chỗ đau nhất của nhà người. Nó quay lưng, đi năm bước về nhà. Cánh cửa sau lưng khép lại lúc nào không hay.|cho=1
 0|C|phan|Tháng 12 năm 2026, Cúp Phương Trang lần thứ 8, vòng đấu thứ sáu. Cầm Đỏ là Tôn Thất Nhật Tân. Cầm Đen là Phan Huy Hoàng.|cho=1.0

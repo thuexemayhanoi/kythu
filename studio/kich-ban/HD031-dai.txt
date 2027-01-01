@@ -3,7 +3,7 @@
 @bia: MÃ LÙI GÓC | HẾT ĐƯỜNG VỀ
 @bia_luot: 31
 @bia_phu: -
-@seo_tieu_de: Ván quyết định ngôi vô địch 2016, MÃ lùi 1 bước là vỡ: Vương Thiên Nhất gặp Trịnh Duy Đồng | Cờ tướng hay
+@seo_tieu_de: Ván tranh ngôi 2016, MÃ lùi 1 bước là vỡ: Vương Thiên Nhất gặp Trịnh Duy Đồng | Cờ tướng hay
 @tu_khoa: cờ tướng vương thiên nhất trịnh duy đồng 2016
 0|K|cao|Cả một mùa giải dồn vào một ván cờ. Và cả ván cờ dồn vào một con Mã, lùi một bước, nép vào góc nhà.|cho=1
 0|C|phan|Ngày 10 tháng 11 năm 2016, giải cá nhân toàn quốc Trung Quốc, ván quyết định ngôi vô địch. Cầm Đỏ là Vương Thiên Nhất. Cầm Đen là Trịnh Duy Đồng.|cho=1.0

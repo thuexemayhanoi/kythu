@@ -3,7 +3,7 @@
 @bia: TƯỚNG CHẠY | KHẮP CUNG
 @bia_luot: 78
 @bia_phu: -
-@seo_tieu_de: Ông TƯỚNG chạy khắp cung, không tìm được chỗ ngồi: Lữ Khâm gặp Nguyễn Trần Đỗ Ninh 2009 | Cờ tướng hay
+@seo_tieu_de: Ông TƯỚNG chạy khắp cung, hết chỗ ngồi: Lữ Khâm gặp Nguyễn Trần Đỗ Ninh 2009 | Cờ tướng hay
 @tu_khoa: cờ tướng lữ khâm nguyễn trần đỗ ninh 2009
 0|K|cao|Cung vua có chín ô. Chín ô ấy là cái giường, cái ghế, cái hiên của một ông Tướng.
 0|K|cao|Hôm nay có một ông nằm đâu cũng nghe tiếng động. Ông bò dậy, đổi chỗ. Rồi lại đổi chỗ.|cho=1

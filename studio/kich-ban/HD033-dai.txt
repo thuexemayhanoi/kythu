@@ -3,7 +3,7 @@
 @bia: THÍ XE | KÉO TƯỢNG
 @bia_luot: 49
 @bia_phu: -
-@seo_tieu_de: Thí XE kéo con Tượng đi, 1 đòn lật cả ván: Lại Lý Huynh gặp Nguyễn Minh Nhật Quang 2012 | Cờ tướng hay
+@seo_tieu_de: Thí XE kéo Tượng đi, 1 đòn lật cả ván: Lại Lý Huynh gặp Nguyễn Minh Nhật Quang 2012 | Cờ tướng hay
 @tu_khoa: cờ tướng lại lý huynh nguyễn minh nhật quang
 0|K|cao|Con Tượng đứng giữa nhà, hiền lành, chẳng làm gì ai. Nhưng nó đang chắn đúng cái chân của một con Mã. Giá nào để nó bước ra? Giá một cỗ Xe.|cho=1
 0|C|phan|Ngày 18 tháng 11 năm 2012, một giải mời tổ chức tại Việt Nam, ngày thi đấu cuối. Cầm Đỏ là Nguyễn Minh Nhật Quang. Cầm Đen là Lại Lý Huynh.|cho=1.0

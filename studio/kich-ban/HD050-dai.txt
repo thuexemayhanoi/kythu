@@ -3,7 +3,7 @@
 @bia: ĂN XE | HAY ĂN PHÁO?
 @bia_luot: 34
 @bia_phu: -
-@seo_tieu_de: Ăn XE hay ăn PHÁO? 1 lựa chọn đảo ngược ván cờ: Trịnh Duy Đồng gặp Vương Thiên Nhất 2018 | Cờ tướng hay
+@seo_tieu_de: Ăn XE hay ăn PHÁO? 1 lựa chọn đảo cả ván: Trịnh Duy Đồng gặp Vương Thiên Nhất 2018 | Cờ tướng hay
 @tu_khoa: cờ tướng vương thiên nhất trịnh duy đồng 2018
 0|K|cao|Trước mặt có một cỗ Xe và một khẩu Pháo, cả hai đều ăn được. Ai cũng biết Xe quý hơn Pháo. Chính vì ai cũng biết, nên mới có ván này.|cho=1
 0|C|phan|Ngày 29 tháng 6 năm 2018, ngày cuối của giải mời Quốc thủ, Cúp Y Thái. Ván thứ tư giữa hai người, khi tỉ số đang hòa.|cho=1.0

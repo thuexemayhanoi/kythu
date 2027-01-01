@@ -3,7 +3,7 @@
 @bia: THÊM MỘT TỐT | MẤT CẢ VÁN
 @bia_luot: 98
 @bia_phu: -
-@seo_tieu_de: Nắm chắc phần thắng, ăn thêm 1 con TỐT là hỏng: Nguyễn Trần Đỗ Ninh gặp Triệu Nhữ Quyền 2009 | Cờ tướng hay
+@seo_tieu_de: Đang thắng mà ăn thêm 1 con TỐT: Nguyễn Trần Đỗ Ninh gặp Triệu Nhữ Quyền 2009 | Cờ tướng hay
 @tu_khoa: cờ tướng nguyễn trần đỗ ninh triệu nhữ quyền 2009
 0|K|cao|Kho thóc đã đầy. Cửa sắp đóng. Người chủ nhìn thấy trên sân còn rơi một hạt. Ông quay lại nhặt. Hạt thóc ấy nằm đúng dưới chân cái then chống cửa.|cho=1
 0|C|phan|Ngày 4 tháng 11 năm 2009, Đại hội thể thao trong nhà châu Á lần thứ 3, tổ chức ngay tại Hà Nội.|cho=1.0

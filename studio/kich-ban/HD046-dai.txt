@@ -3,7 +3,7 @@
 @bia: CỨU PHÁO | HAY NHẢY MÃ?
 @bia_luot: 27
 @bia_phu: -
-@seo_tieu_de: Cứu PHÁO hay nhảy MÃ? 1 nước lựa chọn đổi cả ván: Uông Dương Bắc gặp Trềnh A Sáng 2010 | Cờ tướng hay
+@seo_tieu_de: Cứu PHÁO hay nhảy MÃ? 1 nước đổi cả ván: Uông Dương Bắc gặp Trềnh A Sáng 2010 | Cờ tướng hay
 @tu_khoa: cờ tướng uông dương bắc trềnh a sáng
 0|K|cao|Nhà có khẩu Pháo đang bị dòm ngó. Ngoài kia có con Mã chỉ cần một bước là vào tận sân người. Bạn chỉ có một nước. Cứu, hay nhảy?|cho=1
 0|C|phan|Ngày 23 tháng 4 năm 2010, Cúp Phương Trang lần thứ 4. Cầm Đỏ là Uông Dương Bắc. Cầm Đen là Trềnh A Sáng.|cho=1.0

@@ -3,7 +3,7 @@
 @bia: XE ĐI NGANG | HAY ĐI LÊN?
 @bia_luot: 36
 @bia_phu: -
-@seo_tieu_de: XE đi ngang hay đi lên? 1 nước của nhà vô địch thế giới: Tưởng Xuyên gặp Nguyễn Hoàng Lâm 2012 | Cờ tướng hay
+@seo_tieu_de: XE đi ngang hay đi lên? 1 nước đổi cả ván: Tưởng Xuyên gặp Nguyễn Hoàng Lâm 2012 | Cờ tướng hay
 @tu_khoa: cờ tướng nguyễn hoàng lâm tưởng xuyên 2012
 0|K|cao|Trong nhà có cỗ Xe ngủ ở góc từ đầu ván. Tới lúc cần, chủ nhà gọi nó dậy. Nó dậy thật. Nó chỉ bước ra nhầm cửa.|cho=1
 0|C|phan|Ngày 13 tháng 8 năm 2012, thành phố Lille, nước Pháp, đại hội thể thao trí tuệ thế giới lần thứ 2. Hai người ngồi vào bàn cờ tướng.|cho=1.0

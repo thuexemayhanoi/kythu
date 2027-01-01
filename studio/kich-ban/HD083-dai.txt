@@ -3,7 +3,7 @@
 @bia: MÃ CHUI | HANG CỌP
 @bia_luot: 30
 @bia_phu: -
-@seo_tieu_de: 1 con MÃ chui hang cọp, 15 hiệp sau cả nhà sập: Nguyễn Thành Bảo gặp Diệp Khai Nguyên 2010 | Cờ tướng hay
+@seo_tieu_de: MÃ chui hang cọp, 15 hiệp sau nhà sập: Nguyễn Thành Bảo gặp Diệp Khai Nguyên 2010 | Cờ tướng hay
 @tu_khoa: cờ tướng nguyễn thành bảo phương trang
 0|K|cao|Một con Mã một mình bỏ bờ sông, chui sâu vào tận mép nhà người ta. Ai nhìn cũng nghĩ nó đi để chết.|cho=1
 0|C|phan|Năm 2010, Cúp Phương Trang lần thứ 4. Cầm Đỏ là Diệp Khai Nguyên. Hồng Soái hôm nay vào trận với ý định tấn công rất rõ.|cho=1.0
