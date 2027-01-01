@@ -124,6 +124,7 @@
 63|CK|ke|^Xe đỏ lùi về hàng Tốt, giữ nhà.
 63|C|phan|Đi đánh không xong thì về giữ. Cỗ Xe cuối cùng giờ phải làm việc của cả hai con Tượng đã mất.|vong=b4 cho=1.0
 64|CK|ke|^Tượng đen về đáy, nhường đường.
+64|K|ke|Người đang thắng mà biết đi chậm thì đáng sợ hơn người đang thắng mà đi nhanh. Hồng Soái hiểu điều đó hơn ai hết.
 65|CK|ke|^Xe đỏ dịch sang theo dõi.
 66|CK|ke|^Tượng ấy dạt ra biên.
 66|C|phan|Hai nước liền chỉ để dời một con Tượng. Để làm gì? Để bớt một người đứng chật trước cửa, và để chờ. Hắc Tướng đang có dư thời gian.|vong=a8,d8 cho=1.0

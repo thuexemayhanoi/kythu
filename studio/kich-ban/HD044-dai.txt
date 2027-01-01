@@ -156,6 +156,7 @@
 88|CK|ke|^Pháo đen rút về tận đáy, nép cạnh Tướng.
 88|C|phan|Tướng, Sĩ, Sĩ, Tượng, Tượng, Pháo. Cả nhà Đen co vào một góc. Hai cỗ Xe đen thì đứng ngoài, muốn vào giúp cũng hết cửa.|vong=e10,e9,d8,e8,g10,f10 cho=1.0
 89|CK|ke|^Xe đỏ trở lại lộ 3.
+89|K|ke|Nhà Đen bây giờ như một căn phòng chật người mà chỉ có một cửa sổ. Bên ngoài cửa sổ ấy, con Tốt đỏ đang đứng nhìn vào.
 90|CK|ke|^Tượng đen giữa nhảy ra, chắn.
 91|CK|ke|^Tốt đỏ giữa bây giờ mới lên đường.
 91|C|phan|Ở nhà chín mươi nước, hôm nay mới đi. Hồng Soái không thiếu quân, ông chỉ gọi thêm người cho chắc.|vong=e5 cho=1.0

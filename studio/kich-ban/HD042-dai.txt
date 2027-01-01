@@ -138,6 +138,7 @@
 84|CK|ke|^Xe đen nhích sang.
 84|C|phan|Cỗ Xe cứ bị đuổi từng bước một. Nó không ăn được ai, chỉ đi vòng quanh mấy ô trong hàng Tốt nhà.|vong=b7,e7 cho=1.0
 85|CK|ke|^Pháo đỏ vào trong.
+85|K|ke|Cả hai khẩu Pháo đều đang tìm một chỗ ngồi vừa ý. Một khẩu sẽ tìm ra trước, và không phải khẩu của người đang hơn.
 86|CK|cao|^Pháo đen bắn qua Xe nhà, lấy Tốt giữa.
 86|C|phan|Con Tốt quý nhất của Đỏ ngã. Nhưng đổi lại, quân Đỏ đứng đâu cũng đẹp, quân Đen đứng đâu cũng chật.|vong=e7,e6 cho=1.0
 87|CK|ke|^Mã đỏ nhảy về bờ sông, đuổi Xe tiếp.|vong=c5,b7

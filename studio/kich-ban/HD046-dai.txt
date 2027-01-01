@@ -108,6 +108,7 @@
 47|CK|cao|^Mã đỏ vòng ra, tìm đường khác.
 47|C|phan|Lùi ra một nhịp cho con Tốt bước vào. Xe ở lộ 2, Mã ở bờ sông, Tốt ở hàng Tốt. Ba mũi cùng nhìn vào một góc.|vong=g5,g7,h2 cho=1.0
 48|CK|ke|^Pháo đen sang lộ 7, chặn sau lưng.
+48|K|ke|Nước dâng tới bậc thềm thì người nhà còn tát. Nước vào tới gian giữa rồi, tát vẫn tát, nhưng mắt đã nhìn lên mái.
 49|CK|ke|^Tốt đỏ bước vào trong.|vong=f7
 50|CK|ke|^Xe đen cuối cùng cũng nhúc nhích.
 50|C|phan|Cỗ Xe này ra lộ từ nước 6, rồi đứng ở đáy hơn bốn mươi nước. Hắc Tướng có hai Xe, mà tính cả hai thì mới đi ba bước.|vong=b9 cho=1.0

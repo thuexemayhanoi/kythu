@@ -36,6 +36,7 @@
 13|CK|ke|^Xe đỏ bước sang, ép con Mã đen.
 13|C|phan|Xe ngồi ngay trước mặt con Mã cánh phải. Con Mã ấy từ đây tới gần hết ván không nhúc nhích được. Nhớ nó. Nó bị nhốt từ nước 13.|vong=g7,g8 cho=1.0
 14|CK|ke|^Mã đen cánh trái chui vào giữa cung.
+14|K|ke|Nhà đông người mà không ai đi lại được, thì đông cũng bằng vắng. Câu này lát nữa bạn sẽ thấy đúng tới đau lòng.
 14|C|phan|Chịu chật để giữ cửa giữa cho chắc. Một con Mã bị nhốt, một con Mã tự nhốt mình. Nhà Đen hơi đông người ở chỗ không cần.|vong=e9,g8 cho=1.0
 15|CK|ke|^Mã đỏ nhảy tới bờ sông.
 15|C|phan|Cú nhảy thứ hai. Mã lên đứng cạnh con Tốt của mình. Trước mặt là sông, bên kia sông là hàng Tốt của người ta.|vong=d5,c5 cho=1.0
@@ -120,8 +121,8 @@
 47|CK|cao|^Mã đỏ quay lại, chém Xe!
 47|C|phan|Xe đổi Xe. Sổ sách vẫn ngang.|vong=b7,c5,d10 cho=1.0
 47|C|phan|Nhưng đi qua đi lại một vòng, Hắc Tướng mất con Sĩ, mất chỗ ngồi, và hai con Mã đỏ, một con đã ở trong nhà, một con ở ngay bờ sông.|vong=b7,c5,d10 cho=1.0
-47|C|phan|Nhìn lại thì con Mã ấy đi bảy cú nhảy trong ván này.|vong=b7 cho=1.0
-47|C|phan|Ăn một Sĩ, ăn một Xe, chiếu một tiếng. Nó chưa hề đứng yên quá mười nước trong nhà người ta.|vong=b7 cho=1.0
+47|C|phan|Nhìn lại thì con Mã ấy đi tám cú nhảy trong ván này.|vong=b7 cho=1.0
+47|C|phan|Ăn một Sĩ, ăn một Xe, chiếu một tiếng. Từ nước 37 tới đây, gần như nước nào của Hồng Soái cũng là nó đi.|vong=b7 cho=1.0
 47|C|phan|Cỗ Xe thứ hai của Đen ở đâu? Ở góc phải, chưa đi bước nào kể từ nước thứ tư.|vong=h10,h8,g8,g7 cho=1.0
 47|C|phan|Khẩu Pháo, con Mã bị nhốt, tất cả nằm một đống bên ấy, cách đám cháy cả một con sông.|vong=h10,h8,g8,g7 cho=1.0
 48|CK|cao|^Tốt đen trong cung bước thêm, liều một phen.
@@ -135,6 +136,7 @@
 51|CK|cao|^Pháo đỏ dịch sang đúng lộ của Tướng.|doa=d6-d10
 51|C|phan|Pháo và Tướng, cùng một cột, ở giữa không có ai. Chỉ thiếu một cái ngòi. Mà con Mã ở bờ sông thì cách cột ấy đúng một cú nhảy.|vong=d6,d10,c5 cho=1.0
 52|CK|ke|^Mã đen trong cung nhảy ra đỡ.
+52|K|ke|Cứu được chỗ này thì hở chỗ kia. Cái chăn đã ngắn, kéo lên thì lạnh chân, kéo xuống thì lạnh cổ.
 52|C|phan|Con Mã tự nhốt mình từ nước 14, hôm nay ra khỏi cung. Ra được thì mừng.|vong=c8,g8 cho=1.0
 52|C|phan|Nhưng ra rồi thì con Mã kia, con bị nhốt từ nước 13, không còn ai giữ.|vong=c8,g8 cho=1.0
 53|CK|cao|^Xe đỏ nhích lên một bước, chém Mã!

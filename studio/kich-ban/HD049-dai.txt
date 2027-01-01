@@ -78,6 +78,7 @@
 43|CK|ke|^Sĩ đỏ lên.
 43|C|phan|Cài thêm một cái then. Nhưng con Tượng ở đáy bên phải thì đang phơi mặt ra trước khẩu Pháo đen.|vong=e2,g6,g3,g1 cho=1.0
 44|CK|ke|^Mã đen cánh phải nhảy ra.
+44|K|ke|Hai bên đều còn đủ sức, mà không ai muốn là người ra đòn trước. Trống ngưng một nhịp. Gió cũng ngưng theo.
 44|C|phan|Ở đây Pháo đen ăn Tượng đáy được ngay, mà Hắc Tướng không lấy. Con Mã bị canh cổng từ nước 23, giờ sổ lồng, chắc anh thương nó trước.|vong=f6,g6,g1 cho=1.0
 45|CK|ke|^Mã đỏ trái lùi về biên, tránh đường.
 46|CK|ke|^Pháo đen ở nhà dạt ra biên.|doa=a9-a4
