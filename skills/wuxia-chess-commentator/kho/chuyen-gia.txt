@@ -59,3 +59,10 @@ het|Hết cờ. {V} không còn nước nào để gỡ.
 het|Mọi lối của {V} đều đã khép.
 het|{U} đóng cửa đúng lúc, {V} đành buông gươm.
 het|Nhìn lại mới thấy, cái lưới này {U} đã giăng từ mấy nước trước.
+nhe|{U} đang đi trước nửa nhịp. Nửa nhịp thôi, nhưng trong cờ thế là có chuyện.
+nhe|{V} chưa thua, chỉ là phải nghĩ nhiều hơn người ngồi đối diện.
+nhe|Cái hơn của {U} lúc này giống hơi ấm, thấy được mà chưa nắm được.
+nhe|Giữ được thế này thì {U} vui, còn {V} thì phải tìm việc mà làm.
+lon|{V} còn quân, còn đất, nhưng không còn nhiều thời gian.
+lon|Từ đây {U} hỏi, {V} chỉ còn việc trả lời.
+lon|{U} có thể đánh nhanh, cũng có thể siết chậm. {V} thì không được chọn.
