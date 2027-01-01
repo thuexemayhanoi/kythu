@@ -177,7 +177,7 @@
 87|CK|ke|^Pháo đỏ chạy ra mép.
 88|CK|cao|^Tốt giữa đen rẽ sang bên!|ten=Nhún_Một_Cái cho=1.2
 88|C|cao|Nhịp ấy đây. Con Tốt ngồi trước cửa từ nước 48, giờ bước sang một bước. Nó tránh đường.|vong=f4,e8,e5,e1 doa=e8-e1
-88|C|cao|Trung lộ thông từ cỗ Xe đen, qua con Mã, xuống thẳng tới Soái. Con Mã nhảy đi đâu cũng thành chiếu.|vong=f4,e8,e5,e1 doa=e8-e1
+88|C|cao|Trung lộ giờ thông từ cỗ Xe đen xuống tận con Sĩ giữa. Còn con Mã được thả. Nó nhảy sang trái hay sang phải, đều là chiếu.|vong=f4,e8,e5,e1 doa=e8-e1
 89|CK|ke|^Xe đỏ chiếu.
 90|CK|ke|^Tướng đen bước xuống.
 90|K|ke|Trên ván, Hồng Soái vẫn cầm chiếc lá. Nó đẹp thật. Chỉ có điều, tay cầm lá thì không bám được tay vịn.
@@ -185,7 +185,7 @@
 92|CK|ke|^Tướng đen lại bước lên.|cho=1
 92|C|phan|Chiếu, rồi chiếu. Nhưng luật không cho chiếu mãi. Hễ Đỏ dừng tay, là con Mã đen giữa bàn nhảy lên. Thân Bằng hiểu, và buông cờ.|vong=h10,e9,e5,e1 cho=1.0
 92|C|phan|Triệu Hâm Hâm thắng, sau bốn mươi sáu hiệp.|cho=1.0
-92|C|phan|Đếm lại thì chuyện này không dành riêng cho ai. Đỏ có bốn lần hơn to, Đen cũng có chừng ấy.|cho=1.0
+92|C|phan|Đếm lại thì chuyện này không dành riêng cho ai. Cả hai đều có mấy lần hơn to.|cho=1.0
 92|C|phan|Cả hai đều hụt. Người thắng chỉ khác ở chỗ, lần hụt cuối cùng không phải của ông.|cho=1.0
 92|K|ke|Hồng Soái ngã bệt xuống cỏ, trong tay còn cầm cái lá. Hắc Tướng nhảy xuống, kéo ông dậy, phủi lưng cho.
 92|K|ke|Hai người nhìn cái lá, cùng bật cười. Rồi lại ngồi lên. Ván nữa chứ.
