@@ -1,0 +1,32 @@
+{
+ "mon": "co-vua",
+ "id": "KV016",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Mai Phục Siberia",
+ "nguon": "https://en.wikipedia.org/wiki/Sicilian_Defence,_Smith%E2%80%93Morra_Gambit,_Siberian_Trap",
+ "kq": "0-1",
+ "nuoc": [
+  "e2e4",
+  "c7c5",
+  "d2d4",
+  "c5d4",
+  "c2c3",
+  "d4c3",
+  "b1c3",
+  "b8c6",
+  "g1f3",
+  "e7e6",
+  "f1c4",
+  "d8c7",
+  "e1g1",
+  "g8f6",
+  "d1e2",
+  "f6g4",
+  "h2h3",
+  "c6d4",
+  "f3d4",
+  "c7h2"
+ ]
+}

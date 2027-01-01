@@ -1,0 +1,20 @@
+{
+ "_ghi_chu": "Bố cục theo khổ hình. lech_nen: đẩy phông sang phải để trăng không nằm sau tiêu đề. ban: x, y, rong của bàn (điểm ảnh ở 1080). an_toan: vùng không bị nút của ứng dụng che (khung Google công bố cho video dọc 1080x1920).",
+ "ngang": {
+  "w": 1920, "h": 1080,
+  "co-tuong": {"x": 519, "y": 50, "rong": 882}, "co-up": {"x": 519, "y": 50, "rong": 882}, "co-vua": {"x": 500, "y": 80, "rong": 920},
+  "bang": [[24, 28, 456, 1052], [1464, 28, 1896, 1052]],
+  "an_toan": [48, 27, 1872, 1053]
+ },
+ "doc": {
+  "w": 1080, "h": 1920,
+  "co-tuong": {"x": 48, "y": 312, "rong": 840, "lech_nen": 190}, "co-up": {"x": 48, "y": 312, "rong": 840, "lech_nen": -290}, "co-vua": {"x": 48, "y": 350, "rong": 840, "lech_nen": 200},
+  "an_toan": [48, 288, 888, 1248]
+ },
+ "doc-day": {
+  "_ghi_chu": "Bàn rộng hết khổ như ảnh mẫu dọc đầu tiên. Nút bên phải của Shorts sẽ đè lên hai cột cuối, chỉ dùng khi đăng nơi không có nút.",
+  "w": 1080, "h": 1920,
+  "co-tuong": {"x": 36, "y": 388, "rong": 1008}, "co-up": {"x": 36, "y": 388, "rong": 1008}, "co-vua": {"x": 36, "y": 448, "rong": 1008},
+  "an_toan": [36, 288, 1044, 1608]
+ }
+}

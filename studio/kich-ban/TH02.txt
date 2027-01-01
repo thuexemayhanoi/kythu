@@ -1,0 +1,24 @@
+# Vương Gia Lương - Hồ Vinh Hoa, giao hữu 1962. Số liệu: Fairy-Stockfish, 1,5 triệu nút mỗi thế.
+@tieu_de: Bỏ Mã Dâng Pháo
+@bia: Bỏ Mã | Dâng Pháo | Vẫn Thắng
+@bia_luot: 34
+@bia_phu: Hồ Vinh Hoa, 1962
+@seo_tieu_de: Bỏ Mã, dâng Pháo mà vẫn thắng: Hồ Vinh Hoa năm 1962
+22|K|cao|Hắc Tướng bỏ rơi Mã, dâng luôn Pháo, mà vẫn thắng!|vong=g8,b9
+22|C|phan|Cờ tướng, năm 1962. Thế trận đang ngang ngửa, tới lượt Hồng Soái.
+23|CK|cao|^Pháo 6 tiến 5. Hồng Soái chĩa thẳng nòng vào con Mã đen.
+23|C|phan|Nghe hung hãn, nhưng cửa thắng của Đỏ rơi từ 43 xuống còn 1 phần trăm.|doa=d8-g8
+24|CK|cao|Hắc Tướng không thèm cứu Mã. ^Tốt 5 tiến 1, chém thẳng trung lộ!|ten=Xả_Mã_Phá_Trung
+25|K|ke|^Pháo đỏ nuốt Mã.
+25|K|ke|Mất Mã mà Hắc Tướng vẫn ung dung như người dạo núi.
+27|CK|ke|^Tốt đen lại tiến, ^ép Pháo giữa phải lùi.
+29|CK|ke|^Mã đen lẻn ra sau lưng địch, ^Mã đỏ hối hả quay về.
+31|CK|cao|^Xe đen xuất trận. ^Pháo đỏ nuốt Tốt, chiếu Tướng!
+31|C|phan|Tham một con Tốt, lỡ cả ván. Đáng lẽ Đỏ nên né: ^Pháo 5 bình 7 thì còn gỡ được.|bien=30:e2c2
+32|CK|cao|Chiêu Gãy Kiếm Nuôi Lửa: Hắc Tướng ^dâng luôn Pháo làm khiên!|ten=Gãy_Kiếm_Nuôi_Lửa
+33|K|ke|^Hồng Soái lại nuốt, không hay mình vừa nuốt lưỡi câu.
+34|CK|cao|Thời cơ đã tới. ^Mã 2 thoái 4, chiếu!|ten=Hồi_Mã_Đoạt_Mệnh
+36|CK|ke|^Soái đỏ chạy lên, ^Sĩ đen chém gọn Pháo.
+36|C|phan|Mỗi bên mất ba quân, mà Soái đỏ đã trơ trọi giữa trận.|vong=e2
+56|C|ke|^Hồng Soái gắng tới hiệp 28 rồi thua. Cầm quân Đen hôm ấy là Hồ Vinh Hoa.
+56|K|ke|Theo bạn, bỏ Mã hay dâng Pháo hiểm hơn?

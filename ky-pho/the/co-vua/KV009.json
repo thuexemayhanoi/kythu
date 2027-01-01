@@ -1,0 +1,20 @@
+{
+ "mon": "co-vua",
+ "id": "KV009",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Một Tốt Đổi Giang Sơn",
+ "nguon": "biến lý thuyết, kiểm bằng python-chess",
+ "kq": "0-1",
+ "nuoc": [
+  "e2e4",
+  "e7e5",
+  "f2f4",
+  "f8c5",
+  "f4e5",
+  "d8h4",
+  "e1e2",
+  "h4e4"
+ ]
+}

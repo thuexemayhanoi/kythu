@@ -1,0 +1,19 @@
+{
+ "mon": "co-vua",
+ "id": "KV002",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Bốn Bước Phá Thành",
+ "nguon": "https://en.wikipedia.org/wiki/Scholar%27s_mate",
+ "kq": "1-0",
+ "nuoc": [
+  "e2e4",
+  "e7e5",
+  "f1c4",
+  "b8c6",
+  "d1h5",
+  "g8f6",
+  "h5f7"
+ ]
+}

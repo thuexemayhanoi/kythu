@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: co-tuong-khong-bia
+expected_outcome: |
+  Kịch bản Shorts có nghịch lý ở câu đầu, mọi nước đúng kỳ phổ, không giai thoại không nguồn, không tên vay mượn.
+context:
+  scaffold_script: place-files.sh

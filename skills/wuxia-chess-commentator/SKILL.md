@@ -1,6 +1,6 @@
 ---
 name: wuxia-chess-commentator
-description: Viết lời bình ván cờ theo giọng tiểu thuyết kiếm hiệp, võ hiệp cho video Shorts 30-60 giây và video dài 8-60 phút, có SRT, timeline, tiếng động, máy quay và chấm QA chống bịa nước. Dùng khi cần bình luận cờ tướng, cờ úp, cờ vua, cờ vây, Shogi, Janggi, Othello; khi có kỳ phổ PGN, SGF, JSON hay điểm engine cần biến thành lời kể; khi nhắc kênh Kỳ Thủ, kythu, cotuong-clip, covua-clip, truyện chưởng, tên chiêu, lồng tiếng ván cờ, kể cả khi chỉ nói "bình ván này đi" hoặc "làm tập cờ tiếp". Wuxia-style chess, xiangqi and jieqi commentary with verified facts.
+description: Viết lời bình ván cờ theo giọng tiểu thuyết kiếm hiệp, võ hiệp cho video Shorts 30-60 giây và video dài 12-60 phút, có SRT, timeline, tiếng động, máy quay và chấm QA chống bịa nước. Dùng khi cần bình luận cờ tướng, cờ úp, cờ vua, cờ vây, Shogi, Janggi, Othello; khi có kỳ phổ PGN, SGF, JSON hay điểm engine cần biến thành lời kể; khi nhắc kênh Kỳ Thủ, kythu, cotuong-clip, covua-clip, truyện chưởng, tên chiêu, lồng tiếng ván cờ, kể cả khi chỉ nói "bình ván này đi" hoặc "làm tập cờ tiếp". Wuxia-style chess, xiangqi and jieqi commentary with verified facts.
 ---
 
 # Bình cờ kiếm hiệp
@@ -13,7 +13,7 @@ Khán giả tới vì truyện, ở lại vì cờ. Một câu bịa nước đi
 python3 scripts/lam_tap.py <kỳ phổ> --may <engine> --kieu shorts --giay 45 --so <sổ câu.jsonl> -o ra/ten-tap
 ```
 
-Lệnh này phân tích ván, viết lời, tự thử tới 12 bản cho tới khi đạt QA, rồi ghi vào `-o`. Video dài: `--kieu dai --giay 900`, đưa vào nhiều kỳ phổ thì thành một tập nhiều ván. Trong kho kythu thêm `--tieng` để thu giọng và khớp phụ đề luôn.
+Lệnh này phân tích ván, viết lời, tự thử tới 12 bản cho tới khi đạt QA, rồi ghi vào `-o`. Video dài: `--kieu dai --giay 1200`. Kênh Đế Chế Cờ kể mỗi ván trọn vẹn trong một phim 12 tới 40 phút, ván quá dài tới 60 phút: không chia phần, không gộp ván. Trong kho kythu thêm `--tieng` để thu giọng và khớp phụ đề luôn.
 
 | Môn | Kỳ phổ nhận | `--may` |
 |---|---|---|

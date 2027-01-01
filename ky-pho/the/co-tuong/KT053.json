@@ -1,0 +1,25 @@
+{
+ "mon": "co-tuong",
+ "id": "KT053",
+ "ben": null,
+ "giai": "Thế cuối ván Vương Gia Lương – Hồ Vinh Hoa",
+ "loai": "the",
+ "ten": "Song Pháo Gõ Cửa",
+ "nguon": "thế cuối ky-pho/co-tuong/TH33.json; đường sát do Fairy-Stockfish tìm, 1,5 triệu nút",
+ "fen": "2bcka3/9/3a5/C1R5p/9/6P2/3c4P/B2A5/3K5/4r1B2 w - - 3 36",
+ "kq": "0-1",
+ "nuoc": [
+  "d3e2",
+  "e1e2",
+  "d2d1",
+  "d4f4",
+  "c7d7",
+  "d10d7",
+  "a7a5",
+  "d7d2",
+  "a5a10",
+  "e10e9",
+  "a10a4",
+  "f4d4"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "mon": "co-vua",
+ "id": "KV034-a",
+ "ben": null,
+ "giai": "Thế minh họa luật",
+ "loai": "the",
+ "ten": "Thế Saavedra, Trắng đi trước và thắng",
+ "nguon": "https://en.wikipedia.org/wiki/Saavedra_position",
+ "fen": "8/8/1KP5/3r4/8/8/8/k7 w - - 0 1",
+ "kq": "*",
+ "nuoc": [
+  "c6c7",
+  "d5d6",
+  "b6b5",
+  "d6d5",
+  "b5b4",
+  "d5d4",
+  "b4b3",
+  "d4d3",
+  "b3c2",
+  "d3d4",
+  "c7c8r",
+  "d4a4",
+  "c2b3"
+ ]
+}

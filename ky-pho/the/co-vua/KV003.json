@@ -1,0 +1,23 @@
+{
+ "mon": "co-vua",
+ "id": "KV003",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Chết Ngạt Trong Thành",
+ "nguon": "biến lý thuyết, kiểm bằng python-chess",
+ "kq": "1-0",
+ "nuoc": [
+  "e2e4",
+  "c7c6",
+  "d2d4",
+  "d7d5",
+  "b1c3",
+  "d5e4",
+  "c3e4",
+  "b8d7",
+  "d1e2",
+  "g8f6",
+  "e4d6"
+ ]
+}

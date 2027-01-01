@@ -1,0 +1,52 @@
+﻿Tập cũ,Trắng,Đen,Sự kiện,Kết quả,Số nước,Mã ván
+WCL001,"Steinitz, William","Zukertort, Johannes Hermann",World Championship 1st,1-0,19,WCH1886_G20
+WCL002,"Lasker, Emanuel","Steinitz, William",World Championship 5th,1-0,52,WCH1894_G19
+WCL003,"Lasker, Emanuel","Capablanca, Jose Raul",World Championship 12th,0-1,68,WCH1921_G10
+WCL004,"Alekhine, Alexander","Capablanca, Jose Raul",World Championship 13th,1-0,82,WCH1927_G34
+WCL005,"Euwe, Max","Alekhine, Alexander",World Championship 16th,1-0,47,WCH1935_G26
+WCL006,"Botvinnik, Mikhail","Bronstein, David I",World Championship 19th,1-0,57,WCH1951_G23
+WCL007,"Botvinnik, Mikhail","Smyslov, Vassily",World Championship 21th,0-1,69,WCH1957_G17
+WCL008,"Botvinnik, Mikhail","Tal, Mihail",World Championship 23th,0-1,46,WCH1960_G6
+WCL009,"Petrosian, Tigran V","Spassky, Boris V",World Championship 26th,1-0,30,WCH1966_G10
+WCL010,"Spassky, Boris V","Petrosian, Tigran V",World Championship 27th,1-0,24,WCH1969_G19
+WCL011,"Fischer, Robert James","Spassky, Boris V",World Championship 28th,1-0,41,WCH1972_G6
+WCL012,"Karpov, Anatoly","Kortschnoj, Viktor",World Championship 29th,1-0,41,WCH1978_G32
+WCL013,"Karpov, Anatoly","Kasparov, Gary",World Championship 32th-KK2,0-1,40,WCH1985_G16
+WCL014,"Kramnik,V","Kasparov,G",Braingames WCC,1-0,40,WCH2000_G2
+WCL015,"Kramnik,V","Anand,V",WCh,0-1,41,WCH2008_G3
+WCL016,"Carlsen, Magnus","Anand, Viswanathan",WCh 2013,1-0,58,WCH2013_G5
+WCL017,"Carlsen,M","Nepomniachtchi,I",WCh 2021,1-0,136,WCH2021_G6
+WCL018,"Nepomniachtchi,I",Ding Liren,WCh Rapid TB 2023,0-1,68,WCH2023_TB4
+WCL019,Ding Liren,"Gukesh,D",WCh 2024,0-1,58,WCH2024_G14
+WCL020,"Caruana,F","Abasov,N",FIDE World Cup 2023,1-0,59,WC2023_3P_G2
+WCL021,"Lasker, Emanuel","Schlechter, Carl",World Championship 10th,1-0,71,WCH1910LS_G10
+WCL022,"Janowsky, Dawid Markelowicz","Lasker, Emanuel",World Championship 11th,0-1,88,WCH1910LJ_G8
+WCL023,"Bogoljubow, Efim","Alekhine, Alexander",World Championship 14th,0-1,30,WCH1929_G8
+WCL024,"Euwe, Max","Alekhine, Alexander",World Championship 17th,0-1,43,WCH1937_G25
+WCL025,"Botvinnik, Mikhail","Smyslov, Vassily",World Championship 20th,1-0,38,WCH1954_G12
+WCL026,"Tal, Mihail","Petrosian, Tigran V",URS-ch24,1-0,51,URS1957_TALPET
+WCL027,"Smyslov, Vassily","Botvinnik, Mikhail",World Championship 22th,0-1,62,WCH1958_G1
+WCL028,"Spassky, Boris V","Tal, Mihail",URS-ch25,0-1,73,URS1958_SPATAL
+WCL029,"Spassky, Boris V","Bronstein, David I",URS-ch27,1-0,23,URS1960_SPABRO
+WCL030,"Botvinnik, Mikhail","Tal, Mihail",World Championship 24th,1-0,41,WCH1961_G1
+WCL031,"Petrosian, Tigran V","Botvinnik, Mikhail",World Championship 25th,1-0,48,WCH1963_G5
+WCL032,"Smyslov, Vassily","Spassky, Boris V",URS-ch41,0-1,33,URS1973_SMYSPA
+WCL033,"Gulko, Boris F","Karpov, Anatoly",URS-ch44,0-1,66,URS1976_GULKAR
+WCL034,"Kortschnoj, Viktor","Karpov, Anatoly",World Championship 30th,0-1,43,WCH1981_G9
+WCL035,"Kasparov, Gary","Beliavsky, Alexander G",URS-ch49,1-0,66,URS1981_KASBEL
+WCL036,"Kasparov, Gary","Karpov, Anatoly",World Championship 31th-KK1,1-0,41,WCH1984_G32
+WCL037,"Kasparov, Gary","Karpov, Anatoly",World Championship 33th-KK3,1-0,41,WCH1986_G16
+WCL038,"Kasparov, Gary","Karpov, Anatoly",World Championship 34th-KK4,1-0,64,WCH1987_G24
+WCL039,"Kasparov, Gary","Salov, Valery",URS-ch55,1-0,58,URS1988_KASSAL
+WCL040,"Kasparov, Gary","Anand, Viswanathan",PCA-World Championship,1-0,38,WCH1995_G10
+WCL041,"Kramnik,V","Leko,P",WCh,1-0,41,WCH2004_G14
+WCL042,"Kramnik,V","Topalov,V",WCh,1-0,43,WCH2006_G10
+WCL043,"Marshall, Frank James","Lasker, Emanuel",World Championship 7th,0-1,49,WCH1907_G1
+WCL044,"Topalov,V","Anand,V",WCh,0-1,56,WCH2010_G12
+WCL045,"Gelfand,B","Anand,V",WCh 2012,1-0,38,WCH2012_G7
+WCL046,"Carlsen, Magnus","Anand, Viswanathan",WCh 2014,1-0,38,WCH2014_G6
+WCL047,"Carlsen, Magnus","Karjakin, Sergey",WCh 2016,1-0,75,WCH2016_G10
+WCL048,"Carlsen,M","Nepomniachtchi,I",WCh 2021,1-0,46,WCH2021_G8
+WCL049,"Petrosian, Tigran V","Nezhmetdinov, Rashid",URS-ch26,1-0,47,URS1959_PETNEZ
+WCL050,"Kasparov, Gary","Karpov, Anatoly",World Championship 35th-KK5,1-0,44,WCH1990_G2
+V3EP001,Paul Morphy,Duke Karl / Count Isouard,Paris opera house,1-0,17,HIST_OPERA

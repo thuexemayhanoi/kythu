@@ -1,0 +1,6 @@
+{
+ "_ghi_chu": "Âm lượng tính bằng dB so với lời bình. Mọi tiếng và nhạc tổng hợp bằng công thức trong studio/am_thanh.py, không dùng mẫu thu của ai.",
+ "chuan": {"lufs": -14.0, "dinh_that_dbtp": -1.0, "tan_so": 48000, "kenh": 2},
+ "tieng_db": -9.0, "nhac_db": -17.0, "nhac_khi_co_loi_db": -9.0, "tieng_khi_co_loi_db": -3.0, "tran_db": 1.0, "buoc_db": -8.0, "hien_db": -3.0, "vao_ms": 90, "ra_ms": 420,
+ "nhac": {"nhip_phut": 84, "thang_am": [0, 3, 5, 7, 10], "chu_am_hz": 146.83}
+}

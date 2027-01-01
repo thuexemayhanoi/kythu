@@ -1,0 +1,23 @@
+{
+ "mon": "co-tuong",
+ "id": "KT033",
+ "ben": null,
+ "giai": "Thế cuối ván Dương Quan Lân – Hồ Vinh Hoa",
+ "loai": "the",
+ "ten": "Tốt Lách Xe Chặn",
+ "nguon": "thế cuối ky-pho/co-tuong/TH01.json; đường sát do Fairy-Stockfish tìm, 1,5 triệu nút",
+ "fen": "3k5/4a4/3r5/9/9/5R3/9/3A5/5p3/3K5 w - - 7 77",
+ "kq": "0-1",
+ "nuoc": [
+  "f5f3",
+  "f2e2",
+  "f3e3",
+  "d8c8",
+  "e3e2",
+  "c8c1",
+  "d1d2",
+  "c1c2",
+  "d2d1",
+  "c2e2"
+ ]
+}

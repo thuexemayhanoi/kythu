@@ -1,0 +1,60 @@
+{
+ "id": "HD005",
+ "red": {
+  "name": "Tào Nham Lỗi",
+  "zh": "曹岩磊"
+ },
+ "black": {
+  "name": "Lại Lý Huynh",
+  "zh": "赖理兄"
+ },
+ "event": "Thập phiên kỳ Cúp Xuân Khâu Đại Diệp",
+ "date": "2026",
+ "year": 2026,
+ "result": "0-1",
+ "moves": [
+  "b0c2",
+  "c6c5",
+  "b2a2",
+  "b9c7",
+  "a0b0",
+  "a9b9",
+  "g3g4",
+  "b7b3",
+  "h2h4",
+  "h9g7",
+  "h0g2",
+  "g9e7",
+  "c3c4",
+  "g6g5",
+  "g4g5",
+  "c5c4",
+  "g5g6",
+  "h7h5",
+  "c0e2",
+  "c4c3",
+  "g6g7",
+  "i9g9",
+  "h4h3",
+  "c7d5",
+  "i0i1",
+  "g9g7",
+  "i1d1",
+  "b9b5",
+  "c2e1",
+  "g7g3",
+  "h3h1",
+  "d5f4",
+  "d1d4",
+  "f4h3",
+  "h1f1",
+  "b5f5"
+ ],
+ "sources": [
+  {
+   "url": "https://www.xiangqiqipu.com/Category/View-45287.html"
+  }
+ ],
+ "an_ky_luat": "Tào Nham Lỗi: khiển trách (công bố 12/1/2025)",
+ "status": "một nguồn"
+}

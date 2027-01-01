@@ -1,0 +1,131 @@
+﻿Từ khóa đúng như truy vấn,VN / tháng,Toàn cầu / tháng,Cạnh tranh /100,Điểm tổng /100,Điểm lượng tìm /100,Biến động¹,Tập chính,Tập phụ,Vai trò,Thị trường vidIQ trả về,Nguồn,Ghi chú biên tập
+cờ tướng,510870,510870,45,73,85,,0,0,Trụ kênh,VN 100%,"K01, V01, K03, K04, K05, K06, K07","Ưu tiên chữ có dấu. Hai biến thể có thể trùng người tìm, không cộng số."
+cờ thế,227301,229855,43,71,80,,9,0,Chính,"VN 99%, PK 1%","K01, K03, V02, K04, K05, K06, K07",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+co tuong,141086,149226,32,74,77,,0,0,Trụ kênh,"VN 94%, JP 6%","K01, V01, K03, K04, K05, K06, K07","Ưu tiên chữ có dấu. Hai biến thể có thể trùng người tìm, không cộng số."
+cờ tướng hay,89803,89803,47,66,74,,9,0,Chính,VN 100%,"K01, K02, V01, K03, K04, K05, K06, K07",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+cờ tướng tv,71668,71668,37,69,72,-0.615,0,0,Loại khỏi tựa,VN 100%,"K01, K02, V01",Khác ý định hoặc có dấu hiệu tên riêng. Kênh này dùng ván AI dựng sẵn.
+giải cờ thế,62964,62964,45,65,72,0.725,10,0,Chính,VN 100%,"K03, V02, K06",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+cờ tướng khai cuộc,48813,48813,27,71,70,-0.323,8,1,Chính,,"K01, K02, V01, K03, K04, K05, K06, K07","Cùng nhu cầu học khai cuộc. Dùng chung hub C, thêm hệ khai cuộc và câu hỏi riêng từng tập."
+khai cuộc cờ tướng,48813,48813,28,71,70,,11,0,Chính,,"K01, K02, V01, K03, K04, K05","Cùng nhu cầu học khai cuộc. Dùng chung hub C, thêm hệ khai cuộc và câu hỏi riêng từng tập."
+co tuong ky dao,47818,,,,,,0,0,Loại khỏi tựa,,V01,Khác ý định hoặc có dấu hiệu tên riêng. Kênh này dùng ván AI dựng sẵn.
+cờ tướng trực tiếp,40225,40225,28,70,69,0.9790000000000001,0,0,Loại khỏi tựa,,"K02, V01",Khác ý định hoặc có dấu hiệu tên riêng. Kênh này dùng ván AI dựng sẵn.
+trực tiếp cờ tướng,40225,40225,45,63,69,,0,0,Loại khỏi tựa,,"K02, V01",Khác ý định hoặc có dấu hiệu tên riêng. Kênh này dùng ván AI dựng sẵn.
+giải cờ thế haga,36917,,,,,,0,0,Loại khỏi tựa,,V02,Khác ý định hoặc có dấu hiệu tên riêng. Kênh này dùng ván AI dựng sẵn.
+đánh cờ tướng,29188,29188,28,69,67,,0,0,Dự phòng,,"K02, V01",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+chinese chess,,37450,33,68,68,-0.422,0,0,Dự phòng,,"K01, K03, K04, K05, K06, K07",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tàn,,34231,37,66,68,,12,0,Chính,,"K03, K06","Có thể lẫn cờ vua, cần ghi cờ tướng trong mô tả và cho thấy rõ bàn cờ."
+xiangqi,,31070,32,67,67,-0.499,0,0,Dự phòng,"VN 40%, US 20%, NO 10%","K01, K04, K05, K07",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+học cờ tướng,,26780,26,69,66,-0.419,4,0,Chính,VN 100%,"K01, K02, K03, K04, K05, K06, K07",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+cờ tướng đường phố,,24980,34,66,66,0.57,0,0,Tham khảo,,"K01, K02",Chỉ dùng nếu bối cảnh có thật và nội dung đáp ứng đúng truy vấn.
+cờ tướng vịt ú,,24788,40,63,66,,0,0,Loại khỏi tựa,,"K01, K02, K03, K04, K05, K07",Khác ý định hoặc có dấu hiệu tên riêng. Kênh này dùng ván AI dựng sẵn.
+cao thủ cờ tướng,,24355,26,69,65,,0,0,Dự phòng,,"K01, K02, K05",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng cao thủ,,24355,23,70,65,0.5920000000000001,0,0,Dự phòng,,"K02, K03",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+tư duy cờ tướng,,16502,25,68,63,,7,1,Chính,,"K02, K07",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+cách chơi cờ tướng,,16071,24,68,63,,2,1,Chính,,"K01, K02, K03, K04, K05, K07",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+cờ tướng online,,13581,18,70,62,,0,0,Tham khảo,,"K02, K04, K05",Chỉ dùng nếu bối cảnh có thật và nội dung đáp ứng đúng truy vấn.
+cờ tướng thế giới,,13533,40,61,62,1.035,0,0,Tham khảo,,"K01, K02",Chỉ dùng nếu bối cảnh có thật và nội dung đáp ứng đúng truy vấn.
+cờ tướng live,,13231,27,66,62,,0,0,Loại khỏi tựa,,K02,Khác ý định hoặc có dấu hiệu tên riêng. Kênh này dùng ván AI dựng sẵn.
+cờ tướng kỳ đạo,,10875,37,61,60,,0,0,Loại khỏi tựa,,K02,Khác ý định hoặc có dấu hiệu tên riêng. Kênh này dùng ván AI dựng sẵn.
+tư duy chơi cờ tướng,,10532,22,67,60,,3,1,Chính,,K02,Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+cách đánh cờ tướng,,10226,25,66,60,,0,1,Liên quan,,K02,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cao thủ đánh cờ tướng,,9887,20,68,60,,0,0,Dự phòng,,K02,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng đỉnh cao,,9745,29,64,60,,5,1,Chính,,"K01, K02, K03, K04, K05, K06",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+trận cờ tướng hay,,9284,40,59,59,,4,2,Chính,,"K01, K02",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+nghệ thuật cờ tướng,,9176,21,67,59,,7,0,Chính,,K02,Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+pháo đầu mã đội,,9132,36,61,59,1.017,2,0,Chính,,"K01, K04, K05",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+cờ tướng vỉa hè,,9117,27,65,59,,0,0,Tham khảo,,K02,Chỉ dùng nếu bối cảnh có thật và nội dung đáp ứng đúng truy vấn.
+cờ tướng đánh nhanh thắng nhanh,,8888,20,67,59,,0,1,Liên quan,,K02,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tướng trận kinh điển,,8475,45,57,59,,0,0,Dự phòng,,K02,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng giải trí,,8275,26,65,58,,0,1,Liên quan,,K02,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tướng cơ bản,,7669,22,66,58,0.873,2,1,Chính,,K02,Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+bình luận cờ tướng,,6817,43,57,57,,5,3,Chính,,"K01, K02, K03, K04, K05, K07",Gắn tình huống cụ thể ở mỗi tập. Không cộng lại lượng tìm khi lặp từ khóa.
+cờ tướng luật,,6590,18,67,57,,0,2,Liên quan,,K02,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+trận cờ tướng nham hiểm,,5713,42,57,56,,0,0,Dự phòng,,K02,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+lịch sử cờ tướng,,4696,27,62,55,,0,0,Dự phòng,,K01,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cách chơi cờ tướng giỏi,,4694,23,64,55,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+khai cuoc co tuong,,4520,22,64,55,,0,0,Dự phòng,,"K01, K04",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+binh luan co tuong,,<750,42,23,0,,0,0,Dự phòng,,"K01, K04, K05",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+bình luận cờ tướng hay,,<750,35,26,0,,0,1,Liên quan,,"K04, K05",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+bình phong mã,,<750,32,27,0,,0,1,Liên quan,,"K01, K04",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+bình phong mã cơ bản,,<750,19,32,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+bình phong mã hiện đại,,<750,28,29,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+chiến thuật cờ tướng,,<750,34,26,0,,0,3,Liên quan,,"K03, K07",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+chơi cờ tướng,,<750,35,26,0,,0,1,Liên quan,,"K03, K05, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+co tuong hay,,<750,28,29,0,,0,0,Dự phòng,,"K01, K03, K04, K05, K07",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cách khai cuộc cờ tướng,,<750,31,28,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cách khai cuộc đi hậu hay,,<750,12,35,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cạm bẫy cờ tướng,,<750,20,32,0,,0,1,Liên quan,,K01,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ thế bá đạo,,<750,,,0,,0,0,Dự phòng,,"K03, K06",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ thế chọn lọc,,<750,24,30,0,,0,2,Liên quan,,K03,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ thế giang hồ,,<750,59,16,0,,0,3,Liên quan,,"K03, K04, K05, K06, K07",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ thế hay,,<750,42,23,0,,0,2,Liên quan,,"K01, K03, K04, K06, K07",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ thế hay nhất,,<750,63,15,0,,0,0,Dự phòng,,K03,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ thế khó giải,,<750,45,22,0,,0,3,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ thế lễ hội,,<750,,,0,,0,0,Tham khảo,,K03,Chỉ dùng nếu bối cảnh có thật và nội dung đáp ứng đúng truy vấn.
+cờ thế mới nhất,,<750,,,0,,0,0,Dự phòng,,K03,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ thế tổng hợp,,<750,,,0,,0,1,Liên quan,,K03,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ thế vỉa hè,,<750,31,27,0,,0,0,Tham khảo,,K03,Chỉ dùng nếu bối cảnh có thật và nội dung đáp ứng đúng truy vấn.
+cờ tàn chốt,,<750,25,30,0,,0,1,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn cơ bản,,<750,24,30,0,,0,1,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn hay,,<750,27,29,0,,0,0,Dự phòng,,K06,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tàn kinh điển,,<750,22,31,0,,0,0,Dự phòng,,"K03, K06",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tàn mã tốt,,<750,14,34,0,,0,1,Liên quan,,K06,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn nghệ thuật,,<750,33,27,0,,0,1,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn nâng cao,,<750,,,0,,0,1,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn pháo tốt,,<750,21,32,0,,0,1,Liên quan,,K06,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn thực chiến,,<750,29,28,0,,0,1,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn thực dụng,,<750,25,30,0,,0,1,Liên quan,,K06,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn tướng sĩ tượng,,<750,,,0,,0,1,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn tốt,,<750,19,32,0,,0,1,Liên quan,,K06,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn xe pháo mã,,<750,16,34,0,,0,1,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tàn xe pháo mã tốt,,<750,16,34,0,,0,0,Dự phòng,,K06,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng ai,,<750,28,29,0,,0,5,Định vị,,K05,Nêu rõ AI trong phần giới thiệu. Lượng tìm thấp nên tránh dùng làm trụ cho cả kênh.
+cờ tướng chiến thuật,,<750,42,23,0,,0,2,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tướng chấp mã,,<750,13,35,0,,0,0,Dự phòng,,K03,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng giang hồ,,<750,33,27,0,,0,0,Dự phòng,,K04,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng khai cuộc hiện đại,,<750,19,32,0,,0,2,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tướng khai cuộc pháo đầu,,<750,17,33,0,,0,0,Dự phòng,,K04,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng kinh điển,,<750,32,27,0,,0,0,Dự phòng,,"K01, K03, K04, K05",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng kịch tính,,<750,16,34,0,,0,3,Liên quan,,K01,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tướng nhập môn,,<750,22,31,0,,0,0,Dự phòng,,"K03, K06",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng phá pháo đầu,,<750,13,35,0,,0,0,Dự phòng,,K04,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng pháo đầu,,<750,21,32,0,,0,1,Liên quan,,"K01, K04",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tướng thực dụng,,<750,18,33,0,,0,3,Liên quan,,K07,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+cờ tướng trung quốc,,<750,52,19,0,,0,0,Tham khảo,,"K01, K05",Chỉ dùng nếu bối cảnh có thật và nội dung đáp ứng đúng truy vấn.
+cờ tướng tuyệt kỹ,,<750,25,30,0,,0,0,Dự phòng,,K06,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng tàn cục,,<750,22,31,0,,0,0,Dự phòng,,K01,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng uyên ương pháo,,<750,10,36,0,,0,0,Dự phòng,,K04,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng việt nam,,<750,44,22,0,,0,0,Dự phòng,,"K01, K03, K05, K06",Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+cờ tướng đi hậu,,<750,15,34,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+giải thế cờ tướng,,<750,33,27,0,,0,2,Liên quan,,"K01, K03, K04, K05, K07",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+hướng dẫn chơi cờ tướng khai cuộc,,<750,62,15,0,,0,0,Dự phòng,,K04,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+hướng dẫn khai cuộc cờ tướng,,<750,13,35,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+học cờ tàn,,<750,15,34,0,,0,1,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+học cờ tướng cơ bản,,<750,17,33,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+học cờ tướng khai cuộc,,<750,23,31,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+học cờ tướng online,,<750,48,21,0,,0,0,Dự phòng,,K04,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+khai cuộc bình phong,,<750,,,0,,0,0,Dự phòng,,K04,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+khai cuộc bình phong mã,,<750,16,34,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+khai cuộc mạnh nhất,,<750,15,34,0,,0,0,Dự phòng,,K04,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+khai cuộc pháo đầu,,<750,19,32,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+khai cuộc đi hậu,,<750,12,35,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+mai hoa phổ,,<750,31,28,0,0.8059999999999999,0,2,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+phá pháo đầu,,<750,31,28,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+pháo đầu tốt 7,,<750,25,30,0,,0,0,Dự phòng,,K04,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+pháo đầu tốt 7 quá hà xe,,<750,16,34,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+phản mai hoa phổ,,<750,30,28,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+phần mềm cờ tướng,,<750,30,28,0,,0,0,Dự phòng,,K05,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+phế xe,,<750,50,20,0,,0,3,Liên quan,,K01,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+quất trung bí,,<750,38,25,0,,0,2,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+sát cục cờ tướng,,<750,29,29,0,,0,2,Liên quan,,"K03, K06",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+sát pháp cờ tướng,,<750,16,34,0,,0,2,Liên quan,,K06,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+thất tử liên ngâm,,<750,29,29,0,,0,1,Liên quan,,K03,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+thế cờ giang hồ,,<750,45,22,0,,0,2,Liên quan,,"K01, K03, K04, K07",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+thế cờ hay,,<750,38,25,0,,0,1,Liên quan,,"K01, K03, K04, K05, K07",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+thế cờ tướng,,<750,40,24,0,,0,1,Liên quan,,"K01, K03, K04, K05, K07",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+thế cờ tướng hay,,<750,41,24,0,,0,1,Liên quan,,"K01, K03, K04, K07",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+tuyệt sát cờ tướng,,<750,39,24,0,,0,1,Liên quan,,K01,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+tàn cuộc cờ tướng,,<750,14,34,0,,0,0,Dự phòng,,K03,Cần rà lại mục đích tìm kiếm trước khi mở rộng chủ đề.
+uyên ương pháo,,<750,35,26,0,,0,1,Liên quan,,K04,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+ván cờ hay,,<750,42,23,0,,0,1,Liên quan,,"K04, K05",Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.
+ván cờ tướng,,<750,42,23,0,,0,1,Liên quan,,K07,Chỉ đưa vào phần mô tả hoặc tên chương nếu ván thể hiện đúng nội dung.

@@ -7,10 +7,15 @@ import hashlib, json, os, re, subprocess, sys, unicodedata
 from pathlib import Path
 
 GOC = Path(__file__).resolve().parents[1]; KHO = GOC / ".cache" / "giong"; SR = 48000
-GIONG = "Hải Đăng"      # tên giọng chỉ là cấu hình: không đọc, không hiện trên hình, phụ đề hay mô tả
-VAI = {"phan": (0.60, 1.035), "ke": (0.69, 1.065), "cao": (0.76, 1.09)}      # kiểu "Phim chưởng hùng hồn": (độ biểu cảm, tốc độ)
+_CH = json.loads((GOC / "giong" / "cau-hinh.json").read_text("utf-8")); _G = _CH["giong"].get(os.environ.get("KYTHU_GIONG") or _CH["mac_dinh"]) or sys.exit(f"không có giọng {os.environ.get('KYTHU_GIONG')!r} trong giong/cau-hinh.json")
+GIONG = _G["ten_may"]      # tên giọng chỉ là cấu hình: không đọc, không hiện trên hình, phụ đề hay mô tả
+VAI = {k: tuple(v) for k, v in _G["vai"].items()}      # kiểu "Phim chưởng hùng hồn": (độ biểu cảm, tốc độ)
+CAM = re.compile("|".join(r"(?<!thượng )" * (g["ten_may"] == "Hải Đăng") + r"[\W_]*".join(map(re.escape, unicodedata.normalize("NFC", g["ten_may"]).casefold().split())) for g in _CH["giong"].values()))
 NGHI = {"phan": .28, "ke": .34, "cao": .45}                                   # giây nghỉ sau câu
 PHIEN_AM = {k: v for k, v in json.loads((GOC / "giong" / "phien_am.json").read_text("utf-8")).items() if k[0] != "_"}
+for _n in json.loads((GOC / "giong" / "tu_dien.json").read_text("utf-8")).values():          # từ điển chuyên môn: cờ vua, cờ tướng, cờ úp, kỳ thủ, địa danh, tọa độ, chiến thuật, tên chiêu
+    if isinstance(_n, dict): PHIEN_AM.update({k: v for k, v in _n.items() if k[0] != "_"})
+QUAN_VUA = dict(K="Vua", Q="Hậu", R="Xe", B="Tượng", N="Mã")
 SO = "không một hai ba bốn năm sáu bảy tám chín".split()
 
 
@@ -24,6 +29,8 @@ def doc_so(n):
 def cau_doc(s):
     """Câu đưa vào máy đọc: tên nước ngoài phiên âm, ô cờ vua đánh vần, số thành chữ. Phụ đề giữ chính tả gốc."""
     for k in sorted(PHIEN_AM, key=len, reverse=True): s = re.sub(rf"(?<!\w){re.escape(k)}(?!\w)", PHIEN_AM[k], s)
+    s = re.sub(r"(?<!\w)([KQRBN])([a-h]?[1-8]?)(x?)([a-h][1-8])[+#]?(?!\w)", lambda m: f"{QUAN_VUA[m[1]]} {(' '.join(m[2]) + ' ') if m[2] else ''}{'bắt ' if m[3] else ''}{m[4]}", s)          # ký hiệu Nf3, Qxh7+
+    s = re.sub(r"(?<=\d)\s?%", " phần trăm", s)
     chu = dict(a="a", b="bê", c="xê", d="đê", e="e", f="ép", g="gờ", h="hát")
     s = re.sub(r"\b([a-h])([1-8])\b", lambda m: f"{chu[m[1]]} {SO[int(m[2])]}", s)
     return re.sub(r"\d+", lambda m: doc_so(int(m[0])), s)
@@ -35,7 +42,7 @@ def doc_kich_ban(p):
         if not s.strip() or s.startswith("#"): continue
         v, _, c = s.partition("|") if "|" in s else ("ke", "", s); v, c = v.strip() or "ke", c.strip()
         if v not in VAI: raise SystemExit(f"vai lạ: {v!r} (dùng {', '.join(VAI)})")
-        if re.search(r"(?<!thượng )hải[\W_]*đăng", unicodedata.normalize("NFC", c).casefold()): raise SystemExit(f"lời có tên giọng, không thu: {c}")
+        if CAM.search(unicodedata.normalize("NFC", c).casefold()): raise SystemExit(f"lời có tên giọng, không thu: {c}")
         d.append((v, c))
     return d
 

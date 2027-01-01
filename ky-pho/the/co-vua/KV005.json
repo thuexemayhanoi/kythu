@@ -1,0 +1,16 @@
+{
+ "mon": "co-vua",
+ "id": "KV005",
+ "ben": null,
+ "giai": "Bẫy khai cuộc",
+ "loai": "bay",
+ "ten": "Hai Bước Mất Thành",
+ "nguon": "https://en.wikipedia.org/wiki/Fool%27s_mate",
+ "kq": "0-1",
+ "nuoc": [
+  "f2f3",
+  "e7e5",
+  "g2g4",
+  "d8h4"
+ ]
+}

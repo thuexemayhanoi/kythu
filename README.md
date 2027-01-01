@@ -1,5 +1,33 @@
 # kythu
-Kênh 3 loại cờ: cờ tướng, cờ úp, cờ vua. Bình luận theo phong cách kiếm hiệp.
+Kênh [Đế Chế Cờ](https://www.youtube.com/@dechecocacloai), 3 loại cờ: cờ tướng, cờ úp, cờ vua. Bình luận theo phong cách kiếm hiệp.
+
+## Lệnh kênh
+
+Bảng của kênh có 243 clip ngắn cho ba môn và 407 đề tài video dài. Xem kênh tới đâu, làm clip nào tiếp:
+
+```sh
+python3 -m studio kenh              # tình trạng và clip nên làm tiếp
+python3 -m studio kenh lam KV007    # làm một clip
+```
+
+Cách nói với agent và ý nghĩa từng cột: [`docs/LENH-KENH.md`](docs/LENH-KENH.md).
+
+## Làm video: KỲ THỦ STUDIO
+
+Đưa vào mã trận, nhận về video 1080p kèm phụ đề, ảnh bìa, SEO và báo cáo QA. Chạy bằng CPU, không gọi API trả phí, không tự đăng YouTube.
+
+```sh
+python3 -m studio lam --van TH02 --kieu shorts-50-59 --kho ngang
+```
+
+Không cần máy riêng: vào tab **Actions**, chọn **san-xuat**, bấm **Run workflow**, chọn môn cờ, mã trận, khổ hình, thời lượng. Video nằm ở mục **Artifacts**.
+
+| Cần gì | Đọc |
+|---|---|
+| Cài máy, làm một video, làm hàng loạt, viết kịch bản, thêm kỳ phổ | [`docs/STUDIO.md`](docs/STUDIO.md) |
+| Điểm từng video mẫu, test, hạn chế còn lại | [`docs/BAO-CAO-STUDIO.md`](docs/BAO-CAO-STUDIO.md) |
+| Tốc độ đo thật | [`docs/HIEU-SUAT.md`](docs/HIEU-SUAT.md) |
+| Danh sách module và tài sản | [`studio/master-matrix/MASTER-MATRIX.xlsx`](studio/master-matrix/MASTER-MATRIX.xlsx) |
 
 ## Chuẩn của kênh
 
@@ -43,7 +71,7 @@ python3 anh_mau.py
 |---|---|---|
 | `giong/` | Giọng đọc của kênh, kiểu "Phim chưởng hùng hồn", chạy CPU, không cần mạng khi đọc | `bash giong/cai.sh`, rồi `.cache/giong/venv/bin/python giong/doc.py giong/mau.txt ra/mau` |
 | `engine/` | Fairy-Stockfish cho cờ tướng, Stockfish 19 cho cờ vua, `luat.py` kiểm luật và đọc nước đi tiếng Việt | `bash engine/cai.sh`, rồi `python3 engine/may.py co-tuong` |
-| `ky-pho/` | 47 ván cờ tướng, 174 ván cờ vua, tra ở `danh-sach.csv` | `python3 ky-pho/kiem.py` |
+| `ky-pho/` | 147 ván cờ tướng, 174 ván cờ vua, tra ở `danh-sach.csv` | `python3 ky-pho/kiem.py` |
 
 - Tên giọng chỉ là cấu hình: không đọc, không hiện trên hình, phụ đề hay mô tả. `doc.py` tự chặn.
 - Ván có thật thì giữ nguyên từng nước, máy chỉ chấm điểm và nêu biến.
@@ -87,6 +115,10 @@ AB-JChess cần `gh` đã đăng nhập để tải mạng từ Release. Thiếu
 **Chạy loạt trên GitHub.** Sửa `ky-pho/co-up/yeu-cau.json` rồi push, hoặc bấm Run workflow ở luồng `co-up`. Luồng qua cổng QA 200 ván trước, sau đó chia máy chạy song song, tự nối khi đứt, gộp, đi lại từng ván rồi mới commit.
 
 ## Skill bình cờ kiếm hiệp
+
+Hai skill làm hai việc:
+
+`skills/binh-co-tuong-co-up` dạy cách **kể**: tìm nghịch lý của ván, kết cấu Shorts và phim dài trọn một ván 12 tới 40 phút, khai cuộc thành tính cách, nhánh giả như, sổ quân và hồi hộp cờ úp, kho tên chiêu Đất Chín Bến. Rút từ 13 phim cờ tướng và 3 video cờ úp đã đọc phụ đề, chỉ học cách dựng, không chép lời. Bản cài sẵn: `skills/goi/binh-co-tuong-co-up.skill`.
 
 `skills/wuxia-chess-commentator` biến kỳ phổ thành lời bình, SRT, timeline, tiếng động và máy quay. Mọi nước đi và con số bị soát lại với dữ kiện. Bản cài sẵn: `skills/goi/wuxia-chess-commentator.skill`.
 

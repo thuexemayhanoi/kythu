@@ -1,18 +1,25 @@
-# Kiểm nhanh mỗi lần sửa mã: luật cờ úp, che giấu quân úp, định dạng, skill bình luận.
+# Kiểm mỗi lần sửa mã: luật cờ úp, che giấu quân úp, định dạng, skill bình luận, và toàn bộ studio (dựng khung thật rồi đọc ngược bàn cờ).
 name: kiem
 on:
-  push: { paths: ["dau_truong/**", "tests/**", "skills/**", "engine/co-up/**", ".github/workflows/kiem.yml"] }
+  push: { paths: ["dau_truong/**", "tests/**", "skills/**", "engine/co-up/**", "studio/**", "ban-co/**", "giong/**", ".github/workflows/kiem.yml"] }
   pull_request: {}
 permissions: { contents: read }
 jobs:
   kiem:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
-      - run: pip install -q -r dau_truong/requirements.txt
-      - run: python3 -m unittest discover -s tests
-      - run: python3 skills/wuxia-chess-commentator/scripts/kiem_thu.py
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk ffmpeg > /dev/null && pip install -q -r dau_truong/requirements.txt -r studio/requirements.txt
+      - name: Toàn bộ test, cả test của skill
+        run: python3 tests/chay.py
+      - name: Thử thật từng tài sản
+        run: python3 -m studio tai-san | tee /tmp/ts.json && python3 -c "import json; assert not json.load(open('/tmp/ts.json'))['hong']"
+      - name: Đo tốc độ dựng hình trên máy của GitHub
+        run: python3 -m studio do --ra bao-cao/hieu-suat-github.json
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: test, path: "bao-cao/test-studio.json\nbao-cao/hieu-suat-github.json", overwrite: true }
       - run: python3 skills/dong_goi.py wuxia-chess-commentator /tmp/goi

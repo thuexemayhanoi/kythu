@@ -4,10 +4,110 @@ CT02,co-tuong,Chung Trân,Chu Đức Dụ,1938,"Trận gây quỹ ở trà lâu 
 CT03,co-tuong,Chung Trân,Lý Quý,,Ván ăn tiền với Lý Quý ở Quảng Châu,1-0,45,,https://www.sohu.com/a/230273507_495634 https://www.xqipu.com/qipu/e697dc28-8757-4c45-beb0-bdd33edeb478
 CT04,co-tuong,Chung Trân,Đổng Văn Uyên,1939,Ván biểu diễn thứ nhất trước giải Tam Vương Kim Bài,1-0,47,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54424/
 CT05,co-tuong,Chu Đức Dụ,Chung Trân,1938,"Trận gây quỹ mua công trái, Hồng Kông",1/2-1/2,114,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54425/
-LD01,co-tuong,Lâm Dịch Tiên,Vương Hạo Nhiên,,"Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",1-0,39,có,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54471/ https://m.xqdao.com/qipu/show/68151/
-LD02,co-tuong,Thẩm Văn Huỳnh,Lâm Dịch Tiên,,"Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",0-1,50,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54508/ https://m.xqdao.com/qipu/show/68107/
+HD001,co-tuong,Doãn Thăng,Lại Lý Huynh,2025,"Giải vô địch thế giới lần 19, Thượng Hải",0-1,104,,https://www.xiangqiqipu.com/Category/View-44076.html
+HD002,co-tuong,Mạnh Phồn Duệ,Vương Vũ Bác,2026,"Giải cá nhân toàn quốc Trung Quốc lần 58, Trường Xuân",1-0,65,,https://www.xiangqiqipu.com/Category/View-82370.html
+HD003,co-tuong,Trịnh Duy Đồng,Vương Thiên Nhất,2021,Cúp Bích Quế Viên lần 10,1-0,57,,https://www.xiangqiqipu.com/Category/View-31857.html
+HD004,co-tuong,Lại Lý Huynh,Mạnh Thần,2023,"Giải vô địch thế giới lần 18, Houston",1/2-1/2,206,,https://www.xiangqiqipu.com/Category/View-39371.html
+HD005,co-tuong,Tào Nham Lỗi,Lại Lý Huynh,2026,Thập phiên kỳ Cúp Xuân Khâu Đại Diệp,0-1,36,,https://www.xiangqiqipu.com/Category/View-45287.html
+HD006,co-tuong,Vương Thiên Nhất,Trịnh Duy Đồng,2018,Cúp Bích Quế Viên lần 7,1-0,81,,https://github.com/zhengguozi/qp-corpus
+HD007,co-tuong,Hứa Ngân Xuyên,Lữ Khâm,2005,Cúp Ngũ Dương lần 25,1-0,85,,https://github.com/zhengguozi/qp-corpus
+HD008,co-tuong,Phan Huy Hoàng,Phùng Gia Tuấn,2026,Cúp Phương Trang lần 8,1-0,157,,https://www.xiangqiqipu.com/Category/View-82674.html
+HD009,co-tuong,Triệu Quốc Vinh,Lại Lý Huynh,2010,Giải danh nhân quốc tế Cúp Hàn Tín,0-1,66,,https://github.com/zhengguozi/qp-corpus
+HD010,co-tuong,Triệu Quốc Vinh,Hứa Ngân Xuyên,2006,Giải cá nhân toàn quốc Trung Quốc 2006,0-1,116,,https://github.com/zhengguozi/qp-corpus
+HD011,co-tuong,Vương Vũ Bác,Mạnh Phồn Duệ,2026,"Giải cá nhân toàn quốc Trung Quốc lần 58, Trường Xuân",1-0,81,,https://www.xiangqiqipu.com/Category/View-82367.html
+HD012,co-tuong,Nguyễn Hoàng Lâm,Nguyễn Thành Bảo,2011,Giải vô địch quốc gia Việt Nam 2011,0-1,88,,https://github.com/zhengguozi/qp-corpus
+HD013,co-tuong,Vương Thiên Nhất,Lữ Khâm,2012,"Cúp Hợp Lực, giải mời các nhà vô địch",1-0,91,,https://github.com/zhengguozi/qp-corpus
+HD014,co-tuong,Hứa Ngân Xuyên,Nguyễn Thành Bảo,2007,Giải vô địch thế giới lần 10,1-0,61,,https://github.com/zhengguozi/qp-corpus
+HD015,co-tuong,Trềnh A Sáng,Lại Lý Huynh,2021,Giải vô địch quốc gia Việt Nam 2021,0-1,68,,https://www.xiangqiqipu.com/Category/View-28195.html
+HD016,co-tuong,Mạnh Thần,Lại Lý Huynh,2023,"Giải vô địch thế giới lần 18, Houston",1-0,69,,https://www.xiangqiqipu.com/Category/View-39372.html
+HD017,co-tuong,Hứa Ngân Xuyên,Diêm Văn Thanh,1999,Giải vô địch thế giới lần 6,1-0,73,,https://github.com/zhengguozi/qp-corpus
+HD018,co-tuong,Vương Thiên Nhất,Phùng Gia Tuấn,2022,"Giải vô địch thế giới lần 17, Kuching",1-0,139,,https://www.xiangqiqipu.com/Category/View-33490.html
+HD019,co-tuong,Túc Thiếu Phong,Miêu Vĩnh Bằng,2011,Giải cá nhân toàn quốc Trung Quốc 2011,1-0,109,có,https://github.com/zhengguozi/qp-corpus
+HD020,co-tuong,Trình Vũ Đông,Lại Lý Huynh,2026,"Cúp Ngũ Dương lần 32, Quảng Châu",1-0,75,,https://www.xiangqiqipu.com/Category/View-45650.html
+HD021,co-tuong,Vương Vũ Bác,Lưu Bách Hoành,2025,"Giải cá nhân toàn quốc Trung Quốc 2025, Tế Nam",1-0,137,có,https://www.xiangqiqipu.com/Category/View-44973.html
+HD022,co-tuong,Hứa Ngân Xuyên,Triệu Nhữ Quyền,2003,Giải vô địch thế giới lần 8,1-0,101,,https://github.com/zhengguozi/qp-corpus
+HD023,co-tuong,Trịnh Duy Đồng,Vương Thiên Nhất,2019,Cúp Bích Quế Viên lần 8,1-0,141,,https://github.com/zhengguozi/qp-corpus
+HD024,co-tuong,Lại Lý Huynh,Triệu Phàn Vĩ,2026,"Cúp Ngũ Dương lần 32, Quảng Châu",1-0,79,,https://www.xiangqiqipu.com/Category/View-45645.html
+HD025,co-tuong,Triệu Quốc Vinh,Tôn Dũng Chinh,1999,Giải cá nhân toàn quốc Trung Quốc 1999,0-1,66,,https://github.com/zhengguozi/qp-corpus
+HD026,co-tuong,Nguyễn Minh Nhật Quang,Trịnh Duy Đồng,2019,Giải vô địch cá nhân châu Á lần 19,0-1,208,,https://github.com/zhengguozi/qp-corpus
+HD027,co-tuong,Hứa Ngân Xuyên,Tưởng Xuyên,2010,Giải danh nhân quốc tế Cúp Hàn Tín,1-0,159,,https://github.com/zhengguozi/qp-corpus
+HD028,co-tuong,Trịnh Duy Đồng,Vương Thiên Nhất,2019,Cúp Bích Quế Viên lần 8,0-1,112,,https://github.com/zhengguozi/qp-corpus
+HD029,co-tuong,Nguyễn Minh Nhật Quang,Lại Lý Huynh,2019,Giải vô địch cá nhân châu Á lần 19,1-0,69,,https://github.com/zhengguozi/qp-corpus
+HD030,co-tuong,Từ Thiên Hồng,Hứa Ngân Xuyên,1993,Cúp Ngũ Dương lần 14,0-1,76,,https://github.com/zhengguozi/qp-corpus
+HD031,co-tuong,Vương Thiên Nhất,Trịnh Duy Đồng,2016,Giải cá nhân toàn quốc Trung Quốc 2016,1-0,75,,https://github.com/zhengguozi/qp-corpus
+HD032,co-tuong,Cát Chấn Y,Doãn Thăng,2025,"Giải vô địch thế giới lần 19, Thượng Hải",0-1,68,,https://www.xiangqiqipu.com/Category/View-44070.html
+HD033,co-tuong,Nguyễn Minh Nhật Quang,Lại Lý Huynh,2012,Giải mời tại Việt Nam 2012,0-1,62,,https://github.com/zhengguozi/qp-corpus
+HD034,co-tuong,Hồng Trí,Uông Dương,2006,Giải đại sư thế giới MMI lần 2,0-1,110,,https://github.com/zhengguozi/qp-corpus
+HD035,co-tuong,Hứa Ngân Xuyên,Lữ Khâm,2005,Giải xếp hạng siêu cấp Kỳ Thanh 2004–2005,0-1,86,,https://github.com/zhengguozi/qp-corpus
+HD036,co-tuong,Trịnh Duy Đồng,Triệu Hâm Hâm,2015,Giải cá nhân toàn quốc Trung Quốc 2015,1-0,89,,https://github.com/zhengguozi/qp-corpus
+HD037,co-tuong,Lại Lý Huynh,Vương Thiên Nhất,2018,"Cúp Bảo Bảo 2018, Tích Khẩu",0-1,88,,https://github.com/zhengguozi/qp-corpus
+HD038,co-tuong,Hứa Ngân Xuyên,Trềnh A Sáng,2002,"Đội Việt Nam thăm Trung Quốc, 8/2002",1/2-1/2,117,,https://github.com/zhengguozi/qp-corpus
+HD039,co-tuong,Hứa Ngân Xuyên,Lữ Khâm,2012,Cúp Mao Sơn Cú Dung lần 4,0-1,66,,https://github.com/zhengguozi/qp-corpus
+HD040,co-tuong,Trịnh Duy Đồng,Vương Thiên Nhất,2014,Giải cá nhân toàn quốc Trung Quốc 2014,1-0,133,,https://github.com/zhengguozi/qp-corpus
+HD041,co-tuong,Tưởng Xuyên,Tạ Tịnh,2002,Giải cá nhân toàn quốc Trung Quốc 2002,1-0,67,,https://github.com/zhengguozi/qp-corpus
+HD042,co-tuong,Vương Vũ Bác,Doãn Thăng,2026,"Cúp Ngũ Dương lần 32, Quảng Châu",0-1,112,,https://www.xiangqiqipu.com/Category/View-45588.html
+HD043,co-tuong,Trang Hoành Minh,Trềnh A Sáng,2002,Giải vô địch châu Á lần 12,0-1,112,,https://github.com/zhengguozi/qp-corpus
+HD044,co-tuong,Hồng Trí,Lữ Khâm,2007,Cúp Ngũ Dương lần 27,1-0,120,,https://github.com/zhengguozi/qp-corpus
+HD045,co-tuong,Trịnh Duy Đồng,Vương Thiên Nhất,2014,"Giải Quốc thủ toàn quốc lần 4, Ôn Lĩnh",0-1,188,có,https://github.com/zhengguozi/qp-corpus
+HD046,co-tuong,Uông Dương Bắc,Trềnh A Sáng,2010,Cúp Phương Trang lần 4,1-0,87,,https://github.com/zhengguozi/qp-corpus
+HD047,co-tuong,Hác Kế Siêu,Mạnh Thần,2016,"Giải Quốc thủ toàn quốc lần 5, Ôn Lĩnh",0-1,108,,https://github.com/zhengguozi/qp-corpus
+HD048,co-tuong,Nguyễn Thành Bảo,Triệu Quốc Vinh,2012,Giải danh nhân quốc tế Cúp Hàn Tín lần 4,1-0,83,,https://github.com/zhengguozi/qp-corpus
+HD049,co-tuong,Lữ Khâm,Triệu Hâm Hâm,2007,Giải cá nhân toàn quốc Trung Quốc 2007,0-1,114,,https://github.com/zhengguozi/qp-corpus
+HD050,co-tuong,Trịnh Duy Đồng,Vương Thiên Nhất,2018,Giải mời Quốc thủ Cúp Y Thái,0-1,112,,https://github.com/zhengguozi/qp-corpus
+HD051,co-tuong,Nguyễn Thành Bảo,Hồng Trí,2001,Giải mời danh thủ châu Á lần 10,0-1,80,,https://github.com/zhengguozi/qp-corpus
+HD052,co-tuong,Tào Nham Lỗi,Mạnh Phồn Duệ,2026,"Giải cá nhân toàn quốc Trung Quốc lần 58, Trường Xuân",0-1,88,,https://www.xiangqiqipu.com/Category/View-80348.html
+HD053,co-tuong,Tôn Dũng Chinh,Lữ Khâm,2001,Giải cá nhân toàn quốc Trung Quốc 2001,1-0,111,,https://github.com/zhengguozi/qp-corpus
+HD054,co-tuong,Trịnh Duy Đồng,Vương Thiên Nhất,2013,Giải cá nhân toàn quốc Trung Quốc 2013,1-0,55,,https://github.com/zhengguozi/qp-corpus
+HD055,co-tuong,Hồng Trí,Tạ Tịnh,2013,"Giải Quốc thủ toàn quốc lần 3, Ôn Lĩnh",0-1,66,,https://github.com/zhengguozi/qp-corpus
+HD056,co-tuong,Triệu Hâm Hâm,Nguyễn Thành Bảo,2009,Giải vô địch thế giới lần 11,1-0,57,,https://github.com/zhengguozi/qp-corpus
+HD057,co-tuong,Từ Thiên Hồng,Lữ Khâm,1991,Cúp Ngũ Dương lần 11,0-1,98,,https://github.com/zhengguozi/qp-corpus
+HD058,co-tuong,Tưởng Xuyên,Nguyễn Hoàng Lâm,2012,"Đại hội thể thao trí tuệ thế giới lần 2, Lille",0-1,72,,https://github.com/zhengguozi/qp-corpus
+HD059,co-tuong,Trịnh Duy Đồng,Lữ Khâm,2010,Giải cá nhân toàn quốc Trung Quốc 2010,1-0,95,,https://github.com/zhengguozi/qp-corpus
+HD060,co-tuong,Nguyễn Thành Bảo,Lại Lý Huynh,2010,ASIAD Quảng Châu 2010,1-0,125,,https://github.com/zhengguozi/qp-corpus
+HD061,co-tuong,Tưởng Xuyên,Tôn Dũng Chinh,2005,Giải vô địch cá nhân châu Á lần 12,0-1,98,,https://github.com/zhengguozi/qp-corpus
+HD062,co-tuong,Triệu Nhữ Quyền,Lữ Khâm,2001,Giải vô địch thế giới lần 7,0-1,100,,https://github.com/zhengguozi/qp-corpus
+HD063,co-tuong,Hứa Ngân Xuyên,Vương Thiên Nhất,2012,"Giải Quốc thủ toàn quốc lần 2, Ôn Lĩnh",1-0,83,,https://github.com/zhengguozi/qp-corpus
+HD064,co-tuong,Doãn Thăng,Vương Vũ Bác,2026,"Giải cá nhân toàn quốc Trung Quốc lần 58, Trường Xuân",0-1,86,,https://www.xiangqiqipu.com/Category/View-82356.html
+HD065,co-tuong,Hồng Trí,Nguyễn Thành Bảo,2010,ASIAD Quảng Châu 2010,1-0,155,,https://github.com/zhengguozi/qp-corpus
+HD066,co-tuong,Lữ Khâm,Ngô Quý Lâm,1995,Giải vô địch thế giới lần 4,1-0,61,,https://github.com/zhengguozi/qp-corpus
+HD067,co-tuong,Hồng Trí,Vương Thiên Nhất,2016,Cúp Bích Quế Viên lần 5,1-0,151,,https://github.com/zhengguozi/qp-corpus
+HD068,co-tuong,Võ Minh Nhất,Nguyễn Hoàng Lâm,2012,Giải vô địch châu Á lần 17,1-0,67,,https://github.com/zhengguozi/qp-corpus
+HD069,co-tuong,Từ Siêu,Hoàng Học Khiêm,2019,Giải vô địch thế giới lần 16,1-0,115,,https://github.com/zhengguozi/qp-corpus
+HD070,co-tuong,Võ Minh Nhất,Nguyễn Thành Bảo,2012,Giải vô địch quốc gia Việt Nam 2012,0-1,62,,https://github.com/zhengguozi/qp-corpus
+HD071,co-tuong,Triệu Quốc Vinh,Lữ Khâm,1997,Danh nhân chiến Cúp Lâm Hà 1997,1-0,77,,https://github.com/zhengguozi/qp-corpus
+HD072,co-tuong,Tào Nham Lỗi,Vương Thiên Nhất,2019,Giải đại sư thế giới IMSA 2019,1-0,55,,https://github.com/zhengguozi/qp-corpus
+HD073,co-tuong,Nguyễn Trần Đỗ Ninh,Triệu Nhữ Quyền,2009,"Đại hội thể thao trong nhà châu Á lần 3, Hà Nội",1-0,193,,https://github.com/zhengguozi/qp-corpus
+HD074,co-tuong,Túc Thiếu Phong,Doãn Thăng,2026,"Giải mở rộng Vị Nam, Thiểm Tây 2026",0-1,68,,https://www.xiangqiqipu.com/Category/View-82440.html
+HD075,co-tuong,Trịnh Duy Đồng,Từ Siêu,2018,Cúp Bích Quế Viên lần 7,1-0,57,,https://github.com/zhengguozi/qp-corpus
+HD076,co-tuong,Triệu Quốc Vinh,Từ Thiên Hồng,1996,Giải cá nhân toàn quốc Trung Quốc 1996,1-0,163,,https://github.com/zhengguozi/qp-corpus
+HD077,co-tuong,Lữ Khâm,Vương Thiên Nhất,2020,Cúp Bích Quế Viên lần 9,1-0,105,,https://www.xiangqiqipu.com/Category/View-26786.html
+HD078,co-tuong,Lữ Khâm,Nguyễn Trần Đỗ Ninh,2009,Giải vô địch cá nhân châu Á lần 14,1-0,111,,https://github.com/zhengguozi/qp-corpus
+HD079,co-tuong,Diệp Khai Nguyên,Uông Dương Bắc,2011,Giải vô địch quốc gia Việt Nam 2011,1-0,119,,https://github.com/zhengguozi/qp-corpus
+HD080,co-tuong,Triệu Quốc Vinh,Hồng Trí,2008,Giải cá nhân toàn quốc Trung Quốc 2008,1-0,89,,https://github.com/zhengguozi/qp-corpus
+HD081,co-tuong,Vương Thiên Nhất,Lữ Khâm,2020,Cúp Bích Quế Viên lần 9,1-0,83,,https://www.xiangqiqipu.com/Category/View-26772.html
+HD082,co-tuong,Hác Kế Siêu,Tưởng Xuyên,2010,Giải cá nhân toàn quốc Trung Quốc 2010,0-1,56,,https://github.com/zhengguozi/qp-corpus
+HD083,co-tuong,Diệp Khai Nguyên,Nguyễn Thành Bảo,2010,Cúp Phương Trang lần 4,0-1,88,,https://github.com/zhengguozi/qp-corpus
+HD084,co-tuong,Doãn Thăng,Vương Vũ Bác,2026,Vòng chung kết năm Cúp Thiên Thiên Tượng Kỳ 2026,1-0,83,,https://www.xiangqiqipu.com/Category/View-82616.html
+HD085,co-tuong,Triệu Quốc Vinh,Triệu Hâm Hâm,2020,Cúp Bích Quế Viên lần 9,1-0,85,,https://www.xiangqiqipu.com/Category/View-26770.html
+HD086,co-tuong,Vương Thiên Nhất,Trịnh Duy Đồng,2020,Cúp Bích Quế Viên lần 9,1-0,113,,https://www.xiangqiqipu.com/Category/View-26802.html
+HD087,co-tuong,Ngô Tông Hàn,Nguyễn Thành Bảo,2022,"Giải vô địch thế giới lần 17, Kuching",0-1,54,,https://www.xiangqiqipu.com/Category/View-33443.html
+HD088,co-tuong,Hứa Ngân Xuyên,Triệu Quốc Vinh,2020,Cúp Bích Quế Viên lần 9,1-0,77,,https://www.xiangqiqipu.com/Category/View-26833.html
+HD089,co-tuong,Tưởng Xuyên,Vương Thiên Nhất,2020,Cúp Bích Quế Viên lần 9,1-0,79,,https://www.xiangqiqipu.com/Category/View-26829.html
+HD090,co-tuong,Doãn Thăng,Nguyễn Thành Bảo,2025,"Giải vô địch thế giới lần 19, Thượng Hải",1-0,61,,https://www.xiangqiqipu.com/Category/View-44050.html
+HD091,co-tuong,Đào Hán Minh,Thân Bằng,2011,Giải cá nhân toàn quốc Trung Quốc 2011,0-1,70,,https://github.com/zhengguozi/qp-corpus
+HD092,co-tuong,Nguyễn Thành Bảo,Vũ Quốc Đạt,2026,Cúp Phương Trang lần 8,1-0,113,,https://www.xiangqiqipu.com/Category/View-82673.html
+HD093,co-tuong,Tưởng Xuyên,Lữ Khâm,2021,Cúp Bích Quế Viên lần 10,0-1,148,,https://www.xiangqiqipu.com/Category/View-31800.html
+HD094,co-tuong,Vương Thiên Nhất,Triệu Hâm Hâm,2021,Cúp Bích Quế Viên lần 10,1-0,85,,https://www.xiangqiqipu.com/Category/View-31851.html
+HD095,co-tuong,Mạnh Phồn Duệ,Vương Thiên Nhất,2020,Đấu lôi đài thập cường Quảng Đông – Hồ Bắc 2020,1-0,123,,https://github.com/zhengguozi/qp-corpus
+HD096,co-tuong,Tôn Thất Nhật Tân,Phan Huy Hoàng,2026,Cúp Phương Trang lần 8,0-1,96,,https://www.xiangqiqipu.com/Category/View-82705.html
+HD097,co-tuong,Thân Bằng,Triệu Hâm Hâm,2013,Giải cá nhân toàn quốc Trung Quốc 2013,0-1,92,,https://github.com/zhengguozi/qp-corpus
+HD098,co-tuong,Uông Dương,Hứa Ngân Xuyên,2021,Cúp Bích Quế Viên lần 10,0-1,96,,https://www.xiangqiqipu.com/Category/View-31844.html
+HD099,co-tuong,Uông Dương Bắc,Vương Thiên Nhất,2013,"Đại hội trí tuệ tinh anh thế giới lần 3, Bắc Kinh",0-1,118,,https://github.com/zhengguozi/qp-corpus
+HD100,co-tuong,Phan Huy Hoàng,Trình Vũ Đông,2026,Cúp Phương Trang lần 8,0-1,78,,https://www.xiangqiqipu.com/Category/View-82708.html
+LD01,co-tuong,Lâm Dịch Tiên,Vương Hạo Nhiên,,Đối cục danh gia cận đại,1-0,39,có,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54471/ https://m.xqdao.com/qipu/show/68151/
+LD02,co-tuong,Thẩm Văn Huỳnh,Lâm Dịch Tiên,,Đối cục danh gia cận đại,0-1,50,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54508/ https://m.xqdao.com/qipu/show/68107/
 LD03,co-tuong,Liên Học Chính,Lâm Dịch Tiên,1950,Ván năm 1950 ở Thượng Hải (kỳ phổ xqdao ghi là trận cờ từ thiện quyên áo ấm),0-1,82,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/31507/
-LD04,co-tuong,Lâm Dịch Tiên,Lý Khánh Toàn,,"Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",0-1,124,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54463/
+LD04,co-tuong,Lâm Dịch Tiên,Lý Khánh Toàn,,Đối cục danh gia cận đại,0-1,124,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://m.xqdao.com/qipu/show/54463/
 TH01,co-tuong,Dương Quan Lân,Hồ Vinh Hoa,1960,Giải cá nhân toàn quốc Trung Quốc năm 1960,0-1,152,,https://www.xqipu.com/qipu/1da318a5-f42d-432f-959a-44c2977c6e87 https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.bilibili.com/opus/715731818739925063
 TH02,co-tuong,Vương Gia Lương,Hồ Vinh Hoa,1962,Ván giao hữu năm 1962,0-1,56,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xiangqiqipu.com/Category/View-12571.html
 TH03,co-tuong,Vương Gia Lương,Dương Quan Lân,1956,Giải cá nhân toàn quốc Trung Quốc năm 1956,1-0,147,,https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb https://www.xqipu.com/qipu/3ea0a91c-1cce-428d-954e-841a1617ff3a

@@ -1,0 +1,15 @@
+{
+ "_ghi_chu": "Mili giây. Khoảng cho phép ghi trong [], số dùng ghi ở 'dung'. Test sẽ báo nếu số dùng vượt khoảng.",
+ "thuong": {"khoang": [250, 450], "dung": 380},
+ "manh": {"khoang": [450, 800], "dung": 620},
+ "an-quan": {"khoang": [300, 600], "dung": 480},
+ "bi-loai": {"khoang": [200, 400], "dung": 320},
+ "lat": {"khoang": [400, 700], "dung": 600},
+ "nhap-thanh": {"khoang": [450, 800], "dung": 640},
+ "phong-cap": {"khoang": [300, 600], "dung": 460},
+ "het": {"khoang": [800, 1500], "dung": 1300},
+ "tua": {"khoang": [160, 300], "dung": 220},
+ "xem-lai": {"khoang": [600, 1400], "dung": 1050},
+ "chuyen-the": {"khoang": [200, 500], "dung": 300},
+ "nghi_giua_hai_nuoc": 90
+}

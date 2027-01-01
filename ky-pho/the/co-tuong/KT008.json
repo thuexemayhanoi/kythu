@@ -1,0 +1,19 @@
+{
+ "mon": "co-tuong",
+ "id": "KT008",
+ "ben": null,
+ "giai": "Thế cuối ván Vương Gia Lương – Hồ Vinh Hoa",
+ "loai": "the",
+ "ten": "Xe Pháo Rời Vỏ",
+ "nguon": "thế cuối ky-pho/co-tuong/TH14.json; đường sát do Fairy-Stockfish tìm, 1,5 triệu nút",
+ "fen": "3a5/4k4/9/pcC5p/9/4R4/P3P4/1C7/9/2BAKAr1c b - - 1 30",
+ "kq": "1-0",
+ "nuoc": [
+  "e9f9",
+  "e5f5",
+  "f9e9",
+  "b3e3",
+  "e9d9",
+  "f5d5"
+ ]
+}
