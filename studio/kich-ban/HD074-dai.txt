@@ -23,6 +23,7 @@
 6|CK|ke|^Pháo đen phải dạt ra mép.
 6|C|phan|Mở lối cho Xe, và nhìn xuống con Tốt mép của Đỏ. Nhớ con Tốt ấy nhé, nó là món đầu tiên rời khỏi đĩa cân.|vong=i8,i4 cho=1.0
 7|CK|ke|^Mã đỏ trái ra mép.
+7|K|ke|Người ta bán vàng thì cãi nhau vì giá. Hai người này không nói tới giá. Họ chỉ ngồi nhìn cái kim, mà im lặng hơn cả cãi nhau.
 8|CK|ke|^Tốt biên đen lên.
 8|C|phan|Con Tốt mép trái đi một bước, để con Mã sắp ra có lối nhảy tiếp. Một bước nhỏ, tính trước ba nước. Ván này ai cũng đi như thế.|vong=a6 cho=1.0
 9|CK|ke|^Pháo đỏ trái sang lộ 7.
@@ -37,6 +38,7 @@
 14|CK|ke|^Mã đen trái nhảy vào, đứng ngay trên đầu nó.
 14|C|phan|Con Mã ở mép từ nước thứ mười, giờ bước vào bờ sông. Nhìn bên dưới là cỗ Xe đỏ. Hai quân đứng sát nhau mà không ai làm gì được ai.|vong=b6,b5 cho=1.0
 15|CK|ke|^Xe đỏ chạy ngang, sang lộ 4.
+15|K|ke|Con mèo nhảy lên bàn, đi vòng quanh cái cân. Cả hai người cùng nín thở cho tới lúc nó nhảy xuống.
 15|C|phan|Cỗ Xe bỏ cánh trái, sang đứng bên phải trung lộ. Nó muốn giữ bờ sông. Nhưng con Mã đen vừa lên thì bỗng rảnh tay.|vong=f5,b6 cho=1.0
 16|CK|ke|^Tượng đen lên giữa.
 16|C|phan|Kim cân nghiêng một chút về phía Đen, rồi lại trả về.|bien=15:b6a4,c3c7,g7g6 vong=b6,a4,c3 cho=2

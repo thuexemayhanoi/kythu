@@ -19,6 +19,7 @@
 3|CK|ke|^Mã đỏ phải ra.
 3|C|phan|Pháo nhường chỗ, Mã bước ra. Hồng Soái dọn cánh phải trước, để cỗ Xe có đường đi.|vong=g3,i1 cho=1.0
 4|CK|ke|^Tốt đen lộ 7 lên.
+4|K|ke|Người lái đò già ngồi trên bến, tay che mắt nhìn trời. Mây ở phía tây dày lên. Chưa ai dưới thuyền ngẩng đầu.
 5|CK|ke|^Xe đỏ ra lộ 2.
 6|CK|ke|^Xe đen ra đối mặt.
 7|CK|ke|^Xe đỏ lên bờ sông nhà.
@@ -35,6 +36,7 @@
 13|CK|ke|^Tốt biên đỏ lên, nhường chỗ.
 14|CK|ke|^Tốt đen lộ 3 lên.
 15|CK|ke|^Mã đỏ biên nhảy lên bờ sông.
+15|K|ke|Hai người trên hai con thuyền vẫn nói chuyện với nhau, hỏi thăm mùa màng. Khách sáo lắm. Dây buồm thì đã nắm trong tay.
 15|C|phan|Con Mã ra mép rồi lên bờ sông, đi vòng mà tới đúng chỗ. Từ đây nó có thể nhảy qua bên kia bất cứ lúc nào.|vong=b5 cho=1.0
 16|CK|ke|^Xe đen góc trái nhích lên.
 16|C|phan|Nhích một bậc để chạy ngang. Hàng hai nhà Đen đang trống, từ mép này sang mép kia không vướng ai.|vong=a9 doa=a9-h9 cho=1.0
@@ -120,6 +122,7 @@
 55|CK|ke|^Pháo đỏ lùi một bước, chiếu tiếp.
 55|C|phan|Vẫn chiếu. Con Sĩ giữa của Đen cứ đứng đó làm ngòi cho người ta bắn vào Tướng mình.|vong=c9,e9,f9 cho=1.0
 56|CK|ke|^Tướng đen bước xuống.
+56|K|ke|Buồm đỏ no gió, mà thuyền cứ quay vòng tại chỗ. Sóng đánh ào ào. Người ngồi trên bờ nín thở.
 57|CK|ke|^Pháo đỏ trở lên đáy, lại chiếu.
 58|CK|ke|^Tướng đen lại bước lên.
 58|C|phan|Bốn nhịp đi vòng quanh, bàn cờ trở lại y nguyên. Pháo một mình chiếu thì như gõ cửa nhà vắng. Tiếng thì to, mà không ai ra.|vong=c10,f9 cho=1.0

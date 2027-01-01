@@ -20,6 +20,7 @@
 5|CK|ke|^Mã đỏ phải ra mép.
 5|C|phan|Con Mã mép phải. Người ta hay chê Mã ra mép. Hôm nay con Mã mép này đi một mạch sang tận nhà người, ăn được hai con Tốt.|vong=i3,c7 cho=1.0
 6|CK|ke|^Mã đen phải ra.
+6|K|ke|Nhà Hắc Tướng có lính gác, có voi ngồi cửa, có then cài kỹ. Ông kiểm tra một lượt rồi mới tắt đèn. Người như vậy mà mất ngủ thì mới lạ.
 7|CK|ke|^Xe đỏ phải ra lộ.
 8|CK|ke|^Xe đen phải ra đối mặt.
 9|CK|ke|^Xe đỏ vào hàng Tốt của Đen.
@@ -36,6 +37,7 @@
 16|CK|ke|^Xe đen trái cũng nhích lên.
 16|C|phan|Hai cỗ Xe còn lại, mỗi bên một cỗ, cùng leo lên một bậc, cùng nhìn ngang sang cánh kia. Ai chạy trước thì người đó có chỗ đẹp trước.|vong=a2,a9 cho=1.0
 17|CK|ke|^Mã đỏ trái ra.
+17|K|ke|Hồng Soái không vội gõ trống. Ông ngồi ngoài bờ tường, bóc một củ lạc, đợi cho bên trong thở đều đã.
 17|C|ke|Bạn cầm Đen. Hàng hai nhà bạn đang thông suốt. Cỗ Xe chạy sang cánh phải ngay, hay con Mã ở góc ra trước?|cho=2
 18|CK|cao|^Mã đen góc nhảy lên, đứng cạnh cung.
 18|C|cao|Hai người nhà tranh nhau một cái cửa. Con Mã nhảy lên, đứng chắn đúng hàng ngang của cỗ Xe.|bien=17:a9f9 vong=f9,a9 cho=2

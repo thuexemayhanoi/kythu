@@ -26,6 +26,7 @@
 6|C|phan|Con Tốt này mở đường cho con Mã ở sau. Hắc Tướng đánh cánh phải. Xe, Pháo, Mã, Tốt của ông dồn cả về bên đó.|vong=g6,h8,h10 cho=1.0
 7|CK|ke|^Mã đỏ phải ra.
 8|CK|ke|^Mã đen phải ra.
+8|K|ke|Khách trong quán thấy gươm thì đứng dậy, ôm bát cơm ra hiên ăn. Ông chủ quán vẫn đếm lá trà, từng nhúm một, không ngẩng lên.
 8|C|phan|Hai bên còn lễ phép. Con Mã này ra để giữ con Tốt giữa và chống cho cánh phải. Con Mã bên trái thì chưa biết đi đâu.|vong=g8,b10,c7 cho=1.0
 9|CK|ke|^Xe đỏ phải ra lộ.
 10|CK|ke|^Xe đen phải ra đối mặt.
@@ -39,6 +40,7 @@
 14|CK|ke|^Mã đen phải nhảy ra bờ sông.
 14|C|phan|Con Mã ra đứng cao ở bờ sông, chỉ đợi con Tốt phía trước mở đường là qua. Hắc Tướng đánh nhanh, nước nào cũng có ý dọa.|vong=f6,g6 cho=1.0
 15|CK|ke|^Mã đỏ trái ra.
+15|K|ke|Ông đặt lên bàn hai cái chén. Chén này cho khách, chén kia cho mình. Khách bảo chưa chắc hai người đều kịp uống. Ông bảo, trà nguội cũng ngon.
 15|C|phan|Hồng Soái bày nốt cái ghế cuối cùng. Con Mã này đứng sau con Tốt lộ 7, chờ ngày được bước lên giữa bàn.|vong=c3,c5 cho=1.0
 16|CK|ke|^Xe đen trái ra lộ.
 16|C|phan|Hai bên bày xong bàn. Đỏ có hai Pháo kề nhau ở giữa, hai Mã hai bên.|vong=d3,e3,c3,g3,b10,h10,a1 cho=1.0
@@ -51,10 +53,12 @@
 20|C|phan|Cho một con Tốt để lấy cú này.|vong=g8,g5,g4,g3 cho=1.0
 20|C|phan|Khẩu Pháo mượn ngay cỗ Xe đỏ làm ngòi, nhìn xuống con Tốt đỏ bên dưới, rồi xa hơn là con Mã. Rất sắc. Hắc Tướng biết võ thật.|vong=g8,g5,g4,g3 cho=1.0
 21|CK|ke|^Xe đỏ né sang, dòm Mã.
+21|K|ke|Mũi gươm đi ngang mặt bàn, cắt đứt một sợi khói. Ông chủ quán nhấc cái ấm sang bên một gang tay. Vừa đủ.
 21|C|phan|Né một bước, mà né có dọa. Hai bên cứ thế trả lời nhau, một câu hỏi, một câu đáp. Chưa câu nào thừa.|vong=f5,f6 cho=1.0
 22|CK|ke|^Xe đen phải lên giữ.
 22|C|phan|Cỗ Xe lên đứng cạnh con Mã nhà. Hai bên đều có người giữ cho nhau. Nhìn từ trên xuống, bàn cờ cân như hai cái quang gánh.|vong=h6,f6 cho=1.0
 23|CK|ke|^Tốt đỏ lộ 3 lên.
+23|K|ke|Ngoài hiên, mấy người khách thì thào đánh cuộc. Ai cũng đặt vào thanh gươm. Chỉ có cậu bé rửa bát đặt vào cái ấm.
 24|CK|ke|^Xe đen trái cũng lên bờ sông nhà.
 24|C|phan|Hai cỗ Xe đen đứng hai đầu một hàng ngang, như hai tay vịn. Con Mã đen ở giữa có người đỡ cả hai bên. Bàn cờ lúc này cân bằng tuyệt đối.|vong=b6,h6,f6 cho=1.0
 25|CK|ke|^Mã đỏ trái nhảy lên giữa bàn.
@@ -86,6 +90,7 @@
 34|CK|ke|^Xe đen phải lùi lại, dòm Pháo giữa.
 34|K|ke|Hắc Tướng lùi lại một bước, tựa lưng vào vách. Gươm vẫn sáng. Chỉ có điều, ông nhận ra mình đang đứng trong quán của người ta.
 35|CK|ke|^Pháo đỏ giữa bay sang trái, ăn Tốt mép.
+35|K|ke|Cậu bé rửa bát thò đầu ra nhìn, thấy ông chủ vẫn đang rót, thì lại thò vào rửa tiếp. Chưa có gì phải lo.
 35|C|phan|Bị đuổi thì đứng dậy, tiện tay cầm theo một món. Hồng Soái hơn ba con Tốt rồi. Còn Hắc Tướng thì có con Mã vẫn đứng chôn chân ở góc.|vong=a7,f8 cho=1.0
 36|CK|ke|^Tốt đen lộ 3 lên.
 37|CK|ke|^Tốt đỏ ăn.

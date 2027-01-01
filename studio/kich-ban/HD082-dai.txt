@@ -13,12 +13,14 @@
 0|K|ke|Hồng Soái dắt hai con ngựa ra sân, vỗ lưng từng con. Hắc Tướng ngồi bên hàng rào, nhai cọng cỏ, nhìn ngựa nhà người. Ngựa đẹp thật.|cho=1
 1|CK|ke|^Pháo đỏ vào giữa.|doa=e3-e7
 2|CK|ke|^Mã đen phải ra đỡ.
+2|K|ke|Hắc Tướng cũng có ngựa. Ngựa của ông thấp hơn, lông xù, ít người khen. Ông buộc nó ở ngay bậc cửa, rồi ngồi xuống cạnh nó.
 3|CK|ke|^Mã đỏ phải ra.
 3|C|phan|Con ngựa này sẽ đi xa nhất. Nó đi từ cánh phải nhà mình, sang tận góc trái nhà người. Giờ thì nó đang ngoan lắm.|vong=g3 cho=1.0
 4|CK|ke|^Xe đen phải ra lộ.
 4|C|phan|Xe đen ra, khẩu Pháo đen ngồi ngay trước mặt. Cái lộ bên phải này sẽ có chuyện. Hai cỗ Xe hai đầu, một khẩu Pháo ở giữa như cái then.|vong=h10,h8 cho=1.0
 5|CK|ke|^Xe đỏ phải ra lộ.
 6|CK|ke|^Mã đen trái ra.
+6|K|ke|Hồng Soái hỏi sang, ngựa bác không cho chạy à. Hắc Tướng bảo, nó đang chạy đấy chứ, nó chạy trong đầu.
 6|C|phan|Pháo đầu gặp Bình Phong Mã. Hai con ngựa của bên Đen đứng hai bên cửa, như hai con nghê đá.|vong=c8,g8,b3,b8,h8 cho=1.0
 6|C|phan|Chúng sẽ đứng yên ở đó rất lâu. Nhớ giúp tôi điều này.|vong=c8,g8 cho=1.0
 7|CK|ke|^Tốt đỏ lộ 7 lên.
@@ -28,6 +30,7 @@
 9|C|phan|Hai con ngựa đỏ cũng đứng hai bên. Tới lúc này hai nhà giống nhau như soi gương. Khác nhau là ở chuyện, ai thả ngựa đi trước.|vong=c3,g3 cho=1.0
 10|CK|cao|^Pháo đen trái bay sang sông, đậu ở hàng Tốt Đỏ.
 10|C|phan|Hắc Tướng không cho ngựa đi. Ông cho Pháo đi. Pháo đi thì bay, và bay về cũng nhanh. Lựa chọn nhỏ, mà là tính nết của cả ván cờ.|vong=b4 cho=1.0
+10|K|ke|Hồng Soái nghe tiếng vó gõ trong chuồng thì vui. Người nuôi ngựa hay nào cũng mắc một bệnh ấy. Cứ thấy đồng cỏ là muốn mở cổng.
 11|CK|ke|^Tốt giữa đỏ tiến.
 11|K|ke|Hồng Soái mở cổng chuồng, chưa thả. Ngựa gõ móng. Hắc Tướng bên hàng rào nhổ cọng cỏ, chọn cọng khác, rồi lại nhai.
 12|CK|ke|^Pháo đen phải cũng bay sang.
@@ -38,6 +41,7 @@
 14|C|phan|Khẩu Pháo ngồi lên đầu con ngựa trái. Hắc Tướng dùng hai khẩu Pháo để giữ hai cửa, một cửa Xe, một cửa Mã. Không tốn một con ngựa nào.|vong=c4,c3,h4,h1 cho=1.0
 15|CK|ke|^Tượng đỏ trái ra mép.
 15|C|phan|Con Tượng ra mép giữ con Tốt bờ sông. Nhà Đỏ bớt một người ở giữa. Từ đây, quân nào của Hồng Soái bước đi cũng là bước ra xa nhà.|vong=a3,c5 cho=1.0
+15|C|phan|Thử nhìn lại nhà Đỏ một lượt. Pháo giữa nhìn lên trên. Xe trái ở hàng hai. Xe phải bị nhốt. Hai con ngựa chưa đi. Còn kịp, mọi thứ đều còn kịp.|cho=1.0
 16|CK|ke|^Xe đen trái ra lộ.
 16|C|phan|Cỗ Xe ra lộ trống, nhìn suốt từ đầu tới cuối. Ở cuối là khẩu Pháo đỏ đang đứng một mình. Ghi vào sổ giúp tôi.|vong=b10,b3 cho=1.0
 17|CK|ke|^Xe đỏ trái chạy ngang, sang lộ 6.
@@ -46,10 +50,12 @@
 18|C|phan|Khẩu Pháo đen né sang, đậu ở mé phải. Nó đi nhẹ như con chuồn chuồn, không đậu ở đâu lâu. Về sau nó sẽ là tên trộm thứ nhất.|vong=f4 cho=1.0
 19|CK|cao|^Tốt giữa đỏ qua sông.
 19|C|phan|Con Tốt giữa bước sang bờ bên kia, đứng trước mũi con Tốt đen. Không phải để ăn. Nó đi để dọn đường cho con ngựa phía sau.|vong=e6,e7,g3 cho=1.0
+19|K|ke|Cổng chuồng mở hẳn. Gió từ đồi bên thổi sang mùi cỏ non. Hai con ngựa vểnh tai.
 20|CK|ke|^Sĩ đen khép cung.
 20|C|phan|Giữa lúc hai bên sắp lao vào nhau, Hắc Tướng quay về cài một cái then. Người sắp đi làm chuyện lớn thì khóa cửa nhà mình trước.|vong=e9 cho=1.0
 21|CK|ke|^Mã đỏ phải nhảy vào giữa.
 21|C|phan|Con ngựa thứ nhất rời sân. Nó đứng ở giữa bàn, chỗ con Tốt vừa bỏ lại. Chưa xa. Gọi một tiếng là về được.|vong=e4,g3 cho=1.0
+21|K|ke|Con ngựa đi ngang qua mặt chủ, dừng lại một chút, như hỏi có được đi không. Hồng Soái gật đầu. Ông còn vỗ cho nó một cái.
 22|CK|ke|^Xe đen trái phóng xuống hàng Tốt Đỏ.
 22|C|phan|Cỗ Xe xuống đứng ngay trên đầu khẩu Pháo đỏ bên trái. Chưa ăn vội. Cứ đứng đó, giữ chỗ. Tên trộm thứ hai đã tới ngoài rào.|vong=b4,b3 cho=1.0
 23|CK|cao|^Mã đỏ giữa nhảy tiếp, qua sông!
@@ -78,6 +84,7 @@
 32|C|phan|Nước thứ bảy. Khẩu Pháo đỏ bên trái nằm trong tầm cỗ Xe đen từ lâu, mà không ai trông.|vong=b3 cho=1.0
 32|C|phan|Cả hai con ngựa đều bận việc ở xa. Nhà hở một góc. Góc thứ nhất.|vong=b3,d6,e4 cho=1.0
 32|K|ke|Bụi lắng. Hồng Soái đếm lại, Hắc Tướng đếm lại. Mỗi bên mất một Xe, một Pháo. Huề. Hai người nhìn nhau, cùng bật cười.|cho=1
+32|K|ke|Người ngoài nhìn vào tưởng là hòa. Chỉ có con chó già nhà Hồng Soái không ngủ. Nó cứ đi đi lại lại trước cái chuồng trống.
 32|C|phan|Huề thật. Nhưng nhìn xem quân ai đang ở đâu. Ngựa đen, một con về góc, một con vẫn đứng ở cửa.|vong=h10,c8,d6,e4 cho=1.0
 32|C|phan|Ngựa đỏ, một con ở đất người, một con giữa bàn. Hồng Soái đang rất có thế, và rất vắng nhà.|vong=h10,c8,d6,e4 cho=1.0
 33|CK|ke|^Pháo đỏ dịch sang lộ 4.
@@ -86,6 +93,7 @@
 34|K|ke|Con ngựa đen đi làm việc xong, lững thững quay về, đứng lại đúng chỗ cũ bên cửa. Hắc Tướng không cần gọi.
 35|CK|ke|^Tốt đỏ lộ 7 qua sông.
 35|C|phan|Hồng Soái cho thêm người sang sông. Tốt, Mã, Mã, Pháo. Bốn quân ở bên kia hoặc sắp sang. Phía nhà thì yên ắng hẳn đi.|vong=c6,d6,e4,f6 cho=1.0
+35|C|phan|Bên nào cũng có lý của mình. Đỏ đông người ở phía trước thì phải đánh nhanh. Đen đông người ở nhà thì có quyền chờ. Mà Tưởng Xuyên chờ rất giỏi.|cho=1.0
 36|CK|ke|^Tốt giữa đen lên.
 36|C|ke|Bạn cầm Đỏ. Con Tốt lộ 7 đứng trước mặt con Tốt đen. Con ngựa sâu nhất thì đang nhòm con ngựa đen bên trái. Ăn Tốt hay ăn ngựa?|vong=c6,c7,d6,c8 cho=3
 37|CK|cao|^Mã đỏ nhảy vào, ăn Mã đen!
@@ -114,6 +122,7 @@
 44|C|cao|Pháo giữa, Mã một bên, Xe một bên. Ba tên trộm đứng ba cửa. Trong nhà, Hồng Soái có một cỗ Xe, hai Sĩ, hai Tượng. Không có ngựa.|vong=e4,g4,b4,e1,g1,c10,g10
 45|CK|ke|^Xe đỏ nhích lên, đứng chặn cửa.
 45|C|phan|Cỗ Xe một mình chạy ra đứng giữa sân. Ba hướng có ba người. Nó chỉ nhìn được một hướng.|vong=d3,e4,g4,b4 cho=1.0
+45|K|ke|Hồng Soái cầm đèn chạy ra sân. Soi bên trái thì bên phải có tiếng động. Soi bên phải thì bên trái có bóng người.
 46|CK|ke|^Pháo đen lùi một bước, lấy đà.
 46|C|phan|Lùi để tránh con Xe, và để chừa chỗ trước mặt. Khẩu Pháo cần một người nhảy vào đứng trước nó. Bạn đoán ra ai chưa?|vong=e5,g4,e1 cho=1.5
 47|CK|cao|^Con Mã vừa ăn Tốt nhảy vào, chiếu!|vong=c7

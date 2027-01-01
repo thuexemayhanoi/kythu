@@ -14,6 +14,7 @@
 0|K|ke|Hắc Tướng nhìn con voi, hơi mỉm cười. Ông không biết là lát nữa ông sẽ nhớ nó rất lâu.|cho=1
 1|CK|ke|^Pháo đỏ vào giữa.|doa=e3-e7
 2|CK|ke|^Mã đen trái ra trước.
+2|K|ke|Con voi già đi vòng quanh sân một lượt, tìm chỗ có bóng râm, rồi nằm xuống. Chưa đánh nhau mà nó đã ngủ.
 3|CK|ke|^Mã đỏ phải ra.
 3|C|phan|Pháo giữa, Mã giữ. Cách vào trận kinh điển, trong sách nào cũng có. Nhưng sách thì chỉ viết tới hiệp thứ mười.|vong=e3,g3 cho=1.0
 4|CK|ke|^Mã đen phải ra nốt.
@@ -31,6 +32,7 @@
 11|K|ke|Hắc Tướng nhìn cỗ Xe chen giữa nhà mình, hỏi bạn tính ở lại ăn cơm à. Hồng Soái cười, bảo chỉ ghé lấy một món rồi đi.
 11|C|phan|Không đổi Xe. Cỗ Xe đỏ len vào giữa con Tốt với con Mã đen, như người chen vào một cái ghế đã chật. Chỗ này dễ ăn, mà cũng dễ bị bắt.|vong=g7,g6,g8 cho=1.0
 12|CK|ke|^Pháo đen mép lùi một bước.
+12|K|ke|Trong góc sân, con voi ngáy khò khò. Hắc Tướng đi ngang qua, còn bước nhẹ chân cho nó khỏi thức.
 13|CK|ke|^Mã đỏ trái ra.
 13|C|phan|Nhìn sang bên trái. Mã đã ra, nhưng hai con Tượng đỏ thì vẫn nằm ở đáy, chưa ai động tới. Con voi ngủ từ đầu ván. Ta cứ để nó ngủ.|vong=c3,c1,g1 cho=1.0
 14|CK|ke|^Xe đen góc trái nhích lên.
