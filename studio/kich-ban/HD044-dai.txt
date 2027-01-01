@@ -79,7 +79,7 @@
 39|CK|cao|^Pháo đỏ bắn qua đầu Xe nhà, chém Pháo!
 39|C|phan|Một khẩu Pháo đổi chủ. Giờ Pháo đỏ nằm ngay trước mũi cỗ Xe đen góc trái. Xe đen không ăn được, vì sau lưng Pháo có Xe đỏ.|vong=b8,b10,b5 cho=1.0
 40|CK|ke|^Tượng đen lên giữa, che.
-40|C|phan|Mất một khẩu Pháo ở nhà, nhưng ba mũi nhọn ngoài kia còn đủ. Đếm quân thì hai bên vẫn bằng nhau.|vong=e8,b8 cho=1.0
+40|C|phan|Hồng Soái đang hơn một quân. Nhưng ba mũi nhọn của Hắc Tướng ngoài kia còn đủ, và chúng bù lại vừa khít.|vong=e8,b8 cho=1.0
 41|CK|ke|^Mã đỏ trái nhảy lên bờ sông.
 41|C|phan|Đừng rời mắt khỏi con Mã này. Nó vừa bước lên đứng giữa hai cỗ Xe nhà. Trông rất oai. Và nó cũng đang đứng trên một đường rất nguy hiểm.|vong=d5,b5,e5 cho=1.0
 42|CK|ke|^Mã đen lùi về nhà, để khẩu Pháo phía sau nhìn vào Xe đỏ giữa.
