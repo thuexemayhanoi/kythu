@@ -12,10 +12,10 @@
 11,Commentary Engine,"studio/loi_binh.py, tu_soan.py","Kịch bản tay hoặc máy viết, có chấm",True,5,QA_PASS
 12,Voice Synchronization,"studio/giong_khop.py, nghe_lai.py",Mốc trong câu theo quãng nghỉ thật,True,4,QA_PASS
 13,Timeline Director,studio/dao_dien.py,Giọng là gốc thời gian,True,2,QA_PASS
-14,Video Renderer,studio/dung_hinh.py,"Chia mảnh, nối lại, không ghi ảnh tạm",True,6,QA_PASS
+14,Video Renderer,studio/dung_hinh.py,"Chia mảnh, nối lại, không ghi ảnh tạm",True,8,QA_PASS
 15,Thumbnail Generator,studio/anh_bia.py,Ngang và dọc,True,1,QA_PASS
 16,SEO Generator,studio/seo.py,"Tiêu đề, mô tả, thẻ, hồi, bình luận ghim",True,1,QA_PASS
 17,Automatic QA,studio/kiem.py,"Thang 100, HOLD, đọc ngược bàn từ video",True,9,QA_PASS
-18,Batch Production,studio/loat.py,"Cổng QA, chia mảnh, thử lại, khử trùng",True,5,QA_PASS
+18,Batch Production,studio/loat.py,"Cổng QA, chia mảnh, thử lại, khử trùng",True,6,QA_PASS
 19,Asset Library,studio/tai_san.py,Thử từng tài sản rồi mới ghi sổ,True,0,QA_PASS
 20,Production Dashboard,studio/bang.py,Một trang HTML,True,0,QA_PASS

@@ -1,0 +1,113 @@
+# Báo cáo QA của KỲ THỦ STUDIO
+
+File này do `python3 -m studio bao-cao` ghi ra từ số đo trong `bao-cao/`. Muốn đổi số thì đo lại, đừng sửa tay.
+
+## Sáu video nghiệm thu
+
+| Video | Trạng thái | Điểm | Dài | Dung lượng | Độ to | Đỉnh thật |
+|---|---|---|---|---|---|---|
+| Cờ vua, dọc (`AMS1889_LASBAU_shorts-50-59_doc`) | PASS | 97.5 | 59.1 giây | 10.8 MB | -14.0 LUFS | -1.6 dBTP |
+| Cờ vua, ngang (`AMS1889_LASBAU_shorts-50-59_ngang`) | PASS | 98 | 59.1 giây | 10.5 MB | -14.0 LUFS | -1.6 dBTP |
+| Cờ tướng, dọc (`TH02_shorts-50-59_doc`) | PASS | 97.2 | 56.7 giây | 15.6 MB | -14.0 LUFS | -1.6 dBTP |
+| Cờ tướng, ngang (`TH02_shorts-50-59_ngang`) | PASS | 97.7 | 56.7 giây | 16.5 MB | -14.0 LUFS | -1.6 dBTP |
+| Cờ úp, dọc (`UP504_shorts-50-59_doc`) | PASS | 97.5 | 58.0 giây | 15.4 MB | -14.2 LUFS | -1.6 dBTP |
+| Cờ úp, ngang (`UP504_shorts-50-59_ngang`) | PASS | 98 | 58.0 giây | 16.2 MB | -14.2 LUFS | -1.6 dBTP |
+
+Từng mục:
+
+| Mục | Cờ vua dọc | Cờ vua ngang | Cờ tướng dọc | Cờ tướng ngang | Cờ úp dọc | Cờ úp ngang |
+|---|---|---|---|---|---|---|
+| Đúng luật và trạng thái bàn cờ | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 | 20/20 |
+| Thiết kế bàn và quân | 13.5/15 | 14/15 | 13.5/15 | 14/15 | 13.5/15 | 14/15 |
+| Chuyển động | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 | 11.5/12 |
+| Camera và hiệu ứng | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 | 7.5/8 |
+| Phân tích chiến thuật | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Lời bình | 10/10 | 10/10 | 9.7/10 | 9.7/10 | 10/10 | 10/10 |
+| Giọng đọc | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 | 8/8 |
+| Đồng bộ hình tiếng | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 | 7/7 |
+| Âm thanh | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| Kỹ thuật xuất video | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+
+Mất điểm ở đâu, tính cả phần chấm bằng mắt:
+
+| Video | Máy đo | Thiết kế | Chuyển động | Hiệu ứng |
+|---|---|---|---|---|
+| Cờ vua dọc | không mất | 4.5/6 | 3.5/4 | 2.5/3 |
+| Cờ vua ngang | không mất | 5/6 | 3.5/4 | 2.5/3 |
+| Cờ tướng dọc | Kể chuyện: 2.7/3, 9/10, thước máy của skill | 4.5/6 | 3.5/4 | 2.5/3 |
+| Cờ tướng ngang | Kể chuyện: 2.7/3, 9/10, thước máy của skill | 5/6 | 3.5/4 | 2.5/3 |
+| Cờ úp dọc | không mất | 4.5/6 | 3.5/4 | 2.5/3 |
+| Cờ úp ngang | không mất | 5/6 | 3.5/4 | 2.5/3 |
+
+Người duyệt ghi:
+
+- Bàn và chữ rõ, trăng không còn nằm sau tiêu đề; phần ba dưới để trống cho nút và mô tả của Shorts nên hơi vắng.
+- Đi, ăn, lật liền mạch qua từng khung; quân bị ăn mờ nhanh.
+- Dấu tắt đúng lúc; bụi mực lướt qua quân bên cạnh chừng 0,2 giây.
+- Bàn đúng ảnh mẫu, chữ hai bảng rõ; chữ phụ và quân đã bắt còn nhỏ khi xem trên điện thoại.
+
+87 điểm do máy đo trên `video.mp4`. 13 điểm nhìn bằng mắt lấy từ phiếu trong `studio/duyet/`, người duyệt ghi trong phiếu: Claude, máy xem khung hình, chưa có người xem.
+
+## Test
+
+105/105 test đạt. Bộ kiểm của skill bình luận: đạt.
+
+## Cổng QA trước khi chạy loạt
+
+| Môn | Ván đi lại | Nước | Lỗi |
+|---|---|---|---|
+| Cờ vua | 174, 174 ván khác nhau | 15.669 | 0 |
+| Cờ tướng | 100, 47 ván khác nhau | 9.126 | 0 |
+| Cờ úp | 100, sinh ngẫu nhiên | 8.681 | 0 |
+
+## Tài sản
+
+118/118 tài sản đạt mọi phép thử. Mỗi tài sản được vẽ hoặc phát thử thật. Danh sách: `studio/master-matrix/MASTER-MATRIX.xlsx`.
+
+| Nhóm | Số lượng | Đạt |
+|---|---|---|
+| Bàn cờ | 9 | 9 |
+| Nền | 6 | 6 |
+| Quân cờ | 26 | 26 |
+| Quân úp | 2 | 2 |
+| Khung | 3 | 3 |
+| Font chữ | 4 | 4 |
+| Mũi tên | 5 | 5 |
+| Highlight | 7 | 7 |
+| Biểu tượng | 2 | 2 |
+| Hiệu ứng | 9 | 9 |
+| Chuyển cảnh | 4 | 4 |
+| Âm thanh | 21 | 21 |
+| Camera preset | 5 | 5 |
+| Motion preset | 11 | 11 |
+| Thumbnail template | 2 | 2 |
+| Intro và outro | 2 | 2 |
+
+## Mười kiểu video đã thử tới đâu
+
+| Kiểu | Đã dựng thật | Kết quả |
+|---|---|---|
+| `shorts-30-45` | có | CT04, dọc, 36,8 giây, 85,7/87 điểm máy |
+| `shorts-50-59` | có | sáu video nghiệm thu |
+| `doc-150-175` | có | AMS1889_LASBAU, dọc, 155 giây, 86/87 |
+| `dai-8-15` | có | UP504, ngang, 8 phút 41 giây, 86,9/87 |
+| `dai-15-30` | mới tới timeline | 3 ván, 299 câu, ước 16,4 phút, bàn liền mạch; chưa thu giọng, chưa dựng hình |
+| `dai-30-60` | mới tới timeline | 6 ván, 572 câu, ước 31,9 phút, bàn liền mạch; chưa thu giọng, chưa dựng hình |
+| `ca-van` | có | UP504, ngang, 239 giây, 86/87 |
+| `phan-tich-the` | có | TH02 nước 24, ngang, 39,9 giây, 84,5/87 |
+| `giai-do` | có | AMS1889_LASBAU, dọc, 60 fps, 20,4 giây, 84,5/87 |
+| `tuyen-tap` | có | 3 ván, 8 nước, ngang, 96,3 giây, 83,5/87 |
+
+## Hạn chế còn lại
+
+- Chưa có người nào nghe hay xem trọn sáu video. 13 điểm nhìn bằng mắt do Claude chấm trên khung hình đã trích, không phải do người chấm.
+- 87 điểm máy là các phép thử đạt hay không đạt. Được gần đủ điểm nghĩa là không dính lỗi đo được, chưa có nghĩa là video hay.
+- Giọng được kiểm bằng máy nhận tiếng nói, khớp 85 tới 92 phần trăm số chữ. Máy nghe cũng có thể nghe sai, nên những chỗ lệch cần người nghe lại.
+- Điểm lời bình do script của skill chấm theo quy tắc. Lời máy tự viết đúng dữ kiện nhưng ghép từ kho câu, nghe vài tập sẽ thấy khuôn. Tập quan trọng nên viết kịch bản tay.
+- Hai kiểu dai-15-30 và dai-30-60 mới chạy tới timeline, chưa dựng hình lần nào.
+- Từ điển phát âm mới, 160 mục, mới nghe thử bằng máy vài câu, chưa nghe từng mục.
+- Hai loại máy khác nhau đọc ra câu dài ngắn lệch nhau, cả video có thể chênh gần một giây, nên timeline khác nhau và phiếu duyệt hình chỉ có hiệu lực cho đúng bản đã xem.
+- Bản dọc chừa bàn rộng 840 thay vì 1008 điểm ảnh để nút của Shorts không che quân. Khổ doc-day giữ bàn rộng như ảnh mẫu đầu tiên.
+- Khi quân bị ăn, bụi mực lướt qua quân đứng cạnh chừng 0,2 giây.
+- Cờ úp chưa có ván giữa người với người. Mọi ván trong kho là máy đấu máy, và video ghi rõ điều đó.
+- Tên nhân vật Hồng Soái, Hắc Tướng, Bạch Vương, Hắc Vương là tên tạm, đổi ở studio/cau-hinh/giao-dien.json.
