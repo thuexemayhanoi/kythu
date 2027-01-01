@@ -13,5 +13,5 @@
  "lat": {"R": [255, 206, 90], "C": [255, 122, 70], "N": [120, 214, 255], "P": [226, 218, 200], "A": [196, 236, 170], "B": [214, 184, 255]},
  "suong": {"doc": 0.08, "ngang": 0.06},
  "van_go": 0.035,
- "phong_cach": {"kiem-hiep": {"hieu_ung": 1.0, "nhac": 1.0}, "thanh": {"hieu_ung": 0.45, "nhac": 0.6}}
+ "phong_cach": {"kiem-hiep": {"hieu_ung": 1.0, "nhac": 0}, "thanh": {"hieu_ung": 0.45, "nhac": 0}}
 }

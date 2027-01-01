@@ -73,6 +73,7 @@ Chỉ có hai loại để đăng, giống nhau cho cờ vua, cờ tướng, c�
 - Máy tự gắn khi dựng bằng `studio lam`. `--intro khong` bị từ chối với phim dài. Phim dựng từ trước thì gắn bù: `python3 -m studio intro --gan ra/<mã video>`.
 - `video.mp4` của phim dài là bản chưa gắn, chỉ để chấm QA. Đăng nhầm tệp này là mất intro và lệch phụ đề 10 giây.
 - Intro chỉ có nhạc và tiếng trận, không giọng đọc, không phụ đề. Tên kênh lấy ở `studio/cau-hinh/kenh.json`, không gõ tay.
+- Hết intro là hết nhạc. Từ lúc vào trận chỉ có giọng bình và tiếng trận (ngựa, xe, pháo, tốt, tiếng đặt quân), không nhạc nền, cả phim dài lẫn Shorts. Chủ kênh chốt 01/01/2027.
 - Intro đã nói tên kênh, nên câu đầu của phim không chào lại. Vào thẳng nghịch lý của ván.
 
 ### Bộ SEO ba tệp

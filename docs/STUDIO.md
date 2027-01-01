@@ -29,7 +29,7 @@ python3 -m studio lam --van TH02 --kieu shorts-50-59 --kho ngang
 | `--kho` | `ngang` 1920x1080, `doc` 1080x1920 chừa chỗ cho nút Shorts, `doc-day` bàn rộng hết khổ |
 | `--fps` | 24, 25, 30, 50, 60. Mặc định 30 |
 | `--chat-luong` | `nhap`, `chuan`, `cao` |
-| `--phong-cach` | `kiem-hiep` hoặc `thanh` (bớt hiệu ứng, bớt nhạc) |
+| `--phong-cach` | `kiem-hiep` hoặc `thanh` (bớt hiệu ứng) |
 | `--muc` | `preview` 20 nghìn nút, `standard` 200 nghìn, `deep` 1,5 triệu nút mỗi thế |
 | `--giong` | `kenh` là giọng của kênh; `khong` là bản nháp câm, QA sẽ giữ lại |
 | `--luot` | Nước cần phân tích hoặc ra đố, cho kiểu `phan-tich-the` và `giai-do` |
@@ -206,7 +206,7 @@ Mọi thứ nằm trong `studio/cau-hinh/`, không cần sửa mã:
 | `giao-dien.json` | Màu, tên nhân vật, phong cách |
 | `chuyen-dong.json` | Mili giây của từng loại nước, có khoảng cho phép |
 | `may-quay.json` | Mức phóng tối đa, khoảng cách giữa hai lần phóng |
-| `am-thanh.json` | Âm lượng, tiếng trận lúc ăn, đi, lật, mức hạ nhạc, chuẩn LUFS |
+| `am-thanh.json` | Âm lượng, tiếng trận lúc ăn, đi, lật, chuẩn LUFS. Trong trận không có nhạc nền |
 | `kieu.json` | Các kiểu video |
 | `kenh.json` | Tên, địa chỉ, hashtag của kênh |
 

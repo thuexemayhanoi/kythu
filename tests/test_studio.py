@@ -176,6 +176,7 @@ class ThoiGian(unittest.TestCase):
 class AmThanh(unittest.TestCase):
     def test_moi_tieng_co_that_va_tat_em(s):
         for k in am_thanh.TEN: x = am_thanh.tieng(k); s.assertGreater(np.abs(x).max(), .9, k); s.assertLess(np.abs(x[:, -200:]).max(), .05, k); s.assertTrue(np.isfinite(x).all())
+    def test_vao_tran_khong_nhac_nen(s): s.assertEqual({k: v["nhac"] for k, v in json.loads((GOC / "studio/cau-hinh/giao-dien.json").read_text("utf-8"))["phong_cach"].items()}, {"kiem-hiep": 0, "thanh": 0})
     def test_nhac_noi_vong(s): x = am_thanh.nhac(3, 2); s.assertLess(abs(float(x[0, 0] - x[0, -1])), .12)
     def test_cau_dut_sat_ranh_gioi_khoi_tron(s):
         """Lỗi từng gặp ở video 8 phút: câu kết thúc trong 0,1 giây trước mốc 20 giây làm bản trộn sập."""

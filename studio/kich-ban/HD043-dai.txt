@@ -70,7 +70,7 @@
 37|CK|ke|^Pháo đỏ rời biên, vào lộ 2.
 38|CK|ke|^Pháo đen ở đáy sang lộ 6.
 39|CK|ke|^Pháo đỏ lại lùi thêm một bước.
-39|K|phan|Mấy nước này máy tính cũng đổi ý liên tục. Bạn nhìn thanh cân bên cạnh bàn cờ mà xem, nó nhảy như người say. Nghĩa là thế cờ rối thật, chứ không phải ai đi dở.
+39|K|phan|Đoạn này rối thật. Hai bên cùng hở, cùng dọa, mỗi nước đi lại nghiêng về một phía. Không phải ai đi dở, chỉ là chưa ai giữ được thế.
 39|K|ke|Giống như hai người đứng trong phòng tối. Ai cũng biết có dao, không ai biết dao đang ở đâu.|cho=1
 40|CK|cao|^Xe đen xuống chém con Tốt giữa!
 40|K|ke|Người lính thứ hai của Hồng Soái ngã. Cửa giữa bắt đầu lộng gió.
@@ -90,7 +90,7 @@
 47|X|ke|Đẹp. Nhanh. Và sai.|cho=1
 48|CK|cao|^Pháo 3 tiến 8! Nó bay khỏi lưỡi gươm, xuyên cả bàn cờ, chém Tượng và chiếu Soái!|ten=Nước_Ròng_Kéo_Bến
 48|C|phan|Xe tới bắt Pháo, nhưng Pháo lại lấy được Tượng. Một cú chạy trốn mà thành một cú đâm.
-48|K|ke|Cửa thắng của Hồng Soái, theo máy, còn 1 phần trăm. Từ ngang ngửa tới bờ vực, chỉ mất đúng một nước.
+48|K|ke|Mới nãy còn ngang ngửa. Giờ Hồng Soái đã đứng sát bờ vực. Chỉ mất đúng một nước.
 48|K|phan|Thật ra chỉ cần lên Sĩ trước, đóng cửa nhà, rồi hãy đi săn. Người ta thua vì nước vội, ít khi thua vì nước chậm.|bien=46:d1e2
 48|K|ke|Lên Sĩ thì Pháo bay xuống cũng chẳng chiếu được ai. Chỉ một cánh cửa khép lại, mà khác nhau cả mạng người.|cho=.8
 49|CK|ke|^Sĩ đỏ bước lên, né khỏi đường đạn.
@@ -130,7 +130,7 @@
 64|CK|ke|^Xe đen còn lại lùi về đáy, giữ nhà.
 65|CK|cao|^Pháo đỏ chém Mã đen!
 65|K|ke|Hồng Soái lời hẳn một Mã. Nếu đếm quân mà ra người thắng, thì ván này xong rồi.
-65|C|phan|Nhưng máy vẫn chấm hai bên ngang nhau. Một con Mã, đổi lấy hai kẻ đang ngồi ngoài hiên.|vong=a1,b1
+65|C|phan|Nhưng thế trận vẫn ngang nhau. Một con Mã, đổi lấy hai kẻ đang ngồi ngoài hiên.|vong=a1,b1
 66|CK|ke|^Xe đen sang lộ 7, đuổi Mã đỏ.|doa=g10-g7
 67|CK|ke|^Mã đỏ nhảy ra biên.
 68|CK|ke|^Và con Tốt đen ở lộ 3 bước một bước. Nó qua sông.|cho=1
@@ -141,9 +141,9 @@
 70|CK|ke|^Tượng đen rời trung cung, bước ra bờ sông.
 70|K|ke|Một bên có ba người đang gõ cửa trước. Một bên có hai người ngồi sẵn ngoài hiên sau.|cho=1
 70|X|ke|Bạn đứng về bên nào?|cho=1.5
-70|C|phan|Nước đúng là đưa Mã vào gần, rồi kéo Pháo về giữ nhà. Đánh, nhưng vẫn ngoái lại. Máy chấm thế ấy còn hòa.|bien=70:i8g9,b1b8,d1e2,b8g8,f9f3
+70|C|phan|Nước đúng là đưa Mã vào gần, rồi kéo Pháo về giữ nhà. Đánh, nhưng vẫn ngoái lại. Được vậy thì hai bên còn cân sức.|bien=70:i8g9,b1b8,d1e2,b8g8,f9f3
 70|K|ke|Hồng Soái thì không ngoái lại.|cho=1
-71|CK|cao|^Mã đỏ phóng xuống tận đáy! Cửa thắng từ 50 rơi xuống 4.
+71|CK|cao|^Mã đỏ phóng xuống tận đáy! Thế cân bằng vỡ ngay tại đây.
 71|K|ke|Nó tới được chỗ xa nhất trên bàn cờ. Xa nhất, tức là không về kịp nữa.|vong=h10
 71|C|phan|Muốn đánh tiếp, nó cần thêm vài nước. Mà ở sân sau, Hắc Tướng chỉ cần vài bước ngắn.|cho=1
 72|CK|ke|^Tốt đen bước thêm một bước. Không tiếng động.|ten=Lá_Rơi_Không_Tiếng

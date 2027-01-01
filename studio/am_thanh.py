@@ -100,7 +100,7 @@ def tieng(ten, hat=0):
          "chieu": lambda: _vang(_cho(_thep(1.2, 2150) * .55, (0, _trong(.6, 140, 60), 1.0), (0, _xoet(.18, 2500, 7000, 12), .35)), .28, 1.6), "chieu-het": lambda: _vang(_cho(_cong(4.6), (0, _trong(1.1, 160, 44), 1.6), (.20, _trong(1.0, 140, 42), 1.2), (.02, _thep(1.8, 1720), .35)), .34, 2.6),
          "kiem": lambda: _vang(_cho(_xoet(.34, 1600, 8200, 14) * 1.2, (.13, _thep(1.0, 2650), .30)), .24, 1.5), "gio": lambda: _vang(_loc(_r(15).standard_normal(int(4.5 * SR)), 160, 900) * (.55 + .45 * np.sin(2 * np.pi * _t(4.5) / 2.9)) * np.sin(np.pi * np.linspace(0, 1, int(4.5 * SR))) ** .8, .3, 2.0), "trong": lambda: _vang(_cho(_trong(1.1), (.22, _trong(.8, 120, 56), .7)), .26, 1.8),
          "chuyen-canh": lambda: _vang(_xoet(.55, 300, 2600, 16, .7), .26, 1.4), "cao-trao": lambda: _vang(_cho(np.zeros(int(1.8 * SR)), *[(1.7 * (1 - (1 - i / 13) ** 1.5), _trong(.5, 130, 60), .25 + .75 * i / 13) for i in range(14)], (0, _xoet(1.7, 200, 3200, 17, .6), .4)), .24, 1.6),
-         "hoa-quan": lambda: _vang(_cho(np.zeros(1), *[(i * .06, _day(not_(b), 1.3, .9, 20 + b), .7) for i, b in enumerate((12, 15, 19, 22, 24, 31))]), .36, 2.0), "ket": lambda: _vang(_cho(_cong(3.4, 110) * .55, *[(i * .20, _day(not_(b), 2.2, .5, 30 + b), .75) for i, b in enumerate((19, 15, 12, 7, 0))], (.8, _trong(1.0), .7)), .34, 2.4)}[ten]()
+         "hoa-quan": lambda: _vang(_cho(np.zeros(1), *[(i * .06, _day(not_(b), 1.3, .9, 20 + b), .7) for i, b in enumerate((12, 15, 19, 22, 24, 31))]), .36, 2.0), "ket": lambda: _vang(_cho(_cong(3.4, 110) * .55, (.35, _trong(1.0), .8)), .34, 2.4)}[ten]()
     x = x * np.linspace(1, 0, x.shape[1]) ** .25; return (x / np.abs(x).max()).astype(np.float32)
 
 
@@ -142,16 +142,22 @@ def _co_loi(tl, a, b):
     return y * y * (3 - 2 * y)
 
 
-def tron(tl, ra, manh_nhac=1.0, nhac_hat=None):
-    """Trộn giọng, tiếng, nhạc thành ra/tieng.wav đạt chuẩn phát sóng. Trả số đo."""
+def _nen_nhac(tl, vong, a, b):
+    c = _duong_cang(tl, a, b); vi = np.arange(a, b) % vong[1].shape[1]; t = np.arange(a, b) / SR
+    return sum(vong[k][:, vi] * np.clip(1 - np.abs(c - k), 0, 1) for k in (1, 2, 3)) * np.clip(t / 1.2, 0, 1) * np.clip((tl["tong"] - t) / 1.6, 0, 1)
+
+
+def tron(tl, ra, manh_nhac=0, nhac_hat=None):
+    """Trộn giọng và tiếng trận thành ra/tieng.wav đạt chuẩn phát sóng. manh_nhac = 0: không nhạc nền (chuẩn của kênh). Trả số đo."""
     ra = Path(ra); n = int(round(tl["tong"] * SR)); khoi = 20 * SR; hat = nhac_hat if nhac_hat is not None else sum(map(ord, "".join(tl["van"]))) % 97; loi = [c for c in tl["cau"] if c["tep"]]; tho = ra / "tieng-tho.wav"
-    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_f32le", str(tho)], stdin=subprocess.PIPE); g_loi = _muc_loi(loi) if loi else 1.0; nl = [0.0, 1e-9]; vong = {k: nhac(hat, k) for k in (1, 2, 3)}; N = vong[1].shape[1]
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_f32le", str(tho)], stdin=subprocess.PIPE); g_loi = _muc_loi(loi) if loi else 1.0; nl = [0.0, 1e-9]; vong = {k: nhac(hat, k) for k in (1, 2, 3)} if manh_nhac else {}
     for a in range(0, n, khoi):
         b = min(a + khoi, n); m = np.zeros((2, b - a), np.float32); co = _co_loi(tl, a, b) if loi else np.zeros(b - a, np.float32)
         for e in tl["tieng"]:
             x = tieng(e["ten"], e.get("hat", 0)); i = int(round((e["t"] - tieng_tran.LECH.get(e["ten"], 0)) * SR)); u, v = max(a, i), min(b, i + x.shape[1])
             if u < v: m[:, u - a:v - a] += x[:, u - i:v - i] * db(AT["tieng_db"] + e["db"])
-        m *= db(AT["tieng_khi_co_loi_db"] * co); c = _duong_cang(tl, a, b); vi = np.arange(a, b) % N; nh = sum(vong[k][:, vi] * np.clip(1 - np.abs(c - k), 0, 1) for k in (1, 2, 3)); t = np.arange(a, b) / SR; bao = np.clip(t / 1.2, 0, 1) * np.clip((tl["tong"] - t) / 1.6, 0, 1); m += nh * bao * db(AT["nhac_db"] + 9 + AT["nhac_khi_co_loi_db"] * co) * manh_nhac
+        m *= db(AT["tieng_khi_co_loi_db"] * co)
+        if manh_nhac: m += _nen_nhac(tl, vong, a, b) * db(AT["nhac_db"] + 9 + AT["nhac_khi_co_loi_db"] * co) * manh_nhac
         co_ = co > .95; nl[1] += float((m[:, co_] ** 2).sum())
         for c in loi:
             i = int(round(c["dau"] * SR)); j = i + int((c["cuoi"] - c["dau"]) * SR) + SR // 10
