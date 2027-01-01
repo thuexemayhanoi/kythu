@@ -1,0 +1,176 @@
+# nguồn: kỳ phổ ky-pho/co-tuong/HD029.json, một nguồn. Giải vô địch cá nhân châu Á lần 19, 28/9/2019. Phân tích: hội đồng engine mức deep.
+@tieu_de: Nước Chiếu Trả Giá
+@bia: CHIẾU HAY | ĐỪNG CHIẾU?
+@bia_luot: 59
+@bia_phu: -
+@seo_tieu_de: Nguyễn Minh Nhật Quang gặp Lại Lý Huynh: nước CHIẾU suýt hỏng cả ván | Cờ tướng hay 2019
+@tu_khoa: cờ tướng lại lý huynh
+0|K|cao|Một nước chiếu Tướng rất đẹp mắt. Và suýt nữa nó đánh rơi cả ván cờ đang thắng.|cho=1
+0|C|phan|Ngày 28 tháng 9 năm 2019, giải vô địch cá nhân châu Á lần thứ 19. Hai kỳ thủ Việt Nam gặp nhau.
+0|C|phan|Gặp người lạ ở đấu trường quốc tế đã khó. Gặp đồng đội còn khó hơn, vì ngón nghề của nhau ai cũng thuộc.
+0|C|phan|Cầm Đỏ là Nguyễn Minh Nhật Quang. Cầm Đen là Lại Lý Huynh.
+0|C|phan|Ván này không có cảnh bỏ Xe bỏ Pháo ầm ĩ. Nó hay ở chỗ khác.
+0|C|phan|Hai bên gần như cân quân từ đầu tới cuối, và hơn nhau chỉ ở việc quân ai đứng đúng chỗ.
+0|K|ke|Bên Đỏ ta gọi là Hồng Soái, bên Đen ta gọi là Hắc Tướng. Hai người quen biết nhau, nên vào trận rất dè chừng.|cho=1
+1|CK|ke|^Tượng đỏ lên giữa. Hồng Soái mở màn bằng một nước giữ nhà.
+1|C|phan|Khai cuộc phi Tượng nói với đối thủ rằng, tôi không vội. Anh muốn đánh thì anh cứ ra tay trước.
+2|CK|ke|^Hắc Tướng nhận lời ngay. Pháo đen vào trung lộ, nhắm thẳng con Tốt giữa.|doa=e8-e4
+2|C|phan|Đỏ giữ, Đen công. Thế là người đi sau lại cầm vai tấn công. Ván cờ từ nước thứ hai đã đảo vai như vậy.
+3|CK|ke|^Mã đỏ nhảy lên, giữ lấy Tốt giữa.|doa=c3-e4
+4|CK|ke|^Mã đen cũng ra quân.
+4|C|phan|Bốn nước đầu, mỗi bên hai quân. Chưa ai phạm vào vùng của ai. Nhưng hai cái tên này mà im lặng thì thường là đang tính xa.
+5|CK|ke|^Tốt đỏ lộ 7 tiến, mở sẵn một lối nhảy cho con Mã sau lưng.
+6|CK|ke|^Xe đen sang lộ 8, chiếm đường thông.
+6|C|phan|Xe đen ra được trước, Xe đỏ cánh ấy thì còn bị Mã nhà nằm cạnh. Đỏ chấp nhận chậm ở cánh này, để nhanh ở cánh khác.|vong=i1
+7|CK|ke|^Mã đỏ cánh kia chọn lối lạ. Nó không nhảy lên trước, mà nép sát cạnh cung Soái.|vong=f2
+7|C|phan|Người mới học thường được dạy Mã phải nhảy ra hai bên cho thoáng. Nhảy vào sát cung thế này là có chủ ý. Nó để dành lối đi lên giữa sau này.
+8|CK|ke|^Mã đen thứ hai nhảy lên. Đen có Pháo đầu, hai Mã, đội hình tấn công đã đủ mặt.
+8|C|phan|Cách bày quân của Đỏ thì ngược hẳn. Tượng trước, Mã sau, Pháo nằm yên chưa động. Giống người ngồi thủ thế, mà mắt thì nhìn sang cánh trái.|vong=b3,h3,c1,c10,g10
+9|CK|ke|^Xe đỏ nhích lên một bước, chuẩn bị đi ngang.
+9|C|phan|Bước ngang của Xe ở hàng này rất hữu dụng. Nó có thể sang lộ 7, lộ 6, hoặc lộ 4, tùy đối thủ hở chỗ nào.
+10|CK|ke|^Xe đen tiến 4, ra đứng giữa dòng sông.|vong=h6
+10|C|phan|Xe đứng bờ sông nhà mình thì công được, thủ được. Nó canh cả hàng ngang, quân đỏ muốn qua sông đều phải nhìn mặt nó.
+11|CK|cao|^Mã đỏ nhảy vọt lên sông, đứng ngay trước mặt Pháo đen.
+11|C|phan|Con Mã này vừa nhảy vừa dọn cho khẩu Pháo đứng sau nó một cái ngòi. Pháo đỏ ở dưới, Mã đỏ ở giữa, Pháo đen ở trên.|doa=b3-b8
+12|CK|ke|^Tốt đen lộ 3 tiến lên, hỏi tội con Tốt đỏ trước mặt.
+12|C|phan|Đây là chỗ hai bên bắt đầu thật sự va chạm. Trước đó chỉ là bày quân. Từ bây giờ, nước nào cũng đụng da đụng thịt.|vong=c5,c6
+13|CK|ke|^Xe đỏ sang lộ 7, đứng sau lưng Tốt nhà.
+13|C|phan|Hồng Soái không đổi Tốt. Ông để cho đối thủ ăn, rồi Xe ăn lại, và tự nhiên được một cỗ Xe đứng ngoài sông.
+14|CK|ke|^Tốt đen ăn thật.
+15|CK|cao|^Nhưng Hồng Soái chưa ăn lại vội. Pháo đỏ nổ trước, khẩu Pháo đen cánh trái tan!
+16|CK|cao|^Khẩu Pháo đen trung lộ quay sang, bắt luôn Pháo đỏ.
+16|C|phan|Trung lộ từ đó vắng bóng Pháo. Con Tốt giữa của Đỏ, mới nãy còn bị ngắm, giờ thở phào.|vong=e4,b8
+17|CK|ke|^Giờ Xe đỏ mới thong thả chém con Tốt đã qua sông.
+17|C|phan|Kiểm quân. Mỗi bên đổi một Pháo, một Tốt. Cân bằng tuyệt đối. Nhưng Pháo đầu của Đen đã bị kéo khỏi trung lộ, còn Xe đỏ thì đứng giữa trận.|vong=b8,c5
+17|C|phan|Thứ tự nước đi là một thứ vũ khí.
+17|C|phan|Đỏ ăn Pháo trước, ăn Tốt sau, nên mới kéo được khẩu Pháo ấy đi chỗ khác. Đảo ngược lại thì không có chuyện đó.
+18|CK|ke|^Mã đen nhảy lên bờ sông, nhường đường cho Xe phía sau.
+18|C|phan|Con Mã này đứng chỗ đẹp, nhưng xung quanh chưa có ai đỡ. Bạn nhớ nó giùm, vì nó sẽ thành gánh nặng ở đoạn sau.|vong=b6
+19|CK|ke|^Xe đỏ cánh phải ra lộ 2, nằm dưới khẩu Pháo nhà.
+20|CK|ke|^Tượng đen lên giữa, nối hai cánh lại.
+21|CK|ke|^Pháo đỏ bước sang một bên. Hai cỗ Xe giờ nhìn thẳng mặt nhau.|doa=h1-h6
+21|C|phan|Mời đổi Xe. Người cầm quân đi trước mà mời đổi Xe thường là vì thấy thế mình đủ tốt để chơi cờ tàn.
+21|C|phan|Ngược lại, người từ chối đổi là người còn muốn giữ sức đánh. Một lời mời đổi Xe cũng là một câu hỏi về tham vọng.
+22|CK|ke|^Hắc Tướng không nhận lời. Xe đen né sang lộ 6, tiện tay dọa con Mã sát cung.|doa=f6-f2
+23|CK|ke|^Mã đỏ nhảy vào giữa. Con Mã nép mình lúc đầu, giờ có việc làm rồi.
+23|C|phan|Từ đây nó có thể nhảy sang hai bên bờ sông. Cái nước Mã lạ ở hiệp 4 bây giờ mới lộ ra ý định.|vong=d3
+24|CK|ke|^Xe đen ở góc ra lộ 3, tới lượt nó mời đổi.|doa=c10-c5
+25|CK|cao|^Lần này Hồng Soái nhận. Xe đỏ chém Xe!
+26|CK|ke|^Tượng đen lùi về ăn lại.
+26|C|phan|Mỗi bên còn một Xe, một Pháo, hai Mã, năm Tốt. Giống nhau tới từng người.
+26|C|phan|Ván cờ bước vào đoạn mà khán giả hay lướt qua, còn cao thủ thì ngồi thẳng lưng lên.|cho=1
+26|C|phan|Lúc quân số bằng nhau, hãy thôi đếm quân và bắt đầu đếm việc. Quân nào đang có việc, quân nào đang ngồi chơi.
+27|CK|ke|^Xe đỏ tiến 4, đứng ngay trên sông, giữ hàng ngang cho con Mã bên kia.|doa=h5-b5
+28|CK|ke|^Tượng đen còn lại lên giữa, khép nhà.
+29|CK|ke|^Pháo đỏ lùi một bước.
+29|C|phan|Lùi để làm gì? Để có đường quét ngang.|vong=g2
+29|C|phan|Từ hàng này, Pháo có thể sang cánh bên kia, bắn dọc lộ biên hoặc lộ giữa. Lùi một bước mà mở ra hai hướng.|vong=g2
+29|C|phan|Bây giờ tới lượt Đen. Trước mặt Hắc Tướng có một món mời. Con Mã đỏ ở lộ 8, và khẩu Pháo đen đã có sẵn ngòi.|doa=b8-b5
+29|C|ke|Ăn thì được đổi Pháo lấy Mã, sòng phẳng. Không ăn thì cứ giữ thế. Bạn chọn gì?|cho=2
+30|CK|cao|^Pháo đen ăn Mã!
+31|CK|cao|^Xe đỏ ăn lại Pháo.
+31|C|phan|Một Pháo đổi một Mã, tính sổ thì huề. Nhưng bạn nhìn xem, ai là người vừa bước lên một bậc?|vong=b5
+31|C|phan|Cỗ Xe đỏ từ chỗ giữ nhà, giờ đứng sát ngay con Mã đen. Con Mã ấy chỉ sống được nhờ cỗ Xe đen canh từ xa.|doa=f6-b6 vong=b6
+31|C|phan|Thế là một Xe đen bị trói vào một Mã đen. Đổi quân bằng nhau mà thiệt thế trận là vậy.|bien=29:a7a6,g2a2,f6e6
+31|C|phan|Đáng ra Hắc Tướng nên bình tĩnh đẩy Tốt biên, để khẩu Pháo ở nhà làm chỗ dựa.|bien=29:a7a6,g2a2,f6e6
+31|K|ke|Giang hồ có câu, món ăn dọn sẵn thì phải coi ai là người nấu.|cho=.8
+32|CK|ke|^Tốt đen lộ 7 tiến lên, mở lối cho con Mã còn lại.
+33|CK|ke|^Mã đỏ nhảy lên sông. Một Xe một Mã đứng cạnh nhau, cùng nhìn vào cánh trái của Đen.|vong=b5,c5
+33|C|phan|Phía Đen, cỗ Xe thì đang phải canh Mã, khẩu Pháo thì đã mất. Muốn phản công cũng không biết lấy ai ra.|vong=f6,b6
+34|CK|ke|^Sĩ đen lên giữa, đề phòng trước.
+34|C|phan|Hồng Soái đang hơn thế. Hơn thế không có nghĩa là thắng. Nó chỉ có nghĩa là bạn được quyền chọn. Chọn sai thì quyền ấy trả lại.
+34|C|phan|Việc nên làm lúc này là đẩy Tốt lộ 3, phá hàng rào bên cánh phải, rồi dùng Pháo đánh vào. Một mặt giữ, một mặt phá.|bien=34:g4g5,g8h6,g5g6
+35|CK|ke|Còn trên bàn cờ thật, ^Mã đỏ nhảy sâu thêm một bước, áp sát trận địa Đen.
+35|C|phan|Trông rất hung. Nhưng con Mã vừa bước đi thì nó bỏ trống chỗ đang khóa.|vong=b7
+36|CK|ke|^Mã đen thoát ra ngay. Một nước nhảy, hết bị trói.
+36|C|phan|Sợi dây vừa được tháo. Xe đen cũng rảnh tay theo. Bao nhiêu lợi thế gom góp được từ nước 31, trả lại gần hết.|vong=d7,f6
+36|C|phan|Đánh cờ hơn thế khó ở chỗ đó. Ta hay thích nước đi tiến lên, vì nó cho cảm giác đang thắng.
+36|C|phan|Trong khi nước đáng đi nhất có khi là đẩy một con Tốt ở tận cánh kia.
+37|CK|ke|^Tốt đỏ biên tiến lên, mở rộng đường cho Pháo về sau.
+38|CK|ke|^Xe đen xuống sâu, đuổi Pháo đỏ.|doa=f2-g2
+39|CK|ke|^Pháo lùi tận đáy.
+39|C|phan|Nó đứng đó không hớ hênh đâu. Con Tượng giữa cung canh cho nó.|doa=e3-g1
+40|CK|ke|^Xe đen sang chặn ngay trên đầu Pháo.|vong=g1,g2
+40|C|phan|Nhốt được Pháo, nghe sướng tai. Nhưng cỗ Xe duy nhất của Đen cũng đứng luôn ở đó làm người gác ngục. Lúc này cho Mã nhảy ra sông thì hợp lý hơn.|bien=39:g8f6,b5h5,d7b8
+40|C|phan|Pháo ở đáy nhà mình thì dù sao cũng làm được việc giữ cửa. Xe ở đáy nhà người mà không ăn được gì thì chẳng làm được việc nào.|vong=g1,g2
+40|C|phan|Một Xe canh một Pháo, tính theo giá quân thì người canh lỗ. Cao thủ ít khi chịu để Xe mình làm việc ấy quá lâu.
+41|CK|ke|^Xe đỏ sang ngang, dọa con Mã vừa thoát.|doa=d5-d7
+41|C|phan|Đỏ cũng chưa chớp được thời cơ. Chỗ này lên Sĩ giữ nhà trước thì vững hơn, vì cung đỏ đang hở mà Xe đen lại ở gần.|bien=40:d1e2,e7e6
+42|CK|ke|^Mã đen lui về gần đáy.
+43|CK|cao|^Giờ Tốt đỏ lộ 3 mới tiến! Chính là nước ta nhắc hồi nãy, chậm mất bốn hiệp.
+43|C|phan|Nó đâm đầu vào Tốt đen. Ăn hay không ăn thì cánh cửa cũng sẽ mở.|vong=g5,g6
+44|CK|ke|^Tốt đen ăn.
+45|CK|cao|^Và Pháo đỏ từ đáy bay lên, mượn chính cỗ Xe đen làm ngòi, bắt con Tốt!|doa=g1-g5
+45|C|phan|Đẹp ở chỗ này. Cỗ Xe đen tưởng đang giam Pháo. Hóa ra nó lại là bệ đỡ cho Pháo bay qua. Người gác ngục tự tay mở cửa ngục.
+45|C|phan|Kiểu bắn này là thứ người mới hay quên. Ta cứ lo quân mình chắn đường Pháo của mình, mà không để ý quân mình đang làm ngòi cho Pháo của địch.
+46|CK|ke|^Mã đen nhảy lên sông, nhìn vào cỗ Xe đỏ.|doa=f6-d5
+47|CK|ke|^Xe đỏ né sang lộ 4, quay lại nhìn con Mã.|doa=f5-f6
+47|C|phan|Hai bên vẫn cân. Con Mã đen phải rời chỗ. Nó có mấy lối, và chỉ một lối là tốt.
+47|C|phan|Nhảy sang cánh phải thì nó dọa được khẩu Pháo đỏ, tức là vừa chạy vừa đánh. Nhảy về giữa nhà thì chỉ là chạy.|bien=47:f6h7,d1e2,h7g5
+47|C|ke|Bạn thử chọn giúp Hắc Tướng xem.|cho=1.5
+48|CK|ke|^Mã đen lui về giữa nhà.
+48|C|phan|Hai con Mã đen giờ đứng chéo nhau, che cho nhau thì có, mà không con nào nhìn được sang đất đỏ.|vong=b8,d7
+48|C|phan|Khác nhau một nước Mã thôi. Nhưng chạy vào trong là nhường hẳn cánh phải cho Hồng Soái. Từ đây Đỏ lại có quyền ra đề.
+49|CK|ke|^Sĩ đỏ lên giữa. Lần này ông không quên khép cửa.
+49|C|phan|Nhà yên thì quân ngoài mới dám đi xa. Một nước không dọa ai, mà cho cả Xe lẫn Pháo thêm tự do.|vong=g5
+49|C|phan|Nhật Quang đã bỏ lỡ nước này một lần ở hiệp 21. Lần này ông nhớ. Trong một ván dài, sửa được lỗi của chính mình cũng là một loại sức mạnh.
+50|CK|ke|^Tốt đen giữa tiến lên.
+50|C|phan|Nó nhìn sang cánh phải thì bị Pháo đỏ ngó, nhìn lên trước thì gặp Tốt đỏ. Nhưng đẩy lên là để dành đường, và cũng để giảm bớt áp lực vào Tượng.|vong=e6,g5,c1,e3,c10
+51|CK|cao|^Xe đỏ tiến 2! Đứng ngay hàng Tốt của Đen.
+51|C|phan|Đây là nước quý nhất của Nhật Quang trong cả ván. Nó không ăn ngay, không chiếu.|doa=f7-i7,f7-d7
+51|C|phan|Nhưng từ hàng này, Xe nhìn sang phải thấy con Tốt biên, nhìn sang trái thấy con Mã.|doa=f7-i7,f7-d7
+51|C|phan|Một quân mà làm hai việc thì đối phương không thể chỉ trả lời một câu. Mọi nước khác của Đỏ ở đây đều nhẹ hơn rõ.
+51|C|phan|Hắc Tướng có một cách chịu đựng. Cứ đẩy Tốt giữa đi tiếp, chấp nhận mất Tốt biên, đổi lấy phản công ở trung lộ.|bien=51:e6e5
+51|C|ke|Nghe thì liều. Nhưng khi bị ép, chịu lỗ đúng chỗ là một kỹ năng.|cho=1
+51|C|phan|Vì nếu cứ chạy theo giữ từng con Tốt, Mã và Xe đen sẽ bị kéo giãn ra, và lúc ấy cung Tướng mới là chỗ lãnh đủ.|vong=b8,d7,g2
+52|CK|ke|^Mã đen nhảy lên bờ sông cánh trái. Nó muốn ra trận.
+52|C|phan|Nó rời đúng vị trí đang che chở cho nhà. Trong cung giờ chỉ còn Sĩ Tượng. Hai Mã thì đều dạt về một góc, xa cánh phải nhất.|vong=b6,b8,c1,e3,c10
+52|C|phan|Trên đất đen lúc này có Xe đỏ, Mã đỏ, Pháo đỏ. Ba quân. Người giữ nhà thì vừa bỏ đi một. Đây là chỗ ván cờ nghiêng hẳn.
+53|CK|ke|^Pháo đỏ quét sang lộ 8, đứng thẳng hàng với cả ba con Mã.|vong=b5,b6,b7,b8
+53|C|phan|Bốn quân đứng chồng trên một lộ, đỏ đen xen kẽ. Con Mã đỏ nằm giữa hai con Mã đen.
+53|C|phan|Nhìn như xếp hàng mua vé, mà thật ra ai bước ra trước cũng có chuyện.
+53|C|phan|Pháo muốn bắn thì cần đúng một người đứng giữa. Cho nên chỉ cần một quân trong hàng bước đi, cả hàng đổi nghĩa.
+54|CK|ke|^Xe đen vội rút lên sông, về cứu nhà.
+55|CK|ke|^Xe đỏ ngang qua, chém Tốt biên.
+55|C|phan|Một con Tốt biên không lớn. Cái lớn là chỗ đứng. Từ đây Xe có một đường thẳng lên tới đáy đen, không ai chặn.|doa=i7-i10
+56|CK|ke|^Mã đen phía sau nhảy về giữa. Nó biết mình cần ở đâu rồi, chỉ là muộn.
+56|C|phan|Một con đi ra, một con chạy về, rồi lại chạy ra. Năm nước Mã liền mà chưa nước nào dọa được ai. Đó là dấu hiệu của bên đang mất phương hướng.|vong=d7,b6
+57|CK|ke|^Pháo đỏ trở lại lộ 3, núp sau cỗ Xe đen.|doa=g5-g10
+57|C|phan|Lại là bài cũ. Pháo đỏ lấy quân của người ta làm ngòi. Xe đen đứng đâu thì nòng Pháo hướng theo chỗ ấy.|vong=g5,g6
+58|CK|ke|^Tốt đen giữa qua sông, chạm mặt Tốt đỏ.
+58|C|phan|Đen không còn cách thủ, nên phải phản công. Con Tốt ấy mà chém được Tốt giữa thì cửa nhà đỏ cũng rung.|vong=e4,e5
+58|C|phan|Tới lượt Hồng Soái, và đây là câu hỏi của cả ván cờ. Xe đỏ có thể lao lên đáy, chiếu ngay. Hoặc dừng tay, bắt con Tốt đang gây rối trước.|vong=i10,e5
+58|C|ke|Chiếu thì sướng. Bắt Tốt thì chậm. Bạn đi nước nào?|cho=2
+59|CK|cao|^Xe 1 tiến 3, chiếu Tướng!|doa=i10-e10
+59|C|phan|Cả khán phòng thường thích nước này. Nhưng hãy thử trả lời hộ Đen.
+59|C|phan|Cờ tướng có một thói quen khó bỏ, là thấy chiếu được thì chiếu. Nhưng chiếu xong mà quân mình đứng chỗ kém hơn trước, thì người được lợi lại là đối phương.
+59|C|phan|Xe đen lùi thẳng về đáy, đứng chắn. Hai Xe chạm nhau, Đỏ muốn đổi cũng khó, muốn đi cũng khó. Bao nhiêu sức ép vừa gom được sẽ xẹp xuống.|bien=59:g6g10
+59|C|phan|Nếu Đỏ bắt Tốt trước thì khác. Con đường chiếu vẫn còn nguyên đó, mà Đen hết cả đường phản công.|bien=58:e4e5,e8g10,i7e7
+59|C|phan|Miếng ngon để dành thì không mất, vội gắp thì có khi rơi.|bien=58:e4e5,e8g10,i7e7
+59|C|phan|Cho nên nước chiếu vừa rồi là nước hở. Cửa thoát đang mở cho Hắc Tướng, rộng đúng một ô.|vong=g10 cho=1.5
+60|CK|cao|^Tượng 5 thoái 7! Hắc Tướng lấy Tượng ra che, chứ không lấy Xe.
+60|C|phan|Cũng là ô ấy. Cũng là che. Chỉ khác người đứng vào.|cho=1
+60|C|phan|Tượng đứng ở đáy, Xe đen ở trên, Pháo đỏ ở dưới. Ba quân thẳng một hàng. Bạn thấy chưa?|doa=g5-g10 vong=g6,g10
+61|CK|cao|^Pháo đỏ bay qua đầu Xe, chém luôn Tượng!|ten=Mượn_Vai_Người_Mà_Nhảy
+61|C|phan|Lần thứ ba trong ván, Pháo đỏ bắn qua đầu cỗ Xe ấy, hoặc dọa bắn qua nó. Hắc Tướng có một cỗ Xe, mà nó cứ đứng làm ngòi cho người.
+61|C|phan|Chọn đúng ô nhưng chọn sai quân. Ở trình độ này, ranh giới giữa còn cờ và hết cờ mỏng tới mức ấy.
+62|CK|ke|^Tốt đen chém Tốt giữa. Đòn phản công cuối cùng, chậm mất một nhịp.
+63|CK|cao|^Pháo đỏ rút về, mở đường cho Xe. Lại chiếu!|doa=i10-e10
+63|C|phan|Pháo vừa bước đi thì Xe phía sau lên tiếng. Một nước mà hai quân cùng làm việc.
+64|CK|ke|^Sĩ đen lùi về che.
+65|CK|cao|^Tới lượt con Mã đỏ nhập cuộc. Nhảy một bước, chiếu!|doa=d8-e10
+65|C|phan|Con Mã nhảy sâu từ nước 35, bị chê là vội, nằm im ba mươi nước.|vong=d8
+65|C|phan|Giờ nó mới có ích. Quân đứng xa không phải quân vô dụng, chỉ là đợi đúng lúc.|vong=d8
+66|CK|ke|^Tướng đen phải rời ngai, bước lên.
+67|CK|cao|^Mã đỏ nhảy vòng ra sau, chiếu nữa!|doa=f7-e9
+67|C|phan|Pháo ở trên, Mã ở dưới, Xe dưới đáy. Ba hướng khác nhau cùng chĩa vào một người.|vong=g8,f7,i10
+67|C|phan|Cung Tướng đen còn đủ hai Sĩ, mà một người thì đã bị kéo lên che đáy, không về đỡ được nữa.|vong=f10
+68|CK|ke|^Mã đen nhảy vào chèn chân con Mã đỏ. Một nước đỡ rất khéo.|vong=f8
+68|C|phan|Ở cờ tướng, Mã bị người khác đứng sát trước mặt thì không nhảy qua được. Hắc Tướng tận dụng đúng luật ấy. Nhưng đỡ được Mã thì còn Xe.
+69|CK|cao|^Xe đỏ lùi một bước. Chiếu!|doa=i9-e9 ten=Ba_Mũi_Giáp_Công cho=1
+69|C|phan|Tới đây Đen buông cờ, sau 35 hiệp. Nguyễn Minh Nhật Quang thắng.
+69|C|phan|Đếm lại quân mới thấy lạ. Cả ván chỉ chênh nhau một Tượng và một hai con Tốt. Không ai mất trắng quân nào. Thắng thua nằm trọn ở chỗ đứng.
+69|C|phan|Điều thứ nhất nên nhớ là nước 30. Đổi quân ngang giá chưa chắc đã ngang thế. Trước khi đổi, hãy nhìn xem quân ăn lại của họ sẽ đứng ở đâu.
+69|C|phan|Điều thứ hai là nước 59. Nước chiếu không phải lúc nào cũng là nước mạnh. Nó chỉ mạnh khi đối phương không có câu trả lời.
+69|C|phan|Và điều thứ ba thuộc về nước 60. Khi bị chiếu, đừng chỉ hỏi che ở đâu. Hãy hỏi thêm, lấy ai ra che.
+69|K|ke|Hồng Soái chiếu sớm mà không bị phạt, ấy là nhờ may. Nếu bạn cầm Đỏ ở hiệp 30, bạn có nhịn được nước chiếu ấy không?

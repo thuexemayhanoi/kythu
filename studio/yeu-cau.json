@@ -1,13 +1,14 @@
 {
- "ten": "Sáu video nghiệm thu V1, lượt chốt 2",
- "may": 3,
- "chung": {"kieu": "shorts-50-59", "muc": "deep"},
+ "ten": "Phim dài HD029",
+ "may": 6,
+ "chung": {
+  "kieu": "dai-12-40",
+  "kho": "ngang",
+  "muc": "deep"
+ },
  "video": [
-  {"van": "AMS1889_LASBAU", "kho": "ngang"},
-  {"van": "AMS1889_LASBAU", "kho": "doc"},
-  {"van": "TH02", "kho": "ngang"},
-  {"van": "TH02", "kho": "doc"},
-  {"van": "UP504", "kho": "ngang"},
-  {"van": "UP504", "kho": "doc"}
+  {
+   "van": "HD029"
+  }
  ]
 }
