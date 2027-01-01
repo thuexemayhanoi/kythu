@@ -107,6 +107,17 @@ def ho_so(ma):
     return "\n".join(ra)
 
 
+def cat_seo(ra):
+    """Cất bộ SEO của một video đã dựng vào kho: kenh/seo/<mã>/ gồm phụ đề SRT, ảnh bìa JPG, JSON. Chỉ nhận bộ đã soát đủ. Video không bao giờ vào đây."""
+    import shutil
+
+    from . import seo
+    ra = Path(ra)
+    if loi := seo.kiem_bo(ra): raise LoiStudio("bộ SEO", "; ".join(loi[:3]))
+    dai = (ra / "ban-dang.mp4").exists(); ma = ra.name.split("_")[0]; o = K / "seo" / ma; o.mkdir(parents=True, exist_ok=True); srt, jpg, js = ("ban-dang.srt", "thumbnail.jpg", "ban-dang-seo.json") if dai else ("subtitle.srt", "thumbnail.jpg", "seo.json")
+    shutil.copy(ra / srt, o / "phu-de.srt"); shutil.copy(ra / jpg, o / "anh-bia.jpg"); d = json.loads((ra / js).read_text("utf-8")); d["tep"] = {"phu_de": "phu-de.srt", "anh_bia": "anh-bia.jpg"}; (o / "seo.json").write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", "utf-8"); return o
+
+
 def kiem():
     """Soát cả bảng bằng luật cờ và quy tắc của kênh. Trả danh sách lỗi, rỗng là sạch."""
     from .loi_binh import qa
