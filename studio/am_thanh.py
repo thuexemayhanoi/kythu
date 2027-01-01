@@ -173,7 +173,7 @@ def tron(tl, ra, manh_nhac=0, nhac_hat=None):
 
 def chuan_am(tho, ket):
     """Đưa một bản trộn thô về -14 LUFS, đỉnh thật dưới trần. Xong thì xóa bản thô, trả số đo."""
-    dich, dinh = AT["chuan"]["lufs"], AT["chuan"]["dinh_that_dbtp"] - .6; g = dich - do_am(tho)["lufs"]
+    dich, dinh = AT["chuan"]["lufs"], AT["chuan"]["dinh_that_dbtp"] - 1.0; g = dich - do_am(tho)["lufs"]
     for _ in range(4):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tho), "-af", f"volume={g:.3f}dB,aresample=192000,alimiter=limit={db(dinh):.4f}:attack=4:release=80:level=false,aresample={SR}", "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s16le", str(ket)], check=True); d = do_am(ket)
         if abs(d["lufs"] - dich) <= .3: break
