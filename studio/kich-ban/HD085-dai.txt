@@ -42,7 +42,7 @@
 17|C|phan|Hai quân dựa lưng nhau giữa nhà địch. Nước hay.|vong=b6,b7,b1 cho=1.0
 18|CK|ke|^Tốt mép đen lên, húc nó.
 19|CK|ke|^Xe đỏ phải giờ mới ra.
-19|C|phan|Cây búa lớn. Nó ra lộ 2, nhìn thẳng lên tận cỗ Pháo, tận con Mã của nhà người. Giờ thì đồ nghề đủ rồi.|vong=h1,c3,g8,g3 doa=h1-h10 cho=1.0
+19|C|phan|Cây búa lớn. Nó ra lộ 2, nhìn thẳng lên cỗ Xe đen đang đứng bên kia sông. Giờ thì đồ nghề đủ rồi.|vong=h1,h6 doa=h1-h6 cho=1.0
 20|CK|ke|^Xe đen sang lộ 6, chỉ thẳng xuống Pháo cạnh cung.|doa=f6-f3
 20|C|ke|Khẩu Pháo đỏ cạnh cung đang bị ngắm. Bạn cầm Đỏ. Bạn chạy nó, đỡ nó, hay mặc nó?|vong=f6,f3 cho=3
 21|CK|cao|^Pháo đỏ trong nhà Đen quét ngang, ăn Tốt lộ 7!|ten=Bỏ_Một_Lấy_Ba cho=1.2
