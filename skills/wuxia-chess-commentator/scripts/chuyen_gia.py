@@ -87,7 +87,7 @@ def nhan_dinh(x, mon, ten, hat=0, loai=None):
     if w is not None:
         u = 0 if w >= .5 else 1; d |= {"U": ten[u], "V": ten[1 - u]}; lys = ly_do(x["the"], mon, u) if x.get("the") else []; d["ly"] = lys[0] if lys else None
     het = x.get("het_trong_sau"); d["k"] = (abs(het) + 1) // 2 if het else None
-    nhom = [loai] if loai else (["sat"] if het else []) + ({"sai": ["sai-nang" if x.get("p0") is not None and x["p0"] - x["p1"] >= .3 else "sai"]}.get("sai" if "sai" in x["nhan"] else "", [])) + (["dieu"] if x.get("dieu_thu") else ["hay"] if "hay" in x["nhan"] else []) + (["thi"] if "thi" in x["nhan"] else []) + ([muc(w)] if w is not None else [])
+    nhom = [loai] if loai else ["het"] if x.get("het") else (["sat"] if het else []) + ({"sai": ["sai-nang" if x.get("p0") is not None and x["p0"] - x["p1"] >= .3 else "sai"]}.get("sai" if "sai" in x["nhan"] else "", [])) + (["dieu"] if x.get("dieu_thu") else ["hay"] if "hay" in x["nhan"] else []) + (["thi"] if "thi" in x["nhan"] else []) + ([muc(w)] if w is not None else [])
     for g in nhom:
         ds = [c for c in K[g] if all(d.get(k) for k in re.findall(r"\{(\w+)\}", c))]; r.shuffle(ds); ds.sort(key=lambda c: "{ly}" not in c); ra += [c.format(**d) for c in ds]
     return [c[0].upper() + c[1:] for c in ra]

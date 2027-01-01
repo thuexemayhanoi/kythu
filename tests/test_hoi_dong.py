@@ -115,6 +115,15 @@ class CongNhacMay(unittest.TestCase):
         tl = json.loads((ra / "timeline.json").read_text("utf-8")); n = len(tl["cau"])
         for c in tl["cau"][:3]: c["cau"] = "Máy chấm Đỏ hơn."
         (ra / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False), "utf-8"); T.giong_khop.ghi_srt(tl["cau"], ra / "subtitle.srt"); s.assertGreater(n, 3); s.assertIn("nhắc máy", " ".join(seo.kiem_bo(ra)))
+    def test_qa_cuoi_bat_loi_cai_vao(s):
+        """Phép đo trong kiem.py: cài câu nhắc máy vào phụ đề, hạ điểm bình luận, thì phải giữ video lại."""
+        t = lambda n: "".join(f"{i}\n00:00:{i:02},000 --> 00:00:{i:02},900\nMáy chấm Đỏ hơn.\n\n" for i in range(1, n + 1)) + "50\n00:00:50,000 --> 00:00:51,000\nXe đỏ giữ lộ.\n"
+        for kieu, n, dat in (("shorts-50-59", 1, True), ("shorts-50-59", 2, False), ("dai-12-40", 3, True), ("dai-12-40", 4, False)): s.assertEqual(kiem.cong_loi(t(n), kieu, {})[0][0]["dat"], dat, (kieu, n))
+        for d, dat in ((9.0, True), (8.9, False)): s.assertEqual(kiem.cong_loi(t(0), "shorts-50-59", {"binh_luan": d})[1][0]["dat"], dat)
+    def test_cau_thay_khong_lap_ve(s):
+        v = T.mau("UP504"); p = phan_tich.phan_tich(v, "preview")
+        if p["nuoc"][0].get("wr1") is None: s.skipTest("chưa cài engine cờ úp")
+        n = len(v.nuoc); ds = [{"id": f"C{i}", "van": 0, "luot": n, "loai": "C", "vai": "phan", "loi": c, "cau": c, "lenh": []} for i, c in enumerate(s.PHAM[:2])]; loi_binh.cong_nhac_may(ds, [v], [p], "shorts"); s.assertNotEqual(ds[0]["cau"], ds[1]["cau"]); s.assertTrue(all("tử địa" not in c["cau"] for c in ds), "ván đã chiếu bí thì không nói sắp thua")
     def test_lat_quan_up_khong_bi_tinh(s): s.assertIsNone(nhac_may.soi("Cửa lật ra Xe chỉ có 14 phần trăm.")); s.assertIsNotNone(nhac_may.soi("Cửa thắng chỉ có 14 phần trăm."))
     def test_tu_soan_khong_doc_so(s):
         """Các kiểu lời tự soạn (giải đố, phân tích thế, tuyển tập) không còn câu nào đọc phần trăm hay nhắc máy quá mức."""

@@ -104,13 +104,13 @@ def cong_nhac_may(ds, vans, pts, kieu):
     Câu viết lại không trùng câu đã có trong bài. Trả phiếu kiểm kèm câu cũ, câu mới. Phân tích bằng engine bên trong không bị giới hạn."""
     truoc = nhac_may.cong([c["cau"] for c in ds], kieu); doi = []
     if not truoc["dat"]:
-        co = {c["cau"] for c in ds}
+        co = {c["cau"] for c in ds}; ve = lambda s: {m.strip(" .!?").casefold() for m in re.split(r"[,.!?]", s) if len(m.split()) >= 4}; da_noi = set().union(*map(ve, co))
         for i, c in enumerate(ds):
             if not nhac_may.soi(c["cau"]): continue
-            moi = nhac_may.viet_lai(c["loi"], [x for x in du_phong(c, vans, pts) if x not in co])
+            moi = nhac_may.viet_lai(c["loi"], sorted((x for x in du_phong(c, vans, pts) if x not in co), key=lambda x: bool(ve(x) & da_noi)))          # câu có vế chưa nói ở đâu được chọn trước
             if not moi: continue
             if "^" in c["loi"] and "^" not in moi: moi = "^" + moi          # giữ mốc quân xuất phát
-            doi.append({"id": c["id"], "luot": c["luot"], "cu": c["cau"], "moi": moi.replace("^", "")}); c["loi"], c["cau"] = moi, moi.replace("^", ""); co.add(c["cau"])
+            doi.append({"id": c["id"], "luot": c["luot"], "cu": c["cau"], "moi": moi.replace("^", "")}); c["loi"], c["cau"] = moi, moi.replace("^", ""); co.add(c["cau"]); da_noi |= ve(c["cau"])
             if c["loai"] == "K": c["loai"] = "C"
     r = nhac_may.cong([c["cau"] for c in ds], kieu) | {"truoc_khi_sua": truoc["so_doan"], "viet_lai": doi}
     if not r["dat"]: raise LoiStudio("cổng nhắc máy", f"còn {r['so_doan']} câu nhắc máy, mức cho phép {r['gioi_han']}: " + "; ".join(d["cau"] for d in r["doan"][:3]))

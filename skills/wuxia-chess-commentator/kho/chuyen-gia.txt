@@ -55,3 +55,7 @@ bien|Câu trả lời nằm ở chuỗi {bien}.
 sat|Đi chính xác thì chỉ {k} nước nữa là {V} hết đường.
 sat|{V} đã vào tử địa. {k} nước nữa thôi, nếu {U} không run tay.
 sat|Cái lưới đã giăng đủ mắt, còn {k} nước để kéo lên.
+het|Hết cờ. {V} không còn nước nào để gỡ.
+het|Mọi lối của {V} đều đã khép.
+het|{U} đóng cửa đúng lúc, {V} đành buông gươm.
+het|Nhìn lại mới thấy, cái lưới này {U} đã giăng từ mấy nước trước.

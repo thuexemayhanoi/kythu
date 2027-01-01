@@ -52,6 +52,15 @@ class DocBan:
     def ban(s, img): return {(c, h): k for c in range(s.bc.cot) for h in range(s.bc.hang) if (k := s.o(img, (c, h))[0])}
 
 
+def cong_loi(srt, kieu, diem):
+    """Hai cổng của lời bình, đo trên phụ đề cuối: số câu nhắc máy và điểm bình luận chung. Trả [(mục kiểm, lời báo khi hỏng)]."""
+    from .san_xuat import KIEU, _loai
+    nm = nhac_may.cong(nhac_may.cau_tu_srt(srt), _loai(KIEU[kieu])); m = lambda ten, dat, so: {"muc": "loi_binh", "kiem": ten, "dat": dat, "diem": 0, "toi_da": 0, "so_do": so}
+    ra = [(m("Phụ đề cuối không nhắc máy quá mức", nm["dat"], f"{nm['so_doan']} câu, mức cho phép {nm['gioi_han']}"), f"Nhắc máy {nm['so_doan']} câu, mức cho phép {nm['gioi_han']}: {[d['cau'] for d in nm['doan'][:2]]}")]
+    if "binh_luan" in diem: ra.append((m("Điểm bình luận chung từ 9", diem["binh_luan"] >= 9, f"{diem['binh_luan']}/10"), f"Bình luận {diem['binh_luan']}/10, chủ kênh đòi từ 9"))
+    return ra
+
+
 def _nghi(tl, vans, bcs):
     """Các thời điểm bàn đứng yên trong ván thật, kèm thế phải thấy."""
     ra = []; tranh = [(e["t0"] - .05, e["t1"] + .05) for e in tl["hieu_ung"] if e["ten"] in ("ket-tran", "bui-muc", "vet-chem", "nguoi-toi", "cot-sang") or e["ten"][:4] == "don-"]
@@ -102,9 +111,7 @@ def kiem(ra, tl, vans, pts, dd, ds, diem, yc):
     else:
         for k, d, ten in (("chuyen_mon", 4, "Đúng chuyên môn, không bịa nước"), ("ke_chuyen", 3, "Kể chuyện"), ("kich_tinh", 3, "Kịch tính bám diễn biến")): x = round(d * diem[k] / 10, 2); D["loi_binh"] += x; C.append({"muc": "loi_binh", "kiem": ten, "dat": diem[k] >= 8, "diem": x, "toi_da": d, "so_do": f"{diem[k]}/10, thước máy của skill"})
         dung_lai(diem["chuyen_mon"] >= 8, f"Lời bình trái thế cờ: {[l['ly_do'] for l in diem['loi'] if l['tru'] >= 2][:2]}")
-    from .san_xuat import KIEU, _loai
-    nm = nhac_may.cong(nhac_may.cau_tu_srt((ra / "subtitle.srt").read_text("utf-8")), _loai(KIEU[yc["kieu"]])); C.append({"muc": "loi_binh", "kiem": "Phụ đề cuối không nhắc máy quá mức", "dat": nm["dat"], "diem": 0, "toi_da": 0, "so_do": f"{nm['so_doan']} câu, mức cho phép {nm['gioi_han']}"}); dung_lai(nm["dat"], f"Nhắc máy {nm['so_doan']} câu, mức cho phép {nm['gioi_han']}: {[d['cau'] for d in nm['doan'][:2]]}")
-    if "binh_luan" in diem: C.append({"muc": "loi_binh", "kiem": "Điểm bình luận chung từ 9", "dat": diem["binh_luan"] >= 9, "diem": 0, "toi_da": 0, "so_do": f"{diem['binh_luan']}/10"}); dung_lai(diem["binh_luan"] >= 9, f"Bình luận {diem['binh_luan']}/10, chủ kênh đòi từ 9")
+    for m, l in cong_loi((ra / "subtitle.srt").read_text("utf-8"), yc["kieu"], diem): C.append(m); dung_lai(m["dat"], l)
     dung_lai(not diem.get("vo_nghia"), f"Lời bình ghép hỏng: {(diem.get('vo_nghia') or [])[:2]}")
     lo_loi = diem.get("lo_quan_up", []) + _noi_som(tl, vans); dung_lai(not lo_loi, f"Lời bình lộ quân úp: {lo_loi[:2]}"); C.append({"muc": "loi_binh", "kiem": "Không nói trước quân lật ra, không gọi tên quân bắt lúc còn úp", "dat": not lo_loi, "diem": 0, "toi_da": 0, "so_do": ""}); ro = _ro_du_lieu(ra, vans); dung_lai(not ro, f"Tệp đầu ra lộ danh tính quân úp: {ro}")
 
