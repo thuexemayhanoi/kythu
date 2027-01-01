@@ -265,7 +265,8 @@ class GiongVaYeuCau(unittest.TestCase):
         with mock.patch.object(kiem, "DUYET", d), mock.patch.object(san_xuat, "dau_vao", lambda y: "A"):
             dat("PASS"); s.assertTrue(xong()); dat("PASS", dau_vao="kịch bản cũ"); s.assertFalse(xong()); dat("CHỜ DUYỆT HÌNH"); s.assertTrue(xong()); dat("CHỜ DUYỆT HÌNH", van_tay="mã vẽ cũ"); s.assertFalse(xong()); dat("CHỜ DUYỆT HÌNH")
             studio.ghi(d / "x.json", {"van_tay": "khac"}); s.assertTrue(xong()); studio.ghi(d / "x.json", {"van_tay": vt}); s.assertFalse(xong()); dat("HOLD"); s.assertFalse(xong())
-    def test_yeu_cau_mau_la_sau_video(s): s.assertEqual(len(loat.yeu_cau(GOC / "studio/yeu-cau.json", TAM / "yc.json")), 6)
+    def test_yeu_cau_mau_la_sau_video(s): s.assertEqual(len(loat.yeu_cau(GOC / "tests/mau/yeu-cau.json", TAM / "yc.json")), 6)
+    def test_yeu_cau_dang_cho_hop_le(s): d = json.loads((GOC / "studio/yeu-cau.json").read_text("utf-8")); s.assertGreaterEqual(len(loat.yeu_cau(GOC / "studio/yeu-cau.json", TAM / "yc2.json")), len(d["video"]))
 
 
 class Kenh(unittest.TestCase):
