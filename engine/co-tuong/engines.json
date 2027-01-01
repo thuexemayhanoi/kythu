@@ -1,0 +1,185 @@
+{
+ "ghi_chu": "Engine cờ tướng. cai.py đọc file này: lấy đúng commit, dựng, kiểm chữ ký. {k} là .cache/engine/co-tuong, {c} là .cache/engine, {j} là số luồng dựng. Bản chạy và mạng không đưa vào Git. hang: hàng dưới cùng engine gọi là 0 hay 1. hoi_dong: các engine cùng phân tích mỗi ván, engine đứng đầu là chủ lực. thuong_mai: căn cứ được dùng cho kênh kiếm tiền. Chọn ai vào hội đồng theo ky-pho/co-tuong-giai/bang-elo.json, không theo lời giới thiệu.",
+ "hoi_dong": ["fairy", "duffish", "pikahce"],
+ "engine": {
+  "fairy": {
+   "ten": "Fairy-Stockfish",
+   "tac_gia": "Fabian Fichter và cộng sự",
+   "nguon": "https://github.com/fairy-stockfish/Fairy-Stockfish",
+   "commit": "4779441312a5ddfbee5e340ce46a6b95d23cd421",
+   "giay_phep": "GPL-3.0",
+   "giay_phep_mang": "CC0-1.0",
+   "mang": "xiangqi-c07e94a5c7cb.nnue",
+   "thuong_mai": "Mã GPL-3.0 cho chạy vào mọi việc. Mạng CC0: official-pikafish/Networks ghi rõ mạng cờ tướng của Fairy-Stockfish không bị điều khoản cấm thương mại của mạng Pikafish ràng buộc.",
+   "danh_gia": "NNUE",
+   "giao_thuc": "uci",
+   "hang": 1,
+   "cai_bang": "bash engine/cai.sh co-tuong",
+   "lenh": [
+    "{c}/fairy"
+   ],
+   "tuy_chon": {
+    "UCI_Variant": "xiangqi",
+    "EvalFile": "{c}/xiangqi-c07e94a5c7cb.nnue",
+    "Use NNUE": "true",
+    "UCI_ShowWDL": "true"
+   },
+   "vai_tro": "chủ lực"
+  },
+  "pikahce": {
+   "ten": "Pikafish-HCE",
+   "tac_gia": "skystarspython, trên nền Pikafish",
+   "nguon": "https://github.com/skystarspython/Pikafish-HCE",
+   "commit": "088b062a4e049583e055c3c13d05124b07a6ef13",
+   "giay_phep": "GPL-3.0",
+   "giay_phep_mang": "Không dùng mạng",
+   "mang": "",
+   "thuong_mai": "Bản này chấm thế bằng công thức viết tay, không kèm và không nạp tệp pikafish.nnue, nên điều khoản cấm thương mại của mạng Pikafish không áp vào. cai.py còn kiểm trong thư mục dựng không có tệp .nnue nào.",
+   "danh_gia": "Cổ điển",
+   "giao_thuc": "uci",
+   "hang": 0,
+   "dung": [
+    "make -C src -j{j} all ARCH=x86-64-bmi2 COMP=gcc"
+   ],
+   "cam_tep": "*.nnue",
+   "kiem": {
+    "lenh": "bench 16 1 10 default depth",
+    "cho": "Nodes searched  : 343128"
+   },
+   "lenh": [
+    "{k}/pikahce/src/pikafish"
+   ],
+   "tuy_chon": {},
+   "vai_tro": "phản biện thứ hai, chấm thế độc lập với mạng"
+  },
+  "duffish": {
+   "ten": "Duffish",
+   "tac_gia": "lxsgx23, trên nền Fairy-Stockfish",
+   "nguon": "https://github.com/lxsgx23/Duffish",
+   "commit": "abb3d9a0c15c9f52a0d1524427ac5d6e65704ac3",
+   "giay_phep": "GPL-3.0",
+   "giay_phep_mang": "CC0-1.0 (thay mạng riêng của Duffish)",
+   "mang": "xiangqi-c07e94a5c7cb.nnue",
+   "thuong_mai": "Mã GPL-3.0. Mạng riêng xiangqi-agg20260512.nnue không ghi giấy phép nên KHÔNG tải; chạy bằng mạng CC0 của Fairy-Stockfish.",
+   "danh_gia": "NNUE, lối đánh công",
+   "giao_thuc": "uci",
+   "hang": 0,
+   "can_cai": "fairy",
+   "dung": [
+    "make -C src -j{j} build ARCH=x86-64-bmi2 COMP=gcc largeboards=yes nnue=no load_net= EXE=duffish"
+   ],
+   "lenh": [
+    "{k}/duffish/src/duffish"
+   ],
+   "tuy_chon": {
+    "UCI_Variant": "xiangqi",
+    "EvalFile": "{c}/xiangqi-c07e94a5c7cb.nnue",
+    "Use NNUE": "true",
+    "UCI_ShowWDL": "true"
+   },
+   "vai_tro": "phản biện thứ nhất, hay tìm đòn thí quân"
+  },
+  "eleeye": {
+   "ten": "ElephantEye",
+   "tac_gia": "Hoàng Thần và nhóm xqbase",
+   "nguon": "https://github.com/xqbase/eleeye",
+   "commit": "61c2f8b45c1acf8ec99326746ca0f8ab9bc8305f",
+   "giay_phep": "LGPL-2.1",
+   "giay_phep_mang": "Không dùng mạng",
+   "mang": "",
+   "thuong_mai": "LGPL-2.1 cho chạy vào mọi việc. Không nạp sách khai cuộc BOOK.DAT vì kho không ghi nguồn dữ liệu của sách.",
+   "danh_gia": "Cổ điển",
+   "giao_thuc": "ucci",
+   "hang": 0,
+   "dung": [
+    "cd eleeye && g++ -O3 -DNDEBUG -fpermissive -w -pthread -o ../eleeye-bin ../base/pipe.cpp ucci.cpp pregen.cpp position.cpp genmoves.cpp hash.cpp book.cpp movesort.cpp preeval.cpp evaluate.cpp search.cpp eleeye.cpp"
+   ],
+   "lenh": [
+    "{k}/eleeye/eleeye-bin"
+   ],
+   "tuy_chon": {
+    "usebook": "false"
+   },
+   "vai_tro": "luyện đấu, đối chiếu dự phòng"
+  },
+  "wukong": {
+   "ten": "Wukong Xiangqi",
+   "tac_gia": "Maksim Korzh",
+   "nguon": "https://github.com/maksimKorzh/wukong-xiangqi",
+   "commit": "9ef8db735e78ec640a64d50240698087b44c5294",
+   "giay_phep": "MIT",
+   "giay_phep_mang": "Không dùng mạng",
+   "mang": "",
+   "thuong_mai": "MIT. Không dùng ảnh quân, sách khai cuộc và cơ sở ván kèm theo kho.",
+   "danh_gia": "Cổ điển",
+   "giao_thuc": "uci",
+   "hang": 0,
+   "chi_ms": true,
+   "dung": [
+    "node --check src/engine/uci.js"
+   ],
+   "lenh": [
+    "node",
+    "{k}/wukong/src/engine/uci.js"
+   ],
+   "tuy_chon": {},
+   "vai_tro": "luyện đấu"
+  },
+  "godogpaw": {
+   "ten": "godogpaw",
+   "tac_gia": "Mingang He",
+   "nguon": "https://github.com/hmgle/godogpaw",
+   "commit": "b135b58d1b45c2dc090bbc346a27cfbc6e08b2dd",
+   "giay_phep": "MIT",
+   "giay_phep_mang": "Không dùng mạng",
+   "mang": "",
+   "thuong_mai": "MIT.",
+   "danh_gia": "Cổ điển",
+   "giao_thuc": "ucci",
+   "hang": 0,
+   "chi_ms": true,
+   "dung": [
+    "go build -o godogpaw-bin ."
+   ],
+   "lenh": [
+    "{k}/godogpaw/godogpaw-bin"
+   ],
+   "tuy_chon": {},
+   "vai_tro": "luyện đấu"
+  }
+ },
+ "loai": {
+  "Pikafish": {
+   "nguon": "https://github.com/official-pikafish/Pikafish",
+   "ly_do": "Mã GPL-3.0 nhưng engine chỉ chạy được với mạng pikafish.nnue, mà giấy phép mạng ghi 'No commercial use without permission'. Kênh kiếm tiền là thương mại. Muốn dùng phải xin phép nhóm Pikafish."
+  },
+  "ElephantArt": {
+   "nguon": "https://github.com/CGLemon/ElephantArt",
+   "ly_do": "Mã GPL-3.0 nhưng kho không phát hành trọng số nào, người dùng phải tự huấn luyện. Không có trọng số thì engine đi gần như ngẫu nhiên."
+  },
+  "Chess98": {
+   "nguon": "https://github.com/StarlightChessOrg/Chess98",
+   "ly_do": "Mã GPL-3.0, dựng được, nhưng bản 286dbfc ở thế khai cuộc chọn Pháo đổi Mã (b2b9) và chấm 0 điểm ở mọi độ sâu. Chưa đủ tin để chấm ván."
+  },
+  "XiangMind": {
+   "nguon": "https://github.com/zeddiewannabexrdev/XiangMind",
+   "ly_do": "Mã GPL-3.0 nhưng cần C++26 và thư viện đồ họa, chỉ kèm bản Windows; mạng đi kèm không ghi huấn luyện từ dữ liệu nào."
+  },
+  "CCStockfish": {
+   "nguon": "https://github.com/leedavid/CCStockFish",
+   "ly_do": "Mạng lấy từ Pikafish, dính điều khoản cấm thương mại."
+  },
+  "orange-xiangqi": {
+   "nguon": "https://github.com/danieltan1517/orange-xiangqi",
+   "ly_do": "Kho không có giấy phép, mặc định là giữ toàn quyền."
+  },
+  "hsuper, hsuperchange, nanomini": {
+   "nguon": "https://github.com/huangyitang123",
+   "ly_do": "Không có giấy phép."
+  },
+  "starfish": {
+   "nguon": "https://github.com/xwen99/starfish",
+   "ly_do": "LGPL-2.1 nhưng viết cho MSVC trên Windows, chép sách khai cuộc BOOK.DAT, và cùng họ ElephantEye nên không thêm ý kiến độc lập."
+  }
+ }
+}

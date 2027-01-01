@@ -6,14 +6,14 @@
 @seo_tieu_de: Một con Tốt đổi một cỗ Xe: Trềnh A Sáng ở giải châu Á 2002
 70|K|cao|Con Tốt này sắp đổi lấy một cỗ Xe!|vong=c5
 70|C|phan|Giải châu Á 2002. Trềnh A Sáng cầm Đen, thiếu một Mã mà thế vẫn ngang.
-71|CK|cao|^Hồng Soái thúc Mã xuống tận đáy! Cửa thắng từ 50 rơi xuống 11.
+71|CK|cao|^Hồng Soái thúc Mã xuống tận đáy! Đang ngang ngửa mà thành kẻ bị dồn.
 71|K|ke|Mã đi xa quá. Sau lưng nó, Xe Pháo đen đã áp sát cửa nhà.|vong=a1,b1
 72|CK|ke|^Hắc Tướng chỉ nhích Tốt một bước. Không tiếng động.
 73|CK|ke|^Xe đỏ rút về giữ sông. Chậm mất một nhịp!
 74|CK|cao|^Xe đen rời đáy, Pháo sau lưng mới nổ! Chiếu Soái!|ten=Tiếng_Tới_Sau_Quyền doa=a1-e1
 75|CK|ke|^Sĩ đỏ né khỏi đường đạn. Pháo mất ngòi.|vong=a1
 76|CK|cao|^Tốt lại tiến một bước, chạm mặt cỗ Xe đỏ!|ten=Bánh_Nguội_Trong_Tay_Áo vong=d3
-76|C|phan|Bắt Tốt thì mất Xe. Chạy Xe thì Xe Pháo lại chiếu. Máy tính năm đường, cả năm đều thua.|vong=a1,b3
+76|C|phan|Bắt Tốt thì mất Xe. Chạy Xe thì Xe Pháo lại chiếu. Đường nào cũng cụt.|vong=a1,b3
 77|CK|ke|^Hồng Soái đành lấy Xe chém Tốt.
 78|CK|cao|^Và Xe đen chém Xe! Một Tốt, một cỗ Xe!
 112|C|phan|Hiệp 56, ^nước cuối lại là Tốt chiếu Soái. Đen thắng.

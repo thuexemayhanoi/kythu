@@ -302,8 +302,9 @@ def cua_thang(r, thang):
     return 1 / (1 + math.exp(-r["diem"] / thang))
 
 
-def phan_tich(v, may=None, nut=200000, mang=None):
-    b, n, e = ban_dau(v), [], mo_may(may, v["mon"], mang); tu_ghi = [x.get("p") for x in v["goc"].get("nuoc", [])] if v["mon"] == "co-up" else v["diem"] or []
+def phan_tich(v, may=None, nut=200000, mang=None, e=None):
+    """e: engine đã mở sẵn, hoặc vật có .nghi(), .dem, .thang như hội đồng engine cờ tướng của kythu. Bỏ trống thì mở theo may."""
+    cho_muon = e is not None; b, n, e = ban_dau(v), [], e or mo_may(may, v["mon"], mang); tu_ghi = [x.get("p") for x in v["goc"].get("nuoc", [])] if v["mon"] == "co-up" else v["diem"] or []
 
     def cham(i):
         if b.ket_qua and not (getattr(b.v if hasattr(b, "v") else b, "duoc_xin_hoa", False) and i < len(v["nuoc"])): return {"wr": {"1-0": 1.0, "0-1": 0.0}.get(b.ket_qua[0], .5)}
@@ -322,7 +323,7 @@ def phan_tich(v, may=None, nut=200000, mang=None):
             if chieu: x |= {k: y for k, y in b.sat_tuong(m).items() if y}
             n.append({k: y for k, y in x.items() if y is not None}); truoc = sau
     finally:
-        if e: e.dong()
+        if e and not cho_muon: e.dong()          # engine người gọi đưa vào thì người gọi tự đóng
     if getattr(getattr(b, "v", None), "duoc_xin_hoa", False) and v["kq"] in ("1-0", "0-1"): b.v.ket_qua = None                          # được xin hòa mà không xin: kết quả thật theo kỳ phổ
     kq, ly = b.ket_qua or (v["kq"], v["ly"]); ly = {"luật kết thúc ngay": "đếm quân" if v["mon"] == "othello" else None, "lặp thế hoặc quá số lượt": "lặp thế"}.get(ly, ly)
     if b.ket_qua and v["kq"] not in ("*", kq): raise SaiLuat(f"kỳ phổ ghi {v['kq']} nhưng thế cuối là {kq}")

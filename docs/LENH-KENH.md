@@ -9,7 +9,8 @@ Cách nói với agent, và lệnh tương ứng. Chủ kênh chỉ cần cột 
 | "Kênh tới đâu rồi" | `python3 -m studio kenh` | Bảng tình trạng ba môn, sáu clip nên làm tiếp |
 | "Còn clip nào làm được" | `python3 -m studio kenh tiep 10 --mon co-up` | Danh sách xếp sẵn, xen kẽ ba môn |
 | "Xem KV007" | `python3 -m studio kenh xem KV007` | Đủ thông tin một clip |
-| "Viết lời KV007" | `python3 -m studio kenh viet KV007` | Hồ sơ: từng nước, cửa thắng, máy thích gì, lời máy gợi ý |
+| "Viết lời KV007" | `python3 -m studio kenh viet KV007` | Hồ sơ: từng nước, cửa thắng, nước hay hơn, thời điểm đáng kể |
+| "Phân tích kỹ ván này" | `python3 -m dau_truong.hoi_dong HD043 deep` | Cờ tướng: sai lầm, thí quân, diệu thủ, bẫy, đảo chiều, sát cục bỏ lỡ |
 | "Làm KV007" | `python3 -m studio kenh lam KV007` | Video, phụ đề, ảnh bìa, SEO, báo cáo QA trong `ra/` |
 | "Làm ba clip này trên GitHub" | `python3 -m studio kenh day KV007 KT002 KU002` rồi commit, push | Video ở mục Artifacts |
 | "Soát lại bảng" | `python3 -m studio kenh kiem` | Lỗi từng dòng, hoặc "Sạch" |
@@ -44,7 +45,7 @@ Tình trạng do máy suy ra từ tệp thật, không ai gõ tay. Muốn thành
 ## Làm một clip cho ra hồn
 
 1. `kenh viet <mã>` để lấy hồ sơ. Đọc hết bảng nước đi trước khi viết.
-2. Viết `studio/kich-ban/<mã>.txt`: cờ tướng, cờ úp theo skill `binh-co-tuong-co-up`, cờ vua theo `wuxia-chess-commentator`. Kiếm hiệp từ 70%, câu nào cũng đúng với thế cờ. Phim dài thì `kenh viet` nhận cả mã ván, ví dụ `kenh viet HD043`.
+2. Viết `studio/kich-ban/<mã>.txt`: cờ tướng, cờ úp theo skill `binh-co-tuong-co-up`, cờ vua theo `wuxia-chess-commentator`. Giọng kiếm hiệp nhưng 80 tới 90% là chuyên môn và diễn biến, câu nào cũng đúng với thế cờ. Không đọc số của máy: Shorts tối đa 1 câu nhắc máy, phim dài tối đa 3. Phim dài thì `kenh viet` nhận cả mã ván, ví dụ `kenh viet HD043`.
 3. `kenh lam <mã>`. Máy chặn nếu lời nói sai số nước, sai quân, hay nói "chỉ còn một nước" khi thật ra còn nhiều.
 4. Mở `contact-sheet.jpg` và video ra xem, ghi phiếu duyệt.
 5. Chủ kênh xem rồi mới đăng. Studio không tự đăng.

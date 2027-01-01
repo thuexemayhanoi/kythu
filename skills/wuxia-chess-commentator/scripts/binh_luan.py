@@ -15,8 +15,10 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent)); import chuyen_gia as cg  # noqa: E402
 GOC = Path(__file__).resolve().parents[1]; KHO = GOC / "kho"
-TI_LE = {"mac-dinh": (60, 30, 10), "kythu": (25, 70, 5), "phan-tich": (75, 20, 5)}      # chuyên môn, kiếm hiệp, cảm xúc
+TI_LE = {"mac-dinh": (80, 15, 5), "kythu": (80, 15, 5), "phan-tich": (85, 10, 5)}      # chuyên môn gồm cả nước đi kể bằng giọng kiếm hiệp, không khí giang hồ thuần, cảm xúc. Chủ kênh chốt 01/01/2027: chuyên môn, diễn biến, tâm lý 80 tới 90, kiếm hiệp 10 tới 20
+GOC_LOAI = {"C": "C", "CK": "C", "K": "K", "X": "X"}
 CAU_HINH = json.loads((GOC / "assets/dao-dien.json").read_text("utf-8"))
 SU_KIEN = {  # nhãn: (nhóm mẫu câu, thế chiêu, nhóm tả giao đấu, nhóm tình huống, nhóm cảm xúc, cường độ)
     "het": ("het", "het", "het", None, "het", 3), "ngoat": ("ngoat", "phan", "phan", None, "phan", 3), "bay": ("bay", "bay", "bay", "phuc-kich", "bay", 3), "thi": ("thi", "thi", "thi", "cao-trao", "thi", 3),
@@ -44,7 +46,7 @@ class ThuVien:
         for m, a, c in dong("giao-dau.txt"): s.giao[a].append((int(m), c))
         for h, a, c in dong("chieu-thuc.txt"):
             for x in c.split(";"): s.chieu[a].append((h, x.strip()))
-        s.khung = defaultdict(list); [s.khung[a].append(c) for a, c in dong("khung-chieu.txt")]; s.moket = dong("mo-ket.txt"); s.trong_van = Counter(); s.nen = {}; s.da_noi_luat = set()
+        s.khung = defaultdict(list); [s.khung[a].append(c) for a, c in dong("khung-chieu.txt")]; s.moket = dong("mo-ket.txt"); s.cg = cg.kho(); s.trong_van = Counter(); s.nen = {}; s.da_noi_luat = set()
 
     def lay(s, ds, du=None, toi_da=None):
         """Chọn một câu còn dùng được rồi điền dữ kiện. Trả (câu, khóa câu mẫu) hoặc None."""
@@ -109,7 +111,7 @@ class Van:
             if stt < 8: ds = [c for c in ds if "về cuối" not in c]
         if t == "thi" and x["mat"] == x["quan"]: ds = [c for c in ds if "{q}" not in c]
         if t == "lat-manh" and x["ma_lat"] != "R": ds = [c for c in ds if "nặng ký" not in c]
-        kh = s.k.lay(s.k.kiem[mau], d) if s.tl[1] >= 45 else None      # giọng kiếm hiệp đậm: câu nêu nước đi cũng nói bằng giọng giang hồ
+        kh = s.k.lay(s.k.kiem[mau], d) if cd >= 2 or len(s.ra) % 2 == 0 else None      # nước nặng nào cũng kể bằng giọng giang hồ, nước thường thì xen kẽ: vẫn đủ dữ kiện cờ mà không khô
         dung += s.them("CK", kh, stt, "cao" if cao else "ke", cd, nhan=t) if kh else s.them("C", s.k.lay(ds, d) or s.k.lay(s.k.mau["di"], d), stt, "phan" if not cao else "cao", cd, nhan=t); cau = s.ra[-1]["cau"]
         # dữ kiện bắt buộc: bắt quân, lật quân, chiếu mà câu chính chưa nói
         if x.get("bat") and t not in ("bat", "bat-lon", "bat-up", "doi", "bay") and not re.search(rf"(bắt|hạ|lấy|ăn)[^,.]*{x['bat']}", cau): dung += s.them("C", s.k.lay(s.k.noi["phu-bat-up" if x.get("bat_up") else "phu-bat"], d | {"b": x["bat"]}), stt, "phan", cd)
@@ -138,8 +140,8 @@ class Van:
         stt, noi, A = x["stt"], s.k.noi, d["A"]; xa = lambda k, n: stt - s.nho.get(k, (-99,))[0] >= n; ds = []
         if x["hp"] and x["hp"] <= 5 and "{hp}" not in s.ra[-1]["cau"] and str(x["hp"]) not in s.ra[-1]["cau"].split(): ds.append(("it", s.k.mau["it"], d))
         if d["p"] and stt < len(s.n):
-            cu = s.nho.get("p"); 
-            if not any(c["luot"] == stt and "phần trăm" in c["cau"] and "cửa thắng" in c["cau"] for c in s.ra) and (cu is None or cu[2] != d["U"] or abs(cu[1] - d["p"]) >= 6 or stt - cu[0] >= 14): ds.append(("p", noi["chac"] if x["wr1"] in (0.0, 1.0) else s.k.mau["the" if d["p"] >= 58 else "can"], d))
+            cu = s.nho.get("p"); muc = cg.muc(x["wr1"]); lys = cg.ly_do(x["the"], s.pt["mon"], 0 if x["wr1"] >= .5 else 1) if x.get("the") and s.pt["mon"] in cg.MAU else []; dl = d | {"V": s.ten[1 if x["wr1"] >= .5 else 0], "ly": lys[0] if lys else None}
+            if (cu is None or cu[2] != d["U"] or abs(cu[1] - d["p"]) >= 6 or stt - cu[0] >= 14): ds.append(("p", [c for c in s.k.cg[muc] if "{ly}" in c] if lys and muc != "can" else s.k.cg[muc] + (noi["chac"] if muc == "thang-chac" else s.k.mau["the" if muc != "can" else "can"]), dl))          # có lý do nhìn thấy trên bàn thì phải nói lý do
         if x.get("ngoi"): ds.insert(0, ("ngoi", noi["ngoi"], d | {"ngoi": x["ngoi"]}))
         if x["hp"] <= 2 and len(x.get("nha", [])) >= 2: ds.insert(0, ("nha", noi["nha"], d | {"nha": ", ".join(x["nha"])}))
         if x["chuoi"] >= 2: ds.append(("chuoi", noi["chuoi"], d | {"k": x["chuoi"]}))
@@ -235,7 +237,7 @@ def viet(pts, tu, ti_le, kieu, ten=None, hat=1, da_dung=()):
                 chon.add(x["stt"]); tong += 44 if x["nang"] >= 6 else 32 if x["nang"] >= 3 else 18
         chon -= {x["stt"] + 1 for x in v.n if x["stt"] in chon and "doi" in x["nhan"] and v.chinh(x) == "doi" and x["stt"] < N and not v.n[x["stt"]]["het"]}      # nước bắt lại đã kể trong màn đổi quân
         tn = sum(max(1.0, v.n[k - 1]["nang"]) for k in chon); cuoi = 0; dem = Counter()
-        for c in ra + v.ra: dem[c["loai"][-1]] += so_tu(c["cau"])
+        for c in ra + v.ra: dem[GOC_LOAI[c["loai"]]] += so_tu(c["cau"])
         def can(l): t = sum(dem.values()) or 1; return tl[l] / 100 - dem[l] / t
         for k in sorted(chon):
             truoc = len(v.ra)
@@ -244,7 +246,7 @@ def viet(pts, tu, ti_le, kieu, ten=None, hat=1, da_dung=()):
                 v.hoi(k)
                 if k - cuoi > 3: v.tua(cuoi + 1, k - 1)
             v.mot_nuoc(v.n[k - 1], (quy / len(chon) if ngan else quy * max(1.0, v.n[k - 1]["nang"]) / tn) if quy > 0 else 0, can); cuoi = k
-            for c in v.ra[truoc:]: dem[c["loai"][-1]] += so_tu(c["cau"])
+            for c in v.ra[truoc:]: dem[GOC_LOAI[c["loai"]]] += so_tu(c["cau"])
         v.ket(ngan, mk); ra += v.ra; het += sum(so_tu(c["cau"]) for c in v.ra)
     return ra
 
@@ -312,7 +314,7 @@ def main():
     if tong < .9 * a.giay: print(f"LƯU Ý: ván này chỉ đủ chuyện cho {tong / 60:.1f} phút, không độn thêm. Muốn dài hơn thì gộp thêm ván.", file=sys.stderr)
     xuat(ds, pts, a.ra, tong, {"kieu": a.kieu, "ti_le_dat": list(tl), "khung": "1080x1920" if a.kieu == "shorts" else "1920x1080", "hat": a.hat, "van": [p["id"] for p in pts], "nhan_vat": ten or pts[0].get("ben")})
     tk = Counter()
-    for c in ds: tk[c["loai"][-1]] += so_tu(c["cau"])
+    for c in ds: tk[GOC_LOAI[c["loai"]]] += so_tu(c["cau"])
     print(f"{len(ds)} câu, {sum(tk.values())} từ, {tong:.1f} giây; chuyên môn {100 * tk['C'] / sum(tk.values()):.0f}, kiếm hiệp {100 * tk['K'] / sum(tk.values()):.0f}, cảm xúc {100 * tk['X'] / sum(tk.values()):.0f} phần trăm")
 
 

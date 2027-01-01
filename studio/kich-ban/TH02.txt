@@ -7,7 +7,7 @@
 22|K|cao|Hắc Tướng bỏ rơi Mã, dâng luôn Pháo, mà vẫn thắng!|vong=g8,b9
 22|C|phan|Cờ tướng, năm 1962. Thế trận đang ngang ngửa, tới lượt Hồng Soái.
 23|CK|cao|^Pháo 6 tiến 5. Hồng Soái chĩa thẳng nòng vào con Mã đen.
-23|C|phan|Nghe hung hãn, nhưng cửa thắng của Đỏ rơi từ 43 xuống còn 1 phần trăm.|doa=d8-g8
+23|C|phan|Nghe hung hãn, nhưng đây chính là nước đánh rơi cả ván cờ.|doa=d8-g8
 24|CK|cao|Hắc Tướng không thèm cứu Mã. ^Tốt 5 tiến 1, chém thẳng trung lộ!|ten=Xả_Mã_Phá_Trung
 25|K|ke|^Pháo đỏ nuốt Mã.
 25|K|ke|Mất Mã mà Hắc Tướng vẫn ung dung như người dạo núi.

@@ -1,0 +1,166 @@
+{
+ "van": 300,
+ "gioi_han": [
+  "movetime 100"
+ ],
+ "may_do": "x86_64, 2 lõi",
+ "bang": [
+  {
+   "engine": "fairy",
+   "elo": 496,
+   "tu": 453,
+   "den": 550,
+   "van": 100
+  },
+  {
+   "engine": "duffish",
+   "elo": 291,
+   "tu": 252,
+   "den": 338,
+   "van": 100
+  },
+  {
+   "engine": "pikahce",
+   "elo": 118,
+   "tu": 55,
+   "den": 172,
+   "van": 100
+  },
+  {
+   "engine": "eleeye",
+   "elo": -64,
+   "tu": -100,
+   "den": -16,
+   "van": 100
+  },
+  {
+   "engine": "wukong",
+   "elo": -379,
+   "tu": -432,
+   "den": -341,
+   "van": 100
+  },
+  {
+   "engine": "godogpaw",
+   "elo": -463,
+   "tu": -517,
+   "den": -410,
+   "van": 100
+  }
+ ],
+ "doi_dau": {
+  "duffish gặp eleeye": {
+   "cap": 10,
+   "diem": 0.975,
+   "elo": 636,
+   "tu": 439,
+   "den": 2400
+  },
+  "duffish gặp fairy": {
+   "cap": 10,
+   "diem": 0.15,
+   "elo": -301,
+   "tu": -545,
+   "den": -183
+  },
+  "duffish gặp godogpaw": {
+   "cap": 10,
+   "diem": 1.0,
+   "elo": 2400,
+   "tu": 2400,
+   "den": 2400
+  },
+  "duffish gặp pikahce": {
+   "cap": 10,
+   "diem": 0.825,
+   "elo": 269,
+   "tu": 129,
+   "den": 616
+  },
+  "duffish gặp wukong": {
+   "cap": 10,
+   "diem": 1.0,
+   "elo": 2400,
+   "tu": 2400,
+   "den": 2400
+  },
+  "eleeye gặp fairy": {
+   "cap": 10,
+   "diem": 0.0,
+   "elo": -2400,
+   "tu": -2400,
+   "den": -2400
+  },
+  "eleeye gặp godogpaw": {
+   "cap": 10,
+   "diem": 1.0,
+   "elo": 2400,
+   "tu": 2400,
+   "den": 2400
+  },
+  "eleeye gặp pikahce": {
+   "cap": 10,
+   "diem": 0.125,
+   "elo": -338,
+   "tu": -2400,
+   "den": -130
+  },
+  "eleeye gặp wukong": {
+   "cap": 10,
+   "diem": 1.0,
+   "elo": 2400,
+   "tu": 2400,
+   "den": 2400
+  },
+  "fairy gặp godogpaw": {
+   "cap": 10,
+   "diem": 1.0,
+   "elo": 2400,
+   "tu": 2400,
+   "den": 2400
+  },
+  "fairy gặp pikahce": {
+   "cap": 10,
+   "diem": 0.975,
+   "elo": 636,
+   "tu": 439,
+   "den": 2400
+  },
+  "fairy gặp wukong": {
+   "cap": 10,
+   "diem": 1.0,
+   "elo": 2400,
+   "tu": 2400,
+   "den": 2400
+  },
+  "godogpaw gặp pikahce": {
+   "cap": 10,
+   "diem": 0.0,
+   "elo": -2400,
+   "tu": -2400,
+   "den": -2400
+  },
+  "godogpaw gặp wukong": {
+   "cap": 10,
+   "diem": 0.325,
+   "elo": -127,
+   "tu": -329,
+   "den": 13
+  },
+  "pikahce gặp wukong": {
+   "cap": 10,
+   "diem": 1.0,
+   "elo": 2400,
+   "tu": 2400,
+   "den": 2400
+  }
+ },
+ "ket_thuc": {
+  "chiếu bí": 268,
+  "hết nước đi": 12,
+  "lặp thế hoặc quá số lượt": 18,
+  "quá 300 lượt": 2
+ },
+ "di_sai_luat": {},
+ "luu_y": "Elo tương đối trong nhóm, trung bình bằng 0. tu, den là khoảng tin cậy 95% lấy mẫu lại theo cặp ván."
+}

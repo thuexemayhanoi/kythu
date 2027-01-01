@@ -16,21 +16,21 @@ Trềnh A Sáng thắng Trang Hoành Minh, giải vô địch châu Á lần 12,
 
 Không câu nào sai, và không câu nào đáng nghe. Người xem biết nước nào nặng nhưng không biết chuyện gì vừa xảy ra.
 
-**Tìm chuyện.** Nhìn bàn cờ từ nước 68 tới 76: một con Tốt đen đi ba bước, không ai để ý, bước thứ ba thì chạm mặt cỗ Xe. Đó là nhân vật chính. Hỏi máy năm cách đỡ tốt nhất của Đỏ sau nước 76, cả năm đều thua nặng, nên câu "năm đường, cả năm đều thua" là nói thật. Nước cuối cùng của ván lại là một con Tốt chiếu Soái: câu kết có sẵn.
+**Tìm chuyện.** Nhìn bàn cờ từ nước 68 tới 76: một con Tốt đen đi ba bước, không ai để ý, bước thứ ba thì chạm mặt cỗ Xe. Đó là nhân vật chính. Hỏi máy năm cách đỡ tốt nhất của Đỏ sau nước 76, cả năm đều thua nặng, nên câu "đường nào cũng cụt" là nói thật. Nước cuối cùng của ván lại là một con Tốt chiếu Soái: câu kết có sẵn.
 
 **Bản cuối:**
 
 ```
 70|K|cao|Con Tốt này sắp đổi lấy một cỗ Xe!|vong=c5
 70|C|phan|Giải châu Á 2002. Trềnh A Sáng cầm Đen, thiếu một Mã mà thế vẫn ngang.
-71|CK|cao|^Hồng Soái thúc Mã xuống tận đáy! Cửa thắng từ 50 rơi xuống 11.
+71|CK|cao|^Hồng Soái thúc Mã xuống tận đáy! Đang ngang ngửa mà thành kẻ bị dồn.
 71|K|ke|Mã đi xa quá. Sau lưng nó, Xe Pháo đen đã áp sát cửa nhà.|vong=a1,b1
 72|CK|ke|^Hắc Tướng chỉ nhích Tốt một bước. Không tiếng động.
 73|CK|ke|^Xe đỏ rút về giữ sông. Chậm mất một nhịp!
 74|CK|cao|^Xe đen rời đáy, Pháo sau lưng mới nổ! Chiếu Soái!|ten=Tiếng_Tới_Sau_Quyền doa=a1-e1
 75|CK|ke|^Sĩ đỏ né khỏi đường đạn. Pháo mất ngòi.|vong=a1
 76|CK|cao|^Tốt lại tiến một bước, chạm mặt cỗ Xe đỏ!|ten=Bánh_Nguội_Trong_Tay_Áo vong=d3
-76|C|phan|Bắt Tốt thì mất Xe. Chạy Xe thì Xe Pháo lại chiếu. Máy tính năm đường, cả năm đều thua.|vong=a1,b3
+76|C|phan|Bắt Tốt thì mất Xe. Chạy Xe thì Xe Pháo lại chiếu. Đường nào cũng cụt.|vong=a1,b3
 77|CK|ke|^Hồng Soái đành lấy Xe chém Tốt.
 78|CK|cao|^Và Xe đen chém Xe! Một Tốt, một cỗ Xe!
 112|C|phan|Hiệp 56, ^nước cuối lại là Tốt chiếu Soái. Đen thắng.
@@ -42,7 +42,7 @@ Không câu nào sai, và không câu nào đáng nghe. Người xem biết nư�
 - Câu đầu chưa có tên ai, năm nào. Có một con Tốt và một lời hứa.
 - "Xe đen rời đáy, Pháo sau lưng mới nổ" giải thích chiếu mở mà không cần chữ "chiếu mở".
 - "Sĩ né khỏi đường đạn, Pháo mất ngòi" dạy một luật của Pháo trong bảy tiếng. Bản đầu viết "Sĩ lao ra che", sai hẳn: nó tránh ra chứ không che. Nhìn bàn mới thấy.
-- Nước nặng nhất là 71, nên câu ấy lên vai `cao` và có con số. Lúc đầu câu này kể nhẹ, máy chấm trừ đúng chỗ đó.
+- Nước nặng nhất là 71, nên câu ấy lên vai `cao`. Bản cũ đọc "cửa thắng từ 50 rơi xuống 11"; bản này nói cùng ý bằng điều người xem hiểu ngay, không nhắc máy.
 - Nhắc Pháo ở nước mà Pháo không đi thì có `vong=a1` chỉ cho người xem.
 
 ## 2. Cờ úp, Shorts: cướp được Pháo mà mất thành
@@ -64,7 +64,7 @@ Hai phép thử nhỏ cho ra toàn bộ câu chuyện.
 **Bản cuối:**
 
 ```
-34|K|cao|Tám phần trăm cửa sống. Và hai cái nắp chưa mở!|vong=b7,h7
+34|K|cao|Cửa sống hẹp như khe cửa. Và hai cái nắp chưa mở!|vong=b7,h7
 35|CK|ke|^Mã đỏ lùi một bước, chém phăng con Tượng đen.
 36|CK|ke|^Xe đen không thèm đỡ. Nó tiến 3, bước hẳn vào góc cung.
 36|K|phan|Hắc Tướng ngồi đúng lộ ấy, từ xa canh lưng cho Xe. Nhớ lấy chi tiết này.|doa=d8-d2

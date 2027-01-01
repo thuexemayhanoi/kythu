@@ -56,14 +56,14 @@ doi|Sau {n} là một loạt ăn trả, mỗi bên mất một quân, {b} và {b
 doi|{B} mất {b}, nhưng đòi lại ngay {b2} của {A}.
 doi|Màn đổi quân gói trong hai nước, {b} đổi {b2}.
 doi|{A} giản lược thế trận, đổi {b2} lấy {b} bằng {n}.
-thi|{A} đi {n}, để {mat} cho {B} bắt mà máy vẫn chấm {A} giữ được thế.
+thi|{A} đi {n}, để mặc {mat} cho {B} bắt mà thế trận không hề lung lay.
 thi|{n} là một nước bỏ quân, {mat} đổi lấy thế công.
 thi|{A} không giữ {mat} nữa, {n} đặt mục tiêu khác quan trọng hơn.
-thi|{B} bắt được {mat}, nhưng cửa thắng của {A} vẫn là {p1} phần trăm.
-thi|Mất {mat} mà điểm máy không tụt, đó mới là chỗ sâu của {n}.
+thi|{B} bắt được {mat}, nhưng người dẫn dắt ván cờ vẫn là {A}.
+thi|Mất {mat} mà không mất thế, đó mới là chỗ sâu của {n}.
 thi|{A} thí {mat}, bù lại {q} và các quân sau lưng có đường vào.
 thi|Nhìn số quân thì {A} lỗ {mat}, nhìn thế trận thì chưa chắc.
-thi|{n} trông như bỏ quên {mat}, nhưng máy đồng ý với nước này.
+thi|{n} trông như bỏ quên {mat}, mà thật ra là cố ý để lại.
 chieu|{A} chiếu {T} bằng {n}.
 chieu|{n}, chiếu, và {B} còn {hp} cách chống.
 chieu|{A} chiếu với {n}, {B} buộc phải ứng phó ngay.
@@ -117,60 +117,60 @@ bat-up|{A} thu một quân úp, lật xem riêng rồi giữ kín trong lòng.
 bat-up|{B} mất một quân mà không hề biết mặt, vì nó còn úp khi bị {n} bắt.
 bat-up|Theo luật cờ úp, {A} biết mình vừa bắt quân gì, còn {B} phải đoán.
 bat-up|{n} lấy đi một quân úp, bí mật theo nó rời bàn.
-sai|{A} đi {n}, trong khi máy muốn {tn}.
-sai|{n} là một sai lầm, cửa thắng của {A} từ {p0} tụt còn {p1} phần trăm.
+sai|{A} đi {n}, trong khi {tn} mới là nước giữ được nhịp.
+sai|{n} là một sai lầm, thế trận của {A} xấu đi trông thấy.
 sai|{A} bỏ lỡ {tn}, và {B} có ngay {nt}.
-sai|Máy chọn {tn}, {A} lại đi {n}, cái giá là {B} được {nt}.
+sai|Chỗ này phải là {tn}, {A} lại đi {n}, cái giá là {B} được {nt}.
 sai|Vấn đề của {n} nằm ở câu trả lời {nt}.
-sai|Trước {n}, {A} còn {p0} phần trăm cửa thắng, sau đó chỉ còn {p1}.
+sai|Trước {n}, {A} còn đường để đánh, sau đó thì đường hẹp hẳn lại.
 sai|{A} chọn sai đúng lúc quan trọng, {n} thay vì {tn}.
 sai|Nếu {A} đi {tn} thì chuyện đã khác, nhưng trên bàn là {n}.
-sai|{n} mở cửa cho {nt}, và điểm số rơi từ {p0} xuống {p1} phần trăm.
+sai|{n} mở cửa cho {nt}, và {A} phải trả giá ngay.
 sai|Một nước hỏng, {n}, trong khi {tn} vẫn giữ được cuộc cờ.
 sai|{A} tính thiếu nước {nt} khi quyết định đi {n}.
-sai|Đường đúng là {tn}, và biến máy đưa ra là {bien}.
-hay|{A} tìm ra {n}, trùng đúng nước máy đánh giá cao nhất.
-hay|{n} là nước mạnh nhất trong thế này theo máy tính.
-hay|Trong mọi lựa chọn, {A} đi đúng {n}, cửa thắng đang là {p1} phần trăm.
-hay|{A} chọn {n}, máy cũng chọn như vậy.
-hay|Nước {n} trùng với lựa chọn của máy, {A} đang nắm {p1} phần trăm cửa thắng.
-hay|{n} đúng bài, biến tiếp theo máy tính là {bien}.
+sai|Đường đúng là {tn}, ván cờ khi đó sẽ đi theo {bien}.
+hay|{A} tìm ra {n}, và khó có nước nào hay hơn.
+hay|{n} là nước mạnh nhất trong thế này.
+hay|Trong mọi lựa chọn, {A} đi đúng {n}, không vội mà cũng không chậm.
+hay|{A} chọn {n}, người cầm quân lâu năm cũng sẽ gật đầu.
+hay|Nước {n} chuẩn tới mức không phải bàn thêm.
+hay|{n} đúng bài, và phía sau nó là cả một chuỗi {bien}.
 hay|Tìm được {n} ở chỗ này không dễ, và {A} đã tìm được.
-hay|Máy gật đầu với {n}, {A} không để hở điểm nào.
-ngoat|Bước ngoặt nằm ở {n}, cửa thắng của {A} từ {p0} chuyển thành {p1} phần trăm.
-ngoat|Trước nước này {A} có {p0} phần trăm, sau {n} là {p1}, cán cân đã đổi bên.
+hay|{n} kín kẽ, {A} không để hở điểm nào.
+ngoat|Bước ngoặt nằm ở {n}, từ đây ván cờ có chủ mới là {U}.
+ngoat|Trước nước này và sau {n} là hai ván cờ khác nhau, cán cân đã đổi bên.
 ngoat|Ván cờ rẽ hướng tại {n} của {A}.
-ngoat|Nếu phải chọn một nước quyết định, đó là {n}, đưa cửa thắng của {A} từ {p0} sang {p1} phần trăm.
-ngoat|Từ {n}, {U} là người dẫn dắt với {p} phần trăm cửa thắng.
-ngoat|Cục diện đảo chiều sau {n}, {U} vươn lên {p} phần trăm.
-ngoat|{n} là chỗ hai con đường tách nhau, cửa thắng của {A} trước đó {p0}, sau đó {p1}.
-the|Máy chấm cửa thắng của {U} là {p} phần trăm.
-the|Lúc này {U} nhỉnh hơn, {p} phần trăm theo máy.
-the|Tạm tính, {U} có {p} phần trăm cửa thắng.
-the|Con số trên bảng nghiêng về {U}, {p} phần trăm.
-the|{U} đang nắm thế với {p} phần trăm.
-the|Nếu dừng ở đây, máy đặt cược vào {U}, {p} phần trăm.
-the|Ưu thế thuộc về {U}, mức {p} phần trăm.
-the|Cập nhật thế trận, {U} giữ {p} phần trăm cửa thắng.
-the|Bảng điểm lúc này đọc là {p} phần trăm cho {U}.
-the|{U} cầm lái, cửa thắng {p} phần trăm.
-can|Máy chấm hai bên gần như ngang nhau.
-can|Cán cân chưa nghiêng, cửa thắng của {U} mới ở mức {p} phần trăm.
+ngoat|Nếu phải chọn một nước quyết định cả trận, đó là {n}.
+ngoat|Từ {n}, {U} là người dẫn dắt, và không trả lại thế ấy nữa.
+ngoat|Cục diện đảo chiều sau {n}, {U} vươn lên nắm nhịp.
+ngoat|{n} là chỗ hai con đường tách nhau, và ván cờ đi theo {U}.
+the|Nhìn toàn cục, {U} đang đứng cao hơn một bậc.
+the|Lúc này {U} nhỉnh hơn, quân nào cũng có việc để làm.
+the|Nếu được chọn bên, tôi chọn {U}.
+the|Thế trận nghiêng về {U}, {V} phải lo đỡ nhiều hơn đánh.
+the|{U} đang nắm thế chủ động.
+the|Nếu dừng ở đây mà luận anh hùng, phần hơn thuộc về {U}.
+the|Ưu thế thuộc về {U}, nhưng vẫn phải đi cho chuẩn.
+the|Tới lượt này, {U} là người ra đề, {V} là người giải.
+the|{V} chưa thua, nhưng người dễ thở hơn là {U}.
+the|{U} cầm lái, {V} chạy theo.
+can|Hai bên gần như ngang nhau.
+can|Cán cân chưa nghiêng, {U} chỉ vừa kịp thở phào.
 can|Tới đây vẫn chưa ai hơn ai rõ rệt.
-can|Điểm máy cho thấy thế trận còn cân bằng.
-can|Hai bên giữ nhau rất chặt, {U} chỉ hơn một chút, {p} phần trăm.
+can|Thế trận còn cân bằng, ai sai trước thì người đó trả giá.
+can|Hai bên giữ nhau rất chặt, {U} chỉ hơn một chút.
 vc|So lực lượng thì {vc}.
 vc|Kiểm quân trên bàn, {vc}.
 vc|Tính về quân số, {vc}.
 vc|Nhìn vào lực lượng còn lại, {vc}.
 vc|Cộng trừ các lần bắt quân, {vc}.
 vc|Tổng kết quân đã mất, {vc}.
-bien|Máy tính tiếp là {bien}.
-bien|Đường đi mạnh nhất theo máy là {bien}.
+bien|Cứ đánh tiếp thì sẽ là {bien}.
+bien|Đường đi mạnh nhất từ đây là {bien}.
 bien|Nếu đánh đúng cả hai phía, ván sẽ đi theo {bien}.
 bien|Biến chính lúc này là {bien}.
-bien|Theo tính toán, kế tiếp nên là {bien}.
-bien|Máy nhìn thấy chuỗi {bien}.
+bien|Nhẩm trước vài nước, ta có {bien}.
+bien|Người tính xa sẽ thấy chuỗi {bien}.
 tan|Ván cờ vào tàn cuộc, trên bàn còn {con} quân.
 tan|Còn {con} quân, từ đây kỹ thuật tàn cuộc quyết định.
 tan|Bàn cờ đã thoáng, {con} quân ở lại, và {vc}.
@@ -179,11 +179,11 @@ tan|{con} quân cuối cùng, mỗi nhịp đi bây giờ đều đếm được
 bay|{B} bắt {b} ở nước trước, và {n} là câu trả lời đã chờ sẵn.
 bay|{b} là mồi, {A} trừng phạt bằng {n}.
 bay|Ham bắt {b}, {B} để hở chỗ cho {n}.
-bay|{A} mất {b} rồi mới đánh {n}, cửa thắng lên {p1} phần trăm.
+bay|{A} mất {b} rồi mới đánh {n}, và cái bẫy khép lại.
 bay|Quân {b} mà {B} vừa ăn hóa ra rất đắt, xem {n} thì rõ.
-phan|{A} phản đòn bằng {n}, cửa thắng lên {p1} phần trăm.
+phan|{A} phản đòn bằng {n}, và lấy lại quyền đánh.
 phan|{A} đánh trả bằng {n}, đúng chỗ {B} vừa hở.
-phan|{n} trao thế chủ động cho {A}, {p1} phần trăm.
+phan|{n} trao thế chủ động về tay {A}.
 phan|{A} tận dụng ngay sai sót của {B} bằng {n}.
 phan|Đòn trả miếng của {A} là {n}.
 phan|Thế công đổi chủ sau {n}.

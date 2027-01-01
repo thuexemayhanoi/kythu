@@ -61,7 +61,8 @@ def lam(yc, ra=None, in_ra=print):
     vans = buoc("kỳ phổ", lambda: [Van(*tim(v, yc["mon"])) for v in yc["van"]])
     if yc["mon"] and any(v.mon != yc["mon"] for v in vans): raise LoiStudio("kỳ phổ", f"mã trận không thuộc môn {yc['mon']}")
     if len({v.mon for v in vans}) > 1: raise LoiStudio("kỳ phổ", "một video chỉ gồm một môn cờ")
-    pts = buoc("phân tích", lambda: [phan_tich.phan_tich(v, yc["muc"]) for v in vans]); ds, dau, diem = buoc("lời bình", lambda: _loi(yc, k, vans, pts, ra))
+    pts = buoc("phân tích", lambda: [phan_tich.phan_tich(v, yc["muc"]) for v in vans]); ds, dau, diem = buoc("lời bình", lambda: _loi(yc, k, vans, pts, ra)); ghi(ra / "lam/nhac-may.json", diem["nhac_may"])
+    for d in diem["nhac_may"]["viet_lai"]: in_ra(f"  viết lại {d['id']}: {d['cu']} -> {d['moi']}", flush=True)
     tieng = buoc("giọng đọc", lambda: giong_khop.thu(ds, ra / "lam", yc["giong"])); w, h = KHO[yc["kho"]]["w"], KHO[yc["kho"]]["h"]; ch = {"kho": yc["kho"], "w": w, "h": h, "fps": yc["fps"], "tieu_de": dau.get("tieu_de") or MON[vans[0].mon], "phong_cach": yc["phong_cach"], "ca_van": k.get("ca_van")}
     k.get("tron_van") and _tron_van(ds, vans[0], yc["kieu"])
     dd = dao_dien.DaoDien(vans, pts, ds, tieng, ch); tl = buoc("timeline", dd.lap); a, b = k["giay"]
@@ -107,11 +108,15 @@ def _loi(yc, k, vans, pts, ra):
     elif yc["kieu"] == "phan-tich-the": ds, dau = tu_soan.phan_tich_the(vans[0], pts[0], yc["luot"])
     elif yc["kieu"] == "tuyen-tap": ds, dau = tu_soan.tuyen_tap(vans, pts)
     else:
-        dich = float(yc["giay"] or k["dich"] or min(k["giay"][1] * .95, max(k["giay"][0] * 1.12, 9 * len(vans[0].nuoc)))); ten = [n["ten"] for n in dung_hinh.GD["nhan_vat"][vans[0].mon]]; ds, diem = loi_binh.tu_viet(vans, pts, ra / "lam", yc["kieu"], dich, ten=ten); dau = _tu_bang(yc, {"tieu_de": _ten_tap(vans[0], pts[0])}, False); diem["lo_quan_up"] = loi_binh.lo_quan_up(ds, vans); return ds, dau, diem
-    dau = _tu_bang(yc, dau, dung_tay)
+        dich = float(yc["giay"] or k["dich"] or min(k["giay"][1] * .95, max(k["giay"][0] * 1.12, 9 * len(vans[0].nuoc)))); ten = [n["ten"] for n in dung_hinh.GD["nhan_vat"][vans[0].mon]]; ds, diem = loi_binh.tu_viet(vans, pts, ra / "lam", yc["kieu"], dich, ten=ten); diem["nhac_may"] = loi_binh.cong_nhac_may(ds, vans, pts, _loai(k)); dau = _tu_bang(yc, {"tieu_de": _ten_tap(vans[0], pts[0])}, False); diem["lo_quan_up"] = loi_binh.lo_quan_up(ds, vans); return ds, dau, diem
+    dau = _tu_bang(yc, dau, dung_tay); nm = loi_binh.cong_nhac_may(ds, vans, pts, _loai(k))          # trước khi thu giọng
+    if sai := loi_binh.kiem_bien(ds, vans): raise LoiStudio("biến minh họa", "; ".join(sai[:3]))
     if dung_tay and (sai := loi_binh.noi_qua(ds, vans, pts)): raise LoiStudio("lời bình", "câu nói sai với bàn cờ. " + "; ".join(sai[:3]))
     if any(v.ghi_chu and "một nguồn" in str(v.ghi_chu).lower() for v in vans): dau["mot_nguon"] = True
-    return ds, dau, loi_binh.cham(ds, vans, pts, ra / "lam", "dai" if k.get("tron_van") else "shorts") if dung_tay else {"tu_soan": True, "lo_quan_up": loi_binh.lo_quan_up(ds, vans)}
+    return ds, dau, (loi_binh.cham(ds, vans, pts, ra / "lam", _loai(k)) if dung_tay else {"tu_soan": True, "lo_quan_up": loi_binh.lo_quan_up(ds, vans)}) | {"nhac_may": nm}
+
+
+def _loai(k): return "shorts" if k["giay"][1] <= 60 else "dai"          # mức nhắc máy theo độ dài video
 
 
 def _tu_bang(yc, dau, tay):

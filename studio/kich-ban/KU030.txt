@@ -1,6 +1,6 @@
 # Ván máy đấu máy, kho bo-1 số 1144, bảy nước cuối. Số liệu: jqe, 200 nghìn nút mỗi thế, chỉ thấy bàn công khai.
 # Nghịch lý của ván: nắp ở góc đi được như Xe vì nằm trên ô Xe, lật ra Mã là mất luôn sức Xe. Đã thử thay quân bằng trọng tài: chỉ ra Xe mới gỡ được.
-34|K|cao|Tám phần trăm cửa sống. Và hai cái nắp chưa mở!|vong=b7,h7
+34|K|cao|Cửa sống hẹp như khe cửa. Và hai cái nắp chưa mở!|vong=b7,h7
 35|CK|ke|^Mã đỏ lùi một bước, chém phăng con Tượng đen.
 36|CK|ke|^Xe đen không thèm đỡ. Nó tiến 3, bước hẳn vào góc cung.
 36|K|phan|Hắc Tướng ngồi đúng lộ ấy, từ xa canh lưng cho Xe. Nhớ lấy chi tiết này.|doa=d8-d2

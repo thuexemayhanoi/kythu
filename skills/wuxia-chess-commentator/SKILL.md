@@ -18,7 +18,7 @@ Lệnh này phân tích ván, viết lời, tự thử tới 12 bản cho tới 
 | Môn | Kỳ phổ nhận | `--may` |
 |---|---|---|
 | Cờ úp | JSON, `.jsonl.gz` kèm `--id`, PGN có `Variant Jieqi` | mã engine như `jqe`, `maskfish` trong kythu; nơi khác: đường dẫn file chạy kèm `--mang` |
-| Cờ tướng | JSON của kythu, cotuong-clip | Fairy-Stockfish |
+| Cờ tướng | JSON của kythu, cotuong-clip | Fairy-Stockfish; trong kythu, studio dùng hội đồng ba engine |
 | Cờ vua | PGN | Stockfish |
 | Shogi, Janggi, Othello | JSON `{"mon","ben","nuoc","kq"}`, nước viết kiểu UCI | Fairy-Stockfish |
 | Cờ vây | SGF | không kèm engine; chạy `phan_tich.py --diem` với cửa thắng lấy từ KataGo |
@@ -52,9 +52,24 @@ Bộ chấm chỉ biết đếm và đối chiếu. Nó không biết câu có d
 - Tên chiêu là áo khoác của nước cờ, không thay được lời giải thích. Mỗi 35 từ nhiều nhất một tên chiêu; quá nữa là nhàm.
 - Không mượn nhân vật, môn phái, tên võ công, câu văn của tác giả nào. Kho có sẵn 300 tên tự đặt; cần tên mới thì đặt theo cách ở `references/kiem-hiep.md`.
 
+## Chuyên gia nói, không phải máy nói
+
+Máy là cố vấn ngồi sau lưng, người bình mới là người ngồi trước bàn cờ. Người xem muốn nghe vì sao, không muốn nghe đọc bảng điểm.
+
+- Phim dài tối đa 3 câu nhắc máy, AI, phần mềm hay công bố số máy chấm; Shorts tối đa 1. Nhắm tới 0. Gọi máy bằng tên khác, hay đọc số mà không nói của ai, vẫn bị tính.
+- Đổi số thành lý do trên bàn. "Cửa thắng 82 phần trăm" thành "Cặp Xe đỏ đã đứng trong cung, mà đen chưa có quân nào về đỡ".
+- Phân tích bên trong thì không giới hạn. Cứ hỏi máy thật kỹ rồi nói bằng lời mình.
+- Cửa lật quân úp đếm từ số quân chưa lộ, không phải số của máy, nên được nói.
+
+`scripts/nhac_may.py` đếm theo từ khóa và theo ý, `scripts/chuyen_gia.py` đọc lý do từ thế cờ để viết câu thay. Cả hai chạy tự động trong `lam_tap.py` và trong studio.
+
+```sh
+python3 scripts/nhac_may.py loi-binh.txt --kieu dai      # hoặc tệp .srt
+```
+
 ## Tỉ lệ giọng
 
-`--ti-le mac-dinh` là 60 chuyên môn, 30 kiếm hiệp, 10 cảm xúc. `kythu` là 25/70/5, đúng chuẩn kênh Kỳ Thủ: câu nêu nước đi cũng nói bằng giọng giang hồ nhưng vẫn mang đủ dữ kiện. `phan-tich` là 75/20/5 cho video dạy cờ. Tự đặt: `--ti-le 50/40/10`.
+Mặc định 80 chuyên môn và diễn biến, 15 kiếm hiệp, 5 cảm xúc, cho mọi môn. Câu nêu nước đi vẫn nói bằng giọng giang hồ nhưng mang đủ dữ kiện, và được tính là chuyên môn. Bộ chấm trừ điểm khi câu chỉ có không khí vượt 25 phần trăm, hoặc khi cả bài khô tới mức gần như không còn giọng kiếm hiệp. Tự đặt: `--ti-le 75/20/5`.
 
 ## Khi nào mở tài liệu nào
 

@@ -1,4 +1,6 @@
 """Ba kiểu video máy tự soạn không cần skill viết truyện: giải đố, phân tích thế, tuyển tập. Mọi câu dựng từ dữ kiện engine và luật."""
+import chuyen_gia as cg
+
 from . import LoiStudio, don_the
 from .hud import GD, TEN_QUAN
 from .loi_binh import doc_chi_dan
@@ -9,6 +11,12 @@ TB = {"co-vua": "Vua", "co-tuong": "Tướng", "co-up": "Tướng"}
 
 
 def _c(ds, van, luot, loai, vai, loi, lenh="", mon="co-vua"): ds.append({"id": f"C{len(ds) + 1:03d}", "van": van, "luot": luot, "loai": loai, "vai": vai, "loi": loi, "cau": loi.replace("^", ""), "lenh": doc_chi_dan(lenh, mon)})
+
+
+def _the_tran(van, pt, i, hat=0):
+    """Một câu nhận định thế cờ sau nước i bằng giọng người bình, kèm lý do nhìn thấy trên bàn nếu có. Không đọc số, không nhắc máy."""
+    if not i or pt["nuoc"][i - 1].get("wr1") is None: return None
+    x = pt["nuoc"][i - 1]; ten = [v["ten"] for v in GD["nhan_vat"][van.mon]]; return next(iter(cg.nhan_dinh(x, van.mon, ten, f"{van.id}|{hat}", cg.muc(x["wr1"]))), None)
 
 
 def nuoc_hay(van, pt):
@@ -32,7 +40,7 @@ def giai_do(van, pt, luot=None):
     if het: _c(ra, 0, i, "C", "ke", "Chiếu hết. Trận đấu khép lại." if m == "co-vua" else "Chiếu bí. Trận đấu khép lại.", "", m)
     elif ten: _c(ra, 0, i, "C", "phan", f"Đòn này gọi là {ten[0].lower()}, và {q} chính là mũi gươm.", "", m)
     p = cua_thang(pt, i)
-    if p is not None and not het: p = p if n.ben == 0 else 1 - p; _c(ra, 0, i, "C", "phan", f"Từ đây {nv['ten']} nắm {round(100 * min(p, .99))} phần trăm cửa thắng.", "", m)
+    if p is not None and not het and (s := _the_tran(van, pt, i)): _c(ra, 0, i, "C", "phan", s, "", m)
     _c(ra, 0, i, "K", "ke", "Bạn tìm ra trong mấy giây?", "", m); return ra, {"tieu_de": "Thử Tài Kỳ Thủ", "bia": "Một Nước Đổi Cục Diện", "bia_luot": str(i)}
 
 
@@ -58,16 +66,16 @@ def phan_tich_the(van, pt, luot=None):
     p0, p1 = pc(x["p0"]), pc(x["p1"]); dung = x.get("tot") == x["m"]; sai = not dung and p0 - p1 >= 10; up = m == "co-up" and van.the[i - 1][van.nuoc[i - 1].tu].ma == "X"; quan = _so_quan(van, i - 1, ta)
     them(i - 1, "K", "cao", f"Dừng ván lại ở hiệp {hiep(i)}. Gươm đã tuốt khỏi vỏ, cả sân nín thở chờ {a} ra tay.")
     them(i - 1, "C", "phan", "Còn quân úp trên bàn, nên chưa ai dám nói mình hơn quân." if quan is None else f"Kiểm quân trước đã: {a} đang {quan}." if quan else "Kiểm quân trước đã: hai bên ngang nhau từng món một.")
-    them(i - 1, "C", "phan", f"Máy tính kỹ thế này và cho {a} {p0} phần trăm cửa thắng.")
+    if s := _the_tran(van, pt, i - 1): them(i - 1, "C", "phan", s)
     them(i, "CK", "cao", f"{a} chọn ^{x['ten']}.")
-    if sai: them(i, "C", "phan", f"Một bước hụt chân: cửa thắng rơi từ {p0} xuống còn {p1} phần trăm.")
-    elif dung: them(i, "C", "phan", f"Máy cũng chọn đúng nước này. Cửa thắng của {a} giữ ở mức {p1} phần trăm." if abs(p1 - p0) < 10 else f"Máy cũng chọn đúng nước này, và cửa thắng của {a} giờ là {p1} phần trăm.")
-    else: them(i, "C", "phan", f"Không phải nước máy thích nhất, nhưng cửa thắng của {a} vẫn còn {p1} phần trăm.")
+    if sai: them(i, "C", "phan", "Một bước hụt chân. Đang cầm thế hơn mà tự tay đánh rơi." if p0 >= 58 else "Một bước hụt chân. Đang cân sức mà thành kẻ bị dồn." if p0 >= 42 else "Một bước hụt chân. Thế đã khó, từ đây càng khó gỡ.")
+    elif dung: them(i, "C", "phan", "Không có nước nào hay hơn thế. " + ("Thế trận giữ nguyên, không rơi một nhịp." if abs(p1 - p0) < 10 else f"Và thế của {a} sáng lên trông thấy." if p1 > p0 else "Chỉ tiếc là đối phương cũng có sẵn câu trả lời."))
+    else: them(i, "C", "phan", f"Chưa phải nước đẹp nhất, nhưng {a} vẫn giữ được phần hơn." if p1 >= 58 else f"Chưa phải nước đẹp nhất, nhưng {a} vẫn đứng vững." if p1 >= 42 else f"Nước này không cứu được thế của {a}, nhưng cũng chưa làm nó tệ thêm.")
     if dung and "thi" in x["nhan"] and x.get("mat") and x["mat"] != "quân úp": them(i, "K", "ke", f"Dâng một {x['mat']} cho địch mà mặt không đổi sắc, vì cái giá đã tính xong từ trước.")
-    if not dung and x.get("ten_tot") and not up: them(i, "C", "phan", f"{'Lẽ ra nên đi' if sai else 'Máy thì thích'} ^{x['ten_tot']}{'' if sai else ' hơn'}.", f"bien={i - 1}:{x['tot']}")
+    if not dung and x.get("ten_tot") and not up: them(i, "C", "phan", f"{'Lẽ ra nên đi' if sai else 'Gọn hơn một chút là'} ^{x['ten_tot']}.", f"bien={i - 1}:{x['tot']}")
     noi = ["đáp lại bằng", "tiếp chiêu", "không chịu lùi", "đi thêm"]; cuoi = min(L, i + 4)
     for k in range(i + 1, cuoi + 1):
-        y = n[k - 1]; c = ten(y["ben"]); tut = pc(y["p0"]) - pc(y["p1"]) if y.get("p0") is not None and y.get("p1") is not None else 0; duoi = f", và cửa thắng tụt mất {tut} phần trăm" if tut >= 10 and y.get("tot") != y["m"] else ", đúng nước máy chờ" if y.get("tot") == y["m"] and k == i + 1 else ""
+        y = n[k - 1]; c = ten(y["ben"]); tut = pc(y["p0"]) - pc(y["p1"]) if y.get("p0") is not None and y.get("p1") is not None else 0; duoi = ", và lại hụt thêm một nhịp" if tut >= 10 and y.get("tot") != y["m"] else ", đúng nước phải đi" if y.get("tot") == y["m"] and k == i + 1 else ""
         them(k, "CK", "ke", f"{c} {noi[(k - i - 1) % 4]}, ^{y['ten']}{duoi}." if noi[(k - i - 1) % 4] != "đáp lại bằng" else f"{c} đáp lại bằng ^{y['ten']}{duoi}.")
     q2 = _so_quan(van, cuoi, ta)
     if quan is not None and q2 is not None and q2 != quan: them(cuoi, "C", "phan", f"Kiểm quân lần nữa: {a} giờ {q2}." if q2 else "Kiểm quân lần nữa: hai bên lại ngang nhau.")
@@ -84,9 +92,9 @@ def tuyen_tap(vans, pts, can=9):
     ds = sorted(ds, key=lambda x: (x[0], x[1], x[2]))[-can:]; hang = {id(x): r for r, x in enumerate(reversed(ds), 1)}; ds = sorted(ds, key=lambda x: (max(y[0] for y in ds if y[1] == x[1]), x[1], x[2])); ra = []; truoc = None          # cùng một ván thì kể theo thứ tự nước, ván nào có nước hay nhất để cuối
     for x in ds:
         _, iv, i, dons = x; v = vans[iv]; n = v.nuoc[i - 1]; m = v.mon; nv = GD["nhan_vat"][m][n.ben]["ten"]; p = pts[iv]["nuoc"][i - 1]; c = lambda *a, lenh="": _c(ra, iv, *a, lenh, m)
-        if iv != truoc: c(i - 1, "K", "ke", f"{v.ben[0]} gặp {v.ben[1]}{', ' + v.giai if v.giai else ''}." if v.ben else "Một ván máy đấu máy, và máy cũng không được nhìn trộm quân úp." if m == "co-up" else "Một ván máy đấu máy."); truoc = iv
+        if iv != truoc: c(i - 1, "K", "ke", f"{v.ben[0]} gặp {v.ben[1]}{', ' + v.giai if v.giai else ''}." if v.ben else ("Một ván máy đấu máy, và máy cũng không được nhìn trộm quân úp." if m == "co-up" else "Một ván máy đấu máy.") if truoc is None else "Sang một ván khác, hai tay cờ khác."); truoc = iv
         c(i - 1, "C", "ke", f"Hiệp {(i + 1) // 2}, tới lượt {nv}. Nước xếp hạng {hang[id(x)]} trong tập này."); c(i, "CK", "cao", f"{nv} ra chiêu: ^{n.ten}!"); ten = [d["ten"] for d in dons if d["don"] not in ("chieu", "xuat-sac", "sat-cuc", "thi-quan")]
-        c(i, "C", "phan", ("Chiếu hết. Trận đấu khép lại." if m == "co-vua" else "Chiếu bí. Trận đấu khép lại.") if n.het else f"Tên đòn: {ten[0].lower()}." if ten else "Thí quân đúng lúc, máy cũng chọn đúng nước này.")
+        c(i, "C", "phan", ("Chiếu hết. Trận đấu khép lại." if m == "co-vua" else "Chiếu bí. Trận đấu khép lại.") if n.het else f"Tên đòn: {ten[0].lower()}." if ten else "Thí quân đúng lúc, và không có nước nào hay hơn.")
         if not n.het and p.get("p1") is not None:          # trên 97 phần trăm thì ngã ngũ rồi, đọc số mãi chỉ thêm nhàm
-            pt_ = max(1, min(99, round(100 * p["p1"]))); c(i, "C", "phan", f"Cửa thắng của {nv} sau nước này là {pt_} phần trăm.") if pt_ < 97 else c(i, "K", "ke", ("Từ đây đối phương chỉ còn chống đỡ.", "Đòn ra rồi, đường lui của địch cũng khép lại.", "Thế trận ngã ngũ, chỉ còn chờ tiếng trống thu quân.")[hang[id(x)] % 3])
+            pt_ = max(1, min(99, round(100 * p["p1"]))); c(i, "C", "phan", _the_tran(v, pts[iv], i, hang[id(x)]) or "Thế trận vẫn còn để ngỏ.") if pt_ < 97 else c(i, "K", "ke", ("Từ đây đối phương chỉ còn chống đỡ.", "Đòn ra rồi, đường lui của địch cũng khép lại.", "Thế trận ngã ngũ, chỉ còn chờ tiếng trống thu quân.")[hang[id(x)] % 3])
     _c(ra, ds[-1][1], ds[-1][2], "K", "ke", "Bạn chấm nước nào đứng đầu?", mon=vans[ds[-1][1]].mon); nhat = next(x for x in ds if hang[id(x)] == 1); return ra, {"tieu_de": "Những Nước Cờ Để Đời", "bia": f"{len(ds)} Nước Cờ | Để Đời", "bia_luot": str(nhat[2]), "bia_van": nhat[1]}

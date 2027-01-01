@@ -86,4 +86,4 @@ Người xem sẽ nói "chỉ là may". Trả lời ngay trong phim, bằng sự
 
 1. **Nói trước danh tính.** Không "quân Pháo đang nằm dưới nắp kia", dù người viết đã biết. Được phép: "một trong hai nắp này, hoặc không nắp nào."
 2. **Gọi tên quân bị bắt lúc còn úp.** Nói "chém một cái nắp". Người bắt biết, khán giả và bên mất thì không.
-3. **Giả làm ván người đấu người.** Kho `bo-1` là máy đấu máy. Nói một lần, nhẹ nhàng, hoặc để phần chữ trên khung lo. Ván người thật thì ghi nguồn.
+3. **Giả làm ván người đấu người.** Kho `bo-1` là máy đấu máy. Mô tả video đã ghi rõ; lời bình đừng nói như thể có hai người thật ngồi đó. Ván người thật thì ghi nguồn.

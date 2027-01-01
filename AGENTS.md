@@ -10,6 +10,7 @@ Kênh Đế Chế Cờ (@dechecocacloai): cờ tướng, cờ úp, cờ vua, bì
 | `kenh/` | Bảng clip của kênh, lệnh kênh, bảng gốc hai kênh cũ | `docs/LENH-KENH.md` |
 | `dau_truong/` | Luật, trọng tài, engine, kỳ phổ, Elo, chạy loạt | `docs/LUAT-CO-UP.md` |
 | `engine/co-up/` | Danh sách engine cờ úp đã ghim và bộ cài | `docs/GIAY-PHEP.md` |
+| `engine/co-tuong/` | Hội đồng engine cờ tướng: danh sách ghim, bộ cài, engine đã loại và lý do | `docs/ENGINE-CO-TUONG.md` |
 | `ky-pho/co-up/` | Kho ván, bảng Elo, Master Matrix, `yeu-cau.json` | `docs/DINH-DANG-KY-PHO.md` |
 | `skills/binh-co-tuong-co-up/` | Viết kịch bản cờ tướng, cờ úp: chọn chuyện, kết cấu, giọng, sổ quân úp | `SKILL.md` trong đó |
 | `skills/wuxia-chess-commentator/` | Dữ kiện máy, lời nháp, chấm QA cho mọi môn | `SKILL.md` trong đó |
@@ -34,8 +35,11 @@ Kênh Đế Chế Cờ (@dechecocacloai): cờ tướng, cờ úp, cờ vua, bì
 15. Mỗi trận đấu trọn vẹn là một phim dài. Không chia phần, không gộp nhiều trận.
 16. Phim dài của cả ba môn bắt buộc có intro. Shorts không có intro.
 17. Video nào cũng phải giao kèm bộ SEO ba tệp: SRT, JPG, JSON.
+18. Engine là cố vấn phía sau, MC là người bình. Câu nhắc máy, AI, phần mềm hay công bố số máy chấm: phim dài tối đa 3, Shorts tối đa 1, tốt nhất là 0. Không lách bằng từ đồng nghĩa.
+19. Trong trận không nhạc nền. Nhạc chỉ có ở intro.
+20. Không dùng engine, mạng hay dữ liệu chưa rõ quyền thương mại. Cờ úp không bao giờ chấm bằng engine cờ tướng thường.
 
-Ba luật 15, 16, 17 do chủ kênh chốt ngày 01/01/2027. Chi tiết ở mục dưới. Tài liệu hay skill nào nói khác thì theo mục này.
+Các luật 15 tới 20 do chủ kênh chốt ngày 01/01/2027. Chi tiết ở mục dưới. Tài liệu hay skill nào nói khác thì theo mục này.
 
 ## Chuẩn video của kênh
 
@@ -66,6 +70,28 @@ Chỉ có hai loại để đăng, giống nhau cho cờ vua, cờ tướng, c�
 - Shorts lấy một đoạn hay của ván, không tính là chia nhỏ phim dài. Không cắt phim dài thành nhiều khúc rồi đăng nối nhau.
 - Lời phim dài phải viết tay theo skill `binh-co-tuong-co-up` (cờ vua theo `wuxia-chess-commentator`). Máy tự viết đúng nước nhưng lấy câu từ một kho chung: thử ba ván dài, 38 tới 50 phần trăm lời giống phim khác. Chỉ dùng làm nháp.
 - Kiểu cũ `dai-8-15`, `dai-15-30`, `dai-30-60`, `ca-van` đã bỏ. Máy báo lỗi nếu gọi lại.
+
+### Lời bình: chuyên gia nói, không phải máy nói
+
+Áp dụng cho cờ tướng, cờ vua, cờ úp, cả phim dài lẫn Shorts.
+
+- **80 tới 90 phần trăm** là chuyên môn, diễn biến, tâm lý nhìn từ nước đi, chiến thuật. **10 tới 20 phần trăm** là ngôn ngữ kiếm hiệp. Vẫn là giọng truyện chưởng, nhưng chữ kiếm hiệp phục vụ nước cờ chứ không thay nó.
+- Nói **lý do nhìn thấy trên bàn**: quân nào kẹt, lộ nào hở, hơn kém quân gì, Tướng trống phía nào. Không đọc "cửa thắng 82 phần trăm", không "máy chấm", "theo phân tích", "độ sâu".
+- Cứ phân tích bằng máy thoải mái, càng kỹ càng tốt. Giới hạn nằm ở lời nói ra, không nằm ở việc phân tích.
+- Nên có dự đoán, phản biện, câu hỏi cho người xem, nhánh "nếu đi khác thì sao". Nhánh nào cũng phải đi được bằng luật cờ, studio kiểm trước khi thu giọng.
+- Không bịa suy nghĩ của kỳ thủ. Không lộ kết quả sớm. Không dùng lại câu của phim khác.
+- Cửa lật quân úp ("cửa ra Xe chỉ 14 phần trăm") đếm được từ số quân chưa lộ nên không tính là nhắc máy.
+- Ván máy đấu máy: phần mô tả video tự ghi rõ, lời bình không cần nhắc.
+
+Cổng `nhac_may.py` chạy hai lần: trước khi thu giọng (vượt mức thì tự viết lại rồi kiểm lại, không viết được thì dừng) và trên SRT cuối cùng cộng tiêu đề. Bình luận phải từ **9/10**, cả video từ **8/10** (studio đang giữ mức 85/100). Soát tay một kịch bản:
+
+```sh
+python3 skills/wuxia-chess-commentator/scripts/nhac_may.py studio/kich-ban/KT003.txt --kieu shorts
+```
+
+### Engine cờ tướng
+
+Cờ tướng chấm bằng hội đồng: Fairy-Stockfish là chủ lực, Duffish và Pikafish-HCE phản biện. Chỗ bất đồng hay hệ trọng thì tự hỏi sâu thêm hai bậc. Thiếu engine phụ thì vẫn chạy, thiếu cả ba thì báo. Muốn đổi chủ lực phải chạy lại giải nội bộ, không dựa vào lời giới thiệu. Kỳ phổ gốc chỉ đọc, không sửa.
 
 ### Intro phim dài
 
@@ -102,6 +128,9 @@ Rồi mở tệp đem đăng xem: đúng môn, đúng tên Đế Chế Cờ, phi
 ```sh
 pip install -r dau_truong/requirements.txt
 python3 engine/co-up/cai.py                      # cài engine cờ úp
+python3 engine/co-tuong/cai.py                   # cài hội đồng engine cờ tướng (tat-ca: thêm engine luyện đấu)
+python3 -m dau_truong.hoi_dong HD043 deep        # thời điểm đáng kể của một ván cờ tướng
+python3 -m dau_truong.giai_tuong --cap 10 --ms 100   # giải đấu nội bộ, tính lại Elo
 python3 tests/chay.py                            # toàn bộ test, ghi bao-cao/test-studio.json
 python3 -m studio kenh                           # kênh tới đâu, clip nào làm tiếp
 python3 -m studio kenh lam KV007                 # làm một clip theo bảng kênh

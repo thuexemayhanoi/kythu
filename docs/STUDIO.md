@@ -10,6 +10,7 @@ Mục lục: [Làm một video](#làm-một-video) · [Làm hàng loạt](#làm-
 sudo apt install fonts-noto-cjk ffmpeg
 pip install -r studio/requirements.txt
 bash engine/cai.sh                       # Stockfish 19 và Fairy-Stockfish
+python3 engine/co-tuong/cai.py           # hai engine phản biện cho cờ tướng, thiếu vẫn chạy
 python3 engine/co-up/cai.py jqe          # engine cờ úp
 bash giong/cai.sh                        # máy đọc, khoảng 1 GB, để trong .cache
 bash studio/cai-nghe.sh                  # tùy chọn: máy nghe lại để chấm độ rõ chữ
@@ -30,7 +31,7 @@ python3 -m studio lam --van TH02 --kieu shorts-50-59 --kho ngang
 | `--fps` | 24, 25, 30, 50, 60. Mặc định 30 |
 | `--chat-luong` | `nhap`, `chuan`, `cao` |
 | `--phong-cach` | `kiem-hiep` hoặc `thanh` (bớt hiệu ứng) |
-| `--muc` | `preview` 20 nghìn nút, `standard` 200 nghìn, `deep` 1,5 triệu nút mỗi thế |
+| `--muc` | `preview` 20 nghìn nút, `standard` 200 nghìn, `deep` 1,5 triệu nút mỗi thế. Cờ tướng chấm bằng hội đồng ba engine, mỗi mức ba bậc nút: xem `docs/ENGINE-CO-TUONG.md` |
 | `--giong` | `kenh` là giọng của kênh; `khong` là bản nháp câm, QA sẽ giữ lại |
 | `--luot` | Nước cần phân tích hoặc ra đố, cho kiểu `phan-tich-the` và `giai-do` |
 | `--intro` | Để trống là đúng: phim dài khổ ngang luôn có intro, Shorts không có. Ghi ngược lại thì máy báo lỗi |
@@ -171,7 +172,7 @@ Ván có thật giữ nguyên từng nước. Nước sai luật thì studio bá
 | Âm thanh | 5 | LUFS, đỉnh thật, 48 kHz, giọng nổi trên nền |
 | Kỹ thuật | 5 | Mã hóa, hình đen, màu, đủ tệp |
 
-- **PASS** từ 85 và không vướng lỗi giữ. **HOLD** khi dính một trong 14 lỗi: sai luật, sai quân, sai tọa độ, sai kỳ phổ, lộ quân úp, sai kết quả, quân biến mất, lời trái thế cờ, hình đen, đứng hình, mất tiếng, cắt lời, lỗi phông, lỗi tệp.
+- **PASS** từ 85 và không vướng lỗi giữ. **HOLD** khi dính một trong các lỗi: lời nhắc máy quá mức, bình luận dưới 9/10, sai luật, sai quân, sai tọa độ, sai kỳ phổ, lộ quân úp, sai kết quả, quân biến mất, lời trái thế cờ, hình đen, đứng hình, mất tiếng, cắt lời, lỗi phông, lỗi tệp.
 - **CHỜ DUYỆT HÌNH** nghĩa là máy chấm xong nhưng chưa ai xem. Đó không phải là PASS.
 
 ## Điều kiện gọi tên đòn

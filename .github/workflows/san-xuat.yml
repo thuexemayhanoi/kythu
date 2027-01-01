@@ -58,10 +58,10 @@ jobs:
       - id: cpu
         run: echo "loai=$(grep -qwm1 avx512_vnni /proc/cpuinfo && echo vnni || { grep -qwm1 avx2 /proc/cpuinfo && echo avx2 || echo thuong; })" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v6
-        with: { path: "${{ matrix.v.engine }}", key: "engine-studio-${{ matrix.v.mon }}-${{ steps.cpu.outputs.loai }}-${{ hashFiles('engine/cai.sh', 'engine/co-up/engines.json', 'engine/co-up/cai.py') }}" }
+        with: { path: "${{ matrix.v.engine }}", key: "engine-studio-${{ matrix.v.mon }}-${{ steps.cpu.outputs.loai }}-${{ hashFiles('engine/cai.sh', 'engine/co-up/engines.json', 'engine/co-up/cai.py', 'engine/co-tuong/engines.json', 'engine/co-tuong/cai.py') }}" }
       - name: Cài engine đúng môn
         env: { MON: "${{ matrix.v.mon }}" }
-        run: for l in 1 2; do if [ "$MON" = co-up ]; then python3 engine/co-up/cai.py jqe; else bash engine/cai.sh "$MON"; fi && exit 0; echo "lần $l dựng hỏng"; sleep 10; done; exit 1
+        run: for l in 1 2; do if [ "$MON" = co-up ]; then python3 engine/co-up/cai.py jqe; else bash engine/cai.sh "$MON" && { [ "$MON" != co-tuong ] || python3 engine/co-tuong/cai.py || echo "::warning::hội đồng thiếu engine phản biện, chủ lực vẫn chạy"; }; fi && exit 0; echo "lần $l dựng hỏng"; sleep 10; done; exit 1
       - uses: actions/cache@v6
         with: { path: .cache/giong/model, key: "giong-model-${{ hashFiles('giong/cai.sh', 'giong/model.sha256') }}" }
       - uses: actions/cache@v6
@@ -76,14 +76,14 @@ jobs:
         run: bash studio/cai-nghe.sh || echo "không cài được máy nghe, bỏ bước nghe lại"
       - name: Lấy điểm dừng cũ
         uses: actions/cache/restore@v6
-        with: { path: "ra\n.cache/studio/phan-tich\n.cache/giong/cau", key: "khong-khop-khoa-nao", restore-keys: "xuong-${{ matrix.v.ma }}-" }          # khóa chính cũng khớp theo tiền tố, đặt "x" là vớ nhầm điểm dừng của video khác
+        with: { path: "ra\n.cache/studio/phan-tich\n.cache/phan-tich\n.cache/giong/cau", key: "khong-khop-khoa-nao", restore-keys: "xuong-${{ matrix.v.ma }}-" }          # khóa chính cũng khớp theo tiền tố, đặt "x" là vớ nhầm điểm dừng của video khác
       - name: Làm video, chạy lại tối đa hai lần khi máy trục trặc
         env: { MANH: "${{ matrix.v.i }}/${{ needs.chuan-bi.outputs.n }}" }
         run: python3 -m studio loat yc/yeu-cau-day-du.json --manh "$MANH" --lai 2
       - name: Cất điểm dừng
         if: always()
         uses: actions/cache/save@v6
-        with: { path: "ra\n.cache/studio/phan-tich\n.cache/giong/cau", key: "xuong-${{ matrix.v.ma }}-${{ github.run_id }}-${{ github.run_attempt }}" }
+        with: { path: "ra\n.cache/studio/phan-tich\n.cache/phan-tich\n.cache/giong/cau", key: "xuong-${{ matrix.v.ma }}-${{ github.run_id }}-${{ github.run_attempt }}" }
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: "${{ matrix.v.ten }}", path: "ra/${{ matrix.v.ten }}\n!ra/${{ matrix.v.ten }}/lam/manh\n!ra/${{ matrix.v.ten }}/lam/tieng\n!ra/${{ matrix.v.ten }}/lam/*.wav\n!ra/${{ matrix.v.ten }}/lam/hinh.mp4", overwrite: true, retention-days: 30, compression-level: 0 }

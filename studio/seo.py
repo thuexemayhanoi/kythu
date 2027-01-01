@@ -2,6 +2,8 @@
 import re
 from pathlib import Path
 
+import nhac_may
+
 from . import cau_hinh
 from .don_the import TEN
 from .hud import GD
@@ -79,6 +81,8 @@ def kiem_bo(ra):
             if k and chu(" ".join(c for *_, c in k)) != chu(" ".join(c["cau"] for c in tl["cau"])): bao(f"chữ trong {srt} không trùng lời thoại")
             if any(a >= b for a, b, _ in k) or any(x[1] > y[0] + .002 for x, y in zip(k, k[1:])): bao(f"{srt} có mốc giờ chồng nhau hoặc đi lùi")
             if k and k[-1][1] > tl["tong"] + lui + .05: bao(f"{srt} dài hơn video")
+            nm = nhac_may.cong(nhac_may.cau_tu_srt((ra / srt).read_text("utf-8")) + ([doc(ra / js).get("tieu_de") or ""] if js not in thieu else []), "shorts" if tl["tong"] <= 60 else "dai")
+            if not nm["dat"]: bao(f"{srt} và tiêu đề nhắc máy {nm['so_doan']} câu, mức cho phép {nm['gioi_han']}: {nm['doan'][0]['cau'][:50]}")
             lech = [c["cau"] for c in tl["cau"] if k and min(abs(a - c["dau"] - lui) for a, *_ in k) > .05]
             if lech: bao(f"{len(lech)} câu phụ đề lệch tiếng, câu đầu tiên: {lech[0][:40]}")
         if jpg not in thieu:
