@@ -1,5 +1,5 @@
 {
- "ten": "Phim dài HD034 HD047 HD059 HD035 HD032 HD048",
+ "ten": "Phim dài HD028 HD034 HD047 HD059 HD035 HD032 HD048 HD057 HD060 HD069 HD071 HD072",
  "may": 6,
  "chung": {
   "kieu": "dai-12-40",
@@ -7,6 +7,9 @@
   "muc": "deep"
  },
  "video": [
+  {
+   "van": "HD028"
+  },
   {
    "van": "HD034"
   },
@@ -24,6 +27,21 @@
   },
   {
    "van": "HD048"
+  },
+  {
+   "van": "HD057"
+  },
+  {
+   "van": "HD060"
+  },
+  {
+   "van": "HD069"
+  },
+  {
+   "van": "HD071"
+  },
+  {
+   "van": "HD072"
   }
  ]
 }

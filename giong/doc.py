@@ -47,6 +47,12 @@ def doc_kich_ban(p):
     return d
 
 
+def dut_duoi(x):
+    """30 ms cuối còn to gần bằng thân câu thì chữ cuối bị đứt."""
+    import numpy as np
+    return float(np.sqrt((x[-int(.03 * SR):] ** 2).mean())) > .45 * float(np.sqrt((x ** 2).mean()))
+
+
 def may_doc():
     for r in (GOC / "giong" / "model.sha256").read_text().splitlines():
         sha, f = r.split()
@@ -63,12 +69,12 @@ def main(vao, ra):
     ra = Path(ra); ra.mkdir(parents=True, exist_ok=True); (KHO / "cau").mkdir(exist_ok=True); may = None; moc, day, t = [], [], 0.0
     for i, (vai, cau) in enumerate(doc_kich_ban(vao)):
         nhiet, toc = VAI[vai]; s = cau_doc(cau); goc = KHO / "cau" / (hashlib.sha256(f"{GIONG}|{nhiet}|{s}".encode()).hexdigest()[:24] + ".wav")
-        if not goc.exists():
+        if not goc.exists() or dut_duoi(sf.read(goc, dtype="float32")[0]):          # bản cất từ trước mà đứt đuôi thì thu lại
             may = may or may_doc()
-            for lan in range(4):        # bỏ bản đọc lỗi: quá nhanh, quá chậm hoặc im
+            for lan in range(8):        # bỏ bản đọc lỗi: quá nhanh, quá chậm, im hoặc đứt chữ cuối (cùng thước đo với kiem._cut_duoi, để biên)
                 np.random.seed(1307 + 3 * i + lan); x = np.asarray(may.infer(s, voice=GIONG, temperature=nhiet, denoise=False), dtype=np.float32).flatten()
                 nhip = len(s.split()) / max(len(x) / SR, 1e-3)
-                if 1.8 < nhip < 6.6 and np.isfinite(x).all() and np.abs(x).max() > .03: break
+                if 1.8 < nhip < 6.6 and np.isfinite(x).all() and np.abs(x).max() > .03 and not dut_duoi(x): break
             else: raise SystemExit(f"câu {i + 1} đọc không đạt ({nhip:.1f} từ/giây): {cau}")
             sf.write(goc, x, SR, subtype="PCM_16")
         tep = ra / f"{i + 1:03d}.wav"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", goc, "-af", f"atempo={toc}", "-ar", str(SR), "-ac", "1", tep], check=True)
