@@ -32,9 +32,9 @@ tua-bat|Từ lượt {x} tới lượt {y}, {dem}.
 tua-bat|Trong {k} lượt kế tiếp, {dem}.
 tua-bat|Tua nhanh tới lượt {y}, {dem}.
 tua-bat|Đi qua {k} lượt, {dem}.
-chac|Máy đã nhìn thấy đường thắng cho {U}.
-chac|Tới đây máy coi như {U} thắng, vấn đề chỉ còn là bao nhiêu nước.
-chac|Theo máy, {U} không còn đường nào để thua nếu đánh đúng.
+chac|Đường thắng của {U} đã hiện ra rõ ràng.
+chac|Tới đây {U} coi như đã thắng, vấn đề chỉ còn là bao nhiêu nước.
+chac|{U} không còn đường nào để thua nếu đánh đúng.
 bai-hoc|Nhìn lại thì chỗ hỏng nằm ở lượt {x}, {A} đi {n} thay vì {tn}.
 bai-hoc|Bài học của ván này ở lượt {x}, đúng ra {A} phải đi {tn}.
 bai-hoc|Nếu được chọn lại một nước, {A} hẳn chọn {tn} ở lượt {x}.
@@ -59,10 +59,10 @@ ra-tay|{A} dùng lại đúng {q} ấy, lần thứ {k}.
 ra-tay|Vẫn là {q} quen mặt, đi tới lần thứ {k}.
 lau|Sau {k} lượt yên ắng mới lại có quân bị bắt.
 lau|Suốt {k} lượt trước đó không ai mất quân nào.
-gan|Máy thích {tn} hơn một chút, nhưng chênh lệch không đáng kể.
-gan|{tn} cũng đi được, và máy chấm hai nước gần như ngang nhau.
-gan|Một lựa chọn khác là {tn}, điểm số không khác mấy.
-gan|Theo máy, {tn} nhỉnh hơn chút đỉnh, không đủ để gọi là sai.
+gan|{tn} có lẽ đẹp hơn một chút, nhưng chênh lệch không đáng kể.
+gan|{tn} cũng đi được, hai nước gần như ngang giá.
+gan|Một lựa chọn khác là {tn}, hơn kém nhau không đáng kể.
+gan|{tn} nhỉnh hơn chút đỉnh, nhưng nước này không đủ để gọi là sai.
 ten|Bên {pheD} đi trước, người cầm quân là {D}, còn {E} nhận quân {pheE}.
 ten|{E} ngồi phía {pheE}, đối diện là {D} bên {pheD}.
 ten|Màu {pheD} của {D}, màu {pheE} của {E}.
@@ -107,14 +107,14 @@ hoa-dung|Kỳ phổ dừng ở lượt {k} với kết quả hòa.
 hoa-dung|Sau {k} lượt, hai bên chia điểm.
 hoa-dung|Biên bản ghi hòa sau {k} lượt.
 hoa-dung|Không ai thắng, ván khép lại ở lượt {k}.
-sut|Sau {n}, cửa thắng của {A} từ {p0} tụt còn {p1} phần trăm.
-sut|{A} đi {n}, và con số trên bảng rơi từ {p0} xuống {p1} phần trăm.
-sut|{n} làm {A} mất nhiều hơn tưởng tượng, từ {p0} còn {p1} phần trăm.
-sut|Điểm của {A} đổ dốc ngay sau {n}, còn {p1} phần trăm.
-vot|Sau {n}, cửa thắng của {A} từ {p0} vọt lên {p1} phần trăm.
-vot|{A} đi {n}, và con số nhảy từ {p0} lên {p1} phần trăm.
-vot|{n} kéo {A} lên hẳn, từ {p0} thành {p1} phần trăm.
-vot|Chỉ một lần đi, {n}, và {A} có trong tay {p1} phần trăm.
+sut|Sau {n}, thế trận của {A} tụt dốc.
+sut|{A} đi {n}, và cái ghế đang ngồi bỗng lung lay.
+sut|{n} làm {A} mất nhiều hơn tưởng tượng.
+sut|{A} trượt chân ngay sau {n}.
+vot|Sau {n}, {A} vươn hẳn lên.
+vot|{A} đi {n}, và cục diện sáng bừng về phía {A}.
+vot|{n} kéo {A} từ chỗ chống đỡ lên chỗ ra đòn.
+vot|Chỉ một lần đi, {n}, và quyền đánh đã về tay {A}.
 nha|Đứng sát {T} của {B} lúc ấy là quân nhà, {nha}.
 nha|Quanh {T} của {B} chật người mình, {nha}, muốn tránh cũng khó xoay.
 nha|Nhìn kỹ thì {nha} của {B} đứng ngay cạnh {T}, chắn luôn lối đi.

@@ -1,0 +1,68 @@
+# Nhận định của người bình, không dựa vai máy. {U} bên đang hơn, {V} bên kia, {A} bên vừa đi, {B} đối phương, {n} nước vừa đi, {tn} nước đáng đi hơn, {nt} nước đáp thật, {bien} biến đã kiểm, {ly} lý do nhìn thấy trên bàn
+# Câu có {ly} chỉ được dùng khi chuyen_gia.py tìm ra lý do thật từ thế cờ. Không có lý do thì dùng câu không có {ly}, không được bịa.
+thang-chac|Tới đây {U} đã nắm chắc trận này. Nhìn mà xem, {ly}.
+thang-chac|{V} đã bước vào tử địa, {ly}.
+thang-chac|Thế cờ coi như đã ngã ngũ về phía {U}, {ly}.
+thang-chac|Khó mà gỡ được nữa cho {V}, {ly}.
+thang-chac|{U} chỉ cần đi đúng bài là xong, vì {ly}.
+thang-chac|{V} còn đứng đó, nhưng đường lui thì không còn.
+thang-chac|Từ thế này mà để tuột, {U} sẽ tiếc cả đời.
+thang-chac|Ván cờ chỉ còn là chuyện {U} kết thúc bằng cách nào.
+lon|{U} chiếm ưu thế rất rõ, {ly}.
+lon|Thế trận nghiêng hẳn về {U}. Lý do nằm ngay trên bàn, {ly}.
+lon|{V} đang chịu trận, {ly}.
+lon|Kinh nghiệm cho thấy thế này rất khó giữ với {V}, {ly}.
+lon|{U} đang cầm nhịp cả bàn cờ, {ly}.
+lon|Muốn gượng lại, {V} phải đi đúng từng nước một.
+lon|{U} đã có thứ mà người chơi cờ nào cũng thèm, là quyền chọn lúc ra đòn.
+lon|Áp lực dồn cả lên vai {V}.
+nhe|{U} nhỉnh hơn đôi chút, {ly}.
+nhe|Nếu phải chọn một bên để cầm, tôi cầm {U}, vì {ly}.
+nhe|{U} dễ chơi hơn, {ly}.
+nhe|Cán cân hơi ngả về {U}, nhưng chưa đủ để ai yên tâm.
+nhe|{U} được phần chủ động, {V} được phần kiên nhẫn.
+nhe|Chênh lệch còn mỏng, chỉ một nước lỡ là đổi chủ.
+can|Hai bên còn cân sức, chưa ai dám nói mình hơn.
+can|Thế cờ vẫn ngang nhau, ai nôn nóng trước thì người đó lộ sườn trước.
+can|Chưa bên nào thật sự hơn. Ván cờ đang chờ một người đi sai.
+can|Cân bằng, nhưng là cái cân bằng của hai lưỡi gươm gác lên nhau.
+can|Tới đây vẫn là thế giằng co, hai bên giữ nhau từng ô.
+can|Ngang ngửa. Người giỏi hơn lúc này là người chịu được yên lặng lâu hơn.
+sai|Chỗ này đáng tiếc cho {A}. Đáng ra {tn} mới giữ được nhịp.
+sai|{n} lộ ra một kẽ hở. Nếu là {tn} thì chuyện đã khác.
+sai|Ở đây {tn} chắc chắn hơn nhiều. {A} đi {n}, và {B} có ngay {nt}.
+sai|{A} vội rồi. Đi {tn} trước thì còn nguyên thế.
+sai|Một nước nghe thì thuận tay, mà hở. {tn} mới là đường phải đi.
+sai|Người xem ngoài dễ thấy hơn người trong cuộc, {tn} mới đúng chỗ.
+sai-nang|{n} là nước làm đổi cả ván cờ. {tn} thì còn đánh dài, còn thế này thì {B} giành hẳn quyền đánh.
+sai-nang|Sai lầm lớn nhất thường trông rất tự nhiên. {n} là một nước như vậy, đúng ra phải {tn}.
+sai-nang|{A} vừa tự tháo then cửa của mình. {tn} là nước không được phép quên.
+sai-nang|Từ đang đứng vững mà thành bị dồn, chỉ vì bỏ qua {tn}.
+hay|{n}, đúng chỗ, đúng lúc. {A} không cho {B} một nhịp nào để thở.
+hay|Nước này khó chê. Muốn tìm nước hay hơn {n} cũng khó.
+hay|{A} tìm ra {n}, và đó là nước mạnh nhất trong thế này.
+hay|Kỳ thủ lão luyện mới chọn {n} ở đây, vì các lối khác đều nhẹ hơn.
+dieu|{n}! Cả bàn cờ chỉ có đúng một nước này giữ được thế, và {A} đi trúng nó.
+dieu|Diệu thủ. Bỏ qua {n} thì {A} mất thế ngay, mà nhìn vào thì chẳng mấy ai thấy nó.
+dieu|{n}, {im}, mà nặng hơn cả hai.
+thi|{A} bỏ quân mà không hề thiệt, vì {ly}.
+thi|Món quà này {B} nhận thì được, tiêu thì không được.
+thi|{A} tính xong cái giá từ trước rồi mới mở tay.
+bien|Nếu cứ thế đi tiếp, ta sẽ thấy {bien}.
+bien|Đường chính ở đây là {bien}.
+bien|Thử đi hộ hai bên vài nước, {bien}.
+bien|Câu trả lời nằm ở chuỗi {bien}.
+sat|Đi chính xác thì chỉ {k} nước nữa là {V} hết đường.
+sat|{V} đã vào tử địa. {k} nước nữa thôi, nếu {U} không run tay.
+sat|Cái lưới đã giăng đủ mắt, còn {k} nước để kéo lên.
+het|Hết cờ. {V} không còn nước nào để gỡ.
+het|Mọi lối của {V} đều đã khép.
+het|{U} đóng cửa đúng lúc, {V} đành buông gươm.
+het|Nhìn lại mới thấy, cái lưới này {U} đã giăng từ mấy nước trước.
+nhe|{U} đang đi trước nửa nhịp. Nửa nhịp thôi, nhưng trong cờ thế là có chuyện.
+nhe|{V} chưa thua, chỉ là phải nghĩ nhiều hơn người ngồi đối diện.
+nhe|Cái hơn của {U} lúc này giống hơi ấm, thấy được mà chưa nắm được.
+nhe|Giữ được thế này thì {U} vui, còn {V} thì phải tìm việc mà làm.
+lon|{V} còn quân, còn đất, nhưng không còn nhiều thời gian.
+lon|Từ đây {U} hỏi, {V} chỉ còn việc trả lời.
+lon|{U} có thể đánh nhanh, cũng có thể siết chậm. {V} thì không được chọn.

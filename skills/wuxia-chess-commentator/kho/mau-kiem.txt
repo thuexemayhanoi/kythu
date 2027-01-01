@@ -37,11 +37,11 @@ lat|{n}, người áo vải vén mũ, hóa ra {l}.
 bat-up|{A} hạ một kẻ bịt mặt bằng {n}, chỉ mình {A} được vén khăn lên xem.
 bat-up|{n}, một bóng đen gục xuống, riêng {A} biết đó là ai.
 sai|{A} sẩy tay ở {n}, trong khi đường gươm đúng là {tn}.
-sai|{n}, một kẽ hở lộ ra, cửa thắng của {A} từ {p0} phần trăm chỉ còn {p1}.
+sai|{n}, một kẽ hở lộ ra ngay dưới tay áo của {A}.
 sai|{A} đánh {n} vào khoảng không, {B} đáp ngay {nt}.
 hay|{A} ra đúng chiêu trong võ phổ, {n}.
-hay|{n}, không thừa một tấc, {A} nắm {p1} phần trăm cửa thắng.
-ngoat|{n}, mặt sân nghiêng đi, {U} nắm {p} phần trăm cửa thắng.
+hay|{n}, không thừa một tấc, gươm của {A} đi đúng khe hở.
+ngoat|{n}, mặt sân nghiêng đi, {U} đứng ở phía cao.
 ngoat|Vận nước đổi chiều ở {n}, {U} bước lên thế thượng phong.
 bay|{B} vừa nuốt {b}, lưới đã sập xuống bằng {n}.
 bay|{A} chờ {B} tham {b}, rồi mới rút gươm, {n}.

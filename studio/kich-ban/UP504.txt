@@ -1,16 +1,16 @@
 # Ván máy đấu máy do xưởng cờ úp sinh ra (kho bo-1, số 504). Số liệu: jqe, 1,5 triệu nút mỗi thế, chỉ thấy bàn công khai.
 @tieu_de: Tuyệt Xa Xuất Thế
-@bia: Còn 7% | Vẫn Lật Kèo
+@bia: Sắp Thua | Lật Ra Xe
 @bia_luot: 27
 @bia_phu: Lật một quân, đổi cả ván
-@seo_tieu_de: Cờ úp: cửa thắng còn 7% và một quân úp đổi cả ván
-26|K|cao|Cửa thắng còn 7 phần trăm. Hồng Soái đánh liều, lật một quân!|vong=f0
+@seo_tieu_de: Cờ úp: sắp thua tới nơi, lật một quân đổi cả ván
+26|K|cao|Thế cờ coi như đã mất. Hồng Soái đánh liều, lật một quân!|vong=f0
 27|CK|cao|^Sĩ úp 4 tiến 5... Trời đất, là Xe!|ten=Cổ_Kiếm_Ly_Uyên
 27|C|phan|Cổ Kiếm Ly Uyên! Quân chưa lật thì không ai biết là gì. Cửa ra được Xe chỉ có 14 phần trăm.
 28|CK|ke|^Hắc Tướng mặc kệ, nuốt thêm một quân úp.
 29|CK|ke|^Xe đỏ tạt sang cánh phải, nhắm thẳng hậu phương.
 31|CK|cao|^Đen lật quân đỡ đòn, ^Xe đỏ đã xộc lên bắt một quân úp!
-31|C|phan|Hồng Soái từ tuyệt lộ, nay nắm 76 phần trăm cửa thắng.
+31|C|phan|Hồng Soái từ tuyệt lộ, nay thành người cầm nhịp.
 35|CK|ke|^Đen đẩy Tốt, ^Xe đỏ lui giữ nhà, ^Tượng đen nhảy, ^Pháo đỏ ra biên.
 37|CK|cao|^Xe đen vội quay về. ^Muộn rồi: hai quân đỏ cùng chiếu một lượt!|ten=Song_Kiếm_Hợp_Bích
 39|CK|ke|^Sĩ đen lui che, ^Xe đỏ né sang bên.
@@ -20,5 +20,5 @@
 49|CK|ke|^Đen lật ra Mã, ^chưa kịp phi đã bị Tốt bắt.
 50|C|phan|^Hắc Tướng lật nốt một quân: chỉ là Tốt.
 51|CK|cao|^Pháo 4 thoái 1. Chiếu bí!
-51|C|phan|Hồng Soái thắng sau 26 hiệp. Đây là ván máy đấu máy, và máy cũng không được nhìn trộm quân úp.
+51|C|phan|Hồng Soái thắng sau 26 hiệp. Một quân chưa ai biết mặt đã xoay cả trận.
 51|K|ke|Một quân Xe lật ngược cả ván. Là bạn, bạn có dám lật không?

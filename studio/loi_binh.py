@@ -12,9 +12,11 @@ from pathlib import Path
 
 import binh_luan as bl
 import cham_qa as qa
+import chuyen_gia
+import nhac_may
 
 from . import GOC, LoiStudio, cau_hinh
-from .van import MON, o_so
+from .van import MON, di_bien, o_so
 
 DAU = {"mui": ("mui-ten", "tan-cong"), "thu": ("mui-ten", "phong-thu"), "doa": ("duong", "de-doa"), "vong": ("vong", "muc-tieu"), "ho": ("vong", "khong-giu"), "nguy": ("nguy", "nguy"), "ghim": ("ghim", "ghim"), "so": ("so", "phoi-hop")}
 KB = GOC / "studio" / "kich-ban"
@@ -87,6 +89,47 @@ def cham(ds, vans, pts, ra, kieu, ti_le="kythu"):
         p = ps[c["van"]]; x = p["nuoc"][c["luot"] - 1] if c["luot"] else None; moi = c["luot"] and (c["van"], c["luot"]) not in da; da.add((c["van"], c["luot"]))
         kb.append({"loai": c["loai"], "cau": c["cau"], "mau": bl.bam(c["cau"]), "luot": c["luot"], "vai": c["vai"], "cuong_do": cuong_do(c), "nhan": next((t for t in bl.THU_TU if t in x["nhan"]), "di") if moi else None, "van": p["id"]})
     tong = bl.dat_gio(kb, bl.CAU_HINH["tu_moi_giay"]); nv = [n["ten"] for n in cau_hinh("giao-dien")["nhan_vat"][vans[0].mon]]; bl.xuat(kb, ps, ra, tong, {"kieu": kieu, "ti_le_dat": list(bl.TI_LE[ti_le]), "khung": "1920x1080", "hat": 0, "van": [p["id"] for p in ps], "nhan_vat": nv}); r = qa.cham(ra, ps, None, False); r["lo_quan_up"] = lo_quan_up(ds, vans); r["vo_nghia"] = vo_nghia(ds); return r
+
+
+def du_phong(c, vans, pts):
+    """Các câu nhận định thay thế cho một câu phạm, dựng từ dữ kiện đã kiểm của đúng nước ấy. Thế đầu ván thì nói điều chắc chắn đúng: hai bên chưa ai hơn."""
+    from .hud import GD
+    v, p = vans[c["van"]], pts[c["van"]]; ten = [n["ten"] for n in GD["nhan_vat"][v.mon]]; i = c["luot"]
+    if not i: return ["Hai bên còn nguyên quân, chưa ai dám nói mình hơn."] if not v.v.get("fen") else ["Thế cờ đã bày sẵn, giờ tới lượt người cầm quân trả lời."]
+    return chuyen_gia.nhan_dinh(p["nuoc"][i - 1], v.mon, ten, f"{v.id}|{c['id']}")
+
+
+def cong_nhac_may(ds, vans, pts, kieu):
+    """Cổng trước khi thu giọng, cho cả ba môn: phim dài tối đa 3 câu nhắc máy, Shorts tối đa 1. Vượt thì tự viết lại mọi câu phạm rồi kiểm lại; không viết lại được thì dừng.
+    Câu viết lại không trùng câu đã có trong bài. Trả phiếu kiểm kèm câu cũ, câu mới. Phân tích bằng engine bên trong không bị giới hạn."""
+    truoc = nhac_may.cong([c["cau"] for c in ds], kieu); doi = []
+    if not truoc["dat"]:
+        co = {c["cau"] for c in ds}; ve = lambda s: {m.strip(" .!?").casefold() for m in re.split(r"[,.!?]", s) if len(m.split()) >= 4}; da_noi = set().union(*map(ve, co))
+        for i, c in enumerate(ds):
+            if not nhac_may.soi(c["cau"]): continue
+            moi = nhac_may.viet_lai(c["loi"], sorted((x for x in du_phong(c, vans, pts) if x not in co), key=lambda x: bool(ve(x) & da_noi)))          # câu có vế chưa nói ở đâu được chọn trước
+            if not moi: continue
+            if "^" in c["loi"] and "^" not in moi: moi = "^" + moi          # giữ mốc quân xuất phát
+            doi.append({"id": c["id"], "luot": c["luot"], "cu": c["cau"], "moi": moi.replace("^", "")}); c["loi"], c["cau"] = moi, moi.replace("^", ""); co.add(c["cau"]); da_noi |= ve(c["cau"])
+            if c["loai"] == "K": c["loai"] = "C"
+    r = nhac_may.cong([c["cau"] for c in ds], kieu) | {"truoc_khi_sua": truoc["so_doan"], "viet_lai": doi}
+    if not r["dat"]: raise LoiStudio("cổng nhắc máy", f"còn {r['so_doan']} câu nhắc máy, mức cho phép {r['gioi_han']}: " + "; ".join(d["cau"] for d in r["doan"][:3]))
+    return r
+
+
+def kiem_bien(ds, vans):
+    """Mọi biến minh họa phải đi được trọn vẹn bằng luật cờ, kiểm trước khi thu giọng. Cờ úp được dừng ở nước lật quân vì chưa ai biết ra gì. Trả danh sách lỗi."""
+    sai = []
+    for c in ds:
+        v = vans[c["van"]]
+        for l in c["lenh"]:
+            if l["lenh"] != "bien": continue
+            i = c["luot"] if l.get("tu") is None else l["tu"]
+            try:
+                n = len(di_bien(v, i, l["nuoc"]))
+                if n < len(l["nuoc"]) and v.mon != "co-up": sai.append(f"{c['id']}: biến {','.join(l['nuoc'])} chỉ đi được {n} nước")
+            except (LoiStudio, ValueError, KeyError, IndexError) as e: sai.append(f"{c['id']}: {e}")
+    return sai
 
 
 def vo_nghia(ds):

@@ -14,9 +14,12 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import chuyen_gia as cg  # noqa: E402
+import nhac_may  # noqa: E402
 from binh_luan import KHO, bam, dong, so_tu  # noqa: E402
 
-NGUONG = {"chuyen_mon": 9, "ke_chuyen": 8, "kich_tinh": 8}; TRUNG_TOI_DA = {"shorts": .25, "dai": .30}
+NGUONG = {"chuyen_mon": 9, "ke_chuyen": 8, "kich_tinh": 8, "binh_luan": 9}          # binh_luan: trung bình ba điểm, chủ kênh đòi từ 9
+CO = re.compile(r"\b(?:xe|pháo|mã|tốt|sĩ|tượng|vua|hậu|quân|nước|chiếu|lộ|cung|sông|hiệp|lượt|thế cờ|thế trận|ván cờ|bàn cờ|trung lộ|ngòi|đáy|biên|góc|cột|ô|thí|nhập thành|phòng thủ|tấn công|khai cuộc|trung cuộc|tàn cuộc|ưu thế|cân bằng|cân sức|ngang nhau|chủ động|thế công|thế thủ|cánh trái|cánh phải|cửa thắng|đường lui|kẽ hở|sai lầm)\b"); TRUNG_TOI_DA = {"shorts": .25, "dai": .30}
 QUAN = ["Tướng", "Sĩ", "Tượng", "Mã", "Xe", "Pháo", "Tốt", "Vua", "Hậu", "Phi Xa", "Giác Hành", "Kim Tướng", "Ngân Tướng", "Quế Mã", "Hương Xa", "Long Vương", "Long Mã"]
 NUOC_XQ = r"(?:Tướng|Sĩ|Tượng|Mã|Xe|Pháo|Tốt)(?: úp)?(?: \d| trước| sau| giữa| thứ \d)(?: úp)? (?:tiến|thoái|bình) \d"
 NUOC_VUA = r"(?:(?:Vua|Hậu|Xe|Tượng|Mã|Tốt)(?: [a-h][1-8])?(?: bắt)? [a-h][1-8](?: phong \w+)?|nhập thành (?:gần|xa))"
@@ -28,6 +31,9 @@ bam4 = lambda s: {tuple(w[i:i + 4]) for w in [re.findall(r"[\w<>#]+", s)] for i 
 
 
 def ten_chieu(): return {x.strip() for _, _, c in dong("chieu-thuc.txt") for x in c.split(";")}
+
+
+def _ly(y, mon): return [s for b in (0, 1) for s in cg.ly_do(y["the"], mon, b)] if y.get("the") and mon in cg.MAU else []          # quân nêu trong lý do đọc từ bàn cờ
 
 
 def chuyen_mon(ds, pts):
@@ -47,7 +53,7 @@ def chuyen_mon(ds, pts):
         if c["loai"] in ("C", "CK") and k and c.get("nhan") != "tua" and k < len(x):
             t = s
             for m in nuoc: t = t.replace(m, "")
-            co = " ".join(str(v) for y in quanh for v in (y["ten"], y.get("bat"), y.get("lat"), y.get("mat"), y.get("moi"), y.get("b2"), y.get("doa"), y.get("ngoi"), *(y.get("nha") or []), *(y.get("chi") or []), y["quan"], y.get("ten_tot"), *(y.get("bien") or [])) if v) + " Tướng Vua " + " ".join(q for y in x for q in y.get("nha", []))          # quân đứng cạnh Tướng được nhắc trước để gài chuyện
+            co = " ".join(str(v) for y in quanh for v in (y["ten"], y.get("bat"), y.get("lat"), y.get("mat"), y.get("moi"), y.get("b2"), y.get("doa"), y.get("ngoi"), *(y.get("nha") or []), *(y.get("chi") or []), y["quan"], y.get("ten_tot"), *(y.get("bien") or []), *_ly(y, pts[0]["mon"])) if v) + " Tướng Vua " + " ".join(q for y in x for q in y.get("nha", []))          # quân đứng cạnh Tướng được nhắc trước để gài chuyện
             for q in re.findall("|".join(sorted(QUAN, key=len, reverse=True)), t):
                 if q not in co and not (q == "Xe" and "ra Xe" in t or "gặp Xe" in t): loi.append((1, c["id"], f"nhắc tới {q} nhưng lượt {k} không có quân ấy tham gia"))
             y = x[k - 1]
@@ -61,12 +67,17 @@ def chuyen_mon(ds, pts):
     return max(0, 10 - sum(l[0] for l in loi)), loi
 
 
+def khong_khi(c, ten):
+    """Câu chỉ tạo không khí: không nhắc quân, nước, thế cờ hay tình thế nào. Tên nhân vật có chữ Tướng, Soái, Vương không tính là nói về quân cờ."""
+    s = c["cau"]
+    for x in ten: s = s.replace(x, "")
+    return c["loai"] in ("K", "X") and not CO.search(s.casefold())
+
+
 def ke_chuyen(ds, pts, kb):
-    loi = []; w = Counter()
-    for c in ds: w[c["loai"][-1]] += so_tu(c["cau"])
-    t = sum(w.values()); tl = [round(100 * w[l] / t) for l in "CKX"]
-    for l, a, b in zip(("chuyên môn", "kiếm hiệp", "cảm xúc"), tl, kb["ti_le_dat"]):
-        if abs(a - b) > 10: loi.append((1, "-", f"tỉ lệ {l} là {a}, đặt {b} phần trăm"))
+    loi = []; ten = kb.get("nhan_vat") or []; t = sum(so_tu(c["cau"]) for c in ds); mau = sum(so_tu(c["cau"]) for c in ds if khong_khi(c, ten)); giong = sum(so_tu(c["cau"]) for c in ds if c["loai"] in ("CK", "K")); tl = [round(100 * (t - mau) / t), round(100 * mau / t), round(100 * giong / t)]          # chuyên môn và diễn biến, không khí giang hồ thuần, phần nói bằng giọng giang hồ
+    if tl[1] > 25: loi.append((2 if tl[1] > 40 else 1, "-", f"không khí giang hồ thuần chiếm {tl[1]} phần trăm, nên 10 tới 20: thêm diễn biến, phân tích, tâm lý"))
+    if tl[2] < 15: loi.append((1, "-", f"chỉ {tl[2]} phần trăm lời mang giọng giang hồ, đang khô như biên bản"))
     if ds[0]["loai"] != "K": loi.append((1, ds[0]["id"], "câu mở đầu chưa có không khí kiếm hiệp"))
     if ds[-1]["loai"] == "C": loi.append((.5, ds[-1]["id"], "câu cuối là biên bản, chưa khép truyện"))
     cho = {}; lap = []                                                              # video dài được nhắc lại một câu tả cảnh, miễn cách nhau từ 8 phút
@@ -79,7 +90,6 @@ def ke_chuyen(ds, pts, kb):
         if len(d) == 1 and len(ds[i]["cau"].split()) > 3: loi.append((.25, ds[i]["id"], "ba câu liền mở đầu giống nhau"))
     cam = [(c["id"], m) for c in ds for m in re.findall(CAM, c["cau"])]; loi += [(3, i, f"dùng tên riêng của tác phẩm có bản quyền: {m}") for i, m in cam]
     if any(re.search(r"(?<!thượng )hải[\W_]*đăng", c["cau"].casefold()) for c in ds): loi.append((3, "-", "lời có tên giọng đọc"))
-    ten = kb.get("nhan_vat") or []
     if len(pts) == 1 and ten and any(sum(x in c["cau"] for c in ds) < 2 for x in ten): loi.append((1, "-", "một trong hai nhân vật gần như không được nhắc tới"))
     return max(0, round(10 - sum(l[0] for l in loi), 1)), loi, tl
 
@@ -126,8 +136,8 @@ def cham(thu_muc, pts, so_tep=None, ghi=False):
     else: sys.exit("loi-binh.txt khác số dòng với kich-ban.json; thêm bớt dòng thì sửa ban-thao.txt rồi chạy soan.py")
     so = [json.loads(x) for x in Path(so_tep).read_text("utf-8").splitlines()] if so_tep and Path(so_tep).exists() else []
     a, la = chuyen_mon(ds, pts); b, lb, tl = ke_chuyen(ds, pts, kb); c, lc = kich_tinh(ds, pts, kb); d, ai, ng, ta, cau = trung(ds, kb, so); han = TRUNG_TOI_DA[kb["kieu"]]
-    dat = a >= NGUONG["chuyen_mon"] and b >= NGUONG["ke_chuyen"] and c >= NGUONG["kich_tinh"] and d <= han
-    r = {"dat": dat, "cham_boi": "máy, theo quy tắc trong references/qa.md", "chuyen_mon": a, "ke_chuyen": b, "kich_tinh": c, "ti_le": tl, "trung_cao_nhat": d, "trung_voi": ai, "trung_toi_da": han, "cau_trung_nguyen_van": ng, "giay": kb["giay"], "so_cau": len(ds), "loi": [{"tru": x, "cau": i, "ly_do": l} for x, i, l in la + lb + lc]}
+    tb = round((a + b + c) / 3, 1); nm = nhac_may.cong([x["cau"] for x in ds], kb["kieu"]); dat = nm["dat"] and tb >= NGUONG["binh_luan"] and a >= NGUONG["chuyen_mon"] and b >= NGUONG["ke_chuyen"] and c >= NGUONG["kich_tinh"] and d <= han
+    r = {"dat": dat, "cham_boi": "máy, theo quy tắc trong references/qa.md", "chuyen_mon": a, "ke_chuyen": b, "kich_tinh": c, "binh_luan": tb, "nhac_may": nm, "ti_le": tl, "trung_cao_nhat": d, "trung_voi": ai, "trung_toi_da": han, "cau_trung_nguyen_van": ng, "giay": kb["giay"], "so_cau": len(ds), "loi": [{"tru": x, "cau": i, "ly_do": l} for x, i, l in la + lb + lc + ([(0, "-", f"nhắc máy {nm['so_doan']} câu, mức cho phép {nm['gioi_han']}")] if not nm["dat"] else [])]}
     (o / "qa.json").write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", "utf-8")
     if ghi and dat and so_tep:
         so = [x for x in so if x["khoa"] != khoa(kb)] + [{"khoa": khoa(kb), "mau": sorted({x["mau"] for x in ds}), "cau": sorted(cau), "bon": sorted(ta)}]; Path(so_tep).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in so), "utf-8")
@@ -137,4 +147,4 @@ def cham(thu_muc, pts, so_tep=None, ghi=False):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument("tap"); p.add_argument("--pt", nargs="+", required=True); p.add_argument("--so"); p.add_argument("--ghi-so", action="store_true"); a = p.parse_args()
     r = cham(a.tap, [json.loads(Path(x).read_text("utf-8")) for x in a.pt], a.so, a.ghi_so)
-    print(f"{'ĐẠT' if r['dat'] else 'CHƯA ĐẠT'}: chuyên môn {r['chuyen_mon']}/10, kể chuyện {r['ke_chuyen']}/10, kịch tính {r['kich_tinh']}/10, trùng {100 * r['trung_cao_nhat']:.0f} phần trăm"); [print(f"  -{x['tru']} {x['cau']}: {x['ly_do']}") for x in r["loi"]]; sys.exit(not r["dat"])
+    print(f"{'ĐẠT' if r['dat'] else 'CHƯA ĐẠT'}: bình luận {r['binh_luan']}/10, nhắc máy {r['nhac_may']['so_doan']}/{r['nhac_may']['gioi_han']}, chuyên môn {r['chuyen_mon']}/10, kể chuyện {r['ke_chuyen']}/10, kịch tính {r['kich_tinh']}/10, trùng {100 * r['trung_cao_nhat']:.0f} phần trăm"); [print(f"  -{x['tru']} {x['cau']}: {x['ly_do']}") for x in r["loi"]]; sys.exit(not r["dat"])

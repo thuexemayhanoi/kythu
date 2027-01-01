@@ -1,7 +1,7 @@
 # Thế cuối ván Hồ Vinh Hoa - Dương Quan Lân, Cúp Ngũ Dương 1981 (TH19). Đường sát do Fairy-Stockfish tìm sau khi kỳ phổ dừng.
 0|K|cao|Kỳ phổ dừng lại ở đây. Nhưng vẫn còn một nhát gươm cuối!|vong=d10
 0|C|phan|Cúp Ngũ Dương, năm 1981. Hồ Vinh Hoa cầm Đỏ, Dương Quan Lân cầm Đen, và Mã đỏ đang chiếu.|doa=e8-d10
-0|K|ke|Sách chép tới đó thì thôi. Ta cho máy đánh tiếp.
+0|K|ke|Sách chép tới đó thì thôi. Ta đi tiếp hộ hai bên.
 1|CK|ke|^Tướng đen dạt vào giữa cung, tưởng đã thoát.
 1|K|cao|Bạn cầm Đỏ. Hai nước nữa là chiếu bí!|cho=4
 2|CK|cao|^Pháo 3 tiến 8! Pháo bay thẳng xuống đáy, chiếu!|ten=Pháo_Lạc_Hậu_Cung

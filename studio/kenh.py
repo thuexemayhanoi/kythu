@@ -85,6 +85,8 @@ def xem(ma):
 
 def ho_so(ma):
     """Mọi dữ kiện cần để viết lời tay cho một clip: không phải tra lại ở đâu khác. Nước ngoài khung kể vẫn in để biết bối cảnh gần đó."""
+    from nhac_may import GIOI_HAN as loi_nm
+
     from . import don_the, phan_tich
     from .hud import GD
     if la_ma(ma): c = the(ma); ra = [xem(ma), ""]
@@ -99,6 +101,9 @@ def ho_so(ma):
             if n.lat: them.append(f"lật ra {x.get('lat')}, cửa {n.xs}%")
             if x.get("tot") and x["tot"] != n.m: them.append(f"máy thích {x.get('ten_tot')} ({x['tot']})")
             ra.append(f"{n.stt:4} {nv[n.ben].split()[-1]:5} {n.ten:24} {n.m:6} {pc(x.get('p0'))} → {pc(x.get('p1'))}  {'; '.join(them + don)}")
+        ks = [k for k in p.get("moc") or [] if a <= k["luot"] <= b]
+        if ks: ra += ["", "Thời điểm đáng kể (chọn chuyện từ đây; số liệu để người viết cân nhắc, không đọc ra lời):"] + [f"  {k['luot']:4} {k['nuoc']:16} {k['loai']}" + (f", nên đi {k['nen_di']}" if k.get("nen_di") else "") + (f", đối phương đáp {k['bi']}" if k.get("bi") else "") + (f" [{k['dong_thuan']}]" if k.get("dong_thuan") else "") for k in ks]
+        if p.get("moc") is not None: ra += ["", f"Lời bình: phim dài tối đa {loi_nm['dai']} câu nhắc máy hay công bố số máy chấm, Shorts tối đa {loi_nm['shorts']}, tốt nhất là 0. Nói lý do nhìn thấy trên bàn."]
     return "\n".join(ra)
 
 

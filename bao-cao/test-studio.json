@@ -1,12 +1,13 @@
 {
- "tong": 144,
- "dat": 144,
+ "tong": 175,
+ "dat": 175,
  "hong": [],
  "bo_qua": [],
  "theo_tep": {
   "test_co_up": 19,
+  "test_hoi_dong": 30,
   "test_skill_binh_co": 11,
-  "test_studio": 114
+  "test_studio": 115
  },
  "theo_module": {
   "bang": 4,
@@ -43,12 +44,12 @@
   "nghe_lai": 0
  },
  "skill_kiem_thu": "đạt",
- "giay": 422,
+ "giay": 567,
  "lau_nhat": {
-  "test_studio.CongQA.test_tai_hien_100_van_moi_mon": 191.2,
-  "test_studio.Kenh.test_bang_sach": 92.3,
-  "test_studio.TiengTranVaDon.test_intro": 37.5,
-  "test_studio.DoLech.test_bat_duoc_hinh_tre_hai_khung": 10.9,
-  "test_studio.LoiVaSEO.test_bo_seo_du_va_bat_loi": 8.3
+  "test_studio.CongQA.test_tai_hien_100_van_moi_mon": 228.4,
+  "test_studio.Kenh.test_bang_sach": 129.3,
+  "test_studio.TiengTranVaDon.test_intro": 52.5,
+  "test_studio.DoLech.test_bat_duoc_hinh_tre_hai_khung": 15.4,
+  "test_studio.LoiVaSEO.test_bo_seo_du_va_bat_loi": 10.6
  }
 }

@@ -7,5 +7,5 @@
 38|CK|ke|^Tượng đen ăn nốt Mã đỏ. Hắc Tướng tưởng đã thoát.
 39|CK|cao|^Xe trước tiến 7! Một đường gươm xuyên thẳng vào cung. Chiếu bí!|ten=Nhất_Kiếm_Xuyên_Cung
 39|C|phan|Sĩ giữa không dám bắt Xe. Nó rời chỗ là Pháo đỏ nổ ngay.|doa=e4-e10
-39|C|phan|Mới hiệp 20, ván cờ đã hạ màn.
+39|C|phan|Mới hiệp 20 đã hạ màn. Gốc bệnh ở hiệp 7: Hắc Tướng vội đem Pháo đổi Mã, nhường luôn trung lộ.|vong=e4
 39|K|ke|Bỏ Pháo, bỏ Mã, đổi lấy một nhát gươm. Bạn dám không?

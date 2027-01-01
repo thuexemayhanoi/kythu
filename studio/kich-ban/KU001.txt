@@ -1,5 +1,5 @@
 # Ván máy đấu máy, kho bo-1 số 7355. Số liệu: jqe, 200 nghìn nút mỗi thế, chỉ thấy bàn công khai.
-41|K|cao|Mười hai phần trăm cửa sống, và đúng một lần lật quân!|vong=f0
+41|K|cao|Một chân đã bước vào tử địa, và còn đúng một lần lật quân!|vong=f0
 41|C|phan|Hai Xe đen đã áp sát Hồng Soái. Xe đỏ thì đứng tận đáy bàn bên kia.|vong=g1,i5
 42|CK|cao|^Xe 7 tiến 1! Hắc Tướng chiếu, không cho thở.
 43|CK|ke|^Soái đỏ bước lên một ô, lưng đã chạm tường.
@@ -8,10 +8,10 @@
 44|K|ke|Hồng Soái còn đúng một ô để lùi. Trong tay là mấy quân úp, chưa ai biết là gì.|vong=b2,c3,e3
 44|C|phan|Cửa lật ra Xe chỉ có 14 phần trăm.
 45|CK|cao|Hồng Soái nhắm mắt đưa tay, ^Pháo úp 8 bình 6... Là Xe! Chiếu thẳng mặt Tướng!|ten=Cổ_Xe_Xuất_Quan
-45|C|phan|Một quân vừa ngửa mặt, cửa thắng từ 12 nhảy lên 100 phần trăm.
+45|C|phan|Một quân vừa ngửa mặt, kẻ sắp thua thành người cầm gươm.
 46|CK|ke|^Hắc Tướng hốt hoảng đưa Sĩ ra che.
 47|CK|cao|^Xe chém Sĩ, lại chiếu!
 48|CK|ke|^Đen cũng đánh liều, lật một quân đỡ đòn. Chỉ là Mã.
 49|CK|cao|^Xe 4 thoái 1. Song Xa khép cửa, chiếu bí!|ten=Song_Xa_Khép_Cửa
-49|C|phan|Hồng Soái thắng sau 25 hiệp. Đây là ván máy đấu máy, và máy cũng không được nhìn trộm quân úp.
-49|K|ke|Còn 12 phần trăm, bạn lật quân hay buông gươm?
+49|C|phan|Hồng Soái thắng sau 25 hiệp, và trước lúc lật thì không ai biết đó là Xe.
+49|K|ke|Ở cửa tử ấy, bạn lật quân hay buông gươm?

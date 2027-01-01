@@ -40,7 +40,9 @@ Không cần máy riêng: vào tab **Actions**, chọn **san-xuat**, bấm **Run
 - Không in phụ đề lên hình. Phụ đề nộp riêng bằng file SRT để người xem tự bật.
 
 **Lời bình**
-- Chất kiếm hiệp tối thiểu 70%.
+- Vẫn là giọng kiếm hiệp, nhưng 80 tới 90% là chuyên môn, diễn biến, tâm lý, chiến thuật; chữ kiếm hiệp 10 tới 20%.
+- Người bình nói, không phải máy nói: nhắc máy hay đọc số máy chấm tối đa 3 câu một phim dài, 1 câu một Shorts, tốt nhất là 0.
+- Trong trận không nhạc nền, chỉ giọng bình và tiếng quân. Nhạc chỉ có ở intro.
 - Chốt nước đi trước, viết lời sau. Lời tới đâu, quân chạy tới đó.
 - Nước đi phải được máy kiểm tra đúng luật.
 - Nhân vật và tên chiêu tự đặt, không mượn của tác giả nào.
@@ -71,6 +73,7 @@ python3 anh_mau.py
 |---|---|---|
 | `giong/` | Giọng đọc của kênh, kiểu "Phim chưởng hùng hồn", chạy CPU, không cần mạng khi đọc | `bash giong/cai.sh`, rồi `.cache/giong/venv/bin/python giong/doc.py giong/mau.txt ra/mau` |
 | `engine/` | Fairy-Stockfish cho cờ tướng, Stockfish 19 cho cờ vua, `luat.py` kiểm luật và đọc nước đi tiếng Việt | `bash engine/cai.sh`, rồi `python3 engine/may.py co-tuong` |
+| `engine/co-tuong/` | Hội đồng engine cờ tướng, xem [`docs/ENGINE-CO-TUONG.md`](docs/ENGINE-CO-TUONG.md) | `python3 engine/co-tuong/cai.py` |
 | `ky-pho/` | 147 ván cờ tướng, 174 ván cờ vua, tra ở `danh-sach.csv` | `python3 ky-pho/kiem.py` |
 
 - Tên giọng chỉ là cấu hình: không đọc, không hiện trên hình, phụ đề hay mô tả. `doc.py` tự chặn.
@@ -82,7 +85,9 @@ python3 anh_mau.py
 | Thành phần | Giấy phép |
 |---|---|
 | VieNeu-TTS v3 Turbo, MOSS Audio Tokenizer | Apache-2.0 |
-| Fairy-Stockfish, Stockfish 19, pyffish, python-chess | GPL-3.0 |
+| Fairy-Stockfish, Duffish, Pikafish-HCE, Stockfish 19, pyffish, python-chess | GPL-3.0 |
+| ElephantEye (luyện đấu) | LGPL-2.1 |
+| Wukong Xiangqi, godogpaw (luyện đấu) | MIT |
 | Mạng `xiangqi-c07e94a5c7cb.nnue` | CC0 |
 
 Phông chữ Charm và Be Vietnam Pro dùng giấy phép OFL, kèm trong `ban-co/font`.

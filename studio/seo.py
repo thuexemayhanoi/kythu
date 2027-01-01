@@ -2,6 +2,8 @@
 import re
 from pathlib import Path
 
+import nhac_may
+
 from . import cau_hinh
 from .don_the import TEN
 from .hud import GD
@@ -40,7 +42,7 @@ def viet(vans, tl, dau, dons, kieu):
     mo += ["", ("Nước đi được kiểm bằng luật cờ và engine. " if dau.get("dang") in ("bay", "the") else "Nước đi giữ đúng kỳ phổ. ") + "Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.", "", "Bật phụ đề (CC) nếu bạn xem không có tiếng.", "", f"{KENH['ten']}: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. {KENH['link']}"]
     the_ = list(dict.fromkeys([the(mon), KENH["the"], "#BinhLuanCo", *([the(v.ben[1] if v.kq == "0-1" else v.ben[0])] if v.ben else []), *(["#Shorts"] if ngan else [])]))
     return {"tieu_de": td, "tieu_de_phu": [f"{tl['tieu_de']} | {mon} {nguoi}".strip()[:95], f"{_bia(dau, tl)} | Bình luận {mon.lower()}"[:95]], "mo_ta": "\n".join(mo + ["", " ".join(the_)]), "tu_khoa": list(dict.fromkeys([*([dau["tu_khoa"]] if dau.get("tu_khoa") else []), *TU_KHOA[v.mon], *(v.ben or []), *[f"{mon.lower()} {t.lower()}" for t in ten_don], tl["tieu_de"].lower(), "cờ kiếm hiệp", KENH["ten"].lower()]))[:25], "hashtag": the_, "chuong": [{"t": _g(t), "ten": s} for t, s in ch],
-            "thumbnail": {"chu_lon": _bia(dau, tl), "chu_nho": dau.get("bia_phu", "")}, "binh_luan_ghim": f"{tl['cau'][-1]['cau']} Để lại nước bạn chọn ở dưới, video sau mình bình ván được nhiều người gọi tên nhất.",
+            "thumbnail": {"chu_lon": _bia(dau, tl), "chu_nho": dau.get("bia_phu", "").strip("-")}, "binh_luan_ghim": f"{tl['cau'][-1]['cau']} Để lại nước bạn chọn ở dưới, video sau mình bình ván được nhiều người gọi tên nhất.",
             "bai_cong_dong": f"{tl['cau'][0]['cau']} Ván này có một nước đổi cả cục diện ở hiệp {(int(dau.get('bia_luot', tl['cau'][len(tl['cau']) // 2]['luot'])) + 1) // 2}. Theo bạn đó là nước cao tay hay liều mạng?", "ngon_ngu": "vi", "danh_muc": "Trò chơi", "danh_muc_id": "20", "danh_sach_phat": dau.get("nhom") or f"{mon} kiếm hiệp", "thoi_luong_giay": round(tl["tong"], 1), "kho": f"{tl['w']}x{tl['h']}", "tep": {"video": "video.mp4", "phu_de": "subtitle.srt", "anh_bia": "thumbnail.jpg"}, "danh_cho_tre_em": False, "nhan_ai": "Có giọng đọc và hình tổng hợp bằng máy tính"}
 
 
@@ -79,6 +81,8 @@ def kiem_bo(ra):
             if k and chu(" ".join(c for *_, c in k)) != chu(" ".join(c["cau"] for c in tl["cau"])): bao(f"chữ trong {srt} không trùng lời thoại")
             if any(a >= b for a, b, _ in k) or any(x[1] > y[0] + .002 for x, y in zip(k, k[1:])): bao(f"{srt} có mốc giờ chồng nhau hoặc đi lùi")
             if k and k[-1][1] > tl["tong"] + lui + .05: bao(f"{srt} dài hơn video")
+            nm = nhac_may.cong(nhac_may.cau_tu_srt((ra / srt).read_text("utf-8")) + ([doc(ra / js).get("tieu_de") or ""] if js not in thieu else []), "shorts" if tl["tong"] <= 60 else "dai")
+            if not nm["dat"]: bao(f"{srt} và tiêu đề nhắc máy {nm['so_doan']} câu, mức cho phép {nm['gioi_han']}: {nm['doan'][0]['cau'][:50]}")
             lech = [c["cau"] for c in tl["cau"] if k and min(abs(a - c["dau"] - lui) for a, *_ in k) > .05]
             if lech: bao(f"{len(lech)} câu phụ đề lệch tiếng, câu đầu tiên: {lech[0][:40]}")
         if jpg not in thieu:

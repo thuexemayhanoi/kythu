@@ -1,12 +1,12 @@
 # Ván máy đấu máy, kho bo-1 số 9860, bảy nước cuối. Số liệu: jqe, 200 nghìn nút mỗi thế, chỉ thấy bàn công khai.
-25|K|cao|Mười hai phần trăm cửa sống. Hắc Tướng đặt cả giang sơn vào một quân úp!|vong=e6
+25|K|cao|Lưng đã chạm vách núi. Hắc Tướng đặt cả giang sơn vào một quân úp!|vong=e6
 26|CK|cao|^Tốt úp 5 tiến 1... Là Pháo! Nổ thẳng mặt Hồng Soái!|ten=Phục_Binh_Khai_Hỏa
-26|C|phan|Cửa ra Pháo chỉ 14 phần trăm. Vậy mà thế trận nhảy lên 94.
+26|C|phan|Cửa lật ra Pháo chỉ 14 phần trăm. Vậy mà nó ra, và thế trận lật ngược.
 27|CK|ke|^Hồng Soái vội lật một quân ra đỡ. Chỉ là Tốt.
 28|CK|cao|^Pháo sau tiến 4, chém Tốt! Hai nòng Pháo chồng một lộ!
 29|CK|ke|^Soái đỏ né sang bên.
 30|CK|ke|^Xe đen chặn ngang, lại chiếu!
 31|CK|ke|^Xe đỏ lao về che thân chủ.
 32|CK|cao|^Xe chém Xe! Chiếu bí!|ten=Xe_Pháo_Khóa_Cung
-32|C|phan|Pháo canh lộ giữa, Xe khóa lộ bên. Ván máy đấu máy mà nghẹt thở.|doa=e4-e0
-32|K|ke|Còn 12 phần trăm, bạn có dám lật không?
+32|C|phan|Pháo canh lộ giữa, Xe khóa lộ bên. Soái đỏ không còn ô nào để bước.|doa=e4-e0
+32|K|ke|Là bạn, lúc ấy bạn có dám lật không?

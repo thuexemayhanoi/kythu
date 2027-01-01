@@ -23,14 +23,14 @@ Bày bàn ở lượt 62: Tướng Đỏ ở e0, bên trái là Xe d0, trước 
 ## Bản cuối
 
 ```
-0|K|ke|Trong tay Hồng Soái là 99 phần trăm cửa thắng. Ba lượt nữa, soái kỳ đổ.
+0|K|ke|Hồng Soái đã nắm trọn giang sơn trong tay. Vậy mà thành sắp đổ.
 0|C|phan|Cờ úp. Hồng Soái bên Đỏ, Hắc Tướng bên Đen.
 62|CK|ke|Lượt 62, phe Đỏ còn 13 quân, vây 9 kẻ địch vào chân tường.
 62|CK|ke|Nhưng ngó lại doanh trại mà xem. Trái có Xe, trước có Tốt, phải là một quân úp chưa từng rời chỗ.
 62|K|ke|Vị Tướng ngồi giữa người nhà, chẳng còn lối nào mà đi.
 63|K|cao|Hồng Soái không ngoái lại.
 63|CK|cao|Pháo 6 thoái 5! Nòng pháo chĩa thẳng vào con Mã đen giữa sân.
-63|C|phan|Máy lại muốn Xe 6 tiến 2, nhấc Xe ra cho Tướng một chỗ thở.
+63|C|phan|Nước cần đi là Xe 6 tiến 2, nhấc Xe ra cho Tướng một chỗ thở.
 63|K|ke|Giang hồ gọi lỗi này là Ham Đèn Quên Cửa.
 64|CK|cao|Hắc Tướng lặng lẽ đi Pháo 6 bình 7, vứt luôn con Mã làm mồi.
 65|CK|ke|Hồng Soái nuốt gọn con Mã. Nuốt xong mới thấy lạnh gáy.

@@ -11,7 +11,7 @@ Cách làm ở đây rút từ 13 phim cờ tướng và 3 video cờ úp đã �
 
 ## Bảy bước
 
-1. **Lấy hồ sơ ván.** Trong kho kythu: `python3 -m studio kenh viet <mã>` cho clip trong bảng, cho từng nước, cửa thắng trước và sau, nước máy thích, đòn. Cờ úp thêm `python3 scripts/so_quan.py <mã>`: trên mặt có gì, trong nắp còn gì, bao nhiêu phần trăm. Nơi khác: dùng `phan_tich.py` của skill wuxia-chess-commentator, hoặc tự bày bàn mà xem. Chưa có dữ kiện thì chưa viết.
+1. **Lấy hồ sơ ván.** Trong kho kythu: `python3 -m studio kenh viet <mã>` cho clip trong bảng, cho từng nước, cửa thắng trước và sau, nước hay hơn, đòn, và danh sách thời điểm đáng kể (sai lầm, thí quân, diệu thủ, bẫy, đảo chiều). Cờ tướng do ba engine cùng chấm; chỗ ghi "bất đồng" thì đừng khẳng định mạnh. Cờ úp thêm `python3 scripts/so_quan.py <mã>`: trên mặt có gì, trong nắp còn gì, bao nhiêu phần trăm. Nơi khác: dùng `phan_tich.py` của skill wuxia-chess-commentator, hoặc tự bày bàn mà xem. Chưa có dữ kiện thì chưa viết.
 2. **Nhìn bàn cờ ở nước nặng nhất.** Xuất ảnh (`python3 -m studio anh <mã> <lượt> -o the.png`) và nhìn thật. Hỏi: quân nào làm ngòi, quân nào vướng, lối nào bị chính quân nhà bịt, quân nào đứng xa mà vẫn canh.
 3. **Tìm nghịch lý.** Một câu có chữ "mà": *thiếu một Mã mà thắng*, *cướp được Pháo mà mất thành*, *lật ra quân mạnh mà chết*. Không có chữ "mà" thì chưa có chuyện, tìm tiếp. Câu mở hứa nghịch lý ấy, câu kết trả nó.
 4. **Thử mọi lời "vì sao" bằng trọng tài hoặc máy.** "Chạy đường nào cũng thua", "chỉ ra Xe mới sống" là lời khẳng định, phải thử. Cờ úp: thay quân ở ô ấy bằng từng loại rồi hỏi luật còn nước nào. Đây là chỗ sinh ra chi tiết hay nhất, xem `references/vi-du.md`.
@@ -29,7 +29,9 @@ Ngoài kho kythu, cứ giao kịch bản dạng này hoặc văn bản có mốc
 
 ## Luật của giọng
 
-- **Kiếm hiệp từ 70%.** Không phải chèn thêm câu múa chữ, mà là nói chính nước cờ bằng giọng giang hồ. "Xe 4 tiến 3, áp sát" thành "Xe đen không thèm đỡ, bước hẳn vào góc cung".
+- **80 tới 90% là chuyên môn, 10 tới 20% là chữ kiếm hiệp.** Chuyên môn gồm diễn biến, tâm lý nhìn từ nước đi, chiến thuật. Giọng vẫn là giọng giang hồ: nói chính nước cờ bằng giọng ấy, đừng chèn câu múa chữ. "Xe 4 tiến 3, áp sát" thành "Xe đen không thèm đỡ, bước hẳn vào góc cung".
+- **Người bình nói, không phải máy nói.** Nhắc máy, AI hay đọc số máy chấm: phim dài tối đa 3 câu, Shorts tối đa 1, tốt nhất là 0. Đổi số thành điều thấy được: "cửa thắng rơi từ 50 xuống 11" thành "đang ngang ngửa mà thành kẻ bị dồn". Cửa lật quân úp thì được nói số, vì đếm được từ quân chưa lộ.
+- **Dám đoán và dám hỏi.** Dự đoán nước sau, phản biện chính mình, hỏi người xem chọn gì. Đoán xong thì để ván cờ trả lời, đừng lộ kết quả trước.
 - **Mỗi nước một hình, hình phải thấy được.** Gõ cửa, chặn lối, mất ngòi, đứng canh. Tránh chữ chỉ độ lớn như kinh thiên động địa, vô cùng, tuyệt đỉnh: nghe to mà không thấy gì.
 - **Động từ trước, tính từ sau.** Xe chém, lách, khóa, cắt. Pháo ngắm, nổ, mất ngòi. Mã vòng, rình, vướng chân. Tốt nhích, gõ, chắn.
 - **Câu ngắn ở chỗ nguy, câu dài ở chỗ yên.** Trước nhát quyết định nên có một câu dưới sáu tiếng, hoặc một khoảng lặng.
@@ -45,7 +47,7 @@ Chuyện hay nhất cũng mất giá nếu một người biết cờ bấm dừ
 - **Không buộc tội.** Ván có người từng bị kỷ luật thì một câu bối cảnh đúng theo quyết định chính thức, không gọi ván ấy là dàn xếp.
 - **Không mượn** tên chiêu, môn phái, nhân vật của tác giả nào. Các kênh mẫu mượn rất nhiều; kênh này có vũ trụ riêng nên không cần, và video dùng tên người khác thì chủ kênh gánh rủi ro.
 - **Không chép câu** từ phụ đề kênh khác. Học cách dựng, không lấy chữ.
-- **Cờ úp không nói trước quân sắp lật**, và ván máy đấu máy thì nói là máy đấu máy.
+- **Cờ úp không nói trước quân sắp lật**, và ván máy đấu máy thì ghi rõ trong mô tả video; lời bình không cần nhắc.
 - **Khen cả người thua.** Người thua chơi dở thì chiến thắng cũng rẻ.
 
 ## Tài liệu

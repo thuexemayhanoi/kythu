@@ -22,7 +22,7 @@ Một chuyện, một bước ngoặt, 10 tới 18 câu. Bắt đầu kể từ 
 | Đoạn | Giây | Việc |
 |---|---|---|
 | Móc | 0 tới 3 | Nghịch lý hoặc con số lạ. Chưa tên kỳ thủ, chưa năm |
-| Cảnh | 3 tới 8 | Một câu: ai, giải nào, đang hơn hay kém. Cờ úp: máy đấu máy thì nói luôn ở đây hoặc trong phần chữ |
+| Cảnh | 3 tới 8 | Một câu: ai, giải nào, đang hơn hay kém. Cờ úp máy đấu máy thì mô tả video đã ghi, lời không cần nhắc |
 | Gài | 8 tới 15 | Chỉ ra một chi tiết nhỏ trên bàn mà lát nữa sẽ giết người. "Nhớ lấy chi tiết này" |
 | Dồn | 15 tới 28 | Mỗi nước một câu, câu ngắn dần |
 | Nhát gươm | 1 câu | Vai `cao`, có tên chiêu |
@@ -75,7 +75,7 @@ Thiếu phút thì thêm nhánh giả như và cảnh chậm, không thêm câu 
 | Cách | Hợp khi | Câu mở mẫu |
 |---|---|---|
 | Nghịch lý | Hầu hết ván | "Thiếu một Mã, không đường lui. Vậy mà người này sắp thắng." |
-| Con số | Cờ úp, hoặc cửa thắng đổi mạnh | "Cửa sống còn tám phần trăm, và hai cái nắp chưa mở." |
+| Con số | Cờ úp, chỉ cho cửa lật quân | "Cửa ra Xe chỉ mười bốn phần trăm, mà tay vẫn đặt lên nắp." |
 | Đồ vật | Một quân nhỏ quyết định | "Hãy nhìn con Tốt này. Đừng rời mắt khỏi nó." |
 | Hai tính cách | Hai khai cuộc trái ngược | "Một bên xây thành. Một bên đã châm lửa." |
 | Giữa trận | Có đòn thí quân | "Cỗ Xe vừa được đặt vào miệng đối thủ. Không phải lỡ tay." |
