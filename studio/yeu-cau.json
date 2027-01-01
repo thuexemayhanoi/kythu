@@ -1,5 +1,5 @@
 {
- "ten": "Phim dài HD028 HD029",
+ "ten": "Phim dài HD034 HD047 HD059 HD035 HD032 HD048",
  "may": 6,
  "chung": {
   "kieu": "dai-12-40",
@@ -8,10 +8,22 @@
  },
  "video": [
   {
-   "van": "HD028"
+   "van": "HD034"
   },
   {
-   "van": "HD029"
+   "van": "HD047"
+  },
+  {
+   "van": "HD059"
+  },
+  {
+   "van": "HD035"
+  },
+  {
+   "van": "HD032"
+  },
+  {
+   "van": "HD048"
   }
  ]
 }
