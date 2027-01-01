@@ -69,6 +69,7 @@
 27|CK|cao|^Mã đỏ trái nhảy lên bờ sông.
 27|C|phan|Một bước, hai hướng nhìn. Nhìn lên con Mã đen vừa ăn no. Nhìn ngang cỗ Xe đen đang đứng bên dưới. Cái gì cũng bắt được, chỉ hỏi bắt cái nào trước.|vong=b5,d6,d4 cho=1.0
 28|CK|ke|^Xe đen bước sang bên, tránh.
+28|K|ke|Cọp vừa há miệng thì người ta rút tay ra, tay kia đã nắm lấy đuôi. Cọp cũng không vừa, nó quay lại rất nhanh.
 28|C|phan|Tránh được Mã, lại dòm con Tốt đỏ ở lộ 3. Nguyễn Thành Bảo đỡ rất sáng. Vẫn cân.|vong=c4,c6 cho=1.0
 29|CK|cao|^Mã đỏ ăn lại Mã.
 29|C|phan|Đòi được nợ. Con Mã của Hồng Soái từ nhà đi ra, bước thứ ba đã đứng trên đất Đen. Nó chưa định dừng.|vong=d6 cho=1.0
@@ -139,6 +140,7 @@
 54|CK|ke|^Tượng đen cuối cùng nhảy về che.
 54|C|phan|Một con Tượng, lấy thân chặn cả một cỗ Xe. Nó làm được gì thì nó làm.|vong=e8 cho=1.0
 55|CK|cao|^Mã đỏ chém con Sĩ ở đáy.
+55|K|ke|Chín cú nhảy, từ góc nhà này sang góc nhà kia. Nếu con Mã biết kể chuyện, tôi đã ngồi nghe nó chứ không phải ngược lại.
 55|C|phan|Con Mã này từng đứng ở nhà Hồng Soái, cạnh góc trái. Giờ nó ở đáy nhà Đen, bên cạnh ghế trống của Tướng. Ván cờ là chuyến đi của nó.|vong=d10 cho=1.0
 56|CK|ke|^Mã đen giữ nhà giờ mới nhảy ra.
 56|C|phan|Con Mã đen này giữ Tốt giữa từ nước thứ 2. Suốt ván không được gọi tới. Khi được gọi thì chỉ để che cho một người đang đứng trên nóc nhà.|vong=f6,f8,e7 cho=1.0
