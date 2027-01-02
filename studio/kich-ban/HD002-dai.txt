@@ -106,6 +106,7 @@
 47|CK|ke|^Mã đỏ nhảy lên mép, ăn Tốt.
 47|C|phan|Bên Đỏ cũng nhặt một hạt, hạt cuối bên trái. Nhưng xem cách nhặt. Ăn xong, con ngựa đứng cách hông cung đúng một bước nhảy.|vong=a7,b9 cho=1.0
 48|CK|ke|^Xe đen lùi về hàng Tốt, dòm Mã.
+48|C|phan|Cỗ Xe ấy quay về được nửa đường. Nếu cứ về luôn thì hay. Nhưng nó ghé lại đòi con Mã mép, và thế là lại kẹt vào một cuộc đổi chác.|vong=c7,a7 cho=1.0
 49|CK|cao|^Xe đỏ dưới vọt lên, chen vào giữa.
 49|C|phan|Con Mã mép bị dòm. Cỗ Xe đỏ chạy lên đứng chắn ngay giữa, mời đổi. Hơn quân thì cứ đổi. Bớt người, hai con Mã càng rộng đường.|vong=b7,a7,c7 cho=1.0
 50|CK|ke|^Xe đen ăn Xe.
@@ -121,6 +122,7 @@
 53|CK|cao|^Xe đỏ phóng lên sát cung, đuổi Pháo.
 53|C|phan|Cửa vừa hở là cậu vào. Cỗ Xe lên tận hàng hai nhà Đen, đòi khẩu Pháo. Khẩu Pháo phải chạy, thế là hai con ngựa được thêm một nhịp.|vong=f9,g9,b7 cho=1.0
 54|CK|ke|^Pháo đen né lên một bước.
+54|C|phan|Khẩu Pháo né được, nhưng né thì không đỡ được gì. Cái sân bên trái vẫn trống. Ngựa đã ngửi thấy mùi chuồng.|vong=g8,b7,a7 cho=1.0
 55|CK|cao|^Mã đỏ nhảy vào, chiếu!
 55|C|cao|Con ngựa thứ nhất vào tới sân. Không ai đứng ở cửa.|vong=c9,e10
 56|CK|ke|^Tướng đen né sang trái.

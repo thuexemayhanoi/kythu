@@ -104,6 +104,7 @@
 51|CK|ke|^Xe đỏ sang lộ 4, ngắm Pháo.
 51|C|phan|Cỗ Xe đỏ đổi bên. Lộ 6 không xong thì qua lộ 4. Đang kém quân mà vẫn là người đi hỏi, Từ Thiên Hồng chưa chịu thua đâu.|vong=f3,f9 doa=f3-f9 cho=1.0
 52|CK|ke|^Sĩ đen lại bước ra.
+52|C|phan|Con Sĩ bước ra chắn cho khẩu Pháo. Nhà Đen hẹp, mà cái gì cũng có người trông. Hai bên đang thử xem ai bắt nhịp trước.|vong=f8,f9 cho=1.0
 53|CK|ke|^Xe đỏ trở về lộ 6.
 53|C|phan|Bắt đầu rồi đó. Cỗ Xe đỏ qua lại ở hàng dưới. Con Sĩ đen ra vào ở cung trên. Hai bên cùng đu một nhịp.|vong=d3,f8 cho=1.0
 54|CK|ke|^Sĩ đen kia vào giữa.
