@@ -19,6 +19,7 @@ Chép nguyên từ hai repo của chủ kênh ngày 01/01/2027, mỗi trang Exce
 | `co-vua-50-tap-da-lam.csv` | covua-clip | fcf548b | `WORLD_CHESS_LEGENDS_S03_MASTER_MATRIX.xlsx` | Video cũ đã loại | 51 | 6b6b868f65d4 |
 | `co-tuong-100-van-hien-dai.csv` | chủ kênh gửi | | `Matrix_100_van_co_tuong_hien_dai.xlsx` (có ở đây) | Matrix_100 | 100 | 5ca6853826ee |
 | `co-up-50/` | chủ kênh gửi 02/01/2027 | | `Co-up-50-loi-doc-va-du-lieu.zip`, `Co-up-50-kich-ban.pdf` (giải nén nguyên bản) | 50 kịch bản CU01 tới CU50 | 50 | 5ce7d3643abf |
+| `Matrix_200_van_co_tuong_danh_thu_xua.xlsx` | soạn 02/01/2027 | | Hồ Vinh Hoa 80, Dương Quan Lân 45, Vương Gia Lương 45, Tang Như Ý 30 | Matrix_200 | 200 (TK001 tới TK200) | |
 
 - Kỳ phổ chỉ lấy nước đi, tên người, giải, kết quả và đường dẫn nguồn. Không chép lời bình của trang nguồn, không đăng lại cả kho.
 - Tiêu đề trên kênh này viết mới, không trùng tiêu đề của hai kênh kia. `python3 -m studio kenh kiem` soát việc đó.

@@ -1,0 +1,92 @@
+{
+ "id": "TK143",
+ "red": {
+  "name": "Chu Đức Nguyên",
+  "zh": "朱德源"
+ },
+ "black": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良"
+ },
+ "event": "Kho kỳ phổ không ghi tên giải",
+ "event_zh": "其他赛事",
+ "date": "25/11/1958",
+ "year": 1958,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "h7e7",
+  "h0g2",
+  "i9i8",
+  "i0h0",
+  "h9g7",
+  "b0a2",
+  "a6a5",
+  "h0h6",
+  "b9a7",
+  "h6g6",
+  "i8d8",
+  "f0e1",
+  "a9a8",
+  "g3g4",
+  "d8d1",
+  "g4g5",
+  "a8f8",
+  "g6h6",
+  "f8f3",
+  "g5g6",
+  "f3g3",
+  "c3c4",
+  "g7i8",
+  "h6h8",
+  "a7b5",
+  "b2d2",
+  "d1d2",
+  "e2e6",
+  "e7e3",
+  "e1d2",
+  "g3g2",
+  "c4c5",
+  "g2g0",
+  "e0e1",
+  "g0g6",
+  "e6e5",
+  "i8h6",
+  "h8f8",
+  "c6c5",
+  "e5b5",
+  "b7e7",
+  "e1f1",
+  "e7f7",
+  "f8f7",
+  "g6g1",
+  "f1f0",
+  "h6f7",
+  "a0b0",
+  "e3e8",
+  "c0e2",
+  "g1g0",
+  "f0f1",
+  "g0e0"
+ ],
+ "sources": [
+  {
+   "name": "dpxq, ván 22975. 其他赛事, 1958-11-25",
+   "url": "https://github.com/zhengguozi/qp-corpus/tree/main/CGLemon-PGN/dpxq/ICCS"
+  },
+  {
+   "name": "WXF, file 27784.html. NA 1958",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb/xqdb"
+  },
+  {
+   "name": "XQF: 大师专集/王嘉良专集/顺炮直车对横车6.XQF",
+   "url": "https://github.com/zhengguozi/qp-corpus/tree/main/XQF-%E8%B1%A1%E6%A3%8B%E8%B0%B1%E5%A4%A7%E5%85%A8"
+  },
+  {
+   "name": "Bối cảnh",
+   "url": "http://m.bookschina.com/5592114.htm"
+  }
+ ],
+ "muc_kiem": "3 kho khớp nước",
+ "can_kiem": null
+}
