@@ -1,0 +1,162 @@
+# nguồn: ky-pho/co-tuong/TK037.json, ba kho khớp nước, chung kết giải cá nhân toàn quốc tháng 12/1956, Bắc Kinh. Chung kết sáu người vòng tròn hai lượt, hai ván Vương, Lý đều hòa: https://www.163.com/dy/article/HG4HQ2LT0553T3WR.html và https://m.gulongbbs.com/liangyusheng/bhlz/17694.html . Lý Nghĩa Đình mười chín tuổi năm 1956: theo cùng hồ sơ nghiên cứu; vô địch 1958: https://blog.sina.com.cn/s/blog_49fa3ec301030191.html
+@tieu_de: Hai Người Cùng Rơi Ví
+@bia: MỖI BÊN HỤT | MỘT LẦN THẮNG
+@bia_luot: 57
+@bia_phu: -
+@seo_tieu_de: Mỗi bên hụt thắng một lần, rốt cuộc HÒA: Lý Nghĩa Đình vs Vương Gia Lương 1956 | Chung kết cờ tướng
+@tu_khoa: chung kết cờ tướng
+0|K|ke|Hai người đi cùng một con đường. Người này đánh rơi cái ví, người kia nhặt được. Rồi người kia cũng đánh rơi nốt.|cho=1.5
+0|K|phan|Cuối đường, cả hai bắt tay nhau, không ai giàu thêm. Ván cờ hôm nay là vậy. Bạn thử đếm xem cái ví rơi mấy lần.|cho=2.5
+0|C|phan|Bắc Kinh, tháng 12 năm 1956, vòng chung kết giải cờ tướng toàn quốc đầu tiên. Sáu người, đánh vòng tròn hai lượt.|cho=2.5
+0|C|phan|Cầm Đỏ là Lý Nghĩa Đình, mới mười chín tuổi. Cầm Đen là Vương Gia Lương, hai mươi bốn tuổi. Cả hai đều còn rất trẻ, và đều nóng.|cho=2.5
+0|C|phan|Họ gặp nhau hai ván ở vòng này, cả hai đều hòa. Nghe chữ hòa thì tưởng hiền. Bạn xem xong rồi hãy nói.|cho=2.5
+0|K|ke|Đỏ là Hồng Soái, Đen là Hắc Tướng. Mỗi người mang theo một cái ví.|cho=2.5
+1|CK|ke|^Pháo 2 bình 5. Hồng Soái vào trung lộ.|cho=1.5
+3|CK|ke|^Mã đen cánh trái ra. ^Mã đỏ cũng ra.|cho=1.5
+5|CK|ke|^Mã đen kia lên. ^Xe đỏ ra cột.|cho=1.5
+6|CK|ke|^Xe đen ra theo.|cho=1.5
+7|CK|ke|^Mã đỏ còn lại ra biên.|cho=1.5
+8|CK|ke|^Tốt đen lộ 7 tiến.|cho=1.5
+9|CK|ke|^Pháo đỏ kia sang sườn.|cho=1.5
+10|CK|ke|^Pháo đen nhích một bậc.|cho=1.5
+11|CK|ke|^Xe đỏ góc trái ra, hỏi Pháo.|doa=b1-b8 cho=1.5
+12|CK|ke|^Xe đen góc trái ra đỡ.|cho=1.5
+12|C|phan|Hai bên cùng ra hai Xe, mỗi cột một đôi. Bốn cỗ Xe nhìn nhau như bốn thanh niên đứng đầu ngõ, chưa ai gây sự mà ai cũng xắn tay áo.|vong=b1,b10,h1,h10 cho=2.5
+13|CK|ke|^Xe đỏ bên phải lên bờ sông.|cho=1.5
+14|CK|ke|^Pháo đen né ngang, hai Xe nhìn nhau, Pháo ngắm luôn Tốt.|doa=h10-h5,g7-g4 cho=1.5
+14|C|phan|Một nước mở cửa hai bên. Hai người trẻ mà, ngồi được bảy hiệp đã thấy nóng ghế rồi.|vong=g7,h10,h5 cho=2.5
+15|CK|ke|^Xe đỏ né sang sườn.|cho=1.5
+16|CK|cao|^Pháo đen chém Tốt, ngắm tiếp Tượng qua lưng Mã.|doa=g4-g1 cho=1.5
+17|CK|ke|^Tượng đỏ né ra biên.|cho=1.5
+18|CK|cao|^Pháo đen kia ra biên, lại hai Xe nhìn nhau.|doa=b10-b1 cho=1.5
+18|C|phan|Thích đối mặt quá. Đưa Pháo lên bờ sông thì êm hơn nhiều. Mời đổi Xe lúc này, đổi xong con Mã nhà phải lùi về góc.|bien=17:b8b6,b1b5 cho=2.5
+19|CK|cao|^Xe đỏ chém Xe.|cho=1.5
+20|CK|cao|^Mã đen chém lại, đứng ở góc.|cho=1.5
+21|CK|ke|^Xe đỏ còn lại quét sang, dòm nó.|doa=b5-b10 cho=1.5
+22|CK|ke|^Mã đen nhảy ra.|cho=1.5
+23|CK|cao|^Xe đỏ theo lên, hỏi nữa.|doa=b8-c8 cho=1.5
+24|CK|ke|^Mã đen chui vào lòng cung.|cho=1.5
+24|C|phan|Con Mã này từ giữa nhà chạy về góc, từ góc chạy ra, rồi lại chui vào cung. Ba nước liền chỉ để trốn một cỗ Xe.|vong=e9,b8 cho=2.5
+25|CK|ke|^Tốt biên đỏ tiến.|cho=1.5
+26|CK|ke|^Xe đen xuống bờ sông Đỏ, cùng Pháo dòm con Tốt ấy.|doa=h5-a5,a8-a5 cho=1.5
+27|CK|cao|^Tốt giữa đỏ tiến, chặn hàng.|cho=1.5
+27|C|phan|Mười bốn hiệp, cỗ Xe đỏ đứng ở tận hàng hai nhà Đen. Cả hàng ấy giờ chỉ có nó với con Mã đen bên kia. Trống giữa.|vong=b8,g8 cho=2.5
+28|CK|cao|^Mã đen trong cung nhảy ra, dòm Tốt giữa.|doa=f7-e5 cho=1.5
+28|C|phan|Cái ví thứ nhất rơi rồi đó. Con Mã đi để lại sau lưng một con Mã khác không ai giữ. Xe chém Tốt giữa thì đâu có sao.|bien=27:h5e5,a3b5,e9f7 cho=2.5
+28|K|phan|Đỏ đang đứng ngay cạnh cái ví. Bạn nhìn hàng tám nhà Đen xem, nó nằm ở đâu?|vong=b8,g8 cho=3
+29|CK|cao|^Hồng Soái bước qua. Tốt 5 tiến 1, đụng Tốt.|doa=e6-e7 cho=1.5
+29|C|phan|Xe chỉ việc đi ngang một đường, chém con Mã. Không ai che, không ai đỡ. Lý Nghĩa Đình mười chín tuổi, mắt đang dán vào trung lộ.|bien=28:b8g8,a8e8 cho=2.5
+30|CK|cao|^Sĩ đen lên, khép cửa.|cho=1.5
+31|CK|cao|^Tốt đỏ chém Tốt, chạm Mã.|doa=e7-f7 cho=1.5
+32|CK|cao|^Mã đen kia chém Tốt.|cho=1.5
+32|C|phan|Cái ví được nhặt về. Mã rời chỗ nguy hiểm, mà còn ăn thêm một con Tốt. Từ thế suýt thua, Hắc Tướng nhỉnh hơn một chút.|vong=e7,f7 cho=2.5
+33|CK|ke|^Sĩ đỏ lên.|cho=1.5
+33|C|phan|Con Mã biên ngủ từ hiệp bốn, lúc này gọi nó dậy là đúng nhất. Lên Sĩ thì cũng tốt, mà chậm một nhịp.|bien=32:a3b5,g10e8 cho=2.5
+34|CK|cao|^Xe đen vào giữa sông.|doa=e5-a5 cho=1.5
+35|CK|ke|^Xe đỏ lùi, dòm Tốt.|doa=b6-g6 cho=1.5
+36|CK|cao|^Mã đen lùi ra biên đỡ.|cho=1.5
+37|CK|ke|^Xe đỏ lùi nữa, mời đổi.|doa=b5-e5 cho=1.5
+38|CK|ke|^Pháo đen vào giữa, đứng sau lưng.|vong=e8,e7,e5 cho=1.5
+39|CK|cao|^Xe đỏ đổi.|cho=1.5
+40|CK|cao|^Pháo đen qua đầu Mã, chém lại.|cho=1.5
+40|C|phan|Hai mươi hiệp, hết Xe. Mỗi bên còn hai Mã hai Pháo. Trẻ mà đánh cờ không Xe thì như đi bộ, mỏi chân hơn, nhưng thấy được nhiều thứ hơn.|vong=a3,g3,d3,e3,e7,h8,e5,g4 cho=2.5
+41|CK|ke|^Mã đỏ biên giờ mới chịu ra.|doa=b5-c7 cho=1.5
+42|CK|ke|^Mã đen nhảy lên, hỏi Pháo giữa.|doa=d5-e3 cho=1.5
+43|CK|cao|^Mã đỏ chém Tốt, hỏi lại Mã.|doa=c7-d5 cho=1.5
+44|CK|ke|^Mã đen quay đầu chém nó.|cho=1.5
+44|C|phan|Một Mã đổi một Mã. Hồng Soái còn lời con Tốt lộ 3, nhưng con Mã đen sau lưng vẫn chưa ra trận, và nó đang đói.|vong=c7,h8 cho=2.5
+45|CK|cao|^Pháo đỏ sang cột, ngắm Mã qua lưng Tốt.|vong=c4 doa=c3-c7 cho=1.5
+46|CK|cao|^Mã đen kia vào sườn.|cho=1.5
+47|CK|cao|^Pháo đỏ chém Mã.|cho=1.5
+48|CK|cao|^Mã đen nhảy lên, dòm Tốt.|doa=d6-c4 cho=1.5
+49|CK|ke|^Tốt đỏ né tới.|cho=1.5
+50|CK|ke|^Tượng đen vào giữa, mở mắt cho Pháo.|doa=e5-a5 cho=1.5
+51|CK|ke|^Pháo đỏ né ngang.|cho=1.5
+51|C|phan|Khẩu Pháo đi lạc. Đáng lẽ vào giữa, đối diện với Pháo đen, thì hai bên còn ngó nhau được. Nó sang đây, trung lộ Đỏ trống một khoảng.|bien=50:c7e7 cho=2.5
+52|CK|cao|^Mã đen nhảy vào sân Đỏ, dòm Mã, dòm Pháo.|doa=f5-g3,f5-e3 cho=1.5
+53|CK|cao|^Mã đỏ lùi tận góc.|cho=1.5
+53|C|phan|Mã về góc là Mã hết chân. Nhảy vào giữa thì mới có bạn. Giờ tới phiên Đỏ làm rơi ví, mà rơi ngay dưới chân Hắc Tướng.|bien=52:g3e4,e5a5 cho=2.5
+54|CK|ke|^Pháo đen bên phải quét ngang sang cánh trái.|vong=b4 cho=1.5
+55|CK|ke|^Pháo đỏ rút về đáy.|cho=1.5
+55|C|phan|Đẩy Tốt lộ 7 qua sông cho có người giữ chân bên kia thì hơn. Rút Pháo về tận đáy là rút luôn cái hơi cuối cùng.|bien=54:c5c6,b4b3 cho=2.5
+56|CK|ke|^Pháo đen xuống hàng hai!|vong=b2 cho=1.5
+57|CK|ke|^Pháo giữa đỏ nhích lên.|cho=1.5
+57|C|phan|Bạn nhìn nhà Đỏ. Một Mã nằm góc, một Pháo nằm đáy, Sĩ với Tượng mỗi con một hướng. Đen có hai Pháo một Mã, cả ba đều đang chĩa vào.|vong=h1,d1,e4,e5,b2,f5,e8 cho=2.5
+57|K|phan|Ví của Đỏ nằm đó. Đen chỉ cần cúi xuống. Khẩu Pháo ở hàng hai, bạn đưa nó đi đâu?|vong=b2,d2,d1 cho=3
+58|CK|ke|^Hắc Tướng đẩy Tốt. Tốt 7 tiến 1.|vong=g5 cho=1.5
+58|C|phan|Bước qua luôn! Pháo dịch hai ô, kẹp ngay trước mặt khẩu Pháo đáy, là nhà Đỏ không động đậy được nữa. Hổ Đông Bắc cũng có lúc nhìn xa quá.|bien=57:b2d2,c1a3 cho=2.5
+59|CK|ke|^Tượng đỏ biên nhảy ra chém Tốt.|cho=1.5
+60|CK|cao|^Pháo đen chém Tượng, ngắm Tốt.|doa=g5-c5 cho=1.5
+61|CK|ke|^Sĩ đỏ nhảy lên cao.|cho=1.5
+62|CK|cao|^Pháo đen kia đi suốt hàng sang bên kia.|vong=h2 cho=1.5
+62|C|phan|Lại đi vòng. Con Tốt lộ 7 đỏ đang nằm trong miệng Pháo, ăn là chắc phần hơn. Món nhỏ mà ông không thèm.|bien=61:g5c5,e4e5 cho=2.5
+63|CK|ke|^Sĩ đỏ kia lên.|cho=1.5
+64|CK|cao|^Mã đen xuống sâu, dòm Pháo.|doa=g3-e4 cho=1.5
+65|CK|cao|^Mã đỏ nằm góc nhảy ra được.|cho=1.5
+65|C|phan|Con Mã đỏ ra khỏi góc là Hồng Soái thở được. Người bị dồn mà gọi được thêm một người, cái phòng tự nhiên rộng ra.|vong=f2 cho=2.5
+66|CK|cao|^Pháo đen vào giữa.|cho=1.5
+67|CK|cao|^Tượng đỏ lên che.|cho=1.5
+67|C|phan|Che vậy mà hở. Pháo đen bắn thẳng vào con Tượng ấy thì cung Đỏ bung ra. Cái ví vẫn chưa ai nhặt, nó còn nằm đó thêm một nước.|bien=67:e5e3,e2f3,g3i4 cho=2.5
+68|CK|cao|^Hắc Tướng rút Pháo về. Pháo 8 thoái 5.|vong=h7 cho=1.5
+68|C|phan|Hết. Ba lần đi ngang qua, ba lần không cúi xuống. Hiệp ba mươi bốn, ván cờ về lại vạch hòa, như chưa từng có chuyện gì.|cho=2.5
+69|CK|ke|^Pháo đỏ sang biên, ngắm Tốt.|doa=a4-a7 cho=1.5
+70|CK|ke|^Mã đen lùi, dòm Tượng.|doa=f5-e3 cho=1.5
+71|CK|cao|^Mã đỏ nhảy lên, hỏi Pháo.|doa=g4-e5 cho=1.5
+72|CK|ke|^Pháo đen lùi hai bậc.|cho=1.5
+73|CK|ke|^Pháo đỏ đáy cũng sang biên, hai nòng một cột.|vong=a1,a4 cho=1.5
+74|CK|ke|^Mã đen nhảy lên giữa sông.|cho=1.5
+74|C|phan|Cả hai nhìn nhau qua một bàn cờ thưa người. Không ai hỏi hòa. Ở tuổi ấy, hỏi hòa trước thì coi như nhận mình mệt trước.|vong=d4,g4 cho=2.5
+75|CK|cao|^Pháo đỏ trước chém Tốt.|cho=1.5
+76|CK|cao|^Pháo đen xuống bờ sông, dòm Tốt.|doa=h5-a5 cho=1.5
+77|CK|ke|^Pháo đỏ sau nhích lên, đỡ.|cho=1.5
+78|CK|ke|^Tốt biên đen tiến.|cho=1.5
+79|CK|ke|^Tốt biên đỏ qua sông.|cho=1.5
+80|CK|cao|^Mã đen lùi, dòm con Tốt kia.|doa=e6-c5 cho=1.5
+81|CK|ke|^Tốt ấy cũng qua sông luôn.|cho=1.5
+82|CK|cao|^Tượng đen nhảy ra chém nó.|cho=1.5
+83|CK|cao|^Tốt đỏ còn lại quẹo ngang, chạm Tượng!|doa=b6-c6 cho=1.5
+83|C|phan|Giờ tới lượt bên Đỏ đi tới. Một con Tốt đổi lấy một con Tượng thì ai chẳng đổi. Nhà Đen bắt đầu hở nóc.|vong=b6,c6 cho=2.5
+84|CK|cao|^Mã đen nhảy lên, dòm Sĩ.|doa=f4-d3 cho=1.5
+84|C|phan|Hắc Tướng nóng rồi. Kéo con Tượng về nhà trước, chịu mất một nhịp, thì vẫn hòa. Ông muốn đổi đòn lấy đòn. Cái ví thứ hai của ông rơi ra.|bien=83:c6e8,b6b7,e7a7 cho=2.5
+85|CK|cao|^Tốt đỏ chém Tượng.|cho=1.5
+86|CK|cao|^Mã đen chém Sĩ, chiếu!|doa=d3-e1 cho=1.5
+87|CK|ke|^Pháo đỏ biên sang chắn, hỏi luôn Mã.|doa=d2-d3 cho=1.5
+88|CK|ke|^Mã đen chạy, dòm Tốt.|doa=b4-c6 cho=1.5
+89|CK|ke|^Tốt đỏ né ngang.|cho=1.5
+90|CK|ke|^Mã đen về đứng chắn trước nó.|cho=1.5
+90|C|phan|Một con Mã mà vừa chém Sĩ, vừa chạy, vừa về chặn Tốt. Vương Gia Lương đánh rơi ví thì nhanh, mà chạy theo nhặt cũng nhanh.|vong=d5,d6 cho=2.5
+91|CK|ke|^Pháo đỏ kia lùi, ngắm Tốt biên.|doa=a6-i6 cho=1.5
+92|CK|ke|^Pháo đen sang sườn.|cho=1.5
+93|CK|cao|^Pháo đỏ bay suốt hàng, chém Tốt!|vong=i6 cho=1.5
+93|C|phan|Bốn mươi bảy hiệp. Đỏ còn Mã, hai Pháo, hai Tốt. Đen còn Mã, hai Pháo, không Tốt, thiếu Tượng. Thế này thì Hồng Soái phải thắng mới đúng.|vong=g4,i6,d2,d6,i4,d5,f5,e7 cho=2.5
+94|CK|ke|^Pháo đen xuống, dòm con Tốt cuối.|doa=f4-i4 cho=1.5
+95|CK|ke|^Pháo đỏ lên đứng cùng hàng, mời đổi.|cho=1.5
+95|C|phan|Chiếu ngay ở giữa thì gọn. Đi mời đổi là cho người ta thêm một nhịp, mà một nhịp ở cờ tàn thì đắt lắm.|bien=94:i6e6,f4i4 cho=2.5
+96|CK|ke|^Pháo đen kia chen vào giữa, làm ngòi.|doa=f4-d4 cho=1.5
+97|CK|cao|^Pháo đỏ vào giữa, chiếu.|doa=e6-e10 cho=1.5
+97|C|phan|Chiếu muộn một nhịp thì chỉ còn là tiếng ồn. Khẩu Pháo ở hàng Tốt đang bị ngắm, đổi nó đi trước, thì Đỏ vẫn cầm chắc phần hơn.|vong=d6 bien=96:d4f4,e4g4 cho=2.5
+98|CK|ke|^Tướng đen né sang.|cho=1.5
+99|CK|cao|^Mã đỏ quay về, hỏi Pháo.|doa=f2-e4 cho=1.5
+100|CK|cao|^Pháo đen chém Pháo.|cho=1.5
+101|CK|cao|^Mã đỏ chém Pháo.|cho=1.5
+102|CK|cao|^Pháo đen chém nốt con Tốt biên.|cho=1.5
+102|C|phan|Rơi nữa rồi. Con Tốt biên mất, một cặp Pháo mất. Đỏ còn đúng một Tốt. Thắng được nữa không? Khó lắm rồi.|vong=d6,e4,e6,i4,d5 cho=2.5
+103|CK|cao|^Mã đỏ nhảy ra, hỏi Pháo.|doa=g5-i4 cho=1.5
+104|CK|ke|^Pháo đen rút về nhà.|cho=1.5
+105|CK|ke|^Tượng đỏ mở cột giữa.|cho=1.5
+106|CK|ke|^Pháo đen vào giữa, hai Pháo nhìn nhau.|vong=e8,e6 cho=1.5
+107|CK|ke|^Pháo đỏ lùi một bậc.|cho=1.5
+108|CK|cao|^Mã đen nhảy xuống, dòm Sĩ.|doa=c3-e2 cho=1.5
+109|CK|ke|^Tượng đỏ về che.|cho=1.5
+110|CK|ke|^Mã đen quay lên, dòm Tượng.|doa=d5-e3 cho=1.5
+111|CK|ke|^Tượng đỏ lại ra.|cho=1.5
+112|CK|cao|^Mã đen lại xuống, như lần trước.|doa=c3-e2 cho=1.5
+113|CK|ke|^Mã đỏ nhảy vào nhà Đen.|cho=1.5
+114|CK|cao|^Mã đen chém Sĩ cuối cùng.|cho=1.5
+115|CK|ke|^Tốt đỏ bước vào giữa. Hai người ngẩng lên nhìn nhau.|vong=e6 cho=1.5
+115|C|phan|Đỏ còn Mã, Pháo, một Tốt, một Tượng. Đen còn Mã, Pháo, một Tượng, hai Sĩ. Đi tiếp thì cũng chỉ đổi cho hết. Hiệp 58, hòa.|vong=f7,e5,e6,c5,e2,e8,c10 cho=2.5
+115|C|phan|Đếm lại nhé. Lý Nghĩa Đình đánh rơi ở hiệp mười lăm và hiệp bốn mươi chín. Vương Gia Lương đánh rơi ở hiệp hai mươi chín, rồi thêm hai lần đi ngang.|cho=2.5
+115|K|ke|Tôi gọi kiểu này là Hai Nhà Cùng Hụt. Kỳ phổ chỉ ghi một chữ hòa. Mà trong chữ hòa ấy có ít nhất hai ván thắng nằm im.|cho=1.5
+115|C|phan|Hai năm sau, chàng trai mười chín tuổi này vô địch cả nước. Còn Vương Gia Lương, cuối giải 1956 ông thiếu đúng nửa điểm để lên ngôi.|cho=2.5
+115|C|phan|Nếu hôm ấy ông cúi xuống nhặt cái ví, lịch sử giải đầu tiên có khi đã viết khác. Cờ tướng hay ở chỗ đó, mà buồn cũng ở chỗ đó.|cho=2.5
+115|K|phan|Ván cờ gần nhất của bạn kết thúc hòa. Bạn có dám mở lại xem, mình đã bước qua cái ví nào không?|cho=2.5
