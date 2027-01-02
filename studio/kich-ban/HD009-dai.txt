@@ -123,6 +123,7 @@
 52|C|phan|Hết Pháo. Đỏ còn hai Xe hai Mã. Đen cũng hai Xe hai Mã. Bằng nhau từng quân một, mà ai nhìn cũng biết ai thắng.|vong=d2,c3,e3,b5,h7,b1 cho=1.0
 53|CK|ke|^Xe đỏ xuống dòm Sĩ.
 54|CK|ke|^Sĩ đen về giữa.
+54|K|ke|Bà cụ gói chuối vào lá, đưa cho một đứa nhỏ. Nó đứng lại xem luôn, quên cả về. Miệng nhai chậm dần theo từng bước chân của hai ông.
 55|CK|ke|^Sĩ đỏ bước ra chắn Xe.
 55|C|ke|Bạn cầm Đen. Hai Xe, hai Mã, đều ở quanh cung Đỏ. Từ đây có đường bắt Tướng. Bạn bắt đầu bằng quân nào?|vong=d2,c3,e3,b5,e1 cho=5
 56|CK|cao|^Xe đen xuống đáy, chiếu!

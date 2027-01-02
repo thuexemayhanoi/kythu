@@ -122,6 +122,7 @@
 47|CK|cao|^Pháo đỏ bước sang đúng con đường ấy!|doa=b3-b10
 47|C|cao|Chỉ một bước ngang. Không đỡ con Mã. Không nhìn con Mã. Trịnh Duy Đồng nhìn cái cổng.|vong=b3,b10,c7
 47|C|cao|Bước sau khẩu Pháo sẽ lên tận đáy nhà Đen, và cỗ Xe ở cạnh đang đợi nó.|vong=b3,b10,c7
+47|K|ke|Ngoài kia có tiếng bước chân. Người gác cổng áp tai vào cánh cửa. Bước chân đi qua, xa dần. Ông thở ra, mà tay vẫn chưa rời cái then.
 48|CK|ke|^Sĩ đen vội bước lên.
 48|C|phan|Con Sĩ mà lúc nãy tôi bảo nên lên trước đấy. Mười nước sau nó mới lên. Cài cửa khi nghe tiếng chân rồi, thì tay hay run, chốt hay trượt.|vong=e9 cho=1.0
 49|CK|cao|^Pháo đỏ bay bảy bước, lên đáy.

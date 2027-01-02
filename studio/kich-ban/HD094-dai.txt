@@ -154,6 +154,7 @@
 76|CK|ke|^Tốt giữa đen lên.
 77|CK|ke|^Tốt đỏ lộ 7 qua sông.
 77|C|phan|Thêm một con Tốt sang sông, nằm ngay trước miệng con Tượng đen. Không ai bảo nó là mồi. Bạn cứ nhìn con Tượng ấy.|vong=c6,e8 cho=1.0
+77|K|ke|Gió lay cái thang. Nó gõ vào tường, cộc một tiếng. Hắc Tướng nghe, tưởng cửa sổ chưa cài. Ông bảo lát nữa ra xem, rồi rót thêm trà.
 78|CK|ke|^Pháo đen tiến một bước.
 79|CK|cao|^Pháo đỏ lướt sang mép phải.
 79|C|phan|Khẩu Pháo chạy ngang qua cả nhà Đen mà không dừng lại ăn gì. Nó cần một chỗ đứng để quay lại. Người đi lấy đà thì phải lùi ra xa.|vong=i7,e7 cho=1.0

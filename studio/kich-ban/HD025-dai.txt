@@ -95,6 +95,7 @@
 43|C|phan|Hai con Mã đỏ nắm tay nhau. Con sau đỡ con trước. Đen hơn hẳn lực, mà tìm mãi chưa ra chỗ bấu.|vong=b5,d6 cho=1.0
 44|CK|ke|^Pháo đen ra mép, ngắm ngược Xe góc.
 44|C|phan|Bắn Mã không được thì quay sang bắn Xe. Khẩu Pháo lấy con Tốt mép nhà mình làm ngòi, ngắm ngược lên góc. Cỗ Xe lại phải chạy.|vong=i6,i7,i10 doa=i6-i10 cho=1.0
+44|K|ke|Gió thổi dọc con rạch. Thân tre dưới chân rung lên từng chặp, như có ai gảy đàn. Hắc Tướng đứng im chờ nó hết rung rồi mới dám thở ra.
 45|CK|ke|^Xe đỏ dịch trở vào.
 46|CK|ke|^Xe đen chạy ngang, dòm Mã.
 46|C|phan|Đen giở đủ cách. Pháo ngắm, Xe dòm, cái gai vẫn nằm đó. Hơn quân mà sốt ruột, cái sốt ruột ấy lớn dần qua từng hiệp.|vong=d7,d6 cho=1.0

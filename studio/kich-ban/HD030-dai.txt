@@ -133,6 +133,7 @@
 63|C|phan|Đỏ đánh tiếp cho trót. Khẩu Pháo xuống đáy, mượn con Sĩ đen làm ngòi, chiếu ngang. Nghe tiếng thì to, mà đòn thì nhẹ.|vong=c10,d10,f10 doa=c10-f10 cho=1.0
 64|CK|cao|^Sĩ đen bước lên, bỏ mặc Xe.
 64|C|phan|Con Sĩ bước ra khỏi hàng đáy, tiếng chiếu tắt. Nhưng khẩu Pháo đỏ giờ nhìn qua đầu ông Tướng, thấy cỗ Xe đen trong góc. Đen biết. Đen cho.|vong=c10,f10,h10 doa=c10-h10 cho=1.0
+64|K|ke|Một đứa nhỏ đếm to từng nhịp. Nó đếm tới hai mươi thì quên, đếm lại từ một. Hai ông ở trên cao cũng đếm thầm theo nó.
 65|CK|cao|^Pháo đỏ bay qua đầu Tướng, ăn Xe!
 65|C|ke|Đỏ vừa gỡ lại một cỗ Xe! Bạn cầm Đen. Xe trong góc đã mất. Bạn lấy gì trả lời?|vong=h10,g5,i1,b3 cho=5
 66|CK|cao|^Xe đen phóng xuống đáy, chiếu!

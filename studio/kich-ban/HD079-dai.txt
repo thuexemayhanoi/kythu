@@ -171,6 +171,7 @@
 102|CK|ke|^Mã đen về giữa.
 103|CK|ke|^Xe đỏ lên.
 104|CK|ke|^Mã đen nhảy ra.
+104|K|ke|Chiều xuống, nắng vàng trên mái. Hồng Soái phủi bụi tay áo, nhìn chồng ngói bên cạnh đã cao ngang gối. Còn mấy hàng nữa thôi, ông không vội.
 105|CK|ke|^Tượng đỏ còn lại vào, đuổi Xe.
 106|CK|ke|^Xe đen nhích lên.
 107|CK|ke|^Xe đỏ lùi về hàng ba.
