@@ -1,4 +1,4 @@
-# nguồn: ky-pho/co-tuong/TK027.json, hai kho khớp nước, giải cá nhân toàn quốc 1/10/1960, Bắc Kinh. Hồi ký Vương Gia Lương kể mở giải thắng bốn ván, vòng năm thua Lý Nghĩa Đình rồi tụt xuống hạng mười: https://blog.sina.com.cn/s/blog_4fb595c401008okp.html (có hai ván Vương, Lý cùng năm, chưa rõ ván nào là vòng năm). Ván 1959 ba tờ báo bình chọn cũng theo hồi ký này. Vô địch 1958, 1960: https://blog.sina.com.cn/s/blog_49fa3ec301030191.html
+# nguồn: ky-pho/co-tuong/TK027.json, hai kho khớp nước, giải cá nhân toàn quốc tháng 10/1960, Bắc Kinh. Hồi ký Vương Gia Lương kể mở giải thắng bốn ván, vòng năm thua Lý Nghĩa Đình rồi tụt xuống hạng mười: https://blog.sina.com.cn/s/blog_4fb595c401008okp.html (có hai ván Vương, Lý cùng năm, chưa rõ ván nào là vòng năm). Ván 1959 ba tờ báo bình chọn cũng theo hồi ký này. Vô địch 1958, 1960: https://blog.sina.com.cn/s/blog_49fa3ec301030191.html
 @tieu_de: Giá Của Một Con Mã
 @bia: MỘT CON MÃ | MUA HAI BƯỚC
 @bia_luot: 34
@@ -7,7 +7,7 @@
 @tu_khoa: cờ tướng hay
 0|K|cao|Một con Mã giá bao nhiêu? Có người trong ván này trả hẳn một con Mã, để mua đúng hai bước Tốt.|cho=1.5
 0|K|phan|Nghe thì lỗ. Mà người trả là một trong những tay đánh công giỏi nhất Trung Quốc thời ấy. Chắc ông phải thấy cái gì.|cho=2.5
-0|C|phan|Ngày 1 tháng 10 năm 1960, giải cá nhân toàn quốc ở Bắc Kinh. Cầm Đỏ là Vương Gia Lương, hai mươi tám tuổi, người Hắc Long Giang.|cho=2.5
+0|C|phan|Tháng 10 năm 1960, giải cá nhân toàn quốc ở Bắc Kinh. Cầm Đỏ là Vương Gia Lương, hai mươi tám tuổi, kỳ thủ Hắc Long Giang.|cho=2.5
 0|C|phan|Cầm Đen là Lý Nghĩa Đình, vô địch quốc gia năm 1958. Hai người này gặp nhau là có chuyện để kể.|cho=2.5
 0|C|phan|Năm trước họ cũng đã đụng nhau, một ván được báo cờ nhắc mãi. Ván đó Lý Nghĩa Đình cầm Đỏ. Hôm nay đổi bên.|cho=2.5
 0|K|ke|Gọi Đỏ là Hồng Soái, Đen là Hắc Tướng. Ván này Hồng Soái nóng tính, còn Hắc Tướng lạnh như nước giếng.|cho=2.5
