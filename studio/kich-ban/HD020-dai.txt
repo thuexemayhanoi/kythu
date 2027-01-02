@@ -30,6 +30,7 @@
 10|C|phan|Cỗ Xe chiếm lộ 4. Lại Lý Huynh vẫn lối đánh quen thuộc, ra Xe sớm, giữ thế chờ. Anh không vội ngó mép trái.|vong=d9 cho=1.0
 11|CK|ke|^Mã đỏ phải ra.
 12|CK|ke|^Sĩ đen khép cung.
+12|C|phan|Con Sĩ vào giữa, nhà Đen trông rất gọn. Bên phải kín, ở giữa kín. Chỉ có góc trái là con Mã với khẩu Pháo ngồi chung một chỗ chật.|vong=e9,a8,c8 cho=1.0
 13|CK|ke|^Mã đỏ mép nhảy lên bờ sông.
 13|C|phan|Con Mã vọt ra đứng chen giữa hai con vịt. Nó đi trước dọn đường. Hai con kia thì cứ đứng rỉa lông.|vong=b5,a5,c5 cho=1.0
 14|CK|ke|^Tốt đen lộ 7 lên.
@@ -119,6 +120,7 @@
 57|CK|ke|^Xe đỏ trái lên hai bước.
 57|C|phan|Cỗ Xe lên bờ sông nhà, chặn ngang đường mấy con Tốt đen. Nhà có vịt đi chơi xa thì cũng phải có người ở nhà trông rào.|vong=b5,g5 doa=b5-g5 cho=1.0
 58|CK|ke|^Xe đen phải xuống bắt tay với Pháo.
+58|C|phan|Xe, Pháo, Xe, ba quân đen đứng thành hàng giữa sân Đỏ. Trông rất oai. Chỉ thiếu một việc, là chúng đang nhìn ai.|vong=d4,f4,g4 cho=1.0
 59|CK|ke|^Tượng đỏ trái vào giữa.
 59|C|phan|Một nước khép cửa cuối cùng. Từ đây Trình Vũ Đông không thủ thêm nước nào nữa. Hai con vịt sẽ lo phần còn lại.|vong=e3 cho=1.0
 60|CK|ke|^Tốt đen rẽ vào trong.
