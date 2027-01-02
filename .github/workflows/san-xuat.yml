@@ -19,7 +19,7 @@ on:
       muc: { description: "Mức phân tích engine", type: choice, options: [theo-kieu, preview, standard, deep], default: theo-kieu }
       giong: { description: "Giọng đọc", type: choice, options: [kenh, khong], default: kenh }
       qa: { description: "Chế độ QA: day-du nghe lại giọng bằng máy, nhanh thì bỏ bước đó", type: choice, options: [day-du, nhanh], default: day-du }
-      may: { description: "Số máy chạy cùng lúc, tối đa 6", default: "3" }
+      may: { description: "Số máy chạy cùng lúc, tối đa 14", default: "3" }
 permissions: { contents: read }
 concurrency: { group: "san-xuat-${{ github.ref }}", cancel-in-progress: false }
 env: { PYTHONUNBUFFERED: "1" }

@@ -346,9 +346,31 @@ def doi_srt(s, giay=GIAY):
     return re.sub(r"(\d\d):(\d\d):(\d\d),(\d\d\d)", doi, s)
 
 
+def _dau_hieu(f):
+    """Dấu của bộ tham số nén (SPS, PPS). Hai đoạn cùng dấu thì nối thẳng được, không phải nén lại."""
+    return subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_data_hash", "md5", "-show_entries", "stream=extradata_hash,time_base,width,height,r_frame_rate", "-of", "csv=p=0", str(f)], capture_output=True, text=True, check=True).stdout.strip()
+
+
+def _noi_thang(intro, video, ra_):
+    """Nén riêng 10 giây intro theo đúng tham số của phim rồi nối hình không nén lại: nhanh hơn nhiều, hình phim giữ nguyên bản đã qua QA. Trả False khi hai đoạn không cùng bộ tham số."""
+    from .dung_hinh import CHAT_LUONG
+    import tempfile
+    with tempfile.TemporaryDirectory(dir=Path(ra_).parent) as d:
+        d = Path(d); dich = _dau_hieu(video)
+        for pre, crf in dict.fromkeys(tuple(v) for v in (CHAT_LUONG["chuan"], *CHAT_LUONG.values())):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(intro), "-an", "-vf", "setsar=0,format=yuv420p", "-c:v", "libx264", "-preset", pre, "-crf", str(crf), "-threads", "2", "-g", str(FPS * 2), "-bf", "2", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-r", str(FPS), str(d / "mo.mp4")], check=True)
+            if _dau_hieu(d / "mo.mp4") == dich: break
+        else: return False
+        (d / "ds.txt").write_text(f"file '{d / 'mo.mp4'}'\nfile '{Path(video).resolve()}'\n")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(d / "ds.txt"), "-map", "0:v", "-c", "copy", str(d / "hinh.mp4")], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(d / "hinh.mp4"), "-i", str(intro), "-i", str(video), "-filter_complex", f"[1:a]apad,atrim=0:{GIAY},asetpts=N/SR/TB[a];[a][2:a]concat=n=2:v=0:a=1[x]", "-map", "0:v", "-map", "[x]", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(ra_)], check=True)
+    return True
+
+
 def gan(intro, video, ra_, srt=None):
-    """Nối intro vào đầu video. Mã hóa lại một lần để hai đoạn liền khối; video gốc giữ nguyên."""
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(intro), "-i", str(video), "-filter_complex", "[0:v]fps=30,setsar=1[a];[1:v]fps=30,setsar=1[b];[a][0:a][b][1:a]concat=n=2:v=1:a=1[v][x]", "-map", "[v]", "-map", "[x]", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(ra_)], check=True)
+    """Nối intro vào đầu video. Cùng bộ tham số nén thì nối thẳng, khác thì mã hóa lại một lần; video gốc giữ nguyên."""
+    if not _noi_thang(intro, video, ra_):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(intro), "-i", str(video), "-filter_complex", "[0:v]fps=30,setsar=1[a];[1:v]fps=30,setsar=1[b];[a][0:a][b][1:a]concat=n=2:v=1:a=1[v][x]", "-map", "[v]", "-map", "[x]", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(ra_)], check=True)
     if srt: Path(ra_).with_suffix(".srt").write_text(doi_srt(Path(srt).read_text("utf-8")), "utf-8")
     return ra_
 

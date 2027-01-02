@@ -73,7 +73,7 @@ def yeu_cau(goc, ra, bam=None, github=None):
     if len(ds) > 60: raise LoiStudio("yêu cầu", f"{len(ds)} video một lượt là quá nhiều, tối đa 60")
     ENG = {"co-vua": ".cache/engine/stockfish", "co-tuong": ".cache/engine/fairy\n.cache/engine/xiangqi-c07e94a5c7cb.nnue\n.cache/engine/co-tuong", "co-up": ".cache/engine/co-up"}; viec = []
     for i, y in enumerate(ds): v = [Van(*tim(m, y["mon"])) for m in y["van"]]; viec.append({"i": i, "ten": san_xuat.ma_video(y), "ma": re.sub(r"[^\w-]", "-", san_xuat.ma_video(y)), "mon": v[0].mon, "engine": ENG[v[0].mon]}); print(viec[-1]["ten"], y)
-    ghi(ra, {"ten": yc.get("ten"), "video": ds}); may = max(1, min(6, int(yc.get("may") or 3)))
+    ghi(ra, {"ten": yc.get("ten"), "video": ds}); may = max(1, min(14, int(yc.get("may") or 3)))
     if github:
         with open(github, "a", encoding="utf-8") as g: g.write(f"viec={json.dumps(viec)}\nn={len(ds)}\nmay={may}\nqa={'day-du' if any(y['qa'] == 'day-du' for y in ds) else 'nhanh'}\n")
     return viec
