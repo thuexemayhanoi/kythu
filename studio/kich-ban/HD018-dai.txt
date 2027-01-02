@@ -1,0 +1,222 @@
+# nguồn: kỳ phổ ky-pho/co-tuong/HD018.json, một trang kỳ phổ (xiangqiqipu.com). Chung kết giải vô địch cờ tướng thế giới lần 17, Kuching, 28/10/2022; Vương Thiên Nhất vô địch thế giới lần 3 (theo Matrix 100 ván). Kỷ luật: Vương Thiên Nhất bị cấm thi đấu suốt đời (công bố 19/9/2024). Phân tích: hội đồng engine mức deep.
+@tieu_de: Con Ốc Sên
+@bia: CON ỐC SÊN | BÒ TỚI ĐÂU?
+@bia_luot: 129
+@bia_phu: -
+@seo_tieu_de: Một con TỐT bò chín bước tới vách Tướng: Vương Thiên Nhất – Phùng Gia Tuấn, chung kết 2022 | Cờ tướng hay
+@tu_khoa: cờ tướng vương thiên nhất phùng gia tuấn chung kết 2022
+0|K|cao|Dưới chân bức tường có một con ốc sên. Nó ngước lên. Bức tường cao quá. Nó bò. Mỗi ngày một chút, không ai để ý.|cho=1
+0|C|phan|Kuching, Malaysia, ngày 28 tháng 10 năm 2022. Chung kết giải vô địch cờ tướng thế giới lần thứ 17.|cho=1.0
+0|C|phan|Cầm Đỏ là Vương Thiên Nhất. Cầm Đen là Phùng Gia Tuấn.|cho=1.0
+0|C|phan|Một câu bối cảnh. Về sau Vương Thiên Nhất bị cấm thi đấu suốt đời, còn ở đây ta chỉ bàn nước cờ.|cho=1.0
+0|C|phan|Kỳ phổ tôi tìm được ở một trang, nói trước với bạn.|cho=1.0
+0|C|phan|Ván này dài bảy mươi hiệp. Xe thì hết từ hiệp mười sáu.|cho=1.0
+0|C|phan|Nhân vật chính là một con Tốt ở mép phải. Nó đi đúng chín bước, và nước thứ chín quyết định ngôi vua.|cho=1.0
+0|K|ke|Hồng Soái tựa lưng vào tường, chỉ tay cho con ốc. Nhà bên kia là nhà Hắc Tướng. Ông nói nhỏ, mày cứ đi, tao không hối.
+1|CK|ke|^Tượng đỏ phải vào giữa.
+1|C|phan|Chung kết thế giới mà mở bằng con Tượng. Không dọa, không xông. Vương Thiên Nhất muốn một ván dài, và anh sẽ có một ván dài.|vong=e3 cho=1.0
+2|CK|ke|^Pháo đen phải sang sườn.
+3|CK|ke|^Tốt đỏ lộ 7 lên.
+4|CK|ke|^Mã đen phải ra.
+5|CK|ke|^Mã đỏ trái ra.
+6|CK|ke|^Xe đen phải ra lộ.
+7|CK|ke|^Mã đỏ trái nhảy lên bờ sông.
+8|CK|ke|^Mã đen trái ra.
+9|CK|ke|^Tốt đỏ lộ 3 lên.
+10|CK|ke|^Xe đen phải lên bờ sông nhà.
+11|CK|ke|^Pháo đỏ trái sang sườn.
+12|CK|ke|^Tượng đen trái vào giữa.
+13|CK|ke|^Mã đỏ phải vòng vào trong.
+14|CK|ke|^Tốt đen lộ 3 lên, mời đổi.
+15|CK|ke|^Tốt đỏ lộ 7 nhận lời, ăn Tốt.
+16|CK|ke|^Xe đen sang ăn lại.
+16|C|phan|Một con Tốt đổi một con Tốt. Hai bên chưa ai bước qua nửa sân. Ván chung kết mở ra êm như một buổi sáng đi chợ.|vong=c6 cho=1.0
+17|CK|ke|^Xe đỏ trái ra lộ.
+18|CK|ke|^Xe đen trái ra đối mặt.
+19|CK|ke|^Xe đỏ trái lên bờ sông.
+20|CK|ke|^Pháo đen trái dạt ra mép.
+21|CK|cao|^Xe đỏ ăn Xe!
+22|CK|ke|^Mã đen trái về ăn lại.
+23|CK|cao|^Mã đỏ giữa nhảy lên, ăn Tốt giữa!
+23|C|phan|Đổi Xe xong, con Mã vọt lên. Nó ăn con Tốt, dòm luôn cỗ Xe lộ 3, dòm cả con Mã phải.|cho=1.0
+23|C|phan|Vương Thiên Nhất thích kiểu này, một nước mà ba câu hỏi.|vong=e7,c6,g8 cho=1.0
+24|CK|ke|^Xe đen sang dòm Mã kia.
+25|CK|ke|^Mã đỏ phải nhảy tránh lên.
+26|CK|ke|^Xe đen đuổi theo.
+27|CK|ke|^Xe đỏ phải ra giữ Mã.
+28|CK|cao|^Pháo đen mép ăn Tốt.
+29|CK|cao|^Mã đỏ giữa ăn Mã!
+30|CK|cao|^Xe đen ăn Mã!
+31|CK|cao|^Xe đỏ góc phải lên, lấy Xe!
+32|CK|cao|^Pháo đen ăn lại Xe!
+32|C|cao|Bốn nước, bốn quân ngã. Khói tan ra, cả hai bên không còn một cỗ Xe nào. Mới hiệp mười sáu.|vong=g4,g8,f8,b10,d3,h3
+32|C|phan|Mỗi bên còn hai Pháo, một Mã, ba Tốt, đủ Sĩ Tượng. Bây giờ là cờ của những người kiên nhẫn. Cờ của ốc sên.|vong=i4,g8,d3,h3,c1,g10,e3 cho=1.0
+32|C|phan|Bạn nhìn mép phải giùm tôi. Con Tốt đỏ ngoài cùng. Từ giờ ta gọi nó là con ốc. Nó chưa đi bước nào.|vong=i4 cho=1.0
+33|CK|ke|^Tốt đỏ giữa lên.
+34|CK|ke|^Mã đen đáy nhảy ra.
+35|CK|cao|^Mã đỏ lùi chéo, ăn Tốt mép.
+35|C|phan|Con Mã ăn con Tốt mép phải đen. Nghe nhỏ thôi. Nhưng bức tường trước mặt con ốc vừa được dỡ đi một khúc. Đường nó trống rồi.|vong=i7,i4 cho=1.0
+36|CK|ke|^Sĩ đen khép cung.
+37|CK|ke|^Sĩ đỏ cũng khép cung.
+38|CK|ke|^Mã đen nhảy ra bờ sông.
+39|CK|ke|^Mã đỏ mép quay về.
+40|CK|ke|^Pháo đen sườn qua sông.
+41|CK|cao|^Mã đỏ lùi thêm, về tận nhà.
+41|C|phan|Nước lùi rất hay. Con Mã về đứng trước khẩu Pháo đen đang ở sân Đỏ, chèn nó lại. Đi xa ăn được Tốt, rồi biết đường về nhà ngồi.|vong=g3,g4,f5 cho=1.0
+42|CK|ke|^Pháo đen kia xuống đứng kề.
+42|K|ke|Hai khẩu Pháo đen đứng chặn giữa sân. Hồng Soái không đuổi. Ông cúi xuống, lấy cọng cỏ, khều nhẹ vào vỏ ốc. Đi được rồi đó.
+43|CK|cao|^Tốt đỏ mép bước lên.|ten=Bước_Thứ_Nhất cho=1.2
+43|C|cao|Con ốc nhích. Bước thứ nhất, lên bờ sông nhà.|vong=i5
+43|C|phan|Không ai vỗ tay. Cả khán phòng đang nhìn hai khẩu Pháo đen. Đúng ý Hồng Soái.|vong=i5,f4,g4 cho=1.0
+43|C|ke|Bạn cầm Đen. Bên kia có con Tốt mép vừa lên. Bên này bạn có con Tốt mép trái, và con Tốt lộ 7. Bạn đi con nào?|vong=a7,g7,i5 cho=4
+44|CK|ke|^Tốt đen mép trái lên.
+44|C|phan|Đen cũng cho một con Tốt đi. Nhưng nên đi con lộ 7 trước, đổi Tốt với Đỏ, kéo con Tượng ra mép đón con ốc.|vong=c1,g10,e3 cho=1.0
+44|C|phan|Chậm một nhịp thì con ốc qua sông.|bien=43:g7g6,g5g6,e8g6 vong=g7,g6,i5 cho=2
+45|CK|cao|^Tốt đỏ mép qua sông!|ten=Bước_Thứ_Hai cho=1.2
+45|C|phan|Bước thứ hai. Con ốc sang tới đất người ta. Bên kia chẳng ai đứng đón. Nó dừng lại, thò hai cái râu ra nhìn.|vong=i6 cho=1.0
+46|CK|ke|^Tốt đen lộ 7 giờ mới lên.
+47|CK|cao|^Tốt đỏ lộ 3 ăn Tốt.
+48|CK|ke|^Tượng đen giữa bay ra ăn lại.
+48|C|phan|Đổi một cặp Tốt. Đỏ còn hai con, con giữa và con ốc. Đen còn đúng một con ở mép trái.|cho=1.0
+48|C|phan|Ai nhiều Tốt hơn lúc cờ tàn, người ấy có nhiều hy vọng hơn.|vong=e5,i6,a6 cho=1.0
+49|CK|ke|^Pháo đỏ phải lên đứng cạnh Tốt.
+49|C|phan|Khẩu Pháo lên đứng kề con ốc. Một ông to đùng đi bên cạnh một con bé tí. Ông ấy lên để chắn gió cho nó.|vong=h6,i6 cho=1.0
+50|CK|ke|^Mã đen nhảy xuống sân Đỏ.
+50|C|phan|Con Mã với hai khẩu Pháo, ba quân mạnh nhất của Đen đều đã ở sân Đỏ. Thế công nhìn ghê. Nhưng cung Đỏ đủ Sĩ đủ Tượng, chưa hở chỗ nào.|vong=c4,f4,g4,e2,e3 cho=1.0
+51|CK|cao|^Tốt đỏ giữa qua sông.
+52|CK|ke|^Tốt đen mép trái qua sông.
+53|CK|ke|^Mã đỏ lùi về đáy.
+53|C|phan|Con Mã nhảy về tận đáy. Nhìn buồn cười, như đi lộn hướng. Nhưng ở cờ tàn, con Mã phải tìm được chỗ bám rồi mới nhảy xa. Nó đang đi vòng.|vong=h1 cho=1.0
+54|CK|ke|^Tốt đen rẽ vào.
+55|CK|ke|^Pháo đỏ nhích lên một bước.
+56|CK|ke|^Tượng đen quay về giữa.
+57|CK|ke|^Mã đỏ nhảy ra lại.
+57|C|ke|Bạn cầm Đen. Hai khẩu Pháo đang đứng giữa sân Đỏ. Con Mã đỏ vừa ra dòm một khẩu. Bạn dạt nó đi đâu?|vong=f2,g4,f4 cho=4
+58|CK|ke|^Pháo đen dạt ra mép phải.
+58|C|phan|Dạt ra mép, đứng sau lưng con ốc. Nhưng con ốc chỉ cần nhích vào trong một bước là khỏi. Dạt sang lộ 8 thì chặn được cả Pháo lẫn Tốt.|bien=57:g4h4,h7e7 vong=h4,h7,i6 cho=2
+59|CK|cao|^Tốt đỏ mép nhích vào trong.|ten=Bước_Thứ_Ba cho=1.2
+59|C|phan|Bước thứ ba. Con ốc né sang trái một ô, chui vào đứng dưới khẩu Pháo nhà. Khẩu Pháo đen ngoài mép giờ bắn vào khoảng không.|vong=h6,h7,i4 cho=1.0
+59|K|ke|Hắc Tướng thấy có vệt nhớt bóng loáng trên chân tường. Ông nhíu mày, đi tìm cái chổi. Lúc quay lại thì vệt ấy đã dài thêm một gang.
+60|CK|ke|^Mã đen lùi về bờ sông.
+61|CK|ke|^Mã đỏ nhảy sang phải.
+62|CK|ke|^Pháo đen sườn rút về nhà.
+63|CK|ke|^Mã đỏ nhảy lên bờ sông.
+64|CK|ke|^Pháo đen mép phải chạy sang mép trái.
+65|CK|ke|^Pháo đỏ trên vào giữa.
+66|CK|ke|^Mã đen nhảy vào giữa.
+67|CK|ke|^Tốt đỏ giữa rẽ sang trái.
+68|CK|ke|^Mã đen nhảy xuống, dòm Pháo.
+69|CK|ke|^Pháo đỏ sườn lùi tránh.
+70|CK|ke|^Pháo đen mép lùi về ngang hàng Pháo giữa.
+71|CK|ke|^Pháo đỏ giữa lùi về sân nhà.
+71|C|phan|Hai bên dắt nhau đi lòng vòng. Nhìn tưởng không có gì. Nhưng mỗi vòng, Vương Thiên Nhất lại đặt được một quân vào chỗ tốt hơn một chút.|vong=g5,e4,d6,h6 cho=1.0
+72|CK|ke|^Tốt đen tiến xuống.
+73|CK|cao|^Mã đỏ nhảy qua con ốc, lên phía trước.
+73|C|phan|Con Mã chạy vượt lên trước, đi dọn đường. Con ốc ở sau vẫn nằm yên. Nó không sốt ruột. Nhà nó nó cõng trên lưng rồi.|vong=h7,h6 cho=1.0
+74|CK|ke|^Pháo đen sườn lùi một bước.
+75|CK|cao|^Mã đỏ vào sát bên cung Đen!
+75|C|cao|Con Mã vào tới nơi trước. Nó đứng ở ô này, rồi mười sáu hiệp sau, con ốc cũng sẽ đứng đúng ô này.|vong=g9
+75|C|cao|Người đi nhanh và người đi chậm, chung một chỗ tới.|vong=g9
+76|CK|ke|^Tốt đen sang lộ 3.
+77|CK|ke|^Sĩ đỏ giữa bước lên.
+78|CK|ke|^Tốt đen sang lộ 4.
+79|CK|ke|^Pháo đỏ giữa vọt lên.
+80|CK|ke|^Pháo đen mép lùi về giữ.
+81|CK|ke|^Sĩ đỏ kia vào giữa.
+82|CK|ke|^Pháo đen sang cạnh Sĩ.
+83|CK|ke|^Pháo đỏ giữa sang lộ 3.
+83|C|phan|Khẩu Pháo núp phía dưới con Mã, cùng một lộ. Con Mã làm ngòi. Trên đầu lộ ấy là con Tượng đen ở góc. Đèn đỏ sáng rồi đấy.|vong=g7,g9,g10 doa=g7-g10 cho=1.0
+84|CK|ke|^Sĩ đen mở ra góc cung.
+85|CK|cao|^Pháo đỏ bắn lên, ăn Tượng, chiếu!
+86|CK|ke|^Sĩ đen kia lên đỡ.
+87|CK|ke|^Mã đỏ lùi ra, dòm vào cung.
+88|CK|ke|^Tốt đen vào giữa.
+89|CK|ke|^Pháo đỏ sườn sang mép trái.
+90|CK|ke|^Tướng đen sang phải.
+91|CK|ke|^Pháo đỏ đáy lùi về.
+92|CK|cao|^Tốt đen ăn Tượng đỏ.
+92|C|phan|Con Tốt đen cũng là một con ốc.|cho=1.0
+92|C|phan|Nó đi từ mép trái, qua sông, rẽ vào, tới tận cửa cung Đỏ, ăn được con Tượng. Giỏi. Nhưng nó tới đó là hết sức.|vong=e3 cho=1.0
+93|CK|ke|^Tượng đỏ kia bắt Tốt.
+94|CK|ke|^Sĩ đen giữa bước ra chặn Mã.
+95|CK|cao|^Mã đỏ nhảy vào, ăn Sĩ!
+95|C|cao|Mất một Sĩ, mất một Tượng. Nhà Đen gỡ dần từng viên gạch. Mà con ốc thì vẫn chưa ai nhớ tới.|vong=d8,h6
+96|CK|cao|^Pháo đen ăn Tốt đỏ giữa.
+96|C|cao|Kiểm lại sân. Con Tốt giữa của Đỏ đã mất. Con Tốt cuối cùng của Đen đã mất. Trên bàn cờ này, chỉ còn đúng một con Tốt.|vong=h6
+96|C|phan|Con ốc. Từ hiệp ba mươi nó đứng một chỗ, nhìn mọi người đánh nhau. Giờ mọi người mệt cả, còn nó thì khỏe nguyên.|vong=h6 cho=1.0
+96|C|ke|Bạn cầm Đỏ. Hai Pháo, một Mã, một Tốt. Bên kia hai Pháo, một Mã, một Sĩ, một Tượng. Bạn bắt đầu bằng quân nào?|vong=d8,g4,a2,h6 cho=5
+97|CK|cao|^Tốt đỏ bò lên.|ten=Bước_Thứ_Tư cho=1.2
+97|C|phan|Bước thứ tư. Cỏ dưới chân tường đã ở phía sau. Từ đây là tường đứng.|vong=h7 cho=1.0
+98|CK|ke|^Mã đen chạy về giữa bàn.
+99|CK|ke|^Pháo đỏ lùi về.
+100|CK|ke|^Mã đen về bờ sông nhà, dòm Tốt.
+100|C|phan|Bấy giờ Đen mới thấy con ốc. Con Mã chạy vội về, đá vào ô nó đang đứng. Phải đi tiếp thôi.|vong=f6,h7 doa=f6-h7 cho=1.0
+101|CK|cao|^Tốt đỏ bò tiếp.|ten=Bước_Thứ_Năm cho=1.2
+102|CK|ke|^Sĩ đen vào giữa cung.
+103|CK|ke|^Mã đỏ lùi ra ngoài.
+104|CK|ke|^Pháo đen sườn lùi về.
+105|CK|cao|^Tốt đỏ leo lên hàng chín.|ten=Bước_Thứ_Sáu cho=1.2
+105|C|phan|Bước thứ sáu. Nó leo nhanh hơn tôi tưởng. Nhưng leo cao quá cũng có cái dở. Lên sát đỉnh tường rồi, ốc không cần bò lên nữa, chỉ cần bò ngang.|vong=h9 cho=1.0
+106|CK|cao|^Pháo đen lùi tiếp, đứng chặn cùng hàng!
+106|C|cao|Phùng Gia Tuấn thủ rất giỏi. Sau một chuỗi nước lùi, phần hơn của Đỏ mòn đi gần hết. Con ốc lên được tới đây, mà cửa nào cũng có người đứng.|vong=d9,e9,f9,h9 cho=1.0
+107|CK|cao|^Tốt đỏ bò ngang.|ten=Bước_Thứ_Bảy cho=1.2
+107|C|phan|Bước thứ bảy. Nó dòm khẩu Pháo đen ngay cạnh vách cung. Một con ốc dọa một khẩu Pháo, và khẩu Pháo phải chạy.|vong=g9,f9 doa=g9-f9 cho=1.0
+107|K|ke|Hắc Tướng nghe tiếng sột soạt ngoài vách. Ông áp tai vào. Không có gì cả. Chỉ có tiếng gì đó, rất nhỏ, rất chậm, rất đều.
+108|CK|ke|^Pháo đen trong cung chạy xuống.
+109|CK|ke|^Mã đỏ nhảy vào gần.
+110|CK|ke|^Pháo đen chạy sang mép trái.
+111|CK|ke|^Mã đỏ nhảy lên bên trái.
+112|CK|ke|^Pháo đen mép lại xuống.
+113|CK|ke|^Pháo đỏ phải lùi một bước.
+114|CK|ke|^Pháo đen sang lộ 6.
+115|CK|ke|^Pháo đỏ phải sang đối mặt.
+116|CK|ke|^Mã đen nhảy vào giữa bàn.
+117|CK|cao|^Pháo đỏ ăn Pháo.
+118|CK|ke|^Mã đen ăn lại.
+118|C|phan|Đổi thêm một cặp Pháo. Bàn cờ gần như trống. Đỏ còn Pháo, Mã, và con ốc. Đen còn Pháo, Mã, và ông Tướng ngồi sát vách với con ốc.|vong=a2,c8,g9,f4,d9,f10 cho=1.0
+119|CK|cao|^Pháo đỏ mép phóng thẳng lên hàng chín!
+119|C|phan|Khẩu Pháo đứng đầu hàng, con ốc đứng cuối hàng, khẩu Pháo đen với con Sĩ kẹt ở giữa. Hàng chín của Đen giờ thành của Đỏ.|vong=a9,d9,e9,g9 doa=a9-g9 cho=1.0
+120|CK|ke|^Mã đen chạy về.
+121|CK|ke|^Mã đỏ lùi về, kề giữa.
+122|CK|ke|^Mã đen về đứng che cửa.
+122|C|phan|Con Mã đen đứng ở đây rất đúng chỗ. Nó canh được những ô quanh cung. Nó còn đứng đó thì con ốc chưa vào được. Bạn nhớ ô này.|vong=f6,f10,g9 cho=1.0
+123|CK|ke|^Sĩ đỏ giữa lùi về đáy.
+124|CK|ke|^Tượng đen bay ra ngoài.
+125|CK|ke|^Mã đỏ nhảy lên trước cửa.
+125|C|ke|Bạn cầm Đen. Bạn đỡ được gần sáu chục hiệp rồi. Con Mã đang canh cửa, con Tượng đang ở ngoài. Bạn đi con nào?|vong=f6,c6,f7,g9 cho=6
+126|CK|cao|^Mã đen rời chỗ canh, lùi vào.
+126|C|cao|Trời ơi, không phải con Mã! Phải là con Tượng về nhà. Con Mã vừa đi, cửa mở.|bien=125:c6e8,e3g5 vong=f6,d7,c6,e8 cho=2
+126|C|phan|Sáu mươi hai hiệp giữ vững, rồi mỏi. Chung kết thế giới là vậy. Cái mệt không tới ở chỗ khó nhất. Nó tới ở chỗ mình tưởng đã quen.|vong=d7 cho=1.0
+127|CK|cao|^Mã đỏ nhảy sang phải, nhắm thẳng vào cung!
+127|C|phan|Con Mã với con ốc giờ chung một ý. Ông Tướng đen mà ngồi lại chỗ cũ thì con ốc bước vào là hết. Ông phải chạy.|vong=h8,g9,f10 cho=1.0
+128|CK|ke|^Tướng đen chạy vào giữa.
+129|CK|cao|^Tốt đỏ bò vào trong cung!|ten=Bước_Thứ_Tám cho=1.5
+129|C|cao|Bước thứ tám! Con ốc chui qua vách, vào tới trong nhà. Nó đứng cạnh con Sĩ, chéo góc với ông Tướng.|vong=f9,e9,e10
+129|K|ke|Hắc Tướng mở mắt. Trên đầu giường, ngay sát gối, có một con ốc sên. Nó nhìn ông. Ông nhìn nó.
+130|CK|ke|^Pháo đen lùi ra, nhường chỗ.
+131|CK|ke|^Mã đỏ quay lại trước cửa.
+131|C|phan|Đỏ cũng mỏi. Khẩu Pháo ở mép nên lùi về nhà, vòng sang phải, thì nhanh hơn. Con Mã quay lại thế này, Đen còn một cơ hội thở.|bien=130:a9a2,d8e8,e1d1 vong=a9,a2 cho=2
+132|CK|cao|^Pháo đen vào giữa, chiếu!
+132|C|cao|Đen vùng dậy! Khẩu Pháo cuối cùng vào trung lộ, chiếu. Một phút ấy, ngôi vua lại lắc lư.|vong=e8,e1 doa=e8-e1
+133|CK|ke|^Tướng đỏ bước sang trái.
+133|C|ke|Cơ hội cuối cùng. Bạn cầm Đen. Khẩu Pháo vừa chiếu xong. Bạn đem nó sang lại lộ 4, hay bạn nhích nó lên?|vong=e8,d8,e7,f9 cho=5
+134|CK|cao|^Pháo đen nhích xuống một bước.
+134|C|cao|Nhích xuống. Khẩu Pháo vừa bỏ cái ô ngay trước con Sĩ. Đáng lẽ phải sang lộ 4, chiếu tiếp, kéo dài thêm.|bien=133:e8d8,d1e1,d8e8 vong=e7,d8,e9 cho=2
+134|C|ke|Bạn cầm Đỏ. Con ốc còn một bước nữa. Bước ấy đi vào chỗ chết. Bạn có cho nó đi không?|vong=f9,e9,d7 cho=6
+135|CK|cao|^Tốt đỏ bò ngang, ăn luôn con Sĩ!|ten=Bước_Thứ_Chín cho=1.5
+135|C|cao|Bước thứ chín! Con ốc ngồi vào chính giữa cung Đen, ngay trước mặt ông Tướng, chiếu thẳng. Con Sĩ cuối cùng của Đen đã mất.|vong=e9,e10
+135|C|phan|Tướng mà ăn nó, thì con Mã đỏ trước cửa đá ngay. Đen đành lấy con Mã mà ăn.|vong=e9,a9,f7,d7 cho=1.0
+136|CK|ke|^Mã đen ăn Tốt.
+136|C|phan|Con ốc nằm xuống ở ô đẹp nhất bàn cờ. Nó bò chín bước. Trên đường, nó không ăn ai, cho tới bước cuối cùng.|vong=e9 cho=1.5
+137|CK|cao|^Mã đỏ nhảy vào sát cung, chiếu!
+138|CK|ke|^Tướng đen chạy sang phải.
+139|CK|cao|^Pháo đỏ chạy về nhà, vòng ra sau.
+139|C|cao|Phùng Gia Tuấn buông cờ. Khẩu Pháo sắp sang đúng lộ của ông Tướng, lấy con Sĩ đỏ làm ngòi mà chiếu. Nhà Đen không còn Sĩ nào để đỡ.|vong=a2,f3,f10,g9
+139|C|phan|Vương Thiên Nhất lên ngôi vô địch thế giới lần thứ ba. Ván cờ ấy không có một đòn nào lóa mắt.|cho=1.0
+139|C|phan|Chỉ có một con Tốt đi chín bước trong bốn mươi sáu hiệp.|cho=1.0
+139|C|phan|Khen Phùng Gia Tuấn. Ông kém một con Tốt từ hiệp mười tám mà giữ được tới hiệp sáu mươi ba.|cho=1.0
+139|C|phan|Người giữ tường giỏi tới mức ta suýt quên bên ngoài có ốc.|cho=1.0
+139|C|phan|Bạn mang về điều này nhé. Lúc đổi quân ầm ầm, hãy liếc xem sau đó con Tốt nào không còn ai chặn.|cho=1.0
+139|C|phan|Người ta tính Xe Pháo Mã. Người thắng thì đếm Tốt.|cho=1.0
+139|K|ke|Hắc Tướng nhẹ tay nhấc con ốc ra khỏi gối, đem thả lại ngoài vườn. Hồng Soái đứng đó đợi. Nó quay đầu, nhìn bức tường, rồi lại bắt đầu bò.
+139|X|ke|Bạn có con Tốt nào từng đi từ nhà tới tận cung địch chưa? Kể tôi nghe ở phần bình luận. Hẹn bạn ở ván sau.
