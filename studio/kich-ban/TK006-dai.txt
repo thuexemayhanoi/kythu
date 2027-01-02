@@ -11,7 +11,7 @@
 0|C|phan|Cầm Đỏ là Hà Thuận An, cao thủ Thượng Hải. Ông không còn cửa vô địch. Ông chỉ còn một ván cờ để đánh cho tử tế.|cho=2.5
 0|K|ke|Một người mang cả ngai vàng trên vai. Một người đi tay không. Bạn thử đoán xem ai bước nhẹ hơn.|cho=1.5
 0|K|ke|Vào trận, ta gọi họ là Hồng Soái và Hắc Tướng. Nhìn giúp tôi con Mã đen bên phải này trước đã.|vong=h10 cho=2.5
-1|CK|ke|^Pháo 2 bình 5. Cửa giữa.|cho=1.5
+1|CK|cao|^Pháo 2 bình 5. Cửa giữa.|cho=1.5
 2|CK|ke|^Mã đen bên trái nhảy ra đỡ.|cho=1.5
 3|CK|ke|^Mã đỏ cũng ra.|cho=1.5
 4|CK|ke|^Và con Mã ấy lên chỗ của nó, khép bình phong lại.|vong=g8 cho=1.5
@@ -20,10 +20,10 @@
 7|CK|ke|^Mã đỏ thứ hai không lên chính diện. Nó nhảy ra biên, đứng ngoài nhìn vào.|cho=1.5
 7|C|phan|Mã biên thì yếu hơn Mã giữa, nhưng nhường cột cho Pháo và Xe phía sau. Người không cần gì nên bày thế lạ cho vui cửa vui nhà.|vong=a3,b3 cho=2.5
 8|CK|ke|^Tốt đen lộ 7 bước lên.|cho=1.5
-9|CK|cao|^Xe 2 tiến 6. Xe đỏ sang sông, đi vào giữa nhà người ta.|doa=h7-i7 cho=1.5
-9|C|phan|Cỗ Xe sang sớm thì được tiếng oai, nhưng nó đứng một mình. Pháo, Mã nhà còn chưa ai theo kịp.|vong=h7 cho=2.5
+9|CK|ke|^Xe 2 tiến 6. Xe đỏ sang sông, đi vào giữa nhà người ta.|doa=h7-i7 cho=1.5
+9|C|phan|Cỗ Xe sang sớm thì được tiếng oai, nhưng nó đứng một mình. Pháo, Mã nhà còn chưa ai theo kịp.|vong=h7,g8 cho=2.5
 10|CK|ke|^Tốt đen lộ 3 cũng lên. Hai Mã của Hắc Tướng đều đã có đường.|cho=1.5
-11|CK|ke|^Xe đỏ sang bên, áp vào Mã, liếc hai con Tốt.|doa=g7-g8,g7-g6 cho=1.5
+11|CK|cao|^Xe đỏ sang bên, áp vào Mã, liếc hai con Tốt.|doa=g7-g8,g7-g6 cho=1.5
 12|CK|ke|^Pháo đen lùi một bước, nép dưới hàng Mã.|cho=1.5
 12|K|phan|Khẩu Pháo này lùi không phải để trốn. Nó đang đi vòng ra sau lưng con Mã nhà.|vong=h9 cho=2.5
 13|CK|ke|^Xe đỏ còn lại nhích lên.|cho=1.5
@@ -36,7 +36,7 @@
 15|C|phan|Việc nên làm là lên Sĩ, che kín cung, rồi cứ thế mà giữ.|bien=15:d10e9 cho=2.5
 16|CK|cao|Ông chọn cách khác. ^Mã 7 thoái 5. Con Mã lùi vào trong cung, đuổi Xe.|doa=e9-f7 cho=1.5
 16|K|ke|Lần thứ nhất.|cho=2.5
-17|CK|ke|^Xe đỏ quay về chỗ cũ, dọa Pháo, dọa Tốt.|doa=g7-g9 cho=1.5
+17|CK|cao|^Xe đỏ quay về chỗ cũ, dọa Pháo, dọa Tốt.|vong=g6 doa=g7-g9 cho=1.5
 18|CK|ke|^Mã đen cũng quay về chỗ cũ, che cho Pháo.|cho=1.5
 18|K|phan|Bạn thấy chưa? Xe đi rồi về. Mã đi rồi về. Bàn cờ trở lại y như hai hiệp trước.|cho=2.5
 19|CK|ke|^Xe đỏ lại lách sang.|cho=1.5
@@ -50,7 +50,7 @@
 21|C|phan|Nhìn chỗ Xe đỏ đang đứng. Bờ sông nhà mình, trước mặt thoáng, không Pháo nào ngắm tới, không Mã nào với tới. Muốn sang cánh nào cũng chỉ một bước.|vong=f5 cho=2.5
 21|C|phan|Nhìn con Mã ấy xem. Nó ngồi giữa cung, trước mặt Tướng. Sĩ không lên được, Tượng không nối được. Chính quân nhà lấp cửa nhà.|vong=e9,d10,f10 cho=2.5
 21|K|ke|Khi biết nó sắp quay về thì ngồi đâu cũng được. Khi nó không quay về được nữa, chỗ ấy thành cái hố.|cho=2.5
-22|CK|ke|^Tượng đen vội vào giữa che.|cho=1.5
+22|CK|cao|^Tượng đen vội vào giữa che.|cho=1.5
 23|CK|ke|^Xe đỏ thứ hai sang lộ 6, nhìn thẳng vào sườn cung.|doa=d2-d10 cho=1.5
 24|CK|cao|^Pháo đen vọt qua sông, chém Tốt. Người đang lo thì hay đi ăn.|doa=g4-g1,g4-c4 cho=1.5
 24|C|phan|Ăn được Tốt, dọa được Tượng, nghe thì vui. Nhưng cái nhà chật vẫn chưa ai dọn. Đưa khẩu Pháo kia ra bờ sông đỡ Xe thì đúng hơn.|bien=23:b8b6 cho=2.5
@@ -59,18 +59,18 @@
 26|K|ke|Nó đã đi hết bốn bước, để về đúng chỗ ban đầu. Trong lúc ấy, hai cỗ Xe đỏ ngồi vào hai chỗ đẹp nhất bàn cờ.|vong=f5,d2 cho=2.5
 27|CK|ke|^Tốt đỏ lộ 7 tiến lên, gây sự.|cho=1.5
 28|CK|ke|^Sĩ đen lên. Nước này mà đi từ hiệp thứ tám thì đã khác.|cho=1.5
-29|CK|cao|^Xe 6 tiến 7! Xe đỏ cắm sâu xuống, kề vai Sĩ.|vong=d9,e9 cho=1.5
-30|CK|ke|^Pháo đen dạt sang, tìm Tốt biên.|cho=1.5
-31|CK|ke|^Tốt đỏ chém Tốt, qua sông.|cho=1.5
+29|CK|ke|^Xe 6 tiến 7! Xe đỏ cắm sâu xuống, kề vai Sĩ.|vong=d9,e9 cho=1.5
+30|CK|cao|^Pháo đen dạt sang, tìm Tốt biên.|cho=1.5
+31|CK|cao|^Tốt đỏ chém Tốt, qua sông.|cho=1.5
 31|C|phan|Con Tốt này được Xe nhà trông từ xa. Nó sắp gõ vào con Mã đen thứ hai.|vong=c6,c8 cho=2.5
 32|CK|cao|^Tốt đen lộ 7 xông ra, chặn Xe.|doa=g5-f5 cho=1.5
 32|C|phan|Đáng lẽ dùng Tượng mà bắt con Tốt qua sông ngay. Để nó sống là nuôi một cái gai.|bien=31:e8c6 cho=2.5
 32|K|ke|Hai chỗ cùng cháy, ông chạy tới chỗ cháy nhỏ.|cho=2.5
-33|CK|ke|^Xe đỏ bắt Tốt, nhìn lên Mã.|doa=g5-g8 cho=1.5
+33|CK|cao|^Xe đỏ bắt Tốt, nhìn lên Mã.|doa=g5-g8 cho=1.5
 34|CK|ke|^Pháo đen rút một mạch về nhà, đuổi cỗ Xe sâu.|doa=h9-d9 cho=1.5
 35|CK|ke|^Xe đỏ lùi hai bước, vẫn bám cột.|cho=1.5
 36|CK|ke|^Mã đen bên trái tránh Tốt, chui xuống đáy.|cho=1.5
-37|CK|cao|^Tốt 7 tiến 1. Nó đi tiếp, vào tận hàng Tốt của người ta.|vong=c7 cho=1.5
+37|CK|ke|^Tốt 7 tiến 1. Nó đi tiếp, vào tận hàng Tốt của người ta.|vong=c7 cho=1.5
 37|K|ke|Mười chín hiệp. Hắc Tướng có hai Mã thì một con nằm đáy, một con mắc cạn. Hai khẩu Pháo đều về nhà. Một cỗ Xe chưa ra khỏi góc.|vong=d10,g8,a10 cho=2.5
 37|C|phan|Bên kia sông thì sao? Hai Xe đỏ đứng chung một mạch, Tốt đỏ gõ cửa, Pháo đầu còn nguyên, Mã thì sắp lên. Thế cờ này, bên Đen đi đâu cũng thấy mỏi.|vong=g5,d7,c7,e3 cho=2.5
 38|CK|ke|^Pháo đen lại nấp sau Mã, lại ngắm Xe. Vẫn bài cũ.|doa=g9-g5 cho=1.5
@@ -82,19 +82,19 @@
 43|CK|ke|^Pháo đỏ vượt sông, đứng kẹp con Mã đen từ bên hông.|doa=b8-g8 cho=1.5
 44|CK|cao|^Xe đen xông xuống, chém Mã!|doa=h5-f5 cho=1.5
 44|K|ke|Cuối cùng ông cũng vung gươm. Nhưng vung trong lúc trả giá cao nhất.|cho=2.5
-45|CK|ke|^Xe đỏ bắt Xe.|cho=1.5
-46|CK|cao|^Mã đen nhảy lên, một mình dọa ba người.|doa=f6-d7,f6-h5,f6-e4 ten=Ngựa_Quỵ_Người_Đứng cho=1.5
+45|CK|cao|^Xe đỏ bắt Xe.|cho=1.5
+46|CK|ke|^Mã đen nhảy lên, một mình dọa ba người.|doa=f6-d7,f6-h5,f6-e4 ten=Ngựa_Quỵ_Người_Đứng cho=1.5
 46|C|phan|Đòi cả hai Xe, thêm con Tốt giữa. Đây là nước hay nhất của Hắc Tướng trong cả ván. Ông không phải người chơi dở đâu.|cho=2.5
 47|CK|cao|^Xe đỏ bỏ mình! Nó lao xuống đáy chém Mã, chiếu Tướng.|ten=Đặt_Hết_Vào_Cửa_Tử cho=1.5
 47|C|phan|Nếu Xe đỏ chạy, con Mã đen còn nhảy tiếp, còn quấy tiếp. Đổi luôn cho gọn: mất một Xe, lấy một Mã, mà con Sĩ giữa cung cũng bị kéo đi.|vong=e9,d10 cho=2.5
-48|CK|ke|^Sĩ đen bắt Xe.|cho=1.5
-49|CK|ke|^Xe đỏ còn lại sang đòi con Mã vừa làm loạn.|doa=f5-f6 cho=1.5
+48|CK|cao|^Sĩ đen bắt Xe.|cho=1.5
+49|CK|cao|^Xe đỏ còn lại sang đòi con Mã vừa làm loạn.|doa=f5-f6 cho=1.5
 49|C|phan|Đếm nhé. Mỗi bên còn một Xe, hai Pháo, một Mã. Hai mươi lăm hiệp, quân số bằng nhau chằn chặn.|cho=2.5
 49|C|phan|Khác nhau ở hai điều. Đỏ còn bốn Tốt, một con đã qua sông. Đen còn ba. Và cung của Đen thì xộc xệch.|vong=c7,a4,e4,i4 cho=2.5
 50|CK|ke|^Xe đen trong góc lúc này mới bước ra, hỏi khẩu Pháo đỏ.|doa=a8-b8 cho=1.5
 51|CK|ke|^Pháo đỏ lùi một bước, nhìn ngang vào Tốt giữa.|doa=b7-e7 cho=1.5
 52|CK|ke|^Mã đen về.|cho=1.5
-53|CK|ke|^Xe đỏ theo tới nơi.|doa=f8-g8 cho=1.5
+53|CK|cao|^Xe đỏ theo tới nơi.|doa=f8-g8 cho=1.5
 54|CK|ke|^Mã đen nhảy ra cánh, dòm Tốt biên.|doa=h6-i4 cho=1.5
 55|CK|cao|^Pháo 5 tiến 4! Pháo giữa chém Tốt, chiếu!|doa=e7-e10 cho=1.5
 55|K|ke|Khẩu Pháo ấy vào trung lộ từ nước đầu tiên. Nó chờ hai mươi bảy hiệp mới lên tiếng.|cho=2.5
@@ -104,21 +104,21 @@
 58|CK|ke|^Xe đen sang lộ 4.|cho=1.5
 59|CK|ke|^Sĩ đỏ cũng lên. Hồng Soái đang hơn mà vẫn đóng từng cánh cửa một.|cho=1.5
 59|C|phan|Đây là chỗ hai người khác nhau. Một bên hơn thì lo che. Một bên lo thì đi ăn.|cho=2.5
-60|CK|ke|^Pháo đen chém Pháo.|cho=1.5
+60|CK|cao|^Pháo đen chém Pháo.|cho=1.5
 61|CK|cao|^Pháo đỏ thứ hai chém lại, lại chiếu!|ten=Ta_Thì_Có_Hai_Lần cho=1.5
 61|C|phan|Đấy, con Tốt đứng im từ hiệp mười chín tới giờ. Nó không đi nước nào nữa, chỉ làm cái bục cho Pháo nhảy qua.|vong=c7 cho=2.5
-62|CK|ke|^Pháo đen cuối cùng vào che.|cho=1.5
+62|CK|cao|^Pháo đen cuối cùng vào che.|cho=1.5
 62|C|phan|Dùng Sĩ mà che thì Pháo còn được rảnh tay. Đem Pháo ra làm bao cát là hết súng để phản công.|bien=61:d10e9 cho=2.5
-63|CK|ke|^Pháo đỏ lách sang cánh, dòm Tốt biên bên kia.|doa=h7-a7 cho=1.5
-64|CK|ke|^Pháo đen chém Tốt giữa. Ông đánh liều.|cho=1.5
-65|CK|ke|^Xe đỏ lùi, hỏi con Mã.|doa=f6-h6 cho=1.5
-66|CK|ke|^Mã đen chém Tốt biên.|cho=1.5
+63|CK|cao|^Pháo đỏ lách sang cánh, dòm Tốt biên bên kia.|doa=h7-a7 cho=1.5
+64|CK|cao|^Pháo đen chém Tốt giữa. Ông đánh liều.|cho=1.5
+65|CK|cao|^Xe đỏ lùi, hỏi con Mã.|doa=f6-h6 cho=1.5
+66|CK|cao|^Mã đen chém Tốt biên.|cho=1.5
 67|CK|cao|^Xe đỏ lùi thêm hai bước. Một mình nó dọa cả Pháo lẫn Mã.|doa=f4-e4,f4-i4 cho=1.5
 67|K|ke|Hiệp hai mươi ba, Mã đen từng dọa ba người một lúc. Bây giờ tới lượt Xe đỏ trả lại.|cho=2.5
 67|C|phan|Hắc Tướng giữ được một thì mất một. Giữ Pháo thì Mã rơi, giữ Mã thì Pháo rơi. Trừ khi tìm được nước vừa chạy vừa dọa lại.|vong=e4,i4 cho=2.5
 68|CK|ke|^Mã đen nhảy ra, chen vào giữa.|cho=1.5
-69|CK|ke|^Xe đỏ bám theo.|doa=g4-g3,g4-e4 cho=1.5
-70|CK|cao|^Xe đen xông thẳng vào cung, dọa Mã, dọa Tượng.|doa=d3-a3,d3-e3 cho=1.5
+69|CK|cao|^Xe đỏ bám theo.|doa=g4-g3,g4-e4 cho=1.5
+70|CK|ke|^Xe đen xông thẳng vào cung, dọa Mã, dọa Tượng.|doa=d3-a3,d3-e3 cho=1.5
 70|K|ke|Người hết đường thì đi vào nhà người khác. Còn nước còn tát.|cho=1.5
 70|K|phan|Xe đỏ đang đòi hai quân. Xe đen cũng đang đòi hai quân. Ai đòi được trước?|cho=2.5
 70|C|phan|Lùi Mã về né thì Xe đen chém tiếp, hai bên lại giằng co. Hồng Soái có một nước hay hơn, không đụng gì tới hai con quân đang bị dọa.|bien=70:a3b1,d3b3 cho=2.5
@@ -126,7 +126,7 @@
 72|CK|ke|^Tượng đen về che.|cho=1.5
 72|C|phan|Chỉ một tiếng chiếu, mà con Tượng giữa phải rời chỗ. Trung lộ của Hắc Tướng từ trên xuống dưới không còn ai.|vong=g10,e8 cho=2.5
 73|CK|cao|^Xe đỏ chém Pháo, lại chiếu!|doa=e4-e10 cho=1.5
-74|CK|ke|^Mã đen chém Xe.|cho=1.5
+74|CK|cao|^Mã đen chém Xe.|cho=1.5
 75|CK|cao|^Và Sĩ đỏ bước lên, chém Xe.|ten=Người_Hầu_Cầm_Gươm cho=1.5
 75|K|ke|Cỗ Xe cuối cùng của ông chết dưới tay một người giữ cửa.|cho=1.5
 75|C|phan|Điểm lại nhát cuối: một tiếng chiếu kéo Tượng đi, một Xe đổi lấy Pháo, rồi con Sĩ già bắt lại cả cỗ Xe. Ba nước liền nhau, không nước nào thừa.|cho=2.5
