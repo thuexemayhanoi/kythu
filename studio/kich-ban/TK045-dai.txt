@@ -1,0 +1,171 @@
+# nguồn: ky-pho/co-tuong/TK045.json, hai kho khớp nước, giải thách đấu Kỳ vương lần hai, 8/7/1989. Triệu Quốc Vinh là học trò của Vương Gia Lương; Vương sinh tháng 9/1932: https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E5%98%89%E8%89%AF . Triệu vô địch toàn quốc 1990, 1992, 1995: https://blog.sina.com.cn/s/blog_49fa3ec301030191.html . Ván năm 1981 thầy thắng trò: ky-pho/co-tuong
+@tieu_de: Con Tốt Lên Bảng
+@bia: HỌC TRÒ | TRẢ BÀI THẦY
+@bia_luot: 115
+@bia_phu: -
+@seo_tieu_de: 8 năm sau, học trò trả bài cho thầy: Triệu Quốc Vinh vs Vương Gia Lương 1989 | Cờ tướng hay
+@tu_khoa: cờ tướng hay
+0|K|ke|Hồi đi học, sợ nhất là lúc thầy lật sổ gọi tên. Từ bàn cuối lên tới bảng có mấy bước thôi, mà sao dài thế.|cho=1.5
+0|K|phan|Trong ván này, một con Tốt ngồi bàn cuối đi đúng sáu bước lên bảng. Người ngồi bàn giáo viên là thầy của chính nó.|cho=2.5
+0|C|phan|Ngày 8 tháng 7 năm 1989, giải thách đấu Kỳ vương lần hai. Cầm Đỏ là Triệu Quốc Vinh. Cầm Đen là Vương Gia Lương, năm mươi sáu tuổi.|cho=2.5
+0|C|phan|Vương Gia Lương là thầy dạy cờ của Triệu Quốc Vinh. Tám năm trước, hai thầy trò gặp nhau ở giải toàn quốc, thầy thắng.|cho=2.5
+0|K|ke|Hôm nay Hồng Soái là trò. Hắc Tướng là thầy. Thầy không nhắc bài đâu.|cho=2.5
+1|CK|ke|^Tượng 3 tiến 5. Hồng Soái đi nước chào hỏi.|vong=e3 cho=1.5
+2|CK|ke|^Tượng đen cũng vào giữa, chào lại.|vong=e8 cho=1.5
+2|C|phan|Thầy trò cùng ra Tượng, y như hai cái bóng. Kiểu mở này êm, không ai ép ai, nhưng về sau đường dài lắm.|vong=e3,e8 cho=2.5
+3|CK|ke|^Tốt đỏ lộ 7 tiến.|cho=1.5
+4|CK|ke|^Mã đen ra biên.|cho=1.5
+5|CK|ke|^Mã đỏ ra chỗ đẹp.|cho=1.5
+6|CK|cao|^Pháo đen dịch sang cột bên.|cho=1.5
+7|CK|ke|^Xe đỏ ra cột.|cho=1.5
+8|CK|cao|^Xe đen ra đối mặt.|cho=1.5
+9|CK|cao|^Pháo đỏ vượt sông, dòm Tốt giữa.|doa=h7-e7 cho=1.5
+9|C|phan|Khẩu Pháo ngồi chẹn ngay họng Xe với Mã của thầy. Trò hỏi trước một câu, rất lễ phép, nhưng khó trả lời.|vong=h7,h10,i8 cho=2.5
+10|CK|ke|^Tốt đen lộ 7 tiến.|cho=1.5
+11|CK|ke|^Mã đỏ trái lên.|cho=1.5
+12|CK|ke|^Tốt đen qua sông, chọc Tốt.|doa=g5-g4 cho=1.5
+13|CK|cao|^Tượng đỏ nhảy ra, chém Tốt.|cho=1.5
+14|CK|ke|^Mã đen nhảy lên bên cung.|cho=1.5
+14|C|phan|Một Tốt đổi lấy một nhịp. Hắc Tướng lùi lại nhìn cách trò sắp bàn, rồi mới cho Mã vào đứng cạnh cung.|vong=d9,g5 cho=2.5
+15|CK|ke|^Mã đỏ ra bờ sông.|cho=1.5
+16|CK|ke|^Mã đen biên nhảy vào.|cho=1.5
+17|CK|cao|^Pháo đỏ sang, dòm Mã trong cung.|doa=d3-d9 cho=1.5
+18|CK|cao|^Mã đen nhảy sang sông, dòm Mã.|doa=f5-g3 cho=1.5
+19|CK|ke|^Mã đỏ lùi về trước cung.|cho=1.5
+19|C|phan|Hồng Soái kéo Mã về, không đối chọi. Thuộc bài một nửa thì đừng xung phong, cứ ngồi yên đã.|vong=e2,f5 cho=2.5
+20|CK|ke|^Xe đen nhích một bậc.|cho=1.5
+21|CK|cao|^Tượng đỏ về giữa.|cho=1.5
+21|C|phan|Thầy gạch một gạch vào vở. Xe lên tuần hà ngay là còn giữ được khí thế. Kéo Tượng về trước, ngoan quá, hóa chậm.|bien=20:h1h6,a10b10 cho=2.5
+22|CK|cao|^Pháo đen sang sườn, đỡ Mã.|vong=d8,d9 cho=1.5
+23|CK|ke|^Xe đỏ trái lên hai bậc.|cho=1.5
+24|CK|ke|^Xe đen trái ra cột.|cho=1.5
+25|CK|cao|^Xe đỏ phải lên bờ sông, hỏi Mã.|doa=h5-f5 cho=1.5
+26|CK|ke|^Xe đen kia lên bờ sông nhà.|cho=1.5
+26|C|phan|Mã đen treo giữa đường mà thầy không kéo về. Đổi luôn Mã lấy Pháo thì cân. Một câu hỏi dễ, xem trò có thấy không.|vong=d8 bien=25:h9f9 cho=2.5
+27|CK|cao|^Mã đỏ chém Tốt!|vong=c7 cho=1.5
+27|C|phan|Không thấy. Trò nhìn con Tốt mà quên con Mã. Trong lớp, ai cũng từng làm đúng một bài như thế.|bien=26:h5f5,h9h7 cho=2.5
+28|CK|cao|^Mã đen lui về, chắn trước mặt Xe.|vong=h6,h5 cho=1.5
+28|C|phan|Mà thầy cũng tha. Xe sang cột sườn một bước là trò khổ ngay. Rút Mã về thế này, coi như cho làm lại câu hai.|bien=27:h9f9,e2g1,d8d1 cho=2.5
+29|CK|cao|^Pháo đỏ chém Mã trong cung!|vong=d9 cho=1.5
+30|CK|cao|^Xe đen chém Pháo kia!|vong=h7 cho=1.5
+30|C|phan|Một Pháo đổi một Mã. Mười lăm hiệp, hai bên vừa thi vừa dò ý nhau. Điểm số thì vẫn đều.|vong=d9,h7 cho=2.5
+31|CK|ke|^Xe đỏ trái sang sườn.|cho=1.5
+32|CK|ke|^Pháo đen né sang cột có Mã.|vong=c8,c7 cho=1.5
+33|CK|ke|^Mã đỏ sau nhảy lên.|cho=1.5
+34|CK|ke|^Sĩ đen lên.|cho=1.5
+35|CK|cao|^Tốt đỏ qua sông, chọc Xe!|doa=c6-b6 cho=1.5
+36|CK|cao|^Xe đen chém Tốt, dòm Mã.|doa=c6-c7 cho=1.5
+37|CK|ke|^Pháo đỏ sang, đứng sau lưng Mã.|vong=c9,c7 cho=1.5
+37|C|phan|Pháo đỏ đứng ngay trong sân nhà thầy mà không ai đuổi được. Hồng Soái bắt đầu dám giơ tay.|vong=c9 cho=2.5
+38|CK|cao|^Sĩ đen lên cao.|cho=1.5
+39|CK|ke|^Mã đỏ kia ra bờ sông, hỏi Xe.|vong=d5,c6 cho=1.5
+40|CK|ke|^Xe đen phải sang sườn.|cho=1.5
+41|CK|ke|^Pháo đỏ bay ngang qua cánh phải.|cho=1.5
+42|CK|cao|^Sĩ đen kia cũng lên.|cho=1.5
+43|CK|cao|^Pháo đỏ xuống đáy, chiếu!|vong=h10 cho=1.5
+44|CK|ke|^Tượng đen nhảy ra biên.|cho=1.5
+44|C|phan|Hai con Tượng đen giờ mỗi con một ngả. Nhớ chi tiết này, vì cuối giờ thầy sẽ cần chúng, mà chúng không còn.|vong=i8,e8 cho=2.5
+45|CK|cao|^Xe đỏ mời đổi Xe.|doa=c3-c6 cho=1.5
+45|C|phan|Trò vội lần nữa. Xe sang cột bên trái thì thầy còn phải đứng dậy đi kiểm tra từng bàn. Đổi Xe ở đây là tự xin ra về sớm.|bien=44:d3b3,f7f5 cho=2.5
+46|CK|cao|^Xe đen nhận lời, chém Xe.|cho=1.5
+47|CK|cao|^Mã đỏ bắt lại.|cho=1.5
+48|CK|ke|^Mã đen nhảy ra, Pháo dòm Mã.|doa=c8-c3 cho=1.5
+49|CK|cao|^Mã đỏ trước lùi về đỡ.|vong=b5,c3 cho=1.5
+50|CK|ke|^Pháo đen lùi về đáy.|cho=1.5
+51|CK|cao|^Pháo đỏ lùi hai bậc, dòm Tượng.|doa=h8-e8 cho=1.5
+52|CK|ke|^Tượng đen nhảy lên bờ sông.|cho=1.5
+52|C|phan|Pháo đỏ đuổi, Tượng đen chạy. Trò hỏi, thầy tránh. Không khí trong lớp bắt đầu đổi chiều một chút rồi.|vong=c6,h8 cho=2.5
+53|CK|ke|^Sĩ đỏ lên.|cho=1.5
+54|CK|ke|^Tốt đen giữa tiến.|cho=1.5
+55|CK|cao|^Xe đỏ dòm Pháo.|doa=g5-g8 cho=1.5
+56|CK|ke|^Pháo đen vào giữa.|cho=1.5
+57|CK|ke|^Pháo đỏ lùi, lại dòm Tượng.|doa=h6-c6 cho=1.5
+58|CK|cao|^Mã đen mặc kệ, nhảy xuống đất Đỏ.|vong=g3 cho=1.5
+59|CK|cao|^Pháo đỏ chém Tượng!|cho=1.5
+60|CK|cao|^Pháo đen chém Mã!|cho=1.5
+61|CK|cao|^Mã đỏ chém Pháo!|cho=1.5
+62|CK|cao|^Mã đen chém Tốt giữa!|cho=1.5
+63|CK|cao|^Mã đỏ chém Mã!|cho=1.5
+64|CK|cao|^Pháo đen chém lại con Mã cuối cùng!|cho=1.5
+64|C|phan|Sáu nước, sáu quân rời bàn. Thầy trò cùng lau bảng một lượt. Còn lại mỗi bên một Xe, một Pháo, với mấy con Tốt.|vong=e4,c6,g5,f7 cho=2.5
+64|K|phan|Bảng sạch rồi mới tới lúc hỏi bài thật. Mời bạn ngồi bàn cuối, bên tay phải, con Tốt ấy đang cúi mặt xuống.|cho=2.5
+65|CK|ke|^Tốt biên đỏ tiến.|cho=1.5
+66|CK|ke|^Tướng đen bước ra khỏi ghế giữa.|cho=1.5
+66|C|phan|Hắc Tướng rời bàn giáo viên, đi xuống lớp một vòng. Bước này sau tính lại cũng thành chuyện.|vong=f10 cho=2.5
+67|CK|ke|^Soái đỏ cũng bước sang.|cho=1.5
+68|CK|cao|^Xe đen sang cột có Soái, chiếu.|doa=d7-d1 cho=1.5
+69|CK|ke|^Soái đỏ về ghế.|cho=1.5
+70|CK|ke|^Xe đen xuống, dòm Tốt biên.|doa=d4-a4 cho=1.5
+70|C|phan|Xe đen đứng trên sông nhà Đỏ, nhìn được cả hai con Tốt hai đầu. Con bên phải vẫn chưa ngẩng lên.|vong=d4,a4,g4 cho=2.5
+71|CK|ke|^Xe đỏ sang cánh trái.|cho=1.5
+72|CK|cao|^Pháo đen quét ngang, chém Tốt biên.|cho=1.5
+73|CK|ke|^Tốt đỏ lộ 3 đứng lên!|vong=g5 cho=1.5
+73|C|phan|Bước thứ nhất. Ba mươi sáu hiệp nó ngồi im ở bàn cuối. Cả lớp quay lại nhìn, à, ra là cậu này.|vong=g5 cho=2.5
+74|CK|cao|^Pháo đen xuống đáy, chiếu!|doa=a1-e1 cho=1.5
+75|CK|ke|^Tượng đỏ nhảy ra biên, hết ngòi.|cho=1.5
+76|CK|ke|^Tốt biên đen tiến.|cho=1.5
+77|CK|ke|^Pháo đỏ lên, dòm Tượng biên.|doa=c8-i8 cho=1.5
+78|CK|ke|^Tốt đen giữa qua sông.|cho=1.5
+79|CK|cao|^Pháo đỏ chém nốt Tượng biên!|cho=1.5
+79|C|phan|Tượng đen hết sạch. Từ giờ, con Tốt nào của Hồng Soái qua được sông thì không còn ai bắt bẻ.|vong=i8,g5 cho=2.5
+80|CK|cao|^Tốt đen bước ngang, hỏi Xe.|doa=d5-c5 cho=1.5
+80|C|phan|Hết Tượng, thầy lại cho trò thấy thế nào là một con Tốt giỏi. Nó vừa qua sông là đi thẳng về phía cung Đỏ.|vong=d5 cho=2.5
+81|CK|cao|^Xe đỏ bay xuống đáy, chiếu.|doa=c10-f10 cho=1.5
+82|CK|ke|^Tướng đen bước lên.|cho=1.5
+83|CK|ke|^Tốt đỏ sang sông!|vong=g6 cho=1.5
+83|C|phan|Bước thứ hai. Bên kia sông không còn ai bênh nó nữa. Nhưng cũng bên ấy, Đen đã hết sạch Tượng.|vong=g6 cho=2.5
+84|CK|ke|^Xe đen sang cột trống.|cho=1.5
+85|CK|ke|^Soái đỏ né sang.|cho=1.5
+85|C|phan|Thầy đánh bên trái lớp, trò đánh bên phải lớp. Chẳng ai nhìn ai, chỉ nghe tiếng dép bước nhanh dần.|vong=d1,b4 cho=2.5
+86|CK|ke|^Tốt đen xuống thêm.|cho=1.5
+87|CK|ke|^Tốt đỏ lên nữa!|vong=g7 cho=1.5
+87|C|phan|Bước thứ ba. Hai con Tốt, một của thầy, một của trò, đang chạy thi về hai đầu lớp. Con nào tới trước thì con ấy được điểm.|vong=g7,d4 cho=2.5
+88|CK|cao|^Xe đen xuống đáy, chiếu!|doa=b1-d1 cho=1.5
+89|CK|ke|^Soái đỏ bước lên.|cho=1.5
+90|CK|cao|^Pháo đen bay qua lưng Xe, chém Sĩ!|vong=f1 cho=1.5
+91|CK|cao|^Sĩ đỏ bắt Pháo.|cho=1.5
+92|CK|cao|^Tốt đen sấn tới, chiếu!|doa=d3-d2 cho=1.5
+92|C|phan|Vương Gia Lương bỏ hẳn một khẩu Pháo để dẹp Sĩ. Năm mươi sáu tuổi, ông vẫn đánh như người đang đi tìm điểm mười.|vong=f1,d3 cho=2.5
+93|CK|ke|^Soái đỏ né vào giữa.|cho=1.5
+94|CK|cao|^Xe đen chém nốt Sĩ!|vong=f1 cho=1.5
+94|C|phan|Nhà Đỏ không còn một người gác. Nhưng Đỏ hơn một khẩu Pháo. Ai nhanh hơn, người ấy đúng.|vong=f1,e2,i8 cho=2.5
+95|CK|ke|^Xe đỏ lùi về tuyến Tốt.|cho=1.5
+96|CK|cao|^Xe đen chiếu.|doa=f2-e2 cho=1.5
+97|CK|ke|^Soái đỏ xuống đáy.|cho=1.5
+98|CK|ke|^Xe đen dịch sang.|cho=1.5
+99|CK|ke|^Tượng đỏ biên nhảy về bờ sông.|cho=1.5
+99|C|phan|Hồng Soái đứng một mình ở đáy, hai Sĩ không còn. Muốn sống thì phải làm cho thầy bận trước khi thầy kịp gọi tên.|vong=e1,c5 cho=2.5
+100|CK|ke|^Tốt đen xuống sát đáy cung.|vong=d2,e1 cho=1.5
+100|C|phan|Con Tốt của thầy tới trước. Nó đứng ngay cạnh Soái đỏ, thêm một nhịp Xe về là hết giờ.|vong=d2,e1,g2 cho=2.5
+101|CK|ke|^Pháo đỏ vào giữa, chắn đường Tướng.|vong=e8,e9 cho=1.5
+102|CK|ke|^Sĩ đen bước lên.|cho=1.5
+103|CK|ke|^Soái đỏ bước sang phải.|cho=1.5
+104|CK|ke|^Xe đen lùi về.|cho=1.5
+104|C|phan|Đúng ra thì sang biên trước, giữ con Tốt nhà, rồi từ từ bắt bẻ. Lùi một cái, thầy mất nhịp. Mà mất nhịp lúc này là mất cả tiết.|bien=103:g2i2,e8e6,i2i5 cho=2.5
+105|CK|cao|^Xe đỏ sang cột có Tướng, dòm Sĩ!|doa=f7-f8 cho=1.5
+106|CK|cao|^Sĩ đen kia về đỡ.|cho=1.5
+107|CK|cao|^Tốt đỏ áp vào cạnh Sĩ!|doa=g8-f8 cho=1.5
+107|C|phan|Bước thứ tư. Từ bàn cuối, giờ cậu đứng giữa lớp. Trên tay không có vở, chỉ có Xe đứng phía sau nhìn theo.|vong=g8,f7 cho=2.5
+108|CK|ke|^Tốt biên đen đi thêm một bước.|cho=1.5
+109|CK|cao|^Xe đỏ sang sườn, hỏi con Tốt của thầy.|doa=d7-d2 cho=1.5
+109|C|phan|Một nước trả lời được hai câu. Vừa bắt được Tốt dưới nhà, vừa thò đầu vào cung trên. Thầy chỉ kịp lo một đầu.|vong=d7,d2 cho=2.5
+110|CK|cao|^Xe đen hỏi ngay, chiếu!|doa=f4-f1 cho=1.5
+111|CK|ke|^Soái đỏ về giữa.|cho=1.5
+112|CK|ke|^Xe đen sang cánh phải, rình đường xuống đáy.|vong=h4,h1 cho=1.5
+112|C|phan|Đường này độc lắm. Xe đen xuống đáy một cái là Soái đỏ hết chỗ, vì con Tốt kia đã khóa sẵn hai ô.|vong=h4,d2,e1 cho=2.5
+113|CK|cao|^Tốt đỏ bước thẳng vào cạnh Tướng, chiếu!|doa=g9-f9 cho=1.5
+113|C|phan|Bước thứ năm. Trò nhanh hơn đúng một nhịp. Thầy còn một nước là chiếu hết, mà nước ấy không bao giờ tới.|vong=g9,f9 cho=2.5
+114|CK|ke|^Tướng đen lùi.|cho=1.5
+115|CK|cao|^Tốt đỏ bước lên bục, chiếu nữa!|doa=g10-f10 cho=1.5
+115|C|phan|Bước thứ sáu, hết đường. Tôi gọi chiêu này là Tốt Lên Bảng.|vong=g10 cho=2.5 ten=Tốt_Lên_Bảng
+115|C|phan|Tốt xuống tới đáy thì dân cờ gọi là Tốt lụt, coi như bỏ. Con này lụt đúng chỗ, lụt ngay bàn giáo viên.
+116|CK|ke|^Tướng đen lại bước lên.|cho=1.5
+117|CK|cao|^Xe đỏ sang cột bên, đứng cùng cột với Tốt.|doa=g7-g9 cho=1.5
+118|CK|ke|^Xe đen vội về nhà, giữ cửa.|vong=h9 cho=1.5
+119|CK|ke|^Pháo đỏ từ giữa bay sang cột trống.|vong=b8 cho=1.5
+119|C|phan|Xe đen đã bị ghìm ở nhà. Pháo chuẩn bị xuống sườn, Xe đứng ngoài cửa sổ, Tốt đứng trên bục. Đỡ bên này thì hở bên kia.|vong=b8,g7,g10,h9 cho=2.5
+119|C|phan|Hiệp 60. Vương Gia Lương nhận thua. Tám năm, bài cũ đã trả xong.|cho=2.5
+119|K|ke|Đường từ bàn cuối lên bảng đúng sáu bước. Hồi nhỏ thấy dài, là vì mình chưa thuộc bài.|cho=1.5
+119|C|phan|Ván này thầy vẫn hơn ở những nước liều. Dám bỏ Pháo lấy Sĩ, đưa Tốt xuống cạnh Soái trước, thua đúng có một nhịp. Thua trò như thế, thầy nào cũng vui được.|cho=2.5
+119|C|phan|Năm sau, 1990, Triệu Quốc Vinh vô địch toàn quốc. Rồi thêm năm 1992, rồi 1995.|cho=2.5
+119|K|phan|Nếu được đánh với người thầy dạy cờ cho mình, bạn sẽ đánh hết sức, hay bạn nương tay một chút?|cho=2.5
