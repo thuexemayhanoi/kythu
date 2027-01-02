@@ -117,7 +117,7 @@
 66|CK|ke|^Sĩ đen nhích lên.|cho=1.5
 67|CK|cao|^Mã đỏ chém Tượng, chiếu!|doa=e8-f10 cho=1.5
 68|CK|ke|^Sĩ đen kia lên, chặn đường lui của nó.|cho=1.5
-68|C|phan|Mất con Tượng, nhưng đổi lại Mã đỏ đứng sâu trong nhà Đen mà không có ai đi cùng. Một con Mã thì không chiếu bí được ai.|vong=e8,e9,f8 cho=2.5
+68|C|phan|Mất con Tượng, nhưng đổi lại Mã đỏ đứng sâu trong nhà Đen mà không có ai đi cùng. Một con Mã thì không bắt được Tướng của ai.|vong=e8,e9,f8 cho=2.5
 69|CK|ke|^Tốt đỏ tiến, dòm Tốt giữa.|doa=d7-e7 cho=1.5
 70|CK|ke|^Tốt giữa đen né.|cho=1.5
 71|CK|ke|^Pháo đỏ lên hàng sông, ngắm Tốt.|doa=b6-g6 cho=1.5
