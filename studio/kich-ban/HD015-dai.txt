@@ -1,0 +1,157 @@
+# nguồn: kỳ phổ ky-pho/co-tuong/HD015.json, MỘT nguồn (xiangqiqipu 28195). Chung kết giải vô địch quốc gia Việt Nam 2021 (theo Matrix 100 ván). Phân tích: hội đồng engine mức deep.
+@tieu_de: Đuổi Theo Con Bướm
+@bia: ĐUỔI THEO | CON BƯỚM
+@bia_luot: 36
+@bia_phu: -
+@seo_tieu_de: Cỗ Xe mải đuổi con Mã, quay lại thì đã xa: Trềnh A Sáng – Lại Lý Huynh 2021 | Cờ tướng hay
+@tu_khoa: cờ tướng trềnh a sáng lại lý huynh 2021
+0|K|cao|Trưa hè. Một con bướm vàng đậu trên hàng rào. Nó bay lên. Đậu xuống. Bay lên. Mỗi lần đậu, lại xa nhà thêm một chút.|cho=1
+0|C|phan|Năm 2021, chung kết giải vô địch quốc gia Việt Nam. Cầm Đỏ là Trềnh A Sáng. Cầm Đen là Lại Lý Huynh.|cho=1.0
+0|C|phan|Một bên là tay cờ đàn anh, lì lợm, dẻo dai. Một bên là người đang bước lên đỉnh. Kỳ phổ ván này kênh mới có ở một nguồn.|cho=1.0
+0|C|phan|Mười bốn hiệp đầu hiền như đất. Rồi cỗ Xe đỏ thấy một con Mã hở, nó đuổi. Đuổi được. Bắt được. Cầm trong tay hẳn hoi.|cho=1.0
+0|C|phan|Chỉ có điều, lúc nó ngẩng lên thì nhà ở đâu mất rồi. Ta đi theo cỗ Xe ấy, từng bước một.|cho=1.0
+0|K|ke|Hồng Soái được giao coi nhà. Ông quét sân, đóng cổng, ngồi xuống bậc thềm. Hắc Tướng đi ngang, thả trong túi ra một con bướm.
+1|CK|ke|^Pháo đỏ phải kéo quá sang sườn trái.
+1|C|phan|Khai cuộc đi vòng. Khẩu Pháo không vào giữa, mà đi quá giữa. Trềnh A Sáng thích chỗ khuất, đánh từ bên hông.|vong=d3 cho=1.0
+2|CK|ke|^Mã đen phải ra.
+3|CK|ke|^Mã đỏ phải ra.
+3|C|phan|Con Mã ra đứng sau con Tốt lộ 3. Suốt ván này nó là người coi cánh phải. Ra, về góc, lại ra, rồi lại về góc.|vong=g3 cho=1.0
+4|CK|ke|^Xe đen phải ra lộ.
+5|CK|ke|^Xe đỏ phải ra lộ.
+6|CK|ke|^Pháo đen phải qua sông, chắn Xe.
+6|C|phan|Khẩu Pháo đen sang đứng ngay hàng Tốt đỏ. Cỗ Xe đỏ vừa ra đã bị nó đè trên đầu. Lại Lý Huynh vào việc sớm.|vong=h4,h1 doa=h4-h1 cho=1.0
+7|CK|ke|^Tốt đỏ lộ 3 tránh lên.
+7|C|phan|Con Tốt bước lên, mở chân cho con Mã, và cũng để lại một chỗ trống. Chỗ trống ấy khẩu Pháo đen dọn tới ở liền.|vong=g5,g4,b1,b10,g8 cho=1.0
+8|CK|cao|^Pháo đen dịch sang, mời đổi Xe.
+8|C|phan|Khẩu Pháo bước sang chỗ con Tốt vừa bỏ trống. Hai cỗ Xe nhìn thẳng mặt nhau. Lần này không ai từ chối.|vong=g4,h10,h1 doa=h10-h1 cho=1.0
+9|CK|ke|^Tượng đỏ trái vào giữa.
+10|CK|cao|^Xe đen ăn Xe.
+11|CK|cao|^Mã đỏ nhảy về, ăn lại.
+11|C|phan|Con Mã phải quay về góc mà ăn lại Xe. Lỗ một nhịp. Nhỏ thôi, nhưng ở cánh phải, Đỏ bắt đầu chậm hơn người ta.|vong=h1 cho=1.0
+12|CK|ke|^Pháo đen trái vào giữa.
+12|C|phan|Mỗi bên còn một cỗ Xe, cả hai đều đang ngủ ở góc trái bàn cờ. Từ đây, ai dùng cỗ Xe còn lại khéo hơn thì người ấy thắng.|vong=a1,a10 cho=1.0
+13|CK|ke|^Mã đỏ quay ra chỗ cũ.
+14|CK|ke|^Mã đen trái ra.
+14|K|ke|Con bướm đậu lên vai Hồng Soái. Ông phẩy tay, nó không đi. Hắc Tướng ngồi trên bờ tường, chân đung đưa, làm như không thấy gì.
+15|CK|ke|^Mã đỏ trái ra mép.
+15|C|phan|Con Mã trái ra mép. Nó sẽ ở đó rất lâu. Ván này bên trái của Đỏ đông người, mà việc thì toàn xảy ra bên phải.|vong=a3 cho=1.0
+16|CK|ke|^Tốt đen giữa lên.
+16|C|phan|Con Tốt giữa nhích lên, mở lối cho con Mã vào trung lộ. Lại Lý Huynh xếp quân như xếp cung. Kéo căng, chưa bắn.|vong=e6 cho=1.0
+17|CK|ke|^Sĩ đỏ vào giữa.
+17|K|ke|Hồng Soái nhìn con bướm một cái, rồi lại cúi xuống quét. Ông tự dặn, coi nhà thì coi nhà. Con bướm bay vòng quanh cán chổi.
+18|CK|ke|^Mã đen phải nhảy vào trung lộ.
+18|C|phan|Con Mã vào ngồi sau con Tốt giữa. Hai con Mã, một khẩu Pháo đen tụ về trung lộ. Nhìn lỏng lẻo, mà muốn bung ra lúc nào cũng được.|vong=e7,e6,c8,e8 cho=1.0
+19|CK|ke|^Xe đỏ góc ra lộ.
+20|CK|ke|^Tốt đen lộ 7 lên.
+20|C|phan|Con Tốt đen lên đối mặt con Tốt đỏ. Cánh phải của Đỏ bị chạm vào. Khẩu Pháo đen nằm ngay bên dưới, chờ.|vong=g6,g5,g4 cho=1.0
+21|CK|ke|^Pháo đỏ trái nhích sang lộ 7.
+21|C|phan|Khẩu Pháo ngồi sau con Tốt lộ 7, nhìn dọc lên con Tốt đen với con Mã đen. Ngòi có sẵn. Nước sau là bắn được.|vong=c3,c4,c7,c8 cho=1.0
+22|CK|ke|^Xe đen góc nhích lên.
+23|CK|ke|^Xe đỏ lên bờ sông.
+23|C|phan|Cỗ Xe lên hàng sông, chạy ngang được cả hai cánh. Chỗ đứng đẹp nhất bàn cờ cho một người coi nhà. Cứ đứng đó là yên.|vong=b5 cho=1.0
+24|CK|ke|^Xe đen chạy suốt sang phải.
+24|C|phan|Hai cỗ Xe chọn hai bên khác nhau. Xe đỏ ở bên trái. Xe đen sang bên phải, đúng cái bên nhà Đỏ mỏng người hơn. Nhớ giùm tôi chuyện này.|vong=b5,g9 cho=1.0
+25|CK|cao|^Pháo đỏ bắn lên, ăn Tốt.
+25|C|phan|Khẩu Pháo ăn con Tốt lộ 3, ngồi trước mặt con Mã đen. Nó còn ngắm con Tượng phía sau. Trềnh A Sáng có lời đầu tiên.|vong=c7,c8,c10 doa=c7-c10 cho=1.0
+26|CK|ke|^Tượng đen nhảy ra mép.
+26|C|phan|Con Tượng né đường ngắm. Nhà Đen hơi xộc xệch, một Tượng ra mép, chưa ai khép cung. Nhìn vào ai cũng nghĩ mình đánh được.|vong=a8,e10 cho=1.0
+27|CK|ke|^Xe đỏ sang, canh giữa bàn.
+27|C|phan|Cỗ Xe đỏ vào gần giữa. Ở đây nó vẫn còn nhìn được về cánh phải. Nó mới ra tới cổng thôi, chưa bước qua.|vong=d5,g5 doa=d5-g5 cho=1.0
+28|CK|cao|^Tốt đen lộ 7 ăn Tốt, qua sông.
+28|C|phan|Lại Lý Huynh ăn. Nước này hơi vội. Đẩy con Tốt giữa xông lên trước thì mạnh hơn. Ăn vậy, Đỏ chỉ việc ăn lại là huề.|bien=27:e6e5 vong=e5,g5 cho=2
+28|C|ke|Bạn cầm Đỏ. Cỗ Xe của bạn ở giữa bàn. Bên phải, con Tốt đen vừa vào, ăn được ngay. Bên trên, có hai con Mã trông ngon mắt. Bạn đi đâu?|vong=d5,g5,e7,c8 cho=7
+29|CK|cao|^Xe đỏ phóng lên, dòm Mã.|ten=Thấy_Bướm cho=1.5
+29|C|cao|Nó đứng dậy rồi. Nó bước ra khỏi cổng.|vong=d7
+29|C|phan|Chỗ cần tới là con Tốt ở lộ 3. Ăn lại Tốt, cỗ Xe đứng ngay cánh phải, vừa huề của, vừa coi nhà. Một nước ngang, không có gì vui.|bien=28:d5g5 vong=g5,g3 cho=2
+29|C|phan|Còn chỗ nó tới thì vui. Trước mặt có con Mã, bên kia có con Mã nữa. Bắt con nào trước đây?|vong=d7,e7,c8 cho=1.0
+30|CK|ke|^Mã đen nhảy sang phải, né Xe.
+30|C|phan|Con thứ nhất bay. Nhưng bạn nhìn hướng nó bay. Nó bay sang phải, về phía con Tốt với cỗ Xe nhà nó. Bay để tụ lại.|vong=g6,g5,g9 cho=1.0
+31|CK|ke|^Xe đỏ bước lên, dòm Mã kia.
+31|C|phan|Hụt con thứ nhất, cỗ Xe quay sang con thứ hai. Gần lắm, ngay sát bên. Người đang đuổi thì không ai nhìn lại sau lưng.|vong=d8,c8 cho=1.0
+32|CK|ke|^Mã đen kia lùi về đáy.
+32|C|ke|Bạn thử đặt tay lên cỗ Xe đỏ xem. Con Mã kẹt ngay góc, mình chỉ cần sang một bước. Có ai mà không sang?|vong=b10,d8 cho=3
+32|C|phan|Con thứ hai cũng bay, mà bay chậm, bay vào góc. Đậu ngay hàng đáy. Trông như hết đường rồi. Chỉ cần thêm một bước nữa thôi.|vong=b10,d8 cho=1.0
+32|K|ke|Con bướm đậu trên bụi chuối cuối vườn, cánh khép lại, im phăng phắc. Hồng Soái nhón chân, hai tay khum khum. Sau lưng ông, cổng kêu một tiếng két.
+33|CK|cao|^Xe đỏ sang, đứng trên đầu Mã.
+33|C|phan|Cỗ Xe chặn ngay lối ra duy nhất của con Mã trong góc. Kỹ thuật thì hoàn hảo. Con Mã này chắc chắn mất.|vong=b8,b10 cho=1.0
+34|CK|cao|^Xe đen nhích xuống, dòm Pháo.
+34|C|phan|Đen không chạy Mã. Cỗ Xe xuống hàng Tốt, hỏi khẩu Pháo đỏ ở bên kia. Anh bắt của tôi một, tôi hỏi của anh một.|vong=g7,c7 doa=g7-c7 cho=1.0
+35|CK|ke|^Pháo đỏ kia sang đỡ.
+35|C|phan|Khẩu Pháo ở sườn rời chỗ sang đỡ bạn. Thế là bên phải của Đỏ bớt thêm một người. Còn mỗi con Mã với mấy con Sĩ Tượng.|vong=c3,c7,g3,d1,d10,f10 cho=1.0
+35|C|ke|Bạn cầm Đen. Con Mã của bạn trong góc sắp mất. Cứu nó cũng được, mà kẹt thêm một lúc. Hay là thôi?|vong=b10,b8,g5,g6 cho=6
+36|CK|cao|^Tốt đen dạt sang ngang, bỏ mặc Mã.|ten=Cho_Luôn cho=1.5
+36|C|cao|Cho luôn! Con bướm ấy vốn thả ra để người ta bắt.|vong=b10,h5
+36|C|phan|Con Tốt dạt qua, lộ 7 chỉ còn khẩu Pháo nhà đứng che.|cho=1.0
+36|C|phan|Khẩu Pháo mà bước đi, là cỗ Xe thấy ngay con Mã đỏ. Cả một cánh quân vừa được mở chốt.|vong=g7,g4,g3,h5 cho=1.0
+37|CK|ke|^Xe đỏ xuống đáy, ăn Mã.
+37|C|phan|Bắt được rồi. Hơn hẳn một con Mã. Cỗ Xe đỏ đứng ở góc trái trên cùng. Ông Tướng đỏ ở giữa dưới cùng. Xa nhất mà bàn cờ cho phép.|vong=b10,e1 cho=1.0
+38|CK|ke|^Mã đen nhảy qua sông, áp sát.
+38|C|phan|Con Mã thứ nhất đây. Nó vào đứng ngay trước nhà Đỏ, cạnh khẩu Pháo của nó. Con Tốt dạt đi hồi nãy cũng là để nó có chỗ đặt chân.|vong=f4,g4,e2,a7 cho=1.0
+39|CK|ke|^Pháo đỏ dưới lùi về thủ.
+39|C|phan|Trềnh A Sáng thấy rồi. Ông kéo khẩu Pháo xuống hàng hai, che ngang cho cung. Mấy chục năm cầm quân, ông nghe được tiếng cổng kêu.|vong=c2,e2 cho=1.0
+40|CK|ke|^Pháo đen dịch sang, lộ mặt Xe.
+40|C|phan|Khẩu Pháo bước sang bên, cỗ Xe đen sau lưng nhìn thẳng mặt con Mã đỏ. Con Mã phải chạy. Ở nhà giờ có ai cản được ai đâu.|vong=h4,g7,g3 doa=g7-g3 cho=1.0
+41|CK|ke|^Mã đỏ phải chạy về góc.
+41|C|phan|Con Mã giữ cánh phải lại phải chạy về góc, đúng cái góc hồi hiệp sáu. Một cỗ Xe ở nhà thì nó đâu phải chạy.|vong=h1,b10 cho=1.0
+42|CK|cao|^Pháo đen giữa bắn xuống, ăn Tốt!
+42|C|phan|Khẩu Pháo giữa nhập cuộc, ăn con Tốt giữa. Đen giờ có Mã, có hai Pháo, có Tốt, cùng đứng trước sân. Người coi nhà thì đang ở cuối vườn.|vong=e4,f4,h4,h5,b10 cho=1.0
+43|CK|ke|^Tượng đỏ phải nhảy ra mép.
+43|C|phan|Con Tượng né ra, nhường chỗ cho con Mã trong góc nhảy lên. Nhà chật, người ít, mỗi lần muốn cứu một quân phải phiền thêm một quân khác.|vong=i3,h1 cho=1.0
+44|CK|ke|^Mã đen nhảy sâu vào góc.
+44|C|phan|Con Mã đen nhảy sát mép cung. Nước sau nó chiếu. Một con bướm bị bắt ở cuối vườn, con kia thì đang ở trong nhà.|vong=h3,f2,e1 cho=1.0
+45|CK|cao|^Mã đỏ nhảy lên chặn.
+46|CK|cao|^Mã đen ăn Mã!
+46|C|phan|Chỗ này Đen chỉ có đúng một nước ấy giữ được thế. Lại Lý Huynh ăn liền. Con Mã đỏ canh nhà cuối cùng bên phải đã mất.|vong=f2 cho=1.0
+47|CK|cao|^Pháo đỏ nhảy qua Sĩ, ăn lại.|vong=d1,d10,f10
+47|C|phan|Khẩu Pháo phải ăn lại, không thì con Mã kia vào cung. Nhưng nó là người đang đỡ cho khẩu Pháo bên trên. Một người không đứng hai chỗ được.|vong=f2,c7 cho=1.0
+48|CK|cao|^Xe đen quét ngang, ăn Pháo!
+48|C|phan|Khẩu Pháo đỏ trên cao hết người đỡ, vì bạn nó vừa bỏ đi ăn Mã. Cỗ Xe đen lấy. Con bướm hồi nãy, tới đây đã được trả đủ tiền.|vong=c7,f2 cho=1.0
+48|C|phan|Đếm lại. Đỏ một Xe, một Pháo, một Mã. Đen một Xe, hai Pháo, hơn một con Tốt. Quân gần ngang nhau. Nhưng chỗ đứng thì khác hẳn.|vong=b10,f2,a3,c7,e4,h4 cho=1.0
+48|K|ke|Hồng Soái mở hai bàn tay ra. Con bướm vẫn còn đó, vàng rực. Ông quay lại định khoe. Sân nhà lạ hoắc, có ai đang ngồi uống trà của ông.
+49|CK|ke|^Xe đỏ chạy vội về bờ sông.
+49|C|phan|Cỗ Xe quay về. Từ đáy bên kia về tới sông mất một nước, từ sông về tới cung mất thêm mấy nước nữa. Ở nhà người ta đang đếm.|vong=b5 cho=1.0
+50|CK|ke|^Pháo đen giữa nhích lên né.
+50|C|phan|Khẩu Pháo lùi một ô, vẫn nằm trên trung lộ, vẫn ngắm vào giữa nhà người ta. Né mà không bỏ chỗ.|vong=e5,e1 cho=1.0
+51|CK|ke|^Xe đỏ bước lên một bước.
+51|C|phan|Trềnh A Sáng dòm con Tốt giữa của Đen, kiếm lại chút vốn. Người lì lợm là vậy, cháy nhà vẫn bình tĩnh tìm chìa khóa.|vong=b6,e6 doa=b6-e6 cho=1.0
+52|CK|cao|^Pháo đen kia cũng vào giữa.
+52|C|phan|Hai khẩu Pháo đen chồng nhau ngay trung lộ. Ông Tướng đỏ nhìn lên thấy hai cái nòng súng nối đuôi nhau. Con Tượng với con Sĩ giữa không dám nhúc nhích.|vong=e4,e5,e3,e2,e1 doa=e5-e1 cho=1.0
+53|CK|ke|^Mã đỏ mép nhảy vào.
+53|C|phan|Con Mã mép cũng bỏ chỗ chạy vào giữa. Quân Đỏ bây giờ quân nào cũng đang trên đường về. Không quân nào đã tới nơi.|vong=c2,b6 cho=1.0
+54|CK|ke|^Xe đen sang lộ 6.
+54|C|phan|Cỗ Xe đen cũng dời về gần cung. Ngày trước nó đi sang phải để khỏi vướng ai. Giờ nó đi vào giữa vì không còn ai cản.|vong=f7,f2 doa=f7-f2 cho=1.0
+55|CK|ke|^Pháo đỏ né xuống đáy.
+55|C|phan|Khẩu Pháo cuối cùng của Đỏ lùi xuống tận đáy, nấp cạnh ông Tướng. Hết chỗ lùi. Từ đây Đỏ chỉ còn xoay trong nhà mình.|vong=f1,e1 cho=1.0
+56|CK|ke|^Sĩ đen thong thả khép cung.
+56|C|phan|Đang đánh mà dừng lại khép cửa. Cử chỉ của người biết mình không cần vội. Cỗ Xe đỏ đã về gần tới nhà, nhưng về chậm một nhịp.|vong=e9,b6 cho=1.0
+57|CK|ke|^Xe đỏ chạy vào lộ 6.
+57|K|ke|Khách rót trà, mời chủ nhà ngồi. Chủ nhà đứng giữa sân, tay còn dính phấn bướm, không biết nên ngồi vào đâu.
+58|CK|ke|^Tốt đen bên phải tiến xuống.
+58|C|phan|Con Tốt ngày nào dạt qua một bên, giờ thong thả đi xuống. Nó đứng ngoài xem nãy giờ, nay cũng vào ăn cỗ.|vong=h4 cho=1.0
+59|CK|ke|^Xe đỏ lùi xuống, dòm Pháo.
+60|CK|ke|^Xe đen cũng xuống, đứng ngang hàng.
+60|C|phan|Xe, Pháo, Xe, đứng vai kề vai trên một hàng. Cỗ Xe đỏ muốn ăn khẩu Pháo thì cỗ Xe đen ăn lại. Người về tới sân rồi, mà không vào được nhà.|vong=d4,e4,f4 cho=1.0
+61|CK|ke|^Tượng đỏ mép lùi về đáy.
+61|C|phan|Con Tượng lùi về đáy cho kín hông. Đỏ vá chỗ này thì hở chỗ kia. Áo chật mà người thì to ra.|vong=g1,e3 cho=1.0
+62|CK|ke|^Pháo đen trên lách sang lộ 6.
+62|C|phan|Khẩu Pháo lách ra, đưa lưng cho người ta ăn. Cái gì người này đưa ra, từ hiệp mười tám tới giờ, cũng nên ngó kỹ.|vong=f5,f1 cho=1.0
+63|CK|cao|^Pháo đỏ nhảy qua Xe, ăn Pháo.
+63|C|phan|Trềnh A Sáng thấy có ăn là ăn. Nhưng khẩu Pháo ăn rồi thì đứng trơ ở đó, ngay trên đầu cỗ Xe đen, không ai đỡ.|vong=f5,f4,e6 cho=1.0
+64|CK|ke|^Tốt đen giữa bước lên, đỡ Pháo.
+64|C|phan|Con Tốt đi một bước, chống lưng cho khẩu Pháo giữa. Không vội lấy lại quân. Khẩu Pháo đỏ kia có chạy đi đâu được.|vong=e5,e4,f5 cho=1.0
+65|CK|ke|^Mã đỏ né ra mép.
+66|CK|cao|^Xe đen ăn Pháo.
+66|C|phan|Lấy lại khẩu Pháo, và cỗ Xe đứng luôn ở lộ 6, chỗ nó vẫn muốn. Một Xe, một Pháo, hai con Tốt. Đủ dọn tiệc.|vong=f5,e4,e5,h4 cho=1.0
+67|CK|ke|^Mã đỏ lùi xuống đáy.
+67|C|phan|Con Mã lùi hẳn xuống đáy, mong vòng về đỡ ông Tướng. Đường vòng ấy còn hai nước. Ông không có hai nước.|vong=b1,e1 cho=1.0
+68|CK|ke|^Tướng đen bước sang lộ 6.|cho=1.0
+68|C|ke|Ông Tướng đen tự mình đi ra. Trềnh A Sáng nhìn bàn cờ một lượt, rồi nhận thua.|vong=f10,f5
+68|C|phan|Vì sao một nước Tướng lại là nước cuối? Lộ 6 thông suốt từ ông Tướng đen xuống tới cung Đỏ.|cho=1.0
+68|C|phan|Cỗ Xe đen từ nay có ông Tướng chống lưng, xuống tới đáy cũng không ai dám ăn.|vong=f10,f5,f1 doa=f10-f1 cho=1.0
+68|C|phan|Khẩu Pháo giữa giữ chặt con Sĩ con Tượng. Cỗ Xe canh bên hông. Con Tốt đang xuống. Ông Tướng đỏ không còn chỗ nào để bước.|vong=e4,f5,h4,e1 cho=1.0
+68|C|phan|Ván này Lại Lý Huynh vô địch. Người ta hay khen ông thí quân giỏi.|cho=1.0
+68|C|phan|Nhưng ở đây ông thí con Mã kém nhất, con Mã đằng nào cũng kẹt. Thí mà như dọn nhà.|cho=1.0
+68|C|phan|Còn Trềnh A Sáng, cỗ Xe của ông đi bốn nước để lấy một con Mã. Bốn nước ấy, bên kia dọn xong cả một đạo quân tới trước cửa.|cho=1.0
+68|C|phan|Bài học mang về. Khi thấy một quân của người ta hở mà dễ bắt quá, hãy hỏi: nó bay về phía nào, và mình đang rời chỗ nào để đuổi theo nó?|cho=1.0
+68|K|ke|Hồng Soái ngồi xuống bậc thềm, thả con bướm ra. Nó lượn một vòng, đậu lên vai Hắc Tướng. Hai ông rót thêm trà, nhìn nó, không ai đuổi nữa.
+68|X|ke|Quân nào của đối thủ hay dụ được bạn nhất? Kể tôi nghe ở phần bình luận. Hẹn bạn ở ván sau.
