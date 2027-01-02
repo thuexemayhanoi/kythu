@@ -1,0 +1,183 @@
+# nguồn: ky-pho/co-tuong/TK042.json, hai kho khớp nước, Cúp Ngũ Dương lần 5, Quảng Châu, 7/1/1985. Hồ Vinh Hoa vô địch Cúp Ngũ Dương lần này: https://zh.wikipedia.org/wiki/%E4%BA%94%E7%BE%8A%E6%9D%AF%E5%85%A8%E5%9B%BD%E8%B1%A1%E6%A3%8B%E5%86%A0%E5%86%9B%E8%B5%9B . Liễu Đại Hoa vô địch toàn quốc 1980, 1981: https://blog.sina.com.cn/s/blog_49fa3ec301030191.html
+@tieu_de: Hai Ông Vua Đi Bộ
+@bia: 145 HIỆP | TƯỚNG CHẠY 34 BƯỚC
+@bia_luot: 288
+@bia_phu: -
+@seo_tieu_de: 145 HIỆP, hai Tướng chạy 34 bước: Liễu Đại Hoa vs Hồ Vinh Hoa, Ngũ Dương 1985 | Cao thủ cờ tướng
+@tu_khoa: cao thủ cờ tướng
+0|K|ke|Nếu đeo cho hai ông Tướng mỗi ông một cái đồng hồ đếm bước chân, thì hết ván này, hai cái cộng lại được ba mươi bốn bước.|cho=1.1
+0|K|phan|Ba mươi bốn bước, trong cái nhà có chín ô. Ván cờ dài một trăm bốn mươi lăm hiệp. Bạn lót dép ngồi nhé, đường còn xa.|cho=1.8
+0|C|phan|Ngày 7 tháng 1 năm 1985, Quảng Châu, Cúp Ngũ Dương lần thứ năm. Cầm Đỏ là Liễu Đại Hoa. Cầm Đen là Hồ Vinh Hoa.|cho=1.8
+0|C|phan|Năm 1980, chính Liễu Đại Hoa là người lên ngôi khi chuỗi mười lần vô địch của Hồ Vinh Hoa dừng lại. Gặp nhau, hai bên không cần giới thiệu.|cho=1.8
+0|K|ke|Đỏ là Hồng Soái, Đen là Hắc Tướng. Hôm nay quân nào đi nhiều nhất thì tôi đếm. Mà người đi nhiều nhất lại là hai ông vua.|cho=1.8
+1|CK|ke|^Tốt 7 tiến 1. Hồng Soái dò đường.|cho=1.1
+2|CK|ke|^Tượng đen vào giữa.|cho=1.1
+4|CK|ke|^Mã đỏ ra. ^Tốt đen lộ 7 tiến.|cho=1.1
+6|CK|ke|^Pháo đỏ dạt biên. ^Mã đen ra.|cho=1.1
+8|CK|ke|^Xe đỏ ra cột, hỏi Pháo. ^Mã đen kia nhảy vào sườn cung đỡ.|cho=0.9
+10|CK|cao|^Mã đỏ kia ra. ^Mã đen nhảy lên bờ sông, dòm Tốt.|doa=f6-g4 cho=0.9
+12|CK|cao|^Xe đỏ nhích một bậc. ^Pháo đen sang cột, cùng dòm con Tốt ấy.|doa=g8-g4 cho=0.9
+14|CK|ke|^Xe đỏ sang sườn. ^Xe đen nhích một bậc.|cho=0.9
+16|CK|cao|^Xe đỏ vượt sông, hỏi Mã. ^Xe đen sang cột, hỏi lại Pháo.|doa=h9-h3 cho=0.9
+18|CK|cao|^Mã đỏ lùi vào trước mặt Soái. ^Mã đen chém Tốt.|cho=0.9
+20|CK|ke|^Pháo đỏ né ngang. ^Xe đen góc trái nhích lên.|cho=0.9
+21|CK|ke|^Mã đỏ nhảy vào giữa bàn.|vong=d5 cho=0.9
+22|CK|ke|^Pháo đen sang sườn, ngắm Xe.|doa=d8-d6 cho=0.9
+23|CK|ke|^Mã đỏ sau lên đỡ bạn.|cho=0.9
+24|CK|cao|^Pháo đen vượt sông, chém Mã!|cho=0.9
+24|C|phan|Ăn sớm một nhịp. Gọi cỗ Xe cánh phải xuống trước, kẹp thêm một phía, thì Đỏ mới rối. Giờ Mã đỏ sau bắt lại, thế đứng còn đẹp hơn.|bien=23:h9h2,c1e3 cho=1.8
+25|CK|cao|^Mã đỏ kia chém Pháo.|cho=0.9
+26|CK|cao|^Mã đen sườn né.|cho=0.9
+27|CK|ke|^Pháo đỏ biên vào sau lưng Xe, dòm Sĩ.|doa=d6-d10 cho=0.9
+28|CK|ke|^Xe đen vào đỡ.|cho=0.9
+30|CK|cao|^Xe đỏ đổi Xe. ^Mã đen chém lại.|cho=0.9
+30|C|phan|Hết một cặp Xe. Mười lăm hiệp, Hồng Soái đứng đẹp hơn. Con Mã đỏ giữa bàn nhìn đi đâu cũng có việc.|vong=d5,b1,d9,a9 cho=1.8
+32|CK|ke|^Xe đỏ còn lại vượt sông. ^Pháo đen lùi.|cho=0.9
+34|CK|ke|^Pháo đỏ nhích lên. ^Mã đen nhảy ra.|cho=0.9
+35|CK|cao|^Mã đỏ chém Tốt.|vong=c7 cho=0.9
+36|CK|cao|^Pháo đen lên, hỏi nó.|doa=g7-c7 cho=0.9
+37|CK|cao|^Pháo đỏ không đỡ, quay sang chém Mã khác.|vong=g4 cho=0.9
+38|CK|cao|^Pháo đen chém Mã, ngắm Tượng.|doa=c7-c1 cho=0.9
+38|C|phan|Đổi vội. Lên Tượng đỡ nhà trước thì Đỏ còn giữ được hơi. Hai bên rủ nhau dọn bàn, mà người đang đẹp thế thì đừng nên dọn.|bien=36:g1e3,a9h9 cho=1.8
+39|CK|cao|^Pháo đỏ sau vào giữa, dòm Tốt.|doa=e3-e7 cho=0.9
+40|CK|cao|^Pháo đen chém Tượng, chiếu!|doa=c1-e1 cho=0.9
+41|CK|ke|^Sĩ đỏ lên che.|cho=0.9
+42|CK|cao|^Xe đen sang cánh phải.|cho=0.9
+43|CK|cao|^Pháo đỏ chém Tốt giữa, chiếu!|doa=e7-e10 cho=0.9
+44|CK|cao|^Sĩ đen lên.|cho=0.9
+46|CK|cao|^Tốt giữa đỏ tiến. ^Xe đen xuống bờ sông, dòm nó.|doa=h5-e5 cho=0.9
+48|CK|cao|^Tốt đỏ qua sông. ^Xe đen quét sang chém Tốt khác.|cho=0.9
+50|CK|cao|^Xe đỏ vào sườn. ^Tốt đen qua sông, chạm Pháo.|doa=g5-g4 cho=0.9
+50|C|phan|Hai mươi lăm hiệp. Hai ông vua vẫn ngồi yên trên ghế. Đồng hồ đếm bước chân của cả hai: số không.|vong=e1,e10 cho=1.8
+51|CK|ke|^Soái đỏ bước sang sườn. Bước thứ nhất.|vong=d1 cho=0.9
+52|CK|ke|^Tướng đen cũng bước sang sườn. Bước thứ hai.|vong=f10 cho=0.9
+52|K|phan|Chưa ai chiếu ai, mà cả hai cùng đứng dậy. Linh tính của mấy người lớn tuổi trong nghề, lạ lắm.|cho=1.8
+53|CK|cao|^Pháo đỏ sang đúng cột ấy, chiếu!|doa=f4-f10 cho=0.9
+54|CK|ke|^Mã đen nhảy đi, tháo ngòi.|cho=0.9
+54|C|phan|Cho Xe lên đổi khẩu Pháo ấy thì gọn nhà. Nhảy Mã đi, cái cột bên sườn hở ra cả một đường dài.|bien=53:c5f5,e6f6,f5e5 cho=1.8
+55|CK|cao|^Tốt đỏ bước ngang, lại làm ngòi, lại chiếu!|doa=f4-f10 cho=0.9
+56|CK|cao|^Tốt đen bước ngang chắn.|cho=0.9
+57|CK|cao|^Tượng đỏ lên, đuổi Xe.|doa=e3-c5 cho=0.9
+58|CK|cao|^Xe đen về, hỏi Pháo.|doa=c7-e7 cho=0.9
+60|CK|cao|^Pháo đỏ lùi. ^Pháo đen ở đáy nhích lên.|cho=0.9
+62|CK|ke|^Xe đỏ về giữ nhà. ^Mã đen lùi về.|cho=0.9
+63|CK|cao|^Pháo đỏ kia sang cột có Tướng, chiếu!|doa=f7-f10 cho=0.9
+64|CK|ke|^Mã đen né ra.|cho=0.9
+65|CK|ke|^Tốt đỏ trở vào giữa.|cho=0.9
+66|CK|ke|^Pháo đen lên.|cho=0.9
+66|C|phan|Đỏ hơn hẳn ở khúc này. Mà cờ dài là vậy, cái hơn cứ rơi rớt dọc đường, mỗi hiệp một chút, không ai nghe tiếng rơi.|vong=f7,f2,d2 cho=1.8
+67|CK|cao|^Pháo đỏ chém Tốt biên, chiếu qua hai lớp.|vong=i7 cho=0.9
+70|CK|ke|^Mã đen về chắn. ^Pháo đỏ quay lại chiếu. ^Mã đen nhảy đi.|cho=0.9
+72|CK|ke|^Pháo đỏ vào giữa, Pháo sau chiếu. ^Pháo đen về chắn cột.|cho=0.9
+74|CK|cao|^Xe đỏ lên hỏi Pháo. ^Mã đen về, dòm Tốt.|doa=f8-e6 cho=0.9
+76|CK|ke|^Xe đỏ nhích lên. ^Mã đen nhảy xuống bờ sông nhà.|cho=0.9
+77|CK|cao|^Xe đỏ chém Tốt, chiếu!|doa=f5-f10 cho=0.9
+78|CK|ke|^Sĩ đen nhảy lên che.|cho=0.9
+80|CK|ke|^Tốt biên đỏ tiến. ^Sĩ đen kia lên.|cho=0.9
+82|CK|cao|^Tốt biên đỏ qua sông. ^Xe đen sang sườn, chiếu.|doa=d7-d1 cho=0.9
+84|CK|ke|^Soái đỏ về giữa, ba. ^Tướng đen cũng về giữa, bốn.|cho=0.9
+86|CK|ke|^Xe đỏ nhích lên hỏi Mã. ^Tượng đen ra biên.|cho=0.9
+88|CK|ke|^Tốt đỏ bước ngang, cũng hỏi Mã. ^Pháo đen sang biên.|cho=0.9
+90|CK|ke|^Sĩ đỏ lên cao. ^Mã đen nhảy đi.|cho=0.9
+92|CK|ke|^Sĩ đỏ kia lên. ^Tướng đen né sang bên kia, năm.|cho=0.9
+94|CK|ke|^Pháo đỏ đuổi Mã. ^Mã đen xuống sâu.|cho=0.9
+96|CK|ke|^Xe đỏ lùi giữ. ^Xe đen sang cánh phải.|cho=0.9
+98|CK|ke|^Sĩ đỏ về. ^Pháo đen sang cánh trái.|cho=0.9
+100|CK|cao|^Tốt giữa đỏ bước ngang. ^Pháo đen vào giữa, chiếu.|doa=e4-e1 cho=0.9
+102|CK|ke|^Soái đỏ né, sáu. ^Tướng đen về giữa, bảy.|cho=0.9
+102|C|phan|Năm mươi mốt hiệp, bảy bước chân. Mới khởi động thôi. Trên bàn, Đỏ có hai con Tốt đã qua sông, Đen có một con Mã đang lang thang.|vong=f1,e10,g2 cho=1.8
+104|CK|cao|^Tốt đỏ bước ngang hỏi Xe. ^Xe đen sang sườn, dòm Sĩ.|doa=d7-d3 cho=0.9
+106|CK|ke|^Sĩ đỏ lùi. ^Xe đen xuống bờ sông Đỏ.|cho=0.9
+108|CK|ke|^Xe đỏ hỏi Mã. ^Xe đen quét sang biên.|cho=0.9
+110|CK|ke|^Pháo đỏ lên. ^Pháo đen sang trái.|cho=0.9
+112|CK|cao|^Sĩ đỏ lên. ^Pháo đen xuống đáy, chiếu!|doa=b1-f1 cho=0.9
+114|CK|cao|^Soái đỏ bước lên, tám. ^Xe đen sang, hỏi Pháo.|doa=f5-f4 cho=0.9
+114|C|phan|Chỗ này Hắc Tướng có cửa giật ván cờ về mình. Cho Xe xuống sâu, đứng cạnh con Mã, thì Soái đỏ vừa bước ra đã hối hận.|bien=113:i5i2,f4h4 cho=1.8
+116|CK|cao|^Pháo đỏ lùi. ^Pháo đen nhích lên.|cho=0.9
+118|CK|cao|^Tốt đỏ bước xuống. ^Xe đen lùi, dòm con Tốt kia.|doa=f6-h6 cho=0.9
+120|CK|cao|^Pháo đỏ nhích, ngắm Tượng. ^Xe đen chém Tốt.|cho=0.9
+120|C|phan|Một con Tốt đổi lấy hai con Tượng. Hắc Tướng nên gọi Tượng về nhà, chịu thiệt con Tốt. Ông ham, và sau đây là hóa đơn.|bien=119:i8g10,h6h7 vong=e8,i8 cho=1.8
+121|CK|cao|^Pháo đỏ chém Tượng, chiếu!|doa=e8-e10 cho=0.9
+122|CK|ke|^Tướng đen né, chín.|cho=0.9
+123|CK|cao|^Pháo đỏ quét sang, chém luôn Tượng kia!|vong=i8 cho=0.9
+124|CK|ke|^Xe đen sang cánh trái.|cho=0.9
+128|CK|cao|^Pháo đỏ nhích lên. ^Sĩ đen lên cao. ^Pháo đỏ xuống tận góc. ^Xe đen xuống, chiếu.|cho=0.9
+132|CK|ke|^Sĩ đỏ che. ^Xe đen xuống đáy, chiếu tiếp. ^Sĩ đỏ về, Tượng nhìn Xe. ^Xe đen chạy về nhà.|cho=0.9
+132|C|phan|Xe đang ở trong nhà người ta mà tự xin về. Ở lại hàng hai quấy thêm vài tiếng chiếu, thì Đỏ không có thì giờ đẩy Tốt.|bien=131:c1c2,f1e2,c2c3 cho=1.8
+136|CK|ke|^Tốt đỏ vào sát cung. ^Sĩ đen lùi. ^Pháo đỏ nhích sang. ^Xe đen sang cột.|cho=0.9
+140|CK|ke|^Tốt đỏ xuống nữa. ^Pháo đen lùi. ^Pháo đỏ kia lên. ^Mã đen xuống góc.|vong=g9 cho=0.9
+144|CK|cao|^Sĩ đỏ lên. ^Xe đen nhích, hỏi Pháo. ^Pháo đỏ né. ^Pháo đen về nhà, hỏi Tốt.|cho=0.9
+146|CK|cao|^Pháo đỏ lùi một bậc. ^Pháo đen chém Tốt!|vong=g9 cho=0.9
+146|C|phan|Con Tốt đỏ vào tới sát cung rồi mất. Bảy mươi ba hiệp, hai bên lại gần như ngang. Ai cũng thấy mình đáng lẽ đã xong việc từ lâu.|vong=g9 cho=1.8
+150|CK|ke|^Pháo đỏ né. ^Pháo đen sang biên. ^Pháo đỏ lùi. ^Pháo đen vượt sông.|cho=0.9
+154|CK|cao|^Soái đỏ xuống, mười. ^Xe đen xuống hàng Tốt. ^Tốt đỏ lộ 9 tiến. ^Xe đen sang biên đuổi theo.|cho=0.9
+154|C|phan|Con Tốt lộ 9 vừa nhúc nhích. Từ đầu ván nó chưa đi bước nào. Nó là con Tốt cuối cùng của Hồng Soái, và nó cũng sắp đi bộ.|vong=a5 cho=1.8
+158|CK|ke|^Xe đỏ lên đỡ. ^Xe đen xuống đáy, chiếu. ^Soái đỏ lên, mười một. ^Xe đen sang cánh kia.|cho=0.9
+162|CK|cao|^Xe đỏ hỏi Pháo. ^Pháo đen nhích xuống. ^Pháo đỏ dạt ra. ^Xe đen lùi.|cho=0.9
+166|CK|cao|^Tượng đỏ nhảy ra. ^Pháo đen lùi. ^Pháo đỏ từ đáy về. ^Xe đen hỏi nó.|cho=0.9
+170|CK|ke|^Tượng đỏ né. ^Pháo đen về nhà. ^Pháo đỏ lại lên. ^Tướng đen vào giữa, mười hai.|cho=0.9
+171|CK|cao|^Pháo đỏ vào giữa, chiếu.|doa=e3-e10 cho=0.9
+174|CK|ke|^Sĩ đen mở hàng. ^Sĩ đỏ lên cao. ^Pháo đen lên bờ sông.|cho=0.9
+176|CK|cao|^Pháo đỏ lùi. ^Con Mã đen nằm góc bật dậy, chiếu!|doa=h3-f2 cho=0.9
+178|CK|cao|^Pháo đỏ quét ngang chém Mã. ^Xe đen chém Pháo.|cho=0.9
+182|CK|ke|^Xe đỏ vào giữa, chiếu. ^Sĩ đen lùi che. ^Xe đỏ lên, dòm Tốt. ^Pháo đen về nhà.|cho=0.9
+184|CK|cao|^Xe đỏ chém Tốt. ^Xe đen chém Tượng.|cho=0.9
+184|C|phan|Chín mươi hai hiệp, hai bên dọn gần sạch bàn. Đỏ còn Xe, Pháo, hai Sĩ, một Tốt. Đen còn Xe, Pháo, hai Sĩ. Cái hơn của Đỏ giờ gói trong một con Tốt.|vong=a7,g5,a5,i3,i10 cho=1.8
+188|CK|ke|^Pháo đỏ xuống đáy. ^Xe đen hỏi nó. ^Soái đỏ vào giữa, mười ba. ^Tướng đen ra sườn, mười bốn.|cho=0.9
+192|CK|ke|^Xe đỏ chiếu. ^Tướng đen về, mười lăm. ^Xe đỏ sang cột. ^Tướng đen lại ra, mười sáu.|cho=0.9
+194|CK|cao|^Tốt đỏ qua sông. ^Xe đen chém Sĩ.|vong=f3 cho=0.9
+198|CK|ke|^Xe đỏ hỏi Pháo. ^Pháo đen né. ^Xe đỏ theo. ^Pháo đen né lại.|cho=0.9
+202|CK|cao|^Tốt đỏ bước tới. ^Xe đen lên. ^Tốt đỏ rẽ ngang. ^Xe đen vào giữa, chiếu.|cho=0.9
+203|CK|ke|^Soái đỏ sang sườn, mười bảy.|cho=0.9
+203|C|phan|Một nửa quãng đường rồi bạn. Hai ông vua đi bộ, một con Tốt cũng đi bộ. Ba người già trên ba con đường khác nhau.|vong=d2,f10,b7 cho=1.8
+208|CK|ke|^Pháo đen lên. ^Xe đỏ hỏi. ^Pháo đen xuống. ^Xe đỏ lại hỏi. ^Pháo đen lại lên.|cho=0.9
+212|CK|cao|^Pháo đỏ rời đáy. ^Xe đen lên hỏi. ^Pháo đỏ về nhà. ^Xe đen dòm con Tốt.|doa=e7-b7 cho=0.9
+216|CK|cao|^Tốt đỏ tiến. ^Xe đen sang đuổi. ^Tốt đỏ né ngang. ^Xe đen theo.|cho=0.9
+218|CK|ke|^Xe đỏ xuống đáy, chiếu. ^Tướng đen bước lên, mười tám.|cho=0.9
+222|CK|ke|^Xe đỏ lùi hỏi Pháo. ^Pháo đen lùi, dòm Tốt. ^Xe đỏ chiếu. ^Pháo đen chắn.|cho=0.9
+224|CK|ke|^Tốt đỏ né về. ^Tướng đen xuống, mười chín.|cho=0.9
+224|C|phan|Bước này mới là bước lỡ. Xe đen phải bám riết con Tốt, đừng cho nó thở. Ông Tướng thì đi lúc nào chẳng được.|bien=223:c7b7,b8c8 cho=1.8
+228|CK|ke|^Pháo đỏ vào giữa. ^Xe đen hỏi nó. ^Pháo đỏ nhích lên. ^Xe đen né.|cho=0.9
+232|CK|ke|^Xe đỏ lùi. ^Xe đen xuống. ^Xe đỏ lên. ^Xe đen xuống thêm.|cho=0.9
+236|CK|ke|^Tốt đỏ tiến sát đáy. ^Xe đen vào giữa. ^Tốt đỏ rẽ ngang. ^Xe đen về nhà.|cho=0.9
+240|CK|ke|^Pháo đỏ sang cột Tướng. ^Tướng đen né, hai mươi. ^Pháo đỏ trở vào. ^Tướng đen né về, hai mốt.|cho=0.9
+242|CK|ke|^Pháo đỏ lại sang. ^Tướng đen lại né, hai hai.|cho=0.9
+244|CK|ke|^Xe đỏ sang cánh phải. ^Pháo đen ra biên.|cho=0.9
+245|CK|cao|^Tốt đỏ vào nách cung!|vong=d9 cho=0.9
+245|C|phan|Một trăm hai mươi ba hiệp. Con Tốt từ mép trái đã đứng cạnh giường ông Tướng. Còn đúng một bước nữa thôi, mà bước ấy phải đợi rất lâu.|vong=d9,e10 cho=1.8
+248|CK|cao|^Xe đen hỏi Pháo. ^Soái đỏ vào giữa, hai ba. ^Pháo đen lùi, hỏi Tốt.|doa=i9-d9 cho=0.9
+250|CK|cao|^Xe đỏ xuống đáy, chiếu. ^Xe đen chắn.|cho=0.9
+252|CK|cao|^Xe đỏ lùi, hỏi Pháo. ^Pháo đen lao xuống, chiếu.|doa=i2-e2 cho=0.9
+254|CK|ke|^Pháo đỏ lên tận nhà Đen. ^Pháo đen rút về.|cho=0.9
+256|CK|cao|^Xe đỏ dòm Sĩ. ^Xe đen chém Pháo.|cho=0.9
+257|CK|cao|^Xe đỏ chém Sĩ!|cho=0.9
+258|CK|ke|^Tướng đen né, hai bốn.|cho=0.9
+259|CK|cao|^Xe đỏ quay sang hỏi Pháo.|doa=i8-i7 cho=0.9
+260|CK|cao|^Xe đen lao xuống, chiếu.|doa=f2-e2 cho=0.9
+264|CK|cao|^Soái đỏ xuống, hai lăm. ^Xe đen theo, chiếu. ^Soái đỏ lên, hai sáu. ^Sĩ đen mở cột.|cho=0.9
+265|CK|cao|^Xe đỏ chém Pháo!|vong=i7 cho=0.9
+266|CK|cao|^Xe đen nhích lên, dòm Sĩ.|doa=f3-d3 cho=0.9
+266|K|phan|Trên bàn còn Xe đỏ, Tốt đỏ, một Sĩ. Bên kia một Xe, một Sĩ. Đỏ có nước thắng ngay, bạn thấy không? Nhìn hàng đáy nhà Đen.|vong=i7,d9,f10 cho=3
+267|CK|cao|^Soái đỏ bước sang sườn đỡ Sĩ, hai bảy.|cho=0.9
+267|C|phan|Không thấy. Xe xuống đáy chiếu một tiếng, Tốt bước vào là xong. Hiệp một trăm ba mươi tư, mắt ai cũng mờ rồi, kể cả mắt của nhà vô địch.|bien=266:i7i10,f10f9,i10i9 cho=1.8
+268|CK|cao|^Xe đen nhích lên.|cho=0.9
+270|CK|ke|^Xe đỏ về đỡ Sĩ. ^Xe đen vào giữa.|cho=0.9
+274|CK|ke|^Sĩ đỏ lùi. ^Xe đen chiếu. ^Sĩ đỏ lên. ^Xe đen về giữa.|cho=0.9
+276|CK|ke|^Soái đỏ xuống, hai tám. ^Tướng đen lên, hai chín.|cho=0.9
+278|CK|ke|^Xe đỏ lên chiếu. ^Tướng đen xuống, ba mươi.|cho=0.9
+279|CK|ke|^Xe đỏ lại về giữ nhà.|cho=0.9
+280|CK|cao|^Xe đen dạt ra biên.|cho=0.9
+280|C|phan|Buông mất rồi. Cứ đứng ở giữa nhà Đỏ mà chiếu đi chiếu lại, thì ván này hòa. Đi bộ ba mươi bước, tới bước này Hắc Tướng mỏi chân.|bien=279:e4d4,d1d2,d4e4 cho=1.8
+281|CK|cao|^Xe đỏ xuống đáy, chiếu!|doa=i10-f10 cho=0.9
+282|CK|ke|^Tướng đen lên, ba mốt.|cho=0.9
+283|CK|ke|^Soái đỏ vào giữa, ba hai.|cho=0.9
+284|CK|cao|^Xe đen xuống đáy, chiếu.|doa=a1-e1 cho=0.9
+285|CK|ke|^Soái đỏ lên, ba ba.|cho=0.9
+286|CK|ke|^Xe đen sang sườn.|cho=0.9
+287|CK|cao|^Xe đỏ lùi một bậc, chiếu!|doa=i9-f9 cho=0.9
+288|CK|ke|^Tướng đen xuống. Ba bốn. Hết đường đi bộ.|vong=f10 cho=1
+289|CK|ke|^Tốt 6 tiến 1! Con Tốt đợi hai mươi hai hiệp, giờ bước xuống đáy.|vong=d10 ten=Ba_Mươi_Bốn_Bước_Chân cho=1.5
+289|C|phan|Nước sau nó bước ngang một ô, đứng sát vai ông Tướng. Xe giữ hàng trên, Tốt giữ hàng dưới. Hết cờ.|bien=289:f1f3,d10e10 cho=1.8
+289|C|phan|Hiệp 145, Liễu Đại Hoa thắng. Đỏ còn Xe, Tốt, một Sĩ. Đen còn Xe với một Sĩ. Hơn nhau đúng một người đi bộ.|vong=i9,d10,f1 cho=1.8
+289|C|phan|Vậy mà hết giải, người nâng Cúp Ngũ Dương năm ấy lại là Hồ Vinh Hoa. Thua ván dài nhất, thắng cả quãng đường. Cũng hợp với người đi bộ.|cho=1.8
+289|K|phan|Ván dài nhất bạn từng đánh là bao nhiêu hiệp? Cuối ván, bạn thua vì cờ, hay thua vì mỏi?|cho=1.8
