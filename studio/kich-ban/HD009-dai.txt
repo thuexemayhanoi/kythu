@@ -54,6 +54,7 @@
 25|CK|ke|^Xe đỏ chiếm giữa bàn.
 25|C|phan|Cỗ Xe ngồi ngay giữa sông, ngay giữa bàn. Cạnh nó cùng hàng là khẩu Pháo mép. Đỏ đang đẹp, hơn hai con Tốt.|vong=e5,i5 cho=1.0
 26|CK|ke|^Xe đen góc trái ra lộ 2.
+26|K|ke|Hai người cùng dừng lại lấy hơi. Hồng Soái hỏi, anh có đau không. Hắc Tướng nói, không, sàn nhà hơi cứng thôi.
 26|C|phan|Trượt nhẹ cái nữa. Con Mã phải nên ra trước, mời đổi Pháo cho nhẹ nhà. Xe ra lúc này trông oai, mà chưa giúp được ai.|bien=25:i8h6,i5h5,h8h5 vong=i8,h6,h8 cho=2
 26|C|ke|Giờ bạn cầm Đỏ. Cỗ Xe đen vừa ngó xuống khẩu Pháo trái của bạn. Khẩu Pháo ấy có một chỗ rất sâu để tiến. Bạn có thấy không?|vong=b3,b10,b8 cho=4
 27|CK|ke|^Tượng đỏ phải vào giữa.
