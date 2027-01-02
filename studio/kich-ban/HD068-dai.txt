@@ -57,6 +57,7 @@
 24|CK|ke|^Xe đen sang, đứng dưới nó.
 25|CK|ke|^Mã đỏ trái nhảy lên bờ sông.
 25|C|phan|Một bên nhắm con Tốt lộ 3 của Đen. Một bên nhắm con Tốt ở mép. Hồng Soái bỏ mặc con Tốt bên phải, dồn người sang trái.|vong=b5,c7,a7,g5 cho=1.0
+25|K|ke|Trời đứng bóng. Con voi già vẫn ngủ dưới gốc cây, cái vòi cuộn lại như sợi dây thừng. Mấy đứa nhỏ rón rén tới gần, chưa đứa nào dám sờ.
 26|CK|cao|^Xe đen ăn Tốt.
 26|C|phan|Món nhỏ ngon miệng, nhưng chưa phải lúc ăn. Cỗ Xe cạnh cung đáng ra phải lao xuống trước, tới tận cửa nhà Đỏ, bắt người ta lo đỡ đã.|bien=25:f9f2,d1e2 vong=f9,f2,g5 cho=2
 27|CK|cao|^Pháo đỏ giữa sang lộ 7, nấp sau lưng con Tốt.|doa=c3-c7

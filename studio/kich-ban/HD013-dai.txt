@@ -61,6 +61,7 @@
 27|C|phan|Cỗ Xe chạy sang đòi con Mã. Lữ Khâm để mặc, ra quân tiếp.|cho=1.0
 27|C|phan|Ăn con Mã thì cỗ Xe đỏ bỏ trống sân nhà. Từ đây tới gần cuối, người cầm nhịp là ông.|vong=f4,f6 cho=1.0
 28|CK|ke|^Mã đen trái ra.
+28|K|ke|Hàng xóm nghe ồn, bắc ghế ra ngồi xem. Có người cá, ba cái nữa là nó nằm. Hồng Soái chỉ cười, rót nước chè mời từng người một.
 29|CK|ke|^Mã đỏ trái ra.
 30|CK|ke|^Xe đen góc ra lộ.
 30|C|phan|Cỗ Xe trái ra, nhìn suốt xuống khẩu Pháo đỏ duy nhất. Bên Đen quân nào ra là có việc quân ấy, không ai đứng chơi.|vong=b10,b3 doa=b10-b3 cho=1.0
@@ -90,6 +91,7 @@
 45|CK|ke|^Tốt đỏ rẽ sang, ăn Tốt.
 45|C|phan|Bị ép tới tầng ba mà con Tốt đỏ vẫn đi ăn. Nó sang đứng ở lộ 3 của Đen, ngay trước con Mã. Chuyện con Tốt này còn dài.|vong=c7,c8 cho=1.0
 46|CK|ke|^Mã đen lùi về đáy.
+46|K|ke|Con lật đật đổ bên này, ngóc bên kia, cái mặt cười vẽ trên đầu chẳng đổi nét nào. Chính cái mặt cười ấy làm Hắc Tướng sốt ruột nhất.
 47|CK|cao|^Xe đỏ phải phóng lên sát cung.
 47|C|phan|Cỗ Xe chạy suốt từ đáy nhà mình lên sát đáy nhà người. Không thủ nữa. Người sắp ngã mà còn vung tay thì người đẩy phải coi chừng.|vong=h9,e9 doa=h1-h9 cho=1.0
 48|CK|ke|^Mã đen nhảy vào giữa nhà.
@@ -140,6 +142,7 @@
 76|CK|cao|^Xe đen chạy lên, đuổi Mã.|ten=Buông_Tay cho=1.5
 76|C|cao|Buông tay ra rồi.|vong=d8,e8
 76|C|phan|Đáng lẽ khẩu Pháo ăn con Tốt lộ 3, về đứng giữ nhà luôn. Vừa được của, vừa yên. Cỗ Xe lên đuổi thì con Mã nhảy, mà nhảy đúng vào chỗ đau.|bien=75:c3c7 vong=c7,c3 cho=2
+76|K|ke|Con lật đật rung rung trên nền gạch. Không ai đụng vào. Mọi người nín thở nhìn cái đầu nó nhấc lên, một chút, rồi một chút nữa.
 77|CK|cao|^Mã đỏ nhảy chéo, chiếu!|ten=Bật_Dậy cho=1.5
 77|C|cao|Nó bật dậy! Bị đè từ hiệp mười bốn, tới hiệp ba mươi chín mới tới lượt Đen phải chạy.|vong=g9,e10
 78|CK|ke|^Tướng đen lại phải rời ghế.

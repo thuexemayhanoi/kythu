@@ -61,6 +61,7 @@
 24|C|phan|Khẩu Pháo tới đứng đúng ô ấy. Không ăn, không dọa. Chỉ là ngồi lên đường đi của người ta.|vong=h6,h5 cho=1.0
 25|CK|ke|^Pháo đỏ trái ăn Tốt lộ 3.
 25|C|phan|Đỏ trả lại cho cân. Một Tốt đổi một Tốt. Cái kim vừa rung đã đứng. Để ý xem, hầu như nước nào cũng có nước trả lời của nó.|vong=c7 cho=1.0
+25|K|ke|Hắc Tướng lấy vạt áo lau cái kim cân, sợ có hạt bụi nào bám vào. Hồng Soái nhìn, cũng lấy vạt áo lau đĩa bên mình. Công bằng phải từ hạt bụi.
 26|CK|ke|^Xe đen góc trái giờ mới ra, đuổi Pháo.|doa=a7-c7
 27|CK|cao|^Pháo đỏ nhảy qua Tốt giữa, ăn thêm một con Tốt nữa!
 27|C|phan|Bị đuổi mà chạy có ăn. Khẩu Pháo đi dọc hàng Tốt của Đen như người đi hái rau, hai bước hai món.|vong=g7,c7 cho=1.0

@@ -68,6 +68,7 @@
 25|C|phan|Con Tốt né đường đạn, đứng vào giữa khẩu Pháo và chỗ cũ của mình. Nó tưởng thế là yên. Nó vừa đứng vào đúng bữa ăn của người ta.|vong=f6,h6,g6 cho=1.0
 26|CK|cao|^Pháo đen ăn Tốt, bỏ luôn cỗ Xe lại phía sau!
 26|C|cao|Nước thứ nhất. Khẩu Pháo bước khỏi lộ, và hai cỗ Xe ở hai đầu bỗng nhìn thẳng mặt nhau. Tưởng Xuyên mời, cứ ăn Xe tôi đi.|vong=f6,h1,h10
+26|K|ke|Con chó già nhà Hồng Soái nhìn theo hai con ngựa, sủa một tiếng. Không ai để ý. Nó nằm xuống trước cổng, gác mõm lên chân, mắt vẫn mở.
 27|CK|cao|^Xe đỏ lao suốt chín bước, ăn Xe!
 27|C|phan|Nước thứ hai. Phải ăn. Không ăn thì bị ăn. Cỗ Xe đỏ giờ ở tận góc nhà Đen, ngay cạnh con ngựa đen đứng canh cửa.|vong=h10,g8 cho=1.0
 28|CK|cao|^Pháo đen bước vào giữa. Chiếu!

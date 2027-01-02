@@ -105,6 +105,7 @@
 42|C|cao|Lại Lý Huynh đem thêm quân tới phụ. Hai con Mã, một Pháo, một Xe, cùng hướng xuống. Thế công đẹp như tranh. Và là nước thua.|vong=d5,c4,e3
 42|C|phan|Phải lấy khẩu Pháo đỏ ngay. Con Mã kia ăn nó, Tượng ăn lại, rồi hai bên kéo nhau vào cờ tàn. Kém một chút, mà còn đánh được lâu.|bien=41:c4e3,c1e3 vong=c4,e3 cho=2
 42|C|phan|Vì sao khẩu Pháo ấy quan trọng vậy? Vì nó là nửa còn lại của đòn đánh. Cỗ Xe đã ở trên đáy. Nó chỉ chờ một khẩu Pháo.|vong=e3,g10 cho=1.0
+42|K|ke|Kim đồng hồ treo tường nhích từng nấc một, nhưng chẳng ai nhìn nó. Ai cũng nhìn cái phễu cát bé tí trên bàn, thấy nó cạn nhanh hơn lúc nãy.
 43|CK|cao|^Pháo đỏ giữa tạt sang phải!|ten=Lật_Đồng_Hồ cho=1.5
 43|C|cao|Đây rồi. Khẩu Pháo dạt sang lộ 2, và cả lộ ấy trống từ dưới lên tới đáy. Một bước nữa thôi, nó sẽ đứng cạnh cỗ Xe.|vong=h3,h10,g10 doa=h3-h10
 43|C|phan|Xe với Pháo cùng một hàng đáy, đó là đòn bắt Tướng quen nhất, và cũng khó đỡ nhất. Mạnh Thần tìm ra nó trong tiếng cát rơi.|vong=h10,g10,e10 cho=1.0

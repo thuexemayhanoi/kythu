@@ -126,6 +126,7 @@
 82|CK|ke|^Pháo đen sang cạnh Sĩ.
 83|CK|ke|^Pháo đỏ giữa sang lộ 3.
 83|C|phan|Khẩu Pháo núp phía dưới con Mã, cùng một lộ. Con Mã làm ngòi. Trên đầu lộ ấy là con Tượng đen ở góc. Đèn đỏ sáng rồi đấy.|vong=g7,g9,g10 doa=g7-g10 cho=1.0
+83|K|ke|Trời mưa lất phất. Ốc gặp mưa thì mừng. Nó vươn hai cái râu ra, đi nhanh hơn được một chút xíu. Chỉ có Hồng Soái nhìn thấy, và ông gật đầu.
 84|CK|ke|^Sĩ đen mở ra góc cung.
 85|CK|cao|^Pháo đỏ bắn lên, ăn Tượng, chiếu!
 86|CK|ke|^Sĩ đen kia lên đỡ.

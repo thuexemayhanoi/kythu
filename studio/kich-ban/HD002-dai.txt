@@ -61,6 +61,7 @@
 27|CK|ke|^Tượng đỏ ăn Mã.
 27|C|phan|Một con Mã đổi một khẩu Pháo, kèm mỗi bên một con Tốt. Xong xuôi, Đỏ còn đủ hai con Mã, một khẩu Pháo. Đen một Mã, hai Pháo.|vong=c3,g3,a3,c8,b9,g9,c7 cho=1.0
 27|C|phan|Bạn để ý hai con Mã ấy. Cờ càng thoáng, hai con Mã đi chung càng khó đỡ. Từ giờ trở đi, chuyện của Đỏ là chuyện của hai con này.|vong=c3,g3 cho=1.0
+27|K|ke|Trong rừng có tiếng chim gõ kiến, cộc cộc, rồi im. Hắc Tướng nhặt thêm một hạt, bỏ vào giỏ. Cái giỏ nặng dần, mà con đường mòn sau lưng thì nhạt dần.
 28|CK|ke|^Tượng đen phải vào giữa.
 28|C|phan|Đen vá trung lộ, và mở đường ngang cho cỗ Xe đáy. Sĩ giữa, Tượng giữa, một khẩu Pháo canh bên. Nhìn từ trước mặt thì kín như bưng.|vong=e8,e9,g9 cho=1.0
 29|CK|ke|^Xe đỏ trở về lộ 4.
@@ -98,6 +99,7 @@
 42|C|phan|Thêm một hạt. Lần này cỗ Xe còn dòm luôn con Mã phía trên. Vương Vũ Bác kém quân, nên nhặt được gì là nhặt, cũng có lý của ông.|vong=c5,c7 doa=c5-c7 cho=1.0
 43|CK|ke|^Mã đỏ dưới nhảy tránh.
 43|C|phan|Con Mã dưới tránh đúng vào chỗ dòm con Tốt mép. Con trên thì còn đứng giữa nhà Đen. Tạm xa nhau một chút, lát nữa lại tìm về.|vong=b5,a7,c8 cho=1.0
+43|K|ke|Nắng rút lên ngọn cây. Bên kia mé rừng, hai con ngựa nhỏ dừng lại uống nước ở con suối, rồi cùng ngẩng đầu, vểnh tai về phía có mái nhà.
 44|CK|ke|^Xe đen kia ăn Tốt giữa.
 44|C|phan|Lại một hạt nữa. Bên Đỏ còn đúng một con Tốt ở mép phải. Người không quen nhìn vào, tưởng Đỏ sắp sạch nhà.|vong=e4,i4 cho=1.0
 45|CK|ke|^Mã đỏ trên lùi ra, đỡ bạn.

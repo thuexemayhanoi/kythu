@@ -96,6 +96,7 @@
 43|CK|ke|^Mã đỏ giữa vòng sang phải.
 44|CK|ke|^Pháo đen xuống bờ sông.
 45|CK|ke|^Tượng đỏ vào giữa.
+45|K|ke|Ngoài đồng trời đứng gió. Con trâu lắc tai một cái. Hắc Tướng vỗ cổ nó, bảo yên, có gì đâu. Con trâu không yên. Nó nghe rõ hơn ông.
 46|CK|ke|^Xe đen lộ 4 lên dòm Mã.
 46|C|phan|Dòm con ong đậu giữa nhà. Nhưng dòm thôi. Dưới chân nó có con Tốt, bên phải có một con ong khác đang bay tới.|vong=d7,e7,e6,g5 doa=d7-e7 cho=1.0
 47|CK|ke|^Tướng đỏ về lại giữa.

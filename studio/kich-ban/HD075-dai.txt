@@ -58,6 +58,7 @@
 22|C|phan|Con Tốt này qua sông là để bị ăn. Đổi lại con Tượng đỏ phải rời giữa nhà mà ra ngoài. Một đồng mua một cánh cửa hé.|vong=g5,e3 cho=1.0
 23|CK|ke|^Tượng đỏ nhảy ra ăn.
 23|C|phan|Đòi lại được một con Tốt. Con Tượng ra đứng ngoài bờ sông. Nhà Đỏ hơi thoáng, mà thoáng ban đêm thì lạnh.|vong=g5 cho=1.0
+23|K|ke|Người gác cổng thử lại cái then lần nữa. Ông ngồi xuống bậc cửa, đặt cái đèn bên cạnh, mắt mở to nhìn vào bóng tối. Đêm nay ông nhất định không ngủ.
 24|CK|cao|^Pháo đen trái bắn qua Tốt, ăn Tốt ở bờ sông.
 24|C|phan|Thêm một món nữa. Đen hơn Tốt, lại có hai khẩu Pháo ở bên đất Đỏ.|vong=c5,g4,b10 cho=1.0
 24|C|phan|Nhưng khẩu này vừa rời cánh trái. Dòng thứ ba trong sổ, cánh ấy giờ chỉ còn một cỗ Xe.|vong=c5,g4,b10 cho=1.0

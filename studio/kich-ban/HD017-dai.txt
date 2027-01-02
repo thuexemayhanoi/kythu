@@ -54,6 +54,7 @@
 25|C|phan|Anh mở bên trái, tôi mở bên phải. Trận đánh bung ra cả hai cánh cùng lúc. Từ đây trở đi, mỗi nước là một lần trả giá.|vong=c5,g6 cho=1.0
 26|CK|cao|^Tượng đen giữa bay ra, ăn Tốt.
 26|C|phan|Con Tượng bỏ trung lộ để ăn con Tốt. Gan đấy. Nhà trống giữa một nhịp, đổi lấy cánh phải sạch sẽ.|vong=g6,e8 cho=1.0
+26|K|ke|Hồng Soái đổi tay cầm dù. Bên kia đường, đám cưới đã nổi nhạc. Trong nhà, Hắc Tướng vẫn đứng trước gương, cài từng nút một, rất cẩn thận, rất đẹp.
 27|CK|cao|^Mã đỏ nhảy vào, ăn Pháo!
 27|C|phan|Con Mã lấy khẩu Pháo đang chặn đường. Nhưng nó vừa bước vào miệng cỗ Xe đen trên kia.|vong=h6,h10 doa=h10-h6 cho=1.0
 28|CK|cao|^Tốt đen tiến xuống, đòi con Mã đỏ trái.
@@ -110,6 +111,7 @@
 47|C|phan|Khẩu Pháo đen mà chạy, thì cỗ Xe đỏ phía dưới liền nhìn thấy cả lộ. Nó không chạy, thì nó mất.|vong=c6,c5,c8 cho=1.0
 48|CK|ke|^Xe đen lùi, dòm Mã.
 48|C|phan|Đen chọn phản đòn. Anh bắt khẩu Pháo của tôi, tôi bắt con Mã của anh. Nghe công bằng. Nhưng còn phải xem ai được đi trước.|vong=d7,c7 doa=d7-c7 cho=1.0
+48|K|ke|Cái gương soi được cả người. Nhưng Hắc Tướng chỉ nhìn vào đúng cái nút đang cài. Ông không nhìn cái nút ở trên. Nó cài xong lâu rồi, nhìn làm gì.
 49|CK|cao|^Xe đỏ ăn Pháo!
 49|C|phan|Khẩu Pháo cuối cùng của Đen đi rồi. Chiếc áo bung một nút, kêu đánh tách. Cả phòng cưới nghe thấy.|vong=c6 cho=1.0
 50|CK|cao|^Mã đen nhảy vào giữa bàn, đòi Mã!

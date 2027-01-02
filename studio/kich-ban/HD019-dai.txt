@@ -97,6 +97,8 @@
 47|CK|cao|^Pháo đỏ mép quay lại vách cung.
 47|C|phan|Quay về chỗ cũ. Ra mép ngồi sáu hiệp, thấy không ai đi tìm, nó tự mò về lại gầm giường. Trẻ con mà.|vong=d9,e9 cho=1.0
 48|CK|ke|^Tốt đen mép phải lên.
+48|K|ke|Hắc Tướng rón rén kéo tấm màn. Sau màn có một đôi dép nhỏ.
+48|K|ke|Ông mừng quá, thò tay vào. Chỉ có đôi dép. Hai đứa trẻ đã đổi chỗ trốn từ bao giờ.
 49|CK|cao|^Xe đỏ đáy ăn Tượng!
 49|C|cao|Người anh cả vớ được con Tượng. Hai đứa em ngồi hai đầu, một đứa ở gầm giường, một đứa sau tủ. Cả ba anh em quây đủ trong một phòng.|vong=c10,d9,c7
 50|CK|ke|^Xe đen sang mời đổi.

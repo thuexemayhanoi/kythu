@@ -116,6 +116,7 @@
 53|C|phan|Hai con vịt giờ chung một lộ. Con anh ở hàng chín, con em ở hàng bảy. Con em ngẩng lên, thấy đuôi con anh phía trước, lạch bạch chạy theo.|vong=c7,c9 cho=1.0
 54|CK|ke|^Sĩ đen kia khép vào giữa.
 55|CK|ke|^Xe đỏ phải lùi về sân nhà.
+55|K|ke|Ngoài đường làng, người ta đi chợ về, thấy hai hàng dấu chân nhỏ xíu rẽ vào cổng nhà Hắc Tướng. Có người cười. Nhà mới sơn mà khách quý tới sớm thật.
 56|CK|ke|^Tốt đen lộ 7 qua sông.
 57|CK|ke|^Xe đỏ trái lên hai bước.
 57|C|phan|Cỗ Xe lên bờ sông nhà, chặn ngang đường mấy con Tốt đen. Nhà có vịt đi chơi xa thì cũng phải có người ở nhà trông rào.|vong=b5,g5 doa=b5-g5 cho=1.0

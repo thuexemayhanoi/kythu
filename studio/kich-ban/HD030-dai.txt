@@ -31,6 +31,7 @@
 13|C|phan|Con Mã ra rất nhanh. Từ Thiên Hồng là người thích đánh giáp lá cà. Ông không bày trận cho đẹp, ông bày cho gần.|vong=d5 cho=1.0
 14|CK|ke|^Sĩ đen khép cung.
 14|C|phan|Đen khép cung, đợi. Người ta xông tới thì mình cứ ngồi vững đã. Xích đu mới nhún, vội gì.|vong=e9 cho=1.0
+14|K|ke|Bọn trẻ trong làng bỏ dở trò chơi, kéo nhau ra gốc đa xem. Đứa nào cũng há miệng. Chưa bao giờ chúng thấy ai đu cao như hai ông này.
 15|CK|cao|^Xe đỏ phóng lên hàng Tốt Đen.|vong=c7
 15|C|phan|Hiệp tám, cỗ Xe đỏ đã vào đất người. Nó dòm ngang hàng Tốt, dòm luôn mấy quân chưa kịp đứng cho ngay ngắn.|vong=h7 cho=1.0
 16|CK|ke|^Xe đen phải ra, mời đổi.
@@ -101,6 +102,7 @@
 49|CK|ke|^Sĩ đỏ vào giữa đỡ.
 50|CK|ke|^Sĩ đen quay về giữa.
 50|C|phan|Con Sĩ về đỡ cho bạn nó ở đáy. Cỗ Xe đỏ dòm chỗ này thì nó về chỗ này. Dòm chỗ kia thì nó sang chỗ kia.|vong=e9,d10 cho=1.0
+50|K|ke|Sợi thừng bên trái kêu răng rắc. Cả hai ông cùng nghe. Cả hai cùng giả vờ như không nghe. Cành đa rung, lá rụng lả tả xuống vai áo.
 51|CK|ke|^Xe đỏ sang lộ 4, ngắm Pháo.
 51|C|phan|Cỗ Xe đỏ đổi bên. Lộ 6 không xong thì qua lộ 4. Đang kém quân mà vẫn là người đi hỏi, Từ Thiên Hồng chưa chịu thua đâu.|vong=f3,f9 doa=f3-f9 cho=1.0
 52|CK|ke|^Sĩ đen lại bước ra.

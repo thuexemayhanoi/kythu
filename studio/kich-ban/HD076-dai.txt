@@ -188,6 +188,7 @@
 125|C|phan|Khẩu Pháo ghim con Mã đen ở giữa. Con Mã bước đi thì phía sau nó là Sĩ, là Tướng. Cả nhà Đen nín thở.|vong=e4,e7,e9,e10 cho=1.0
 126|CK|ke|^Tướng đen bước sang trái.
 127|CK|ke|^Mã đỏ về giữa.
+127|K|ke|Anh lính thứ ba dừng lại bên bờ ruộng, buộc lại quai giày. Phía trước là cổng thành. Phía sau không còn ai. Anh đứng dậy, kéo nón xuống, rồi đi.
 128|CK|ke|^Pháo đen lại tiến.
 129|CK|cao|^Pháo đỏ sang lộ 6. Chiếu!
 130|CK|ke|^Tướng đen về giữa.

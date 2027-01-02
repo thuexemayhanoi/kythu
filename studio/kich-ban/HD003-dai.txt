@@ -24,6 +24,7 @@
 6|CK|ke|^Tốt đen lộ 7 lên.
 7|CK|ke|^Xe đỏ phải qua sông.
 7|C|phan|Cỗ Xe vào hàng Tốt Đen, chen cạnh con Mã phải. Một lối đánh lâu đời. Nó hỏi bên kia một câu ngay từ đầu, anh thích đỡ hay thích đánh.|vong=h7,g8 cho=1.0
+7|K|ke|Ngoài cửa rạp, người soát vé xé từng cái vé làm đôi. Trong này ghế đã kín. Ông bầu nhìn đồng hồ, gật đầu với người giữ dây rèm, nhưng chưa phất tay.
 8|CK|ke|^Mã đen trái ra.
 8|C|phan|Pháo giữa Xe qua sông, gặp Bình Phong Mã. Trận này hai bên đều thuộc lòng. Ba ván hòa rồi, chắc ai cũng giấu một trang chưa mở.|vong=e3,h7,c8,g8 cho=1.0
 9|CK|ke|^Tốt đỏ lộ 7 lên.
@@ -44,6 +45,7 @@
 17|C|phan|Trước lúc mở màn thì cài lại cái then sau sân khấu. Con Sĩ này ngồi vào giữa là ngồi tới hết buổi diễn.|vong=e2 cho=1.0
 18|CK|ke|^Xe đen góc trái chạy suốt sang, mời đổi.
 18|C|phan|Cỗ Xe đen từ góc trái chạy một mạch sang, đứng đối mặt cỗ Xe đỏ, mời đổi ngay. Nhà càng ít Xe thì con Mã trong sân Đỏ càng khó bị đuổi.|vong=f9,f7 cho=1.0
+18|K|ke|Ở hàng ghế sau có đứa nhỏ hỏi mẹ, bao giờ thì mở rèm. Mẹ nó đặt ngón tay lên môi. Sắp rồi, con cứ nhìn cho kỹ vào.
 19|CK|ke|^Xe đỏ né sang phải.
 19|C|phan|Không đổi lúc này. Trịnh Duy Đồng né sang, đợi người ta mời lần nữa, ở một chỗ mình thích hơn.|vong=h7 cho=1.0
 20|CK|ke|^Pháo đen phải vào giữa.
@@ -111,6 +113,7 @@
 43|C|cao|Lùi đúng một ô. Hay hơn ăn con Mã. Khẩu Pháo đứng lại ở hàng sông Đen, chừa ra trước mặt một khoảng trống.|vong=e6,e8,c7,e10
 43|C|cao|Khoảng trống ấy để cho con Mã nhà nhảy vào làm ngòi.|vong=e6,e8,c7,e10
 43|C|phan|Người đạo diễn giỏi biết chừa chỗ trống trên sân khấu. Diễn viên nào sắp ra, ra lúc nào, đứng đâu, đều đã tính. Người xem thì chỉ thấy một khoảng trống.|vong=e8 cho=1.0
+43|K|ke|Ông bầu lùi vào cánh gà một bước, tay đặt lên sợi dây. Ông không nhìn sân khấu. Ông nhìn hàng ghế đầu, đợi một người chớp mắt.
 44|CK|ke|^Pháo đen ăn Tốt mép.
 44|C|phan|Vương Thiên Nhất đi lấy thêm. Lúc này lấy gì cũng được, vì đỡ kiểu gì cũng thiếu. Ông chọn cách đem quân đi kiếm, đợi xem Đỏ có hụt câu nào không.|vong=a4 cho=1.0
 45|CK|ke|^Tốt giữa đỏ lên, che lưng Pháo.

@@ -54,6 +54,7 @@
 29|CK|cao|^Xe đỏ sườn lùi về, ăn lại Mã!
 30|CK|ke|^Xe đen hàng đáy sang mời đổi.
 30|C|phan|Cỗ Xe ra đứng sau lưng con Sĩ, nhìn thẳng xuống cỗ Xe đỏ. Ai cũng muốn bớt quân. Đỏ bớt để dễ tính. Đen bớt để dễ thở.|vong=d10,d5 doa=d10-d5 cho=1.0
+30|K|ke|Tàu qua một cái cầu. Gió đêm lạnh. Người lái tàu không tăng ga, không bóp còi, giữ tốc độ đều tăm tắp. Ông khách đếm nhịp bánh xe cho khỏi buồn ngủ.
 31|CK|cao|^Xe đỏ nhận lời, ăn Xe, chiếu!
 32|CK|ke|^Sĩ đen ăn lại Xe.
 32|C|phan|Lại là nước Sĩ ăn Xe ở đúng ô ấy. Bốn năm trước, nước này là nước sai làm hỏng cả ván của Đen. Còn hôm nay, nó lại hoàn toàn đúng.|vong=d10 cho=1.0
@@ -85,6 +86,7 @@
 47|CK|ke|^Mã đỏ nhảy về chỗ cũ.
 48|CK|ke|^Xe đen lại sang.
 48|C|phan|Đi rồi về, về rồi đi. Hai bên như đang chào nhau ở hai đầu sân ga. Nhưng trong từng cái chào ấy, người này đang đo sức người kia.|vong=g6,g3 cho=1.0
+48|K|ke|Ở toa bên, có người ngáy rồi. Ông khách đứng dậy, vươn vai, đi tới đi lui mấy bước. Ông ngồi xuống, lau kính, lại nhìn ra cửa sổ. Còn lâu mới tới.
 49|CK|ke|^Mã đỏ nhảy vào giữa.
 50|CK|ke|^Xe đen bám theo con Mã.
 51|CK|ke|^Xe đỏ lùi về giữ Mã.

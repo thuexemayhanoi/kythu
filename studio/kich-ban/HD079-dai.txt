@@ -94,6 +94,7 @@
 50|C|phan|Gọn bàn. Đỏ còn một Xe một Pháo. Đen còn một Xe một Mã, Tốt thì nhiều hơn một con. Trên lý thuyết thì còn dài. Trên mái thì thiếu một viên.|vong=c4,f6,f9,e4,g6 cho=1.0
 51|CK|ke|^Pháo đỏ rút về nhà.
 51|C|phan|Khẩu Pháo về nghỉ. Ở cờ tàn nó cần ba việc, có chỗ đứng yên, có đường bay thẳng, có người làm ngòi. Nó đang đi tìm cái thứ nhất.|vong=f3 cho=1.0
+51|K|ke|Hồng Soái ngồi trên nóc nhà nghỉ tay, gió mát rượi. Ông đếm mấy viên ngói vừa xếp. Dưới kia, khói bếp nhà Hắc Tướng bay lên, thơm mùi cá kho.
 52|CK|ke|^Tốt giữa đen qua sông.
 52|C|ke|Con Tượng đen đang đứng giữa đồng. Bạn cầm Đỏ. Bạn lên lấy viên ngói thứ hai bằng đường nào?|cho=2
 53|CK|cao|^Xe đỏ lên hai bước, nhìn ngang.|doa=c6-g6

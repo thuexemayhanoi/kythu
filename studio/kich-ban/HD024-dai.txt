@@ -72,6 +72,7 @@
 27|C|phan|Theo lý thì nên ăn, tuy ăn vào thì cỗ Xe đỏ quét ngang, lại đứng thẳng hàng với khẩu Pháo.|bien=27:c6c5,g5c5 vong=c5,c7,c8 cho=2
 28|CK|ke|^Tượng đen trái dạt ra mép.
 28|C|phan|Đen không ăn. Con Tượng nhảy ra mép, né cái đường ngắm của khẩu Pháo. Tránh được một mũi, thì con Tốt đỏ lại được đi tiếp.|vong=a8,c5 cho=1.0
+28|K|ke|Cả mâm cơm ngừng đũa nhìn Hắc Tướng. Có người bảo uống dấm đi. Có người bảo vỗ lưng đi. Ông xua tay, mặt đỏ gay, vẫn cố làm như không có chuyện gì.
 29|CK|cao|^Tốt đỏ ăn Tốt, qua sông.
 30|CK|ke|^Tượng đen mép nhảy xuống ăn Tốt.
 30|C|phan|Con Tượng về lại lộ 3, ngồi ngay dưới khẩu Pháo. Trên là Mã, dưới là Tượng, giữa là cái xương. Cổ họng giờ càng chật.|vong=c6,c7,c8 cho=1.0

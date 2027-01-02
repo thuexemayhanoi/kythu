@@ -51,6 +51,7 @@
 23|C|phan|Cỗ Xe lên hàng sông, chạy ngang được cả hai cánh. Chỗ đứng đẹp nhất bàn cờ cho một người coi nhà. Cứ đứng đó là yên.|vong=b5 cho=1.0
 24|CK|ke|^Xe đen chạy suốt sang phải.
 24|C|phan|Hai cỗ Xe chọn hai bên khác nhau. Xe đỏ ở bên trái. Xe đen sang bên phải, đúng cái bên nhà Đỏ mỏng người hơn. Nhớ giùm tôi chuyện này.|vong=b5,g9 cho=1.0
+24|K|ke|Nắng trưa đổ xuống sân. Hồng Soái dựng chổi vào tường, đứng nhìn con bướm một lúc. Cánh nó có hai cái đốm xanh. Ông nghĩ, nhìn một cái thôi, không đi xa.
 25|CK|cao|^Pháo đỏ bắn lên, ăn Tốt.
 25|C|phan|Khẩu Pháo ăn con Tốt lộ 3, ngồi trước mặt con Mã đen. Nó còn ngắm con Tượng phía sau. Trềnh A Sáng có lời đầu tiên.|vong=c7,c8,c10 doa=c7-c10 cho=1.0
 26|CK|ke|^Tượng đen nhảy ra mép.
@@ -91,6 +92,7 @@
 39|C|phan|Trềnh A Sáng thấy rồi. Ông kéo khẩu Pháo xuống hàng hai, che ngang cho cung. Mấy chục năm cầm quân, ông nghe được tiếng cổng kêu.|vong=c2,e2 cho=1.0
 40|CK|ke|^Pháo đen dịch sang, lộ mặt Xe.
 40|C|phan|Khẩu Pháo bước sang bên, cỗ Xe đen sau lưng nhìn thẳng mặt con Mã đỏ. Con Mã phải chạy. Ở nhà giờ có ai cản được ai đâu.|vong=h4,g7,g3 doa=g7-g3 cho=1.0
+40|K|ke|Cỏ cuối vườn cao tới đầu gối. Hồng Soái rẽ cỏ mà đi, mắt không rời cái chấm vàng. Ông không để ý là mình đã thôi nghe thấy tiếng trong nhà.
 41|CK|ke|^Mã đỏ phải chạy về góc.
 41|C|phan|Con Mã giữ cánh phải lại phải chạy về góc, đúng cái góc hồi hiệp sáu. Một cỗ Xe ở nhà thì nó đâu phải chạy.|vong=h1,b10 cho=1.0
 42|CK|cao|^Pháo đen giữa bắn xuống, ăn Tốt!
@@ -116,6 +118,7 @@
 51|C|phan|Trềnh A Sáng dòm con Tốt giữa của Đen, kiếm lại chút vốn. Người lì lợm là vậy, cháy nhà vẫn bình tĩnh tìm chìa khóa.|vong=b6,e6 doa=b6-e6 cho=1.0
 52|CK|cao|^Pháo đen kia cũng vào giữa.
 52|C|phan|Hai khẩu Pháo đen chồng nhau ngay trung lộ. Ông Tướng đỏ nhìn lên thấy hai cái nòng súng nối đuôi nhau. Con Tượng với con Sĩ giữa không dám nhúc nhích.|vong=e4,e5,e3,e2,e1 doa=e5-e1 cho=1.0
+52|K|ke|Ấm trà trong nhà đã vơi một nửa. Khách ngồi vắt chân, ngắm bộ bàn ghế, khen chủ nhà khéo chọn. Chủ nhà thì còn đang chạy ngoài vườn.
 53|CK|ke|^Mã đỏ mép nhảy vào.
 53|C|phan|Con Mã mép cũng bỏ chỗ chạy vào giữa. Quân Đỏ bây giờ quân nào cũng đang trên đường về. Không quân nào đã tới nơi.|vong=c2,b6 cho=1.0
 54|CK|ke|^Xe đen sang lộ 6.

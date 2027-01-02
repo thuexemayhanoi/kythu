@@ -58,6 +58,7 @@
 28|C|phan|Đen hơi chậm. Khẩu Pháo bên trái nên bay xuống bốn bước, vào sân Đỏ ngay. Hai khẩu Pháo cùng ở sân người ta thì chủ nhà ăn cơm không ngon.|bien=27:b8b4,a1b1,d6b6 vong=b8,b4,g4 cho=2
 29|CK|ke|^Xe đỏ góc trái ra lộ.
 29|C|phan|Cỗ Xe cuối cùng ra khỏi góc, nhìn thẳng khẩu Pháo đen bên trái. Từ giờ hai nhà không còn quân nào ngủ nữa.|vong=b1,b8 doa=b1-b8 cho=1.0
+29|K|ke|Hắc Tướng pha ấm trà, mời Hồng Soái sang hiên ngồi. Hai người nói chuyện mùa màng. Cái thang dựng ngay sau lưng, không ai ngoái lại nhìn nó lấy một lần.
 30|CK|ke|^Pháo đen trái lên hai bước.
 31|CK|ke|^Xe đỏ trái lên bờ sông nhà.
 31|C|phan|Cỗ Xe này từ giờ sẽ đứng ở hàng sông rất lâu. Nó không làm gì ồn ào. Nhưng về sau, cú kết liễu sẽ đi từ nó.|vong=b5,b6 cho=1.0

@@ -78,6 +78,7 @@
 33|C|phan|Ăn khẩu Pháo phải trước, thì Đen ăn lại, rồi khẩu Pháo trái ăn thêm khẩu nữa. Đổi một lấy hai. Ván cờ có khi xong ở đây.|bien=32:h5h8,c8h8,b8h8 vong=h8,c8,b8 cho=2
 33|C|phan|Nước chiếu luôn có tiếng. Tiếng ấy hay che mất tiếng của nước đúng.|vong=b10 cho=1.0
 34|CK|ke|^Xe đen lên ba bước, tránh.
+34|K|ke|Ở mé sân có bà cụ bán chuối ngồi dọn hàng. Bà nhìn hai ông tướng đi từng bước một như đi trên trứng. Bà cười, bóc thêm một trái nữa.
 35|CK|ke|^Pháo đỏ dạt vào tận góc.
 35|C|phan|Khẩu Pháo dạt ra để nhường đường cho cỗ Xe phía dưới. Nghĩ thì hay. Nhưng nó nằm ở góc rồi, muốn về nhà thì xa lắm.|vong=a10,b1 cho=1.0
 36|CK|cao|^Tướng đen bước sang trái.

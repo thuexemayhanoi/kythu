@@ -47,6 +47,7 @@
 19|C|phan|Hứa Ngân Xuyên không hoảng. Khẩu Pháo lùi xuống một bước, đứng dưới này nhìn lên suốt lộ 7. Có khách vào nhà thì mời ngồi, mà cửa sau vẫn gài.|vong=c2,d3 cho=1.0
 20|CK|ke|^Xe đen sang lộ 2.
 20|C|phan|Cỗ Xe lách sang, kề bên con Mã mép đỏ. Nó đang mở đường cho con Mã nhà từ bờ sông nhảy xuống.|vong=b3,a3,b6 cho=1.0
+20|K|ke|Ngoài sân nắng vàng. Mấy con chim sẻ sà xuống nhặt gạo rơi, rồi bỗng bay vụt lên cả đàn. Không ai trong bếp hỏi, chúng nó sợ cái gì vậy.
 21|CK|cao|^Mã đỏ phải nhảy lên.
 21|C|phan|Đây là con mèo. Bây giờ nó còn đang đi dạo giữa nhà. Lông mượt, chân êm. Không ai nghĩ nó sẽ đi về đâu.|vong=f5 cho=1.0
 22|CK|cao|^Mã đen nhảy xuống, ăn Tốt lộ 7.

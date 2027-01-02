@@ -53,6 +53,7 @@
 23|CK|ke|^Tốt đỏ lộ 3 bước lên chen vào giữa.
 24|CK|ke|^Tốt đen ăn Tốt.
 25|CK|ke|^Tượng đỏ nhảy ra ăn lại.
+25|K|ke|Người lái đò già kéo con đò của mình lên bờ, buộc vào gốc gạo hai vòng dây. Ông nhìn ra hồ. Hai người trẻ ngoài kia chưa ai chịu hạ buồm.
 26|CK|ke|^Xe đen lùi về bờ sông nhà.
 26|C|phan|Con Tượng đang đứng chơ vơ ở bờ sông. Xe lùi về nhưng mắt vẫn nhìn sang đó.|vong=h6,g5 cho=1.0
 27|CK|ke|^Tượng đỏ về chỗ cũ.

@@ -103,6 +103,7 @@
 68|CK|cao|^Pháo đen xuống tận góc, chiếu.
 68|C|phan|Khẩu Pháo đen tụt xuống tận góc nhà Đỏ chiếu một tiếng. Nghe to, nhưng cậu chỉ việc kéo con Tượng về là êm.|vong=a1,e1 doa=a1-e1 cho=1.0
 69|CK|ke|^Tượng đỏ lùi về đỡ.
+69|K|ke|Có người đi ngang đình, thấy một lớn một nhỏ ngồi nhìn nước nhỏ giọt, lắc đầu. Rảnh thật. Hồng Soái nghe thấy, chỉ cười, mắt không rời hòn đá.
 70|CK|ke|^Mã đen tránh xuống sâu.
 71|CK|ke|^Sĩ đỏ vào giữa.
 71|C|phan|Con Sĩ vào giữa, khép nhà lại. Con Mã với khẩu Pháo đen đang lảng vảng sát bên. Cậu không đuổi. Cậu đóng cửa trước.|vong=e2,b2,a1 cho=1.0
@@ -159,6 +160,7 @@
 112|C|phan|Lần này cũng là Đen đổi trước. Ông Tướng bước lên một tầng. Đứng cao thì nhìn được xa, mà gió cũng nhiều hơn.|vong=d9 cho=1.0
 113|CK|ke|^Tốt đỏ lộ 6 rẽ trái.
 114|CK|ke|^Mã đen nhảy lên giữa bàn.
+114|K|ke|Một con nhái nhảy lên hòn đá, ngồi đúng chỗ giọt nước rơi. Tách. Trúng đầu. Nó chớp mắt, nhảy đi. Giọt sau lại rơi đúng chỗ ấy, không lệch.
 115|CK|ke|^Tốt đỏ lộ 7 tiến lên.
 115|C|phan|Con Tốt đỏ đi vòng một quãng, đứng cạnh con Mã của mình. Con Mã đứng đó từ hiệp bốn mươi ba, kiên nhẫn đợi con Tốt tới.|vong=c7,b7 cho=1.0
 116|CK|ke|^Sĩ đen giữa nhảy ra.

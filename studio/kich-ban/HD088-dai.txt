@@ -70,6 +70,7 @@
 32|CK|ke|^Tốt đen lộ 7 lên.
 33|CK|cao|^Mã đỏ nhảy vào sát cung, hai việc một lúc!
 33|C|phan|Mũi thứ ba. Con Mã nhìn lên con Sĩ giữa, nhìn xuống khẩu Pháo đen ở bờ sông. Quân chạy chậm nhất bàn, mà cùng lúc gõ được hai cánh cửa.|vong=f7,e9,g5 cho=1.0
+33|K|ke|Nắng xiên qua ngõ. Hồng Soái đan được một đoạn bằng gang tay. Có người đi chợ về hỏi đan gì đấy. Ông bảo, đan chơi thôi, chưa biết thành cái gì.
 34|CK|ke|^Pháo đen trái lùi xuống hàng hai, lo cho nhà.
 34|C|phan|Nhà có khách thì gọi người lớn về. Khẩu Pháo đen trái đứng cùng hàng với con Sĩ.|vong=b9,e9,d10 cho=1.0
 34|C|phan|Còn một chỗ hở nho nhỏ, mà tới giờ vẫn chưa ai che. Ông Tướng vẫn ngồi lệch.|vong=b9,e9,d10 cho=1.0

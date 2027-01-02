@@ -33,6 +33,7 @@
 13|C|phan|Cỗ Xe phải lên sông. Chỗ này nó nhìn ngang được cả hai cánh. Triệu Quốc Vinh ra quân kiểu thầy giáo, bước nào cũng có trong sách.|vong=h5 cho=1.0
 14|CK|ke|^Pháo đen phải dạt mép, mời đổi Xe.
 14|C|phan|Khẩu Pháo tránh, hai cỗ Xe đụng mặt. Đổi thì ván cờ nhẹ đi. Triệu Quốc Vinh không đổi. Ông muốn giữ cho thân tre còn nặng.|vong=h10,h5 doa=h10-h5 cho=1.0
+14|K|ke|Dưới rạch, nước đục chảy xiết, cuốn theo mấy cái lá dừa. Một ông câu cá ngồi trên bờ ngước lên nhìn hai người trên cầu, rồi kéo cần câu lên cho chắc.
 15|CK|ke|^Xe đỏ né sang lộ 4.
 16|CK|ke|^Xe đen phải nhích lên.
 16|C|phan|Nhích lên có một bước, trông như đi cho có. Mà hàng thứ hai từ đáy lên của nhà Đen đang trống trơn. Nước sau bạn sẽ thấy nó chạy.|vong=h9 doa=h9-b9 cho=1.0

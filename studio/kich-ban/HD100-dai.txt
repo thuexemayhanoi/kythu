@@ -29,6 +29,7 @@
 11|CK|ke|^Xe đỏ góc trái nhích lên.
 12|CK|ke|^Sĩ đen khép cung.
 12|C|phan|Tượng rồi Sĩ, Trình Vũ Đông dựng nhà cho kín trước khi ra ngoài. Nhà kín thì đi chơi khuya cũng yên tâm.|vong=e9,e8 cho=1.0
+12|K|ke|Hàng xóm đi ngang, thấy quả pháo, hỏi ai để đây. Hồng Soái bảo, của người ta biếu. Không dùng được nhưng nhìn cũng vui mắt. Cứ để đó, có sao đâu.
 13|CK|ke|^Xe đỏ trái sang lộ 7.
 13|C|phan|Cỗ Xe đứng dưới con Tốt lộ 7, sắp đẩy con Tốt ấy lên. Cánh trái của Đỏ dồn sức vào một lộ. Con Tốt này, xin bạn nhớ mặt từ bây giờ.|vong=c2,c4 cho=1.0
 14|CK|ke|^Mã đen trái nhảy ra bờ sông.

@@ -32,6 +32,7 @@
 13|C|phan|Thấy Pháo đen vào giữa, Vương Thiên Nhất khép cung trước. Lát nữa con Sĩ này còn có việc lớn hơn là ngồi canh.|vong=e2 cho=1.0
 14|CK|cao|^Xe đen lao thẳng xuống sân Đỏ.
 14|C|phan|Cỗ Xe đen xuống tận hàng hai. Con Mã đỏ bên phải chưa ra, bị nó đứng chắn ngay trên đầu. Trịnh Duy Đồng cầm Đen mà đánh phủ đầu.|vong=h2,h1 cho=1.0
+14|K|ke|Bên thành giếng có cái ròng rọc cũ. Hồng Soái nhỏ vào đó một giọt dầu, quay thử. Nó chạy êm ru. Hắc Tướng nhìn, hỏi, lâu nay có ai múc không.
 15|CK|cao|^Pháo đỏ lộ 3 ăn Tốt!
 15|C|phan|Khẩu Pháo ăn con Tốt, ngồi luôn trước mặt con Mã đen. Nó đòi đi tiếp. Con Mã phải nhích, nhích vào trong hay ra ngoài đây?|vong=g6,g8,f6,h6 cho=1.0
 16|CK|ke|^Mã đen phải nhảy ra ngoài.
@@ -76,6 +77,7 @@
 36|CK|ke|^Xe đen dưới lên, dòm Pháo.
 37|CK|ke|^Xe đỏ dịch ra mép, dòm Mã.
 37|C|phan|Cỗ Xe đỏ quay ra hỏi con Mã vừa ăn Tốt. Ăn thì phải trả tiền. Con Mã nhảy sâu thêm, càng lúc càng xa nhà.|vong=i1,i4,h2 doa=i1-i4 cho=1.0
+37|K|ke|Hắc Tướng nghiêng người thêm một chút để nhìn cho rõ. Nước dưới đáy lấp lánh. Hồng Soái nhắc, coi chừng trơn. Ông nhắc thật lòng, mà người khát thì không nghe.
 38|CK|ke|^Mã đen mép nhảy xuống.
 39|CK|cao|^Mã đỏ phải nhảy lên, đòi Xe.
 39|C|phan|Khẩu Pháo đỏ đang bị cỗ Xe đen dòm. Vương Thiên Nhất không đỡ. Ông cho con Mã nhảy lên đòi cỗ Xe còn lại. Anh đòi tôi, tôi đòi anh.|vong=g7,h7,f5,h4 cho=1.0
@@ -103,6 +105,8 @@
 50|CK|ke|^Xe đen đi theo.
 51|CK|ke|^Pháo đỏ quay về mép.
 52|CK|ke|^Sĩ đen trên lùi về giữa.
+52|K|ke|Gió thổi mấy chiếc lá khô rơi xuống giếng. Lá xoay tròn, rơi mãi, rồi nằm yên trên mặt nước.
+52|K|ke|Cái gì đã rơi xuống đó thì chỉ nổi chứ không đi đâu được.
 53|CK|cao|^Mã đỏ bên phải nhảy vào, dòm Mã.
 53|C|phan|Con Mã thứ hai nhập bọn. Hai con Mã đỏ đứng sát nhau, cùng nhìn con Mã đen ngồi nhà. Chỗ ấy từ đầu ván chưa ai dọn.|vong=d6,c7,c8 cho=1.0
 54|CK|ke|^Xe đen lùi xuống, dòm Pháo.

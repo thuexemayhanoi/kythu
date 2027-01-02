@@ -149,6 +149,7 @@
 78|CK|ke|^Tốt giữa đen bước qua sông.
 79|CK|ke|^Sĩ đỏ góc lên giữa.
 80|CK|ke|^Tượng đen giữa lùi về đáy.
+80|K|ke|Ngoài phố đã tắt đèn. Chỉ còn một căn nhà sáng, và tiếng gõ cửa. Cộc, cộc. Người đi đòi nợ không to tiếng. Ông chỉ không chịu đi về.
 81|CK|ke|^Xe đỏ lên một chút.
 81|C|phan|Xe đi lên rồi sẽ đi xuống. Khi không còn việc gì có ích để làm, người ta đi cho hết lượt.|vong=a6 cho=1.0
 82|CK|ke|^Tượng đen kia lên thay.

@@ -127,6 +127,7 @@
 87|CK|ke|^Tốt đỏ kia sang đứng cạnh bạn.
 87|C|phan|Hai con Tốt vai kề vai ở hàng Tốt Đen. Con thứ ba đứng dưới, giữ sông. Mọi thứ đi đúng nhịp. Tới đây, Đỏ hơn rõ lắm.|vong=b7,c7,c5 cho=1.0
 88|CK|ke|^Tượng đen nhảy vào trung cung.
+88|K|ke|Tro trong lò trắng mịn như bột. Hồng Soái không động vào. Ông chỉ ngồi nghe. Ai quen giữ lửa thì nghe được tiếng than thở, dưới lớp tro, rất khẽ.
 89|CK|ke|^Mã đỏ lùi về sân nhà, tìm lối khác.
 90|CK|ke|^Tướng đen bước sang phải.
 91|CK|ke|^Mã đỏ nhảy vào trung lộ.
@@ -162,6 +163,7 @@
 114|CK|ke|^Tượng đen giữa lùi về.
 115|CK|ke|^Tốt đỏ tiến lên.
 116|CK|ke|^Tượng đen nhảy ra mép.
+116|K|ke|Hắc Tướng rút thêm cái then cửa. Gió thổi qua khe, rít lên như huýt sáo. Hồng Soái kéo vạt áo che miệng lò, lưng ông lạnh cóng mà ông không nói gì.
 117|CK|ke|^Tốt đỏ rẽ trái, đòi Tượng.
 118|CK|ke|^Tốt đen sang, đòi Tốt.
 119|CK|cao|^Tốt đỏ ăn Tượng!
