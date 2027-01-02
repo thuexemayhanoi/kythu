@@ -1,0 +1,191 @@
+# nguồn: trang xem lại ván đấu của GameVH (gamevh.me, mã ván 3485164297), một nguồn. Giải Cờ Úp Mừng Xuân Ất Tỵ 2025, Lượt 10 ván 1, 21/02/2025. Tên là tên tài khoản. Phân tích: jqe, chỉ thấy bàn công khai.
+@tieu_de: Đàn Kiến Qua Sông
+@bia: ĐÀN KIẾN | QUA SÔNG
+@bia_luot: 51
+@bia_phu: -
+@seo_tieu_de: Hai con Tốt bắt sáu quân: cờ úp Nghia Phan – BQT. Tàn Cục Diệu Thủ | Cờ úp
+@tu_khoa: cờ úp hay
+@mot_nguon: 1
+0|K|ke|Con kiến bé bằng hạt vừng. Nó đi từng bước, tha từng miếng. Người ta ngồi trong nhà chẳng để ý. Mãi tới lúc thò tay vào hũ, mới hay hũ rỗng.|cho=1
+0|C|phan|Giải Cờ Úp Mừng Xuân Ất Tỵ 2025, lượt mười, ván thứ nhất. Cầm Đỏ đi trước là tài khoản Nghia Phan. Cầm Đen là BQT. Tàn Cục Diệu Thủ.|cho=1
+0|C|phan|Tám mươi chín nước mà chưa tới bảy phút, hai bên đi rất nhanh. Nước đi chép ở trang xem lại của giải, một nguồn.|cho=1
+0|C|phan|Quân úp đi bước đầu theo ghế nó ngồi, xong mới lật. Con Tốt thì vẫn là con Tốt. Mỗi nước một bước, qua sông mới được đi ngang.|cho=1
+0|C|phan|Ván này hãy nhìn hai con Tốt đỏ. Một con ở giữa, một con ở bên phải.|cho=1.3
+0|K|ke|Nhà Hồng Soái hôm nay mở ổ kiến. Hắc Tướng ở bên kia sông, hũ gạo đậy nắp cẩn thận, hai người khỏe canh hai bên.
+1|CK|ke|^Đỏ mở nắp lộ 7, ra Tốt.
+1|C|phan|Con thứ nhất chui ra khỏi ổ. Nó đứng ở bờ sông, không đi đâu cả.|vong=c4 cho=1
+2|CK|ke|^Đen mở nắp bìa trái, ra Tốt.
+2|C|phan|Bên kia cũng một con. Ổ nào thì cũng có con đi trước thăm đường.|vong=a5 cho=1
+3|CK|ke|^Đỏ mở nắp bìa phải, lại ra Tốt.
+3|K|ke|Trời oi. Người già bảo, kiến bò ra nhiều thế này là sắp có chuyện.
+4|CK|ke|^Đen mở nắp lộ 7, cũng ra Tốt.
+4|C|phan|Bốn nước, bốn con lính. Hai nhà cùng mở ổ kiến một lúc.|vong=c4,i4,a5,g5 cho=1
+5|CK|ke|^Đỏ mở nắp giữa, vẫn ra Tốt.
+5|C|cao|Con này đây. Con kiến giữa. Nhớ mặt nó. Nó sẽ ăn bốn miếng.|vong=e4 cho=1.5
+6|CK|ke|^Đen mở nắp Mã phải, lại Tốt.
+6|C|phan|Sáu nước, sáu con lính. Người xem chắc tưởng hôm nay có ai xếp bài.|vong=g7,g5,a5 cho=1.3
+7|CK|ke|^Đỏ mở nắp Mã trái, ra Sĩ.
+7|C|phan|Ông Sĩ ra ngồi trông nhà. Ông chẳng bao giờ đếm xem kiến đi mấy con.|vong=c2 cho=1
+8|CK|cao|^Đen mở nắp Sĩ trái vào cung... Xe!
+8|C|phan|Sáu cửa một cửa. Người khỏe thứ nhất của Hắc Tướng. Đứng ngay trước cửa nhà.|vong=e8,e9 cho=1.3
+9|CK|cao|^Đỏ mở nắp Mã phải... Pháo, ngắm luôn con Tốt bên kia!
+9|C|phan|Khẩu Pháo ngồi bên phải, mượn cái nắp nhà mà nhìn sang sông.|vong=g2,g3,g5 doa=g2-g5 cho=1
+10|CK|ke|^Xe đen dạt sang bên.
+10|C|phan|Nhường cửa giữa cho chủ dễ thở. Cỗ Xe này đi đâu cũng có người dõi theo.|vong=d8 cho=1
+11|CK|cao|^Đỏ mở nắp Sĩ trái ra trước mặt Hồng Soái... cũng Xe!
+11|C|phan|Năm cửa một cửa. Hai nhà cân nhau. Một Xe đổi bằng một Xe, rồi ai cũng chỉ nhìn Xe.|vong=e1,d8 cho=1.3
+12|CK|ke|^Tốt đen sau nhích lên đỡ con trước.
+12|C|phan|Hai con lính đen đứng sát nhau trên một lộ. Con sau đỡ con trước.|vong=g6,g5 cho=1
+13|CK|ke|^Nắp Pháo phải của Đỏ sang sông, ra Tốt.
+13|C|cao|Con kiến thứ hai. Nó rơi xuống giữa hai cái nắp đen, cạnh một con lính đen. Chỗ này nhiều thứ để tha.|vong=h6,g6,i6,h7 cho=1.5
+13|C|ke|Bạn cầm Đen. Một con lính lẻ sang đứng cạnh nhà. Bạn bỏ một nước để đuổi nó, hay kệ?|vong=h6,g6,i6 cho=3
+14|CK|cao|^Nắp Pháo phải của Đen né sang... ra đúng Pháo!
+14|C|phan|Nó né, chứ không đuổi. Con lính đỏ kia được ở lại. Từ lúc này nó là hàng xóm.|vong=f7,h6 cho=1.3
+15|CK|ke|^Pháo đỏ vào trung lộ.
+15|C|phan|Trước nòng là con kiến giữa, rồi cái nắp giữa của Đen. Người lớn đứng sau, trẻ con đi trước.|vong=e2,e4,e6 doa=e2-e6 cho=1.3
+15|C|ke|Bạn cầm Đen. Khẩu Pháo vào giữa rồi. Cửa nhà bạn có một cỗ Xe bên trái. Còn bên phải, bạn gọi ai?|vong=e2,d8,f9 cho=3
+16|CK|cao|^Đen mở nắp Sĩ phải vào cung... cỗ Xe thứ hai!
+16|C|cao|Mười cửa một cửa. Hai cỗ Xe đen đứng hai bên trước cửa. Hũ gạo này canh kỹ lắm.|vong=d8,e8 cho=1.5
+17|CK|ke|^Con kiến giữa qua sông.|vong=e5
+17|C|phan|Trước mặt nó là cái nắp giữa. Sau lưng nó là khẩu Pháo. Nó cứ đi.|vong=e5,e6,e2 cho=1
+18|CK|ke|^Hắc Tướng bước sang lộ 4.
+18|C|phan|Ông tránh khẩu Pháo trước. Nhà có hai cỗ Xe đứng cửa, mà chủ nhà vẫn phải đổi chỗ ngồi.|vong=d9,d8,e8 cho=1
+19|CK|cao|^Pháo đỏ đuổi theo, chiếu!
+19|C|phan|Mượn đầu cỗ Xe đen mà chiếu. Người canh cửa to quá cũng có cái dở.|vong=d2,d8,d9 doa=d2-d9 cho=1.3
+20|CK|ke|^Hắc Tướng lại về giữa.
+20|C|phan|Đi một vòng rồi về chỗ cũ. Hai nước của Hắc Tướng, con kiến được thêm một nước rảnh.|vong=e9,e5 cho=1.3
+21|CK|cao|^Con kiến giữa tha cái nắp đầu tiên!|ten=Miếng_Thứ_Nhất
+21|C|phan|Con Tốt ngồi vào hàng lính của Đen, ngay dưới chân cỗ Xe. Nó vừa ăn, vừa đứng giữa đường của người khỏe nhất.|vong=e6,e8 cho=1.3
+21|C|ke|Bạn cầm Đen. Cỗ Xe nhà bạn bắt được nó không? Nhìn sau lưng nó đi.|vong=e6,e8,e1 doa=e1-e6 cho=1.3
+21|C|phan|Bắt thì cỗ Xe đỏ ở sân nhà nhìn suốt lên. Một Xe đổi một Tốt. Người khỏe đành đứng nhìn con kiến.|vong=e8,e6,e1 cho=1.5
+22|CK|ke|^Xe đen kia xuống sông.
+22|C|phan|Cỗ bên trái ra sông. Từ đó nó dễ quay lại hỏi con kiến từ phía dưới.|vong=d5,e6 cho=1
+23|CK|ke|^Xe đỏ dạt sang, hỏi khẩu Pháo đen.
+23|C|phan|Cỗ Xe đỏ bỏ con kiến lại một nhịp. Nó hỏi Pháo đen trước.|vong=f1,f7 doa=f1-f7 cho=1
+23|C|ke|Bạn cầm Đen. Cỗ đỡ con kiến vừa đi. Bây giờ bắt nó có mất gì không?|vong=e6,e8,f1 cho=1.5
+24|CK|ke|^Đen mở nắp Mã trái ra đỡ, ra Tốt.
+24|C|phan|Con lính thứ tư của Đen. Nó đứng chen giữa hai cái nắp, sau này mới biết là đứng chờ ai.|vong=c7 cho=1.3
+24|C|phan|Một nhịp ấy không ai dùng. Lúc người ta nhận ra thì cửa lại đóng.|vong=e6,e8 cho=1.5
+25|CK|ke|^Pháo đỏ về lại trung lộ, đỡ cho con kiến.
+26|CK|ke|^Xe đen ngoài sông chạy vào trước mặt nó.
+26|C|phan|Giờ hai cỗ Xe kẹp một con Tốt. Một cỗ trên đầu, một cỗ dưới chân. Vì một con kiến.|vong=e5,e6,e8 cho=1.5
+27|CK|ke|^Đỏ mở nắp Sĩ phải ra che, ra đúng Sĩ.
+27|C|phan|Ông Sĩ đứng trước mặt chủ. Nhà Đỏ giữa là Pháo, sau là Sĩ. Kín cửa rồi thì cho kiến đi tiếp.|vong=e1,e2 cho=1
+28|CK|ke|^Xe đen sau dạt sang bên.
+28|C|phan|Trên đầu con kiến giờ trống. Nó vẫn đứng yên. Người khỏe dưới chân nó cũng đứng yên.|vong=e6,e5,d8 cho=1
+29|CK|cao|^Con kiến thứ hai bắt con Tốt đen bên cạnh!
+29|C|phan|Nó đứng đợi mười sáu nước mới tha miếng đầu. Kiến thì không vội.|vong=g6 cho=1.3
+30|CK|ke|^Xe đen xuống, hỏi con Tốt bên sông của Đỏ.
+30|C|phan|Nó tìm con lính đầu tiên của ván, con đứng bờ sông không đi đâu.|vong=d4,c4 cho=1
+31|CK|ke|^Xe đỏ lên đối mặt Xe đen.
+31|C|phan|Hai cỗ Xe đối mặt trên bờ sông. Cả rạp nhìn vào đó. Không ai nhìn hai con kiến.|vong=f5,e5 cho=1.3
+32|CK|ke|^Xe đen kia lui lên đỡ.
+32|C|phan|Hai cỗ đen đứng kề vai nhau. Một hàng ngang hai người khỏe, mà chưa làm được gì cho hũ gạo.|vong=d5,e5 cho=1
+33|CK|ke|^Xe đỏ lui.
+33|C|phan|Lui để giữ cửa. Ở đó nó còn nhìn được lên tới tận đáy nhà Đen.|vong=f3,f9 doa=f3-f9 cho=1.3
+34|CK|ke|^Hắc Tướng lại sang lộ 4 lần nữa.
+35|CK|ke|^Sĩ đỏ bước ra giữa.
+35|C|phan|Ông ra đứng cạnh cỗ Xe nhà. Từ đây ông nhìn được hai ô bên sông.|vong=d3,f3 cho=1
+35|K|ke|Trong bếp, Hắc Tướng nghe tiếng sột soạt. Ông gõ vào hũ một cái. Im. Ông lại đi ra cửa.
+36|CK|ke|^Xe đen chạy sang cánh trái, hỏi cái nắp ghế Pháo.
+36|C|ke|Bạn cầm Đỏ. Cỗ Xe đen đứng trên đầu cái nắp của bạn. Nhìn qua đầu nó xem bên kia có ai?|vong=b5,b2,b7 doa=b2-b7 cho=1.3
+37|CK|cao|^Nắp Pháo trái của Đỏ nhảy qua Xe, chém cái nắp bên kia, ra Tượng, chiếu luôn!
+37|C|phan|Con voi vừa mở mắt đã nhìn chéo vào Hắc Tướng. Ba việc trong một nước.|vong=b7,d9 doa=b7-d9 cho=1.3
+38|CK|cao|^Pháo đen quét ngang, bắt con voi!
+38|C|phan|Khẩu Pháo đen mượn con lính nhà mà bắn. Đổi một cái nắp lấy một con voi.|vong=b7,c7 cho=1
+39|CK|cao|^Xe đỏ lên tận đáy, chiếu!
+39|C|phan|Cỗ Xe chạy sáu ô, lên đứng giữa hai cái nắp. Hắc Tướng ở ngay cuối hàng.|vong=f9,d9 doa=f9-d9 cho=1
+40|CK|ke|^Hắc Tướng bước lên.
+40|C|ke|Bạn cầm Đỏ. Hắc Tướng vừa lên trên lộ 4. Con kiến giữa bước sang ngang một bước là tới lộ ấy. Để làm gì?|vong=d8,e6,d6 cho=3
+41|CK|ke|^Con kiến giữa bước ngang, hỏi cái nắp bên cạnh.|vong=d6,c6
+41|C|phan|Người lớn đánh nhau ầm ầm phía trên. Nó đi sang ngang một bước.|vong=d6 cho=1.3
+42|CK|ke|^Xe đen xuống sân Đỏ, ngắm ông Sĩ.|vong=d3
+43|CK|ke|^Pháo đỏ sang lộ 4, đứng sau ông Sĩ.
+43|C|phan|Ba người một lộ. Pháo nhà, Sĩ nhà, con kiến. Trên cùng là Hắc Tướng.|vong=d2,d3,d6,d8 doa=d2-d8 cho=1.5
+44|CK|cao|^Xe đen bắt ông Sĩ!
+44|C|ke|Bạn cầm Đỏ. Xe đen vừa ăn ông Sĩ, đứng trước họng Pháo nhà bạn. Con kiến đang đứng trên lộ ấy. Bạn cho ai đi?|vong=d3,d2,d6 cho=1.3
+45|CK|cao|^Con kiến giữa tha cái nắp thứ hai, mở nòng Pháo nhà, chiếu!|ten=Miếng_Thứ_Hai cho=1.3
+45|C|cao|Nó bước khỏi lộ 4 là khẩu Pháo nhìn qua lưng cỗ Xe đen, tới tận Hắc Tướng. Con kiến tha được một miếng, lại mở cửa cho người lớn.|vong=c6,d2,d3,d8 doa=d2-d8 cho=1.5
+46|CK|ke|^Hắc Tướng né vào giữa.
+46|C|phan|Ông chạy về chỗ trống. Con kiến thì đang đứng ngay cạnh con lính đen đầu tiên nó gặp.|vong=e8,c6,c7 cho=1
+47|CK|cao|^Con kiến giữa bắt con Tốt trước mặt!|ten=Miếng_Thứ_Ba
+47|C|phan|Miếng thứ ba. Con lính đen đứng chờ ở đây từ nước hai mươi tư, hóa ra là chờ nó. Giờ nó đứng sát khẩu Pháo đen.|vong=c7,b7 cho=1.5
+48|CK|cao|^Xe đen bắt khẩu Pháo đỏ!
+49|CK|ke|^Đỏ mở nắp Tượng trái ra giữa, ra Tốt.
+49|C|phan|Con lính thứ năm của Đỏ. Ổ kiến này đủ cả đàn rồi.|vong=e2 cho=1.3
+50|CK|ke|^Xe đen né ông Sĩ.|vong=e1
+50|C|ke|Bạn cầm Đỏ. Xe đen ở vườn bạn, nhìn cái nắp lộ 3. Con kiến của bạn đang đứng cạnh khẩu Pháo đen. Bạn đỡ, hay tha tiếp?|vong=d3,g3,c7,b7 cho=3
+51|CK|cao|^Con kiến giữa bắt luôn khẩu Pháo!|ten=Miếng_Thứ_Tư cho=1.5
+51|C|cao|Miếng thứ tư. Hai cái nắp, một con lính, một khẩu Pháo. Một con Tốt đi bảy nước.|vong=b7 cho=1.5
+52|CK|cao|^Xe đen quay về bắt nó!
+52|C|phan|Cuối cùng cũng phải dùng tới cỗ Xe mới bắt được con kiến. Nhưng hũ thì đã vơi bốn phần.|vong=b7 cho=1.5
+52|K|ke|Hắc Tướng mở nắp hũ, nhìn vào, ngẩn ra. Ông nhớ là hôm qua còn đầy. Ông quên mất là vẫn còn một con nữa.
+53|CK|ke|^Sĩ đỏ bước ra.
+53|C|phan|Ông thôi giữ cửa giữa, sang đứng bên phải. Nhà Đỏ giờ người ít, mà ai cũng có chỗ.|vong=f2 cho=1
+54|CK|ke|^Xe đen về sông.
+55|CK|ke|^Con kiến thứ hai bước lên.
+55|C|phan|Nó ngồi yên hai mươi sáu nước, từ lúc tha được miếng đầu. Giờ tới phiên nó.|vong=g7 cho=1.5
+56|CK|ke|^Đen mở nắp Tượng phải vào giữa, ra đúng Tượng.
+56|C|phan|Cái nắp ở đáy đi rồi, cỗ Xe đỏ trên đó trơ ra trước cái nắp góc.|vong=f9,i9,e7 cho=1
+57|CK|ke|^Xe đỏ lui về sông nhà.
+57|C|phan|Nó đứng hàng sông, cùng hàng với hai con lính nhà ở hai đầu.|vong=f4,c4,i4 doa=c4-i4 cho=1
+58|CK|ke|^Xe đen cũng lui về sông.
+59|CK|ke|^Sĩ đỏ lên giữa.
+59|C|phan|Ông lại về. Cứ mỗi lần ông đi là một lần cỗ Xe đen hụt một món.|vong=e3 cho=1
+60|CK|ke|^Xe đen đối mặt Xe đỏ.
+61|CK|ke|^Xe đỏ dạt ngang, lại đối mặt cỗ kia.
+61|C|ke|Bạn cầm Đen. Hai cỗ Xe của bạn, một cỗ Xe của người ta. Đổi được thì đổi. Nhưng trên kia còn ai nữa?|vong=f5,b5,d4,g7 cho=3
+62|CK|ke|^Xe đen kia chạy về đỡ nhau.
+63|CK|ke|^Xe đỏ lui xuống, núp sau ông Sĩ.
+63|C|phan|Ba cỗ Xe của hai nhà đi vòng quanh nhau. Không ai để ý con Tốt ở trên kia.|vong=d2,d5,f5,g7 cho=1.3
+64|CK|cao|^Xe đen đổi Xe!
+65|CK|cao|^Ông Sĩ đỏ bắt lại!
+65|C|phan|Một cỗ đổi một cỗ. Đen còn một. Đỏ trên mặt không còn cỗ nào.|vong=d2,f5 cho=1.3
+66|CK|ke|^Xe đen xuống, ngắm cái nắp.
+66|C|phan|Lần này nó nhìn cái nắp lộ 3. Đồ người lớn thì người lớn đi lấy.|vong=f3,g3 doa=f3-g3 cho=1
+67|CK|ke|^Đỏ mở nắp Tượng phải ra bìa, ra Tượng.
+67|C|phan|Con voi ngồi ra bìa. Cái nắp góc bên cạnh vừa có lối đi ngang.|vong=i2,i0,f0 cho=1.3
+68|CK|cao|^Xe đen bắt cái nắp!
+69|CK|cao|^Nắp góc phải của Đỏ chạy vào... cỗ Xe thứ hai!|ten=Người_Ra_Đúng_Giờ
+69|C|phan|Bốn cửa một cửa. Vừa hết Xe thì có Xe. Đường lên phía trước trống suốt.|vong=f0,f9 doa=f0-f9 cho=1.5
+70|CK|ke|^Xe đen né, hỏi ông Sĩ.
+71|CK|ke|^Sĩ đỏ lên.
+71|C|phan|Ông lên đứng giữa sân. Sau ván này ông đi tất cả năm bước, bước nào cũng chéo, bước nào cũng đúng lúc.|vong=e3 cho=1
+72|CK|ke|^Đen mở nắp Tượng trái ra bìa, ra Tốt.
+72|C|phan|Đen gọi thêm người. Người ra là lính, mà lính nhà Đen thì chưa con nào qua sông.|vong=a7 cho=1.3
+73|CK|ke|^Xe đỏ sang sông, đứng cạnh con kiến.|vong=g7
+74|CK|ke|^Xe đen về sông giữ nhà.
+74|C|phan|Cỗ Xe duy nhất của Đen phải về. Nó vừa canh Hắc Tướng, vừa canh hũ.|vong=d5,e8 cho=1
+75|CK|ke|^Con kiến thứ hai bước ngang, hỏi con voi.
+75|C|phan|Con Tốt đứng ngay mép cung. Bên cạnh nó là con voi, trên đầu con voi là Hắc Tướng.|vong=f7,e7,e8 cho=1.3
+76|CK|ke|^Đen mở nắp góc trái vào cạnh Tướng, ra Mã.
+76|C|phan|Con ngựa đầu tiên của Đen, ở nước bảy mươi sáu. Ra chỉ kịp đứng cạnh chủ.|vong=d9,e8 cho=1
+77|CK|ke|^Xe đỏ dạt sang bên.
+78|CK|ke|^Mã đen ra đỡ voi.
+79|CK|cao|^Xe đỏ lên chiếu ngang!
+79|C|phan|Chiếu từ bên phải. Hắc Tướng đứng cùng hàng với nó, giữa hàng không có ai.|vong=h8,e8 doa=h8-e8 cho=1
+80|CK|ke|^Hắc Tướng lùi về đáy.
+81|CK|cao|^Con kiến thứ hai tha con voi!|ten=Miếng_Cuối_Cùng
+81|C|cao|Miếng thứ hai của nó. Hai con Tốt, sáu miếng. Cả ván Đỏ bắt tám quân, thì kiến tha sáu.|vong=e7 cho=1.5
+81|C|ke|Bạn cầm Đen. Con kiến đứng ngay giữa cửa. Xe bạn ở gần. Lần này thì bắt được chứ?|vong=e7,d5 cho=3
+82|CK|ke|^Xe đen chạy vào giữa bắt nó.
+83|CK|ke|^Nó bước sang ngang, hỏi con Mã.|vong=d7,c7
+83|C|phan|Cỗ Xe vừa tới thì con kiến vừa đi. Lại còn hỏi lại người khác.|vong=d7,c7,e5 cho=1
+84|CK|ke|^Mã đen nhảy ra, hỏi ông Sĩ.|vong=e3
+85|CK|ke|^Xe đỏ sang lộ 7.
+85|C|phan|Từ đây cỗ Xe chỉ cần lên một ô là chạm đáy. Nhưng chưa có ai chặn đường lui của Hắc Tướng.|vong=c8,c9,e9,d7 cho=1.3
+85|K|ke|Hắc Tướng nghe tiếng chân bé xíu ngay dưới gầm giường. Ông cầm đèn soi. Ánh đèn run run.
+86|CK|cao|^Mã đen bắt ông Sĩ!
+86|C|phan|Con ngựa bắt được ông già đi năm bước. Nhưng nó đi xa nhà mất rồi.|vong=e3,e9 cho=1.3
+87|CK|cao|^Con kiến bước vào sát góc cung!
+87|C|phan|Nó che đường về bên trái. Hắc Tướng chỉ còn bên phải.|vong=d8,e9 cho=1.3
+88|CK|ke|^Hắc Tướng chạy sang phải.
+89|CK|cao|^Con kiến bước ngang, đứng giữa cung!|ten=Kiến_Vào_Tới_Hũ cho=2
+89|C|cao|Một con Tốt, đứng ngay giữa nhà Hắc Tướng. Đường lên đường về đều bị nó đứng cạnh.|vong=e8,f9 cho=1.5
+89|C|phan|Giả như Mã đen chạy về. Xe đỏ lên đáy, chiếu ngang. Lối xuống có con Tốt, lối giữa cũng có con Tốt. Chiếu bí.|bien=89:e3c4,c8c9 cho=3
+89|C|phan|Người cầm Đen xin thua. Nghia Phan thắng ván mở màn.|cho=1
+89|C|phan|Đen mở ra hai cỗ Xe trước, từ nước mười sáu. Cả ván hai cỗ ấy bắt được năm quân. Hai con Tốt đỏ bắt được sáu.|vong=e5,e8 cho=1.5
+89|C|phan|Cỗ Xe thì ai cũng nhìn. Nó đi tới đâu, người ta tránh tới đó. Con Tốt thì không ai tránh.|vong=e8 cho=1.5
+89|C|phan|Vì nghĩ rằng lúc nào đuổi nó cũng được.|cho=1.5
+89|K|ke|Hắc Tướng úp cái hũ xuống, phủi tay. Dưới nền nhà có một hàng chấm đen nhỏ xíu, đi thẳng ra bờ sông.
+89|K|ke|Con Tốt của bạn qua sông rồi, bạn có còn nhớ là nó đang ở đâu không?
