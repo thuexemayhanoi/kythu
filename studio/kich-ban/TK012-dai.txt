@@ -108,7 +108,7 @@
 87|C|phan|Hồng Soái hết Xe, mất một Mã, kém quân. Nhưng ông vừa xếp được ba người: Mã một bên, hai Pháo hai hàng. Nhìn xem nó dọa gì.|vong=b7,a8,d6 cho=1
 87|C|phan|Nếu Tướng ngồi yên, Pháo biên vào đứng trước mặt, thành ngòi cho Pháo kia. Cỗ Xe đen phải đem thân ra đổi.|bien=87:i6i5,a8d8,d4d6 doa=d6-d10 cho=1
 88|CK|ke|^Tướng về giữa. Bước hai.|cho=0.8
-89|CK|ke|^Mã chiếu.|doa=c9-e10 cho=0.8
+89|CK|ke|^Mã đỏ nhảy vào, chiếu.|doa=c9-e10 cho=0.8
 90|CK|ke|^Tướng sang bên. Bước ba.|cho=0.8
 90|K|phan|Bạn thấy cái bẫy chưa? Ghế giữa thì Mã chiếu. Ghế bên thì Pháo rình. Cả nhà có hai cái ghế, cái nào cũng có gai.|cho=1.5
 92|CK|ke|^Mã nhảy ra. ^Tướng về giữa. Bốn.|cho=0.8

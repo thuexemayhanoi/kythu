@@ -199,9 +199,9 @@
 159|CK|ke|^Xe quét sang cánh kia.|cho=1.5
 160|CK|ke|^Sĩ đen ra góc che Tướng.|cho=1.5
 161|CK|ke|^Xe lùi 3, hỏi Mã lần nữa.|doa=c7-b7 cho=1.5
-162|CK|ke|^Mã chạy.|cho=1.5
+162|CK|ke|^Con Mã lại phải chạy.|cho=1.5
 163|CK|ke|^Xe lên chiếu.|cho=1.5
-164|CK|ke|^Tướng xuống.|cho=1.5
+164|CK|ke|^Tướng đen bước xuống.|cho=1.5
 165|CK|ke|^Xe về bắt Mã.|doa=c5-a5 cho=1.5
 166|CK|ke|^Mã chạy về.|cho=1.5
 167|CK|ke|^Xe lại theo.|doa=c7-b7 cho=1.5

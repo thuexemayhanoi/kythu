@@ -126,14 +126,14 @@
 95|CK|ke|^Soái về giữa.|cho=1.5
 96|CK|cao|^Sáu. Pháo về theo.|cho=1.5
 97|CK|ke|^Soái lách qua phải.|cho=1.5
-98|CK|cao|^Bảy.|cho=1.5
+98|CK|cao|^Bảy. Pháo lại đuổi theo cột.|cho=1.5
 99|CK|ke|^Soái quay vào giữa.|cho=1.5
 99|K|ke|Một người gõ, một người mở cửa này thì đứng sau cửa kia. Không ai thở mạnh.|cho=2.5
 100|CK|cao|^Tám. Đổi sang Xe.|cho=1.5
 101|CK|ke|^Soái ngồi xuống.|cho=1.5
-102|CK|cao|^Chín.|cho=1.5
+102|CK|cao|^Chín. Xe rơi xuống đáy.|cho=1.5
 103|CK|ke|^Soái đứng dậy.|cho=1.5
-104|CK|cao|^Mười.|cho=1.5
+104|CK|cao|^Mười. Xe lại nhấc lên.|cho=1.5
 105|CK|ke|^Soái lại ngồi xuống.|cho=1.5
 106|CK|cao|^Mười một. Lại Pháo, lại Mã làm ngòi.|vong=e7 doa=e8-e1 cho=1.5
 107|CK|ke|^Lần này Soái không lên nữa. Nó bước ngang.|vong=f1 cho=1.5

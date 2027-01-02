@@ -129,13 +129,13 @@
 100|CK|ke|^Ông né vào giữa.|cho=1.3
 101|CK|cao|^Mã lại nhảy, chiếu. Ba.|cho=1.3
 102|CK|ke|^Ông bước ngang.|cho=1.3
-103|CK|cao|^Chiếu. Bốn.|cho=1.3
+103|CK|cao|^Xe lại chiếu. Lần thứ tư.|cho=1.3
 104|CK|ke|^Ông bước về.|cho=1.3
 104|C|phan|Xe khóa một cột, Mã đá hai bên. Hắc Tướng chỉ có đúng hai ô để đi qua đi lại.|vong=d9,e9 doa=f5-f10 cho=2.5
-105|CK|cao|^Chiếu. Năm.|cho=1.3
-106|CK|ke|^Né.|cho=1.3
-107|CK|cao|^Chiếu. Sáu.|cho=1.3
-108|CK|cao|^Lại né.|cho=1.3
+105|CK|cao|^Vẫn chiếu. Lần thứ năm.|cho=1.3
+106|CK|ke|^Ông lại bước ngang.|cho=1.3
+107|CK|cao|^Xe chiếu. Lần thứ sáu.|cho=1.3
+108|CK|cao|^Ông bước về chỗ cũ.|cho=1.3
 108|K|phan|Sao không chiếu mãi cho hòa? Vì luật cờ tướng không cho một bên chiếu dai để trốn thua. Gõ cửa hoài mà không vào, người gõ phải tự đổi cách.|cho=2.5
 109|CK|cao|^Xe đỏ vào cuộc! Tiến 4, chiếu. Bảy.|cho=1.3
 110|CK|ke|^Ông lùi về đáy.|cho=1.3
@@ -152,7 +152,7 @@
 118|CK|cao|^Xe đen từ đất đỏ bay về, chắn ngang, và đòi luôn con Mã!|doa=d8-c8 ten=Cửa_Chùa_Không_Khóa cho=1.3
 118|K|ke|Mười một tiếng gõ, đến bây giờ trong nhà mới có người ra mở.|cho=2.5
 119|CK|cao|^Xe đỏ chiếu. Mười hai.|cho=1.3
-120|CK|ke|^Tướng lùi.|cho=1.3
+120|CK|ke|^Tướng đen lùi một bước.|cho=1.3
 121|CK|cao|^Xe đỏ chiếu. Mười ba.|cho=1.3
 122|CK|ke|^Tướng tiến. Hết.|cho=1.5
 122|K|ke|Mười ba nước chiếu. Mười hai lần ông tự bước, một lần có Xe về đỡ. Và ông vẫn đứng đó.|cho=2.5
