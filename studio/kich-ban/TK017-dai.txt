@@ -12,6 +12,7 @@
 0|K|phan|Hổ già cầm quân Hồng Soái, người trẻ cầm quân Hắc Tướng. Bạn để mắt giúp tôi con Tốt đỏ lộ 3.|vong=g4 cho=2.5
 1|CK|cao|^Pháo 2 bình 5, vẫn là Pháo đầu.|cho=1.5
 3|CK|ke|^Mã 8 tiến 7. ^Hồng Soái lên Mã theo.|cho=1.5
+3|C|phan|Hai người chào nhau bằng hai con Mã. Một bên đã đi con đường này mấy chục năm, một bên mới đi có mấy năm, mà bước chân thì giống hệt.|vong=g3,g8 cho=2
 5|CK|ke|^Xe 9 bình 8. ^Xe 1 bình 2. Hai cỗ Xe đối mặt.|cho=1.5
 6|CK|ke|^Mã đen thứ hai lên, khép bình phong.|cho=1.5
 7|CK|ke|^Tốt 3 tiến 1. Con Tốt ấy bước bước đầu tiên, khóa chân Mã đen.|vong=g5,g8 cho=1.5
@@ -30,6 +31,7 @@
 16|C|phan|Mất một Tốt biên, đổi lấy một cỗ Xe ra giữa trận chỉ trong một bước. Người trẻ tính rất nhanh, và tính đúng.|vong=a5 cho=2.5
 17|CK|ke|^Xe đỏ bên phải lên bờ sông, đỡ cho con Tốt lộ 3.|doa=h5-g5 cho=1.5
 18|CK|ke|^Tượng đen vào giữa.|cho=1.5
+18|C|phan|Tượng vào giữa là khép cánh cửa to nhất. Còn hai cửa nhỏ hai bên, lát nữa hổ già sẽ thử từng cái một.|vong=e8 cho=2
 19|CK|ke|^Xe đỏ bên trái đi ngang, sang tận cột sườn phải.|vong=f2 cho=1.5
 19|C|phan|Đấy, vừa nói xong. Cỗ Xe nằm góc trái đi một bước đã ở cánh phải. Ba quân lớn của Đỏ giờ cùng nhìn vào một con Mã đen.|vong=f2,h5,g8 cho=2.5
 20|CK|ke|^Sĩ đen lên.|cho=1.5
@@ -70,6 +72,7 @@
 43|C|phan|Tốt vừa ăn xong thì hóa thành ngòi. Pháo sau lưng nhìn suốt cột, thẳng tới con Tượng ở đáy nhà Đen. Ván cờ nghiêng từ nước này.|vong=c6,c10 cho=2.5
 44|CK|cao|^Pháo đen vào giữa, chiếu để kéo thời gian.|doa=e5-e1 cho=1.5
 45|CK|ke|^Sĩ đỏ che.|cho=1.5
+45|C|phan|Chiếu một cái, đỡ một cái, mà chẳng ai lời. Cái lời nằm ở chỗ khác: con Tốt đỏ vừa sang sông đã có thêm một nhịp để đứng cho vững.|vong=c6 cho=2
 46|CK|ke|^Giờ Tượng đen mới về, chậm đúng hai nhịp.|cho=1.5
 47|CK|ke|^Tốt 3 tiến 1. Con Tốt của chúng ta qua sông.|doa=h5-e5 vong=g6 cho=1.5
 47|C|phan|Nó đi một bước, cỗ Xe đỏ phía sau nhìn suốt hàng ngang tới khẩu Pháo đen. Nó làm việc bằng cách tránh ra.|cho=2.5
@@ -90,6 +93,7 @@
 57|CK|ke|^Pháo 7 tiến 5. Pháo đỏ lên đứng cùng hàng, lấy con Tốt lộ 3 làm ngòi.|doa=c7-i7 cho=1.5
 57|C|phan|Đẩy Tốt lộ 7 xuống sát cung thì mạnh hơn. Hổ già chọn cách đi chậm, đem thêm người tới trước rồi mới phá cửa.|bien=56:d6d7,c8b6,d7d8 cho=2.5
 58|CK|ke|^Tốt biên đen né.|cho=1.5
+58|C|phan|Con Tốt đen ở mép bàn cũng biết né. Cả bàn cờ lúc này ai cũng nhìn theo hai con Tốt đỏ, như nhìn hai người lạ vào làng.|vong=i6,d6,f7 cho=2
 59|CK|ke|^Tượng đỏ lên, khép nhà.|cho=1.5
 59|C|phan|Đang đánh mà vẫn nhớ đóng cửa. Xe đen đứng ngay trước nhà, nhưng Sĩ Tượng đủ bộ, nó vào không được.|vong=e3,e2,e4 cho=2.5
 60|CK|ke|^Mã đen ngoài biên quay về.|cho=1.5
@@ -119,6 +123,7 @@
 75|CK|ke|^Tốt lộ 3 đi tiếp.|doa=g8-g9 cho=1.5
 75|K|ke|Nó không buồn ngoái lại nhìn bạn. Còn đúng một bước nữa là tới cửa.|cho=2.5
 76|CK|ke|^Xe đen lùi, đòi Mã đỏ.|doa=g6-d6 cho=1.5
+76|C|phan|Xe đen quay sang tìm món khác để bắt, vì món chính thì nó không chạm tới được nữa.|vong=g6 cho=2
 76|C|phan|Một bên đòi Mã, một bên đòi Tướng. Hai món ấy không cùng giá.|vong=d6,f9 cho=2.5
 77|CK|cao|^Pháo 5 bình 4! Pháo đỏ sang đứng cùng cột với Tướng.|doa=f7-f9 cho=1.5
 77|C|phan|Bỏ luôn con Mã. Hồng Soái nói: anh cứ ăn đi, tôi đang bận.|vong=d6 cho=2.5

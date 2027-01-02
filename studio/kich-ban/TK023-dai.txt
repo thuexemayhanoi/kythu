@@ -14,6 +14,7 @@
 1|CK|cao|^Pháo 2 bình 5. Hồng Soái vào giữa.|cho=1.5
 3|CK|ke|^Mã 8 tiến 7. ^Mã đỏ cánh phải lên.|cho=1.5
 4|CK|ke|^Tốt đen lộ 7 tiến.|cho=1.5
+4|C|phan|Bên nào cũng đi bài quen. Người cầm Đỏ thì đi đều tay, như đếm bao hàng lúc đầu ca, chưa vội, chưa mệt.|cho=2
 6|CK|ke|^Xe đỏ bên phải rời góc. ^Xe đen rời góc đối diện.|cho=1.5
 7|CK|ke|^Xe 2 tiến 6, sang sông liền.|doa=h7-i7 cho=1.5
 8|CK|ke|^Mã đen thứ hai lên, khép bình phong.|cho=1.5
@@ -43,6 +44,7 @@
 22|C|phan|Hiệp thứ mười một, Đỏ mất một Pháo. Đổi lại thì được một Mã từ lúc nãy, và hai con Mã đỏ đang đứng rất gần trận.|vong=b4,e4,g3,f6 cho=2.5
 23|CK|cao|^Mã đỏ nhảy tiếp, hỏi khẩu Pháo đen.|doa=c5-b7 cho=1.5
 24|CK|ke|^Xe đen trong góc ra đỡ.|cho=1.5
+24|C|phan|Hai bên vừa đổi quân xong đã lại kéo nhau vào một góc. Góc trái của Đen giờ có Pháo, có Xe, và một con Mã đỏ đứng nhìn vào.|vong=b7,b10,c5 cho=2
 24|C|phan|Pháo có Xe trông phía sau. Con Mã đỏ đứng đó chỉ dọa được thôi. Nhưng đứng đó thì cũng đẹp, không phải đi đâu vội.|vong=b10,b7,c5 cho=2.5
 25|CK|cao|^Xe đỏ lùi về, nhìn suốt hàng ngang tới con Tốt vừa ăn Pháo.|doa=f4-b4 cho=1.5
 25|C|phan|Cho con Mã kia nhảy lên giữa trước thì nhanh hơn một nhịp. Đòi nợ con Tốt lúc này hơi sớm.|bien=24:g3e4 cho=2.5
@@ -76,6 +78,7 @@
 45|CK|ke|^Sĩ đỏ lên.|cho=1.5
 45|C|phan|Bạn có để ý cách ông đánh không? Kém quân mà không cuống. Mỗi nước đi hỏi một câu nhỏ, và vá thêm một chỗ trong nhà.|vong=e2,e3 cho=2.5
 46|CK|cao|^Xe đen góc kia leo hai bậc.|cho=1.5
+46|C|phan|Xe leo lên thì đẹp, mà con Mã phía sau mất người canh. Người ta bảo giữ nhà thì giữ cái cửa nhỏ trước, cửa to ai cũng nhớ.|cho=2
 47|CK|cao|^Tốt 7 tiến 1. Bước thứ năm, đòi con Mã cuối cùng.|doa=c7-c8 cho=1.5
 48|CK|ke|^Mã đen chạy xuống đáy.|vong=b10 cho=1.5
 48|C|phan|Con Mã ấy chạy vào góc nhà, đúng ô nó đứng lúc đầu ván. Một con Tốt đuổi một con Mã về tận giường.|vong=c7,b10 cho=2.5
@@ -123,6 +126,7 @@
 73|C|phan|Cột nó bước vào trống từ dưới lên trên. Không còn ai của Đen đứng giữa nó và cung Tướng.|doa=c1-c9 cho=2.5
 74|CK|ke|^Xe đen dạt sang cánh trái.|cho=1.5
 75|CK|ke|^Sĩ đỏ tránh, che lưng Soái.|cho=1.5
+75|C|phan|Đang sắp thắng mà vẫn quay lại cài then. Người làm kho quen vậy, ra về lúc nào cũng thử lại ổ khóa một lần.|cho=2
 76|CK|ke|^Xe đen xuống hàng hai, kẹp cùng bạn. Hắc Tướng cũng có đòn.|vong=b2,d2 cho=1.5
 76|C|phan|Hai Xe đen nằm một hàng trong nhà Đỏ. Nếu tới lượt họ thêm một nước, Hồng Soái cũng khó thở. Nhưng đang là lượt Đỏ.|cho=2.5
 77|CK|cao|^Xe đỏ phóng lên, chiếu!|doa=c9-e9 cho=1.5
