@@ -1,0 +1,74 @@
+{
+  "id": "CU46",
+  "priority": 46,
+  "chronological_order": 9,
+  "title": "Hai giây trên bảng kết quả",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 9",
+  "date": "21/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Hadon",
+    "vungga"
+  ],
+  "score_in_display_order": "1–1",
+  "game_no": 1,
+  "winner_display": "Hadon",
+  "source_duration_seconds": 458,
+  "game_id": "3484926252",
+  "match_id": "271793",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271793",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 42,
+  "editor_note": "Chỉ tập trung ván 1. Với ván 2 gắn nhãn Số liệu GameVH, chưa rõ nguyên nhân. Không dựng tình huống chiếu hết hoặc bỏ cuộc.",
+  "voice_text": "Bạn sẽ làm gì khi một ván cờ được ghi là bảy phút ba mươi tám giây, còn dòng ngay bên dưới chỉ ghi đúng hai giây? Đây là bảng đấu của Hadon và vungga ở lượt chín.\n\nVán đầu khá rõ ràng. Hadon giành điểm sau bảy phút ba mươi tám giây. Còn ở ván hai, hệ thống ghi người thắng là vungga và thời lượng là hai giây.\n\nLiệu có thể gọi đây là một đòn thắng chớp nhoáng? Khoan đã. Chỉ nhìn chiếc đồng hồ, chúng ta chưa biết ván đó kết thúc bằng cách nào.\n\nĐiều có thể chốt là mỗi người có một điểm, tỷ số một đều. Riêng con số hai giây, hãy giữ nó đúng nghĩa một dòng thời lượng do hệ thống ghi lại.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 12,
+      "narration": "Bạn sẽ làm gì khi một ván cờ được ghi là bảy phút ba mươi tám giây, còn dòng ngay bên dưới chỉ ghi đúng hai giây? Đây là bảng đấu của Hadon và vungga ở lượt chín.",
+      "visual": "Hai giây trên bảng kết quả • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 12,
+      "end_est_s": 22,
+      "narration": "Ván đầu khá rõ ràng. Hadon giành điểm sau bảy phút ba mươi tám giây. Còn ở ván hai, hệ thống ghi người thắng là vungga và thời lượng là hai giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Hadon gặp vungga."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 31,
+      "narration": "Liệu có thể gọi đây là một đòn thắng chớp nhoáng? Khoan đã. Chỉ nhìn chiếc đồng hồ, chúng ta chưa biết ván đó kết thúc bằng cách nào.",
+      "visual": "Chỉ tập trung ván 1. Với ván 2 gắn nhãn Số liệu GameVH, chưa rõ nguyên nhân. Không dựng tình huống chiếu hết hoặc bỏ cuộc."
+    },
+    {
+      "index": 4,
+      "start_est_s": 31,
+      "end_est_s": 42,
+      "narration": "Điều có thể chốt là mỗi người có một điểm, tỷ số một đều. Riêng con số hai giây, hãy giữ nó đúng nghĩa một dòng thời lượng do hệ thống ghi lại.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Hadon  1–1  vungga."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3484926252",
+      "winner": "Hadon",
+      "seconds": 458
+    },
+    {
+      "game": 2,
+      "game_id": "3484994852",
+      "winner": "vungga",
+      "seconds": 2
+    }
+  ],
+  "editor_warning": "Ván 2 cùng trận được hệ thống ghi 2 giây, chưa xác định nguyên nhân."
+}

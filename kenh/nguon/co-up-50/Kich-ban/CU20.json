@@ -1,0 +1,73 @@
+{
+  "id": "CU20",
+  "priority": 20,
+  "chronological_order": 21,
+  "title": "Còn chín giây nữa mới đủ mười phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Hadon",
+    "Nghia Tranhuu"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 2,
+  "winner_display": "Hadon",
+  "source_duration_seconds": 324,
+  "game_id": "3488289853",
+  "match_id": "269622",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269622",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 37,
+  "editor_note": "Đặt đồng hồ đếm lùi 10:00, trừ 04:27 và 05:24 thành 00:09. Mở thẻ tứ kết với tên gốc của Saker.",
+  "voice_text": "Nếu phải dành mười phút để xem lại hai ván cờ úp của Hadon ở vòng mười sáu, bạn sẽ còn dư đúng chín giây. Cùng thử cộng nhé.\n\nVán một, bốn phút hai mươi bảy giây. Hadon dẫn trước Nghia Tranhuu. Ván hai kéo dài thêm năm mươi bảy giây so với ván đầu, tức là năm phút hai mươi bốn giây.\n\nLại là Hadon giành phần thắng. Hai ván, chín phút năm mươi mốt giây thi đấu. Một vé tứ kết đã có chủ.\n\nVà đối thủ sắp tới mang tên Saker. Ở vòng tiếp theo ấy, chỉ riêng ván mở màn đã mất gần bằng cả hai ván vừa rồi.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 9,
+      "narration": "Nếu phải dành mười phút để xem lại hai ván cờ úp của Hadon ở vòng mười sáu, bạn sẽ còn dư đúng chín giây. Cùng thử cộng nhé.",
+      "visual": "Còn chín giây nữa mới đủ mười phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 9,
+      "end_est_s": 20,
+      "narration": "Ván một, bốn phút hai mươi bảy giây. Hadon dẫn trước Nghia Tranhuu. Ván hai kéo dài thêm năm mươi bảy giây so với ván đầu, tức là năm phút hai mươi bốn giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Hadon gặp Nghia Tranhuu."
+    },
+    {
+      "index": 3,
+      "start_est_s": 20,
+      "end_est_s": 28,
+      "narration": "Lại là Hadon giành phần thắng. Hai ván, chín phút năm mươi mốt giây thi đấu. Một vé tứ kết đã có chủ.",
+      "visual": "Đặt đồng hồ đếm lùi 10:00, trừ 04:27 và 05:24 thành 00:09. Mở thẻ tứ kết với tên gốc của Saker."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 37,
+      "narration": "Và đối thủ sắp tới mang tên Saker. Ở vòng tiếp theo ấy, chỉ riêng ván mở màn đã mất gần bằng cả hai ván vừa rồi.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Hadon  2–0  Nghia Tranhuu."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488236238",
+      "winner": "Hadon",
+      "seconds": 267
+    },
+    {
+      "game": 2,
+      "game_id": "3488289853",
+      "winner": "Hadon",
+      "seconds": 324
+    }
+  ]
+}

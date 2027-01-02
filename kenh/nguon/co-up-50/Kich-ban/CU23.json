@@ -1,0 +1,79 @@
+{
+  "id": "CU23",
+  "priority": 23,
+  "chronological_order": 24,
+  "title": "Mở màn hành trình của nhà vô địch",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Quoc Thang Nguyen",
+    "phongnguyen"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 1,
+  "winner_display": "Quoc Thang Nguyen",
+  "source_duration_seconds": 289,
+  "game_id": "3488236142",
+  "match_id": "269626",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269626",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 42,
+  "editor_note": "Chuyển từ kết quả lượt 7, lượt 8 sang đúng vòng 16. Ban đầu chỉ hiện cột 04:49, che hai cột sau.",
+  "voice_text": "Nếu lần theo hành trình của người sau này vô địch giải cờ úp Mừng Xuân, hãy bắt đầu từ một trận mà người ấy phải đánh ván quyết định ngay vòng mười sáu.\n\nĐối thủ của Quốc Thắng Nguyễn là phongnguyen. Trước đó, Quốc Thắng từng thua Elise hai ván ở lượt bảy rồi thắng huean hai ván ở lượt tám. Bước sang đấu loại, giờ mỗi điểm đều có thể đổi hướng hành trình.\n\nBốn phút bốn mươi chín giây, Quốc Thắng giành ván đầu. Trong cả ba ván của cặp đấu này, đây là ván mất nhiều thời gian nhất.\n\nCòn phongnguyen sẽ đáp lại chỉ trong chưa đầy hai phút. Vừa có lợi thế, Quốc Thắng đã phải chuẩn bị cho một ván phân định chiếc vé.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Nếu lần theo hành trình của người sau này vô địch giải cờ úp Mừng Xuân, hãy bắt đầu từ một trận mà người ấy phải đánh ván quyết định ngay vòng mười sáu.",
+      "visual": "Mở màn hành trình của nhà vô địch • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 24,
+      "narration": "Đối thủ của Quốc Thắng Nguyễn là phongnguyen. Trước đó, Quốc Thắng từng thua Elise hai ván ở lượt bảy rồi thắng huean hai ván ở lượt tám. Bước sang đấu loại, giờ mỗi điểm đều có thể đổi hướng hành trình.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Quoc Thang Nguyen gặp phongnguyen."
+    },
+    {
+      "index": 3,
+      "start_est_s": 24,
+      "end_est_s": 33,
+      "narration": "Bốn phút bốn mươi chín giây, Quốc Thắng giành ván đầu. Trong cả ba ván của cặp đấu này, đây là ván mất nhiều thời gian nhất.",
+      "visual": "Chuyển từ kết quả lượt 7, lượt 8 sang đúng vòng 16. Ban đầu chỉ hiện cột 04:49, che hai cột sau."
+    },
+    {
+      "index": 4,
+      "start_est_s": 33,
+      "end_est_s": 42,
+      "narration": "Còn phongnguyen sẽ đáp lại chỉ trong chưa đầy hai phút. Vừa có lợi thế, Quốc Thắng đã phải chuẩn bị cho một ván phân định chiếc vé.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Quoc Thang Nguyen  2–1  phongnguyen."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488236142",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 289
+    },
+    {
+      "game": 2,
+      "game_id": "3488272643",
+      "winner": "phongnguyen",
+      "seconds": 111
+    },
+    {
+      "game": 3,
+      "game_id": "3488296541",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 258
+    }
+  ]
+}

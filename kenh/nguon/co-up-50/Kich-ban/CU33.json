@@ -1,0 +1,73 @@
+{
+  "id": "CU33",
+  "priority": 33,
+  "chronological_order": 6,
+  "title": "Ván gỡ dài gấp hơn hai lần ván thua",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 8",
+  "date": "20/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Tran Phuoc Hoi",
+    "ThuVien 0102"
+  ],
+  "score_in_display_order": "1–1",
+  "game_no": 2,
+  "winner_display": "ThuVien 0102",
+  "source_duration_seconds": 1121,
+  "game_id": "3481910764",
+  "match_id": "271697",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271697",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 36,
+  "editor_note": "Nhân đôi thanh 07:53, ghép phần dư 02:55 thành 18:41. Bảng tỷ số riêng ghi 1–1.",
+  "voice_text": "Để có được một điểm từ Trần Phước Hội, ThuVien phải chơi một ván dài hơn hai lần thời lượng ván mình vừa thua. Chuyện xảy ra ở lượt tám của giải.\n\nVán mở màn, Trần Phước Hội giành điểm sau bảy phút năm mươi ba giây. Hãy nhân đôi con số ấy. Mười lăm phút bốn mươi sáu giây.\n\nỞ ván hai, đến lúc ấy hai người vẫn còn chơi. Phải thêm hai phút năm mươi lăm giây nữa, ThuVien mới lấy lại một điểm. Một đều.\n\nMỗi bên lấy một ván. Nếu chia theo thời gian thi đấu, riêng ván gỡ đã chiếm hơn bảy phần mười tổng thời lượng.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Để có được một điểm từ Trần Phước Hội, ThuVien phải chơi một ván dài hơn hai lần thời lượng ván mình vừa thua. Chuyện xảy ra ở lượt tám của giải.",
+      "visual": "Ván gỡ dài gấp hơn hai lần ván thua • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 19,
+      "narration": "Ván mở màn, Trần Phước Hội giành điểm sau bảy phút năm mươi ba giây. Hãy nhân đôi con số ấy. Mười lăm phút bốn mươi sáu giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Tran Phuoc Hoi gặp ThuVien 0102."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 28,
+      "narration": "Ở ván hai, đến lúc ấy hai người vẫn còn chơi. Phải thêm hai phút năm mươi lăm giây nữa, ThuVien mới lấy lại một điểm. Một đều.",
+      "visual": "Nhân đôi thanh 07:53, ghép phần dư 02:55 thành 18:41. Bảng tỷ số riêng ghi 1–1."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 36,
+      "narration": "Mỗi bên lấy một ván. Nếu chia theo thời gian thi đấu, riêng ván gỡ đã chiếm hơn bảy phần mười tổng thời lượng.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Tran Phuoc Hoi  1–1  ThuVien 0102."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3481815185",
+      "winner": "Tran Phuoc Hoi",
+      "seconds": 473
+    },
+    {
+      "game": 2,
+      "game_id": "3481910764",
+      "winner": "ThuVien 0102",
+      "seconds": 1121
+    }
+  ]
+}

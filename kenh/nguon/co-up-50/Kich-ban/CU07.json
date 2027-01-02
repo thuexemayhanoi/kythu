@@ -1,0 +1,73 @@
+{
+  "id": "CU07",
+  "priority": 7,
+  "chronological_order": 45,
+  "title": "Hai người vừa thoát hiểm ở hai vòng khác nhau",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Bán kết",
+  "date": "23/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Quoc Thang Nguyen",
+    "Bang Nguyen Dinh"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 1,
+  "winner_display": "Quoc Thang Nguyen",
+  "source_duration_seconds": 799,
+  "game_id": "3491840882",
+  "match_id": "269635",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269635",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 37,
+  "editor_note": "Dựng hai nhánh 2–1 ở hai vòng khác nhau. Kéo về điểm gặp bán kết rồi hiện 13:19 và 1–0.",
+  "voice_text": "Tại vòng mười sáu, Quốc Thắng Nguyễn phải đánh đến ván thứ ba. Đến tứ kết, người phải trải qua một ván quyết định lại là Bang Nguyễn Đình. Giờ hai người gặp nhau ở bán kết.\n\nNhìn lại nhánh đấu, Quốc Thắng vừa thắng liền hai ván trước vungga. Bang cũng mới giành lại phần thắng sau khi bị Kiên Lê Trung gỡ hòa.\n\nVán mở màn của họ kéo dài mười ba phút mười chín giây. Quốc Thắng Nguyễn tiến lên trước một bước.\n\nTừ đây, một chiến thắng nữa sẽ đưa Quốc Thắng vào chung kết. Còn Bang cần lặp lại điều Kiên từng làm trước mình, gỡ điểm ở ván hai.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 12,
+      "narration": "Tại vòng mười sáu, Quốc Thắng Nguyễn phải đánh đến ván thứ ba. Đến tứ kết, người phải trải qua một ván quyết định lại là Bang Nguyễn Đình. Giờ hai người gặp nhau ở bán kết.",
+      "visual": "Hai người vừa thoát hiểm ở hai vòng khác nhau • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 12,
+      "end_est_s": 21,
+      "narration": "Nhìn lại nhánh đấu, Quốc Thắng vừa thắng liền hai ván trước vungga. Bang cũng mới giành lại phần thắng sau khi bị Kiên Lê Trung gỡ hòa.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Quoc Thang Nguyen gặp Bang Nguyen Dinh."
+    },
+    {
+      "index": 3,
+      "start_est_s": 21,
+      "end_est_s": 28,
+      "narration": "Ván mở màn của họ kéo dài mười ba phút mười chín giây. Quốc Thắng Nguyễn tiến lên trước một bước.",
+      "visual": "Dựng hai nhánh 2–1 ở hai vòng khác nhau. Kéo về điểm gặp bán kết rồi hiện 13:19 và 1–0."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 37,
+      "narration": "Từ đây, một chiến thắng nữa sẽ đưa Quốc Thắng vào chung kết. Còn Bang cần lặp lại điều Kiên từng làm trước mình, gỡ điểm ở ván hai.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Quoc Thang Nguyen  2–0  Bang Nguyen Dinh."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3491840882",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 799
+    },
+    {
+      "game": 2,
+      "game_id": "3491940571",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 259
+    }
+  ]
+}

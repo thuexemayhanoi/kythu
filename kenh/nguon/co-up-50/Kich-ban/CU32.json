@@ -1,0 +1,73 @@
+{
+  "id": "CU32",
+  "priority": 32,
+  "chronological_order": 14,
+  "title": "Sáu giây nữa là tròn hai mươi phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 10",
+  "date": "21/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Dich Trung Dang",
+    "Thanhtu Duong"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 1,
+  "winner_display": "Dich Trung Dang",
+  "source_duration_seconds": 1194,
+  "game_id": "3485163599",
+  "match_id": "271932",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271932",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Dùng thước 20 phút. Kéo tới 19:54, đánh dấu 6 giây còn lại rồi cho thanh 02:41 xuất hiện sát dưới.",
+  "voice_text": "Nếu ván đầu của bạn kéo dài gần hai mươi phút, bạn sẽ đoán ván thứ hai mất bao lâu? Năm phút, mười phút, hay thêm hai mươi phút nữa?\n\nỞ lượt mười, Dịch Trung Đặng gặp Thanhtu Duong. Hai người dành mười chín phút năm mươi bốn giây cho ván đầu, dài nhất trong năm mươi ván được chọn ở loạt này.\n\nDịch Trung Đặng giành chiến thắng. Còn ván thứ hai, chỉ hai phút bốn mươi mốt giây. Người thắng vẫn là cái tên ấy.\n\nHai ván của cùng một cặp đấu lệch nhau tới mười bảy phút mười ba giây. Và chỉ thiếu đúng sáu giây để chiếc đồng hồ đầu tiên chạm mốc hai mươi phút.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Nếu ván đầu của bạn kéo dài gần hai mươi phút, bạn sẽ đoán ván thứ hai mất bao lâu? Năm phút, mười phút, hay thêm hai mươi phút nữa?",
+      "visual": "Sáu giây nữa là tròn hai mươi phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 21,
+      "narration": "Ở lượt mười, Dịch Trung Đặng gặp Thanhtu Duong. Hai người dành mười chín phút năm mươi bốn giây cho ván đầu, dài nhất trong năm mươi ván được chọn ở loạt này.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Dich Trung Dang gặp Thanhtu Duong."
+    },
+    {
+      "index": 3,
+      "start_est_s": 21,
+      "end_est_s": 29,
+      "narration": "Dịch Trung Đặng giành chiến thắng. Còn ván thứ hai, chỉ hai phút bốn mươi mốt giây. Người thắng vẫn là cái tên ấy.",
+      "visual": "Dùng thước 20 phút. Kéo tới 19:54, đánh dấu 6 giây còn lại rồi cho thanh 02:41 xuất hiện sát dưới."
+    },
+    {
+      "index": 4,
+      "start_est_s": 29,
+      "end_est_s": 40,
+      "narration": "Hai ván của cùng một cặp đấu lệch nhau tới mười bảy phút mười ba giây. Và chỉ thiếu đúng sáu giây để chiếc đồng hồ đầu tiên chạm mốc hai mươi phút.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Dich Trung Dang  2–0  Thanhtu Duong."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3485163599",
+      "winner": "Dich Trung Dang",
+      "seconds": 1194
+    },
+    {
+      "game": 2,
+      "game_id": "3485307076",
+      "winner": "Dich Trung Dang",
+      "seconds": 161
+    }
+  ]
+}

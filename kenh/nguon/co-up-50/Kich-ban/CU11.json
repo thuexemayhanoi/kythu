@@ -1,0 +1,79 @@
+{
+  "id": "CU11",
+  "priority": 11,
+  "chronological_order": 35,
+  "title": "Ván thứ ba ngắn hơn cả hai ván trước",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Hadon",
+    "tuan_tan_satsat_saker"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 3,
+  "winner_display": "Hadon",
+  "source_duration_seconds": 323,
+  "game_id": "3488503777",
+  "match_id": "269630",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269630",
+  "source_select": "Xem lại ván 3",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 37,
+  "editor_note": "Mở lần lượt ba cột thời lượng, ghi tên phía thắng dưới mỗi cột. Đưa Hadon sang nhánh gặp Elise.",
+  "voice_text": "Sau hai ván, Hadon và Saker mỗi người có một điểm. Nếu ván quyết định tiếp tục kéo dài hơn tám phút như hai ván trước, người xem sẽ còn phải đợi khá lâu.\n\nThế nhưng lần này, đồng hồ chỉ chạy tới năm phút hai mươi ba giây. Người thắng ván đầu cũng là người lấy được ván cuối. Hadon đi tiếp.\n\nNhìn ba cột thời gian, từ chín phút chín giây xuống tám phút ba mươi hai, rồi còn năm phút hai mươi ba. Ván ngắn nhất lại mang tấm vé bán kết.\n\nVà đối thủ tiếp theo của Hadon là Elise, người vừa giải quyết trận tứ kết của mình chỉ trong hai ván.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Sau hai ván, Hadon và Saker mỗi người có một điểm. Nếu ván quyết định tiếp tục kéo dài hơn tám phút như hai ván trước, người xem sẽ còn phải đợi khá lâu.",
+      "visual": "Ván thứ ba ngắn hơn cả hai ván trước • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 20,
+      "narration": "Thế nhưng lần này, đồng hồ chỉ chạy tới năm phút hai mươi ba giây. Người thắng ván đầu cũng là người lấy được ván cuối. Hadon đi tiếp.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Hadon gặp tuan_tan_satsat_saker."
+    },
+    {
+      "index": 3,
+      "start_est_s": 20,
+      "end_est_s": 30,
+      "narration": "Nhìn ba cột thời gian, từ chín phút chín giây xuống tám phút ba mươi hai, rồi còn năm phút hai mươi ba. Ván ngắn nhất lại mang tấm vé bán kết.",
+      "visual": "Mở lần lượt ba cột thời lượng, ghi tên phía thắng dưới mỗi cột. Đưa Hadon sang nhánh gặp Elise."
+    },
+    {
+      "index": 4,
+      "start_est_s": 30,
+      "end_est_s": 37,
+      "narration": "Và đối thủ tiếp theo của Hadon là Elise, người vừa giải quyết trận tứ kết của mình chỉ trong hai ván.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Hadon  2–1  tuan_tan_satsat_saker."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488363930",
+      "winner": "Hadon",
+      "seconds": 549
+    },
+    {
+      "game": 2,
+      "game_id": "3488440268",
+      "winner": "tuan_tan_satsat_saker",
+      "seconds": 512
+    },
+    {
+      "game": 3,
+      "game_id": "3488503777",
+      "winner": "Hadon",
+      "seconds": 323
+    }
+  ]
+}

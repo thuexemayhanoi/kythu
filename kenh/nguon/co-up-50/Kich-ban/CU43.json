@@ -1,0 +1,73 @@
+{
+  "id": "CU43",
+  "priority": 43,
+  "chronological_order": 12,
+  "title": "Chín phút bốn mươi chín giây để vượt lên",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 9",
+  "date": "21/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "huean",
+    "Quyet Dak"
+  ],
+  "score_in_display_order": "1–1",
+  "game_no": 1,
+  "winner_display": "huean",
+  "source_duration_seconds": 589,
+  "game_id": "3484925779",
+  "match_id": "271802",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271802",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Ghi kết quả của huean ở lượt 8, 9, 10 theo thứ tự 0–2, 1–1, 0–2. Vòng tròn nhấn vào ván 1 lượt 9.",
+  "voice_text": "Đêm trước, huean đã để Quốc Thắng Nguyễn thắng cả hai ván ở lượt tám. Sang lượt chín, trước mặt huean là một đối thủ khác, Quyet Dak.\n\nVán đầu của hai người chỉ còn thiếu mười một giây là chạm mốc mười phút. Và lần này, cái tên được ghi trước trên bảng điểm là huean.\n\nChín phút bốn mươi chín giây để vượt lên. Quyet Dak cần bảy phút lẻ hai giây để san bằng. Hai ván cộng lại vừa đúng mười sáu phút năm mươi mốt giây.\n\nĐiều đáng chú ý trên hành trình của huean là kết quả lượt chín nằm giữa hai trận thua không hai. Một điểm trước Quyet Dak đã chen vào giữa hai lần trắng tay ấy.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 9,
+      "narration": "Đêm trước, huean đã để Quốc Thắng Nguyễn thắng cả hai ván ở lượt tám. Sang lượt chín, trước mặt huean là một đối thủ khác, Quyet Dak.",
+      "visual": "Chín phút bốn mươi chín giây để vượt lên • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 9,
+      "end_est_s": 18,
+      "narration": "Ván đầu của hai người chỉ còn thiếu mười một giây là chạm mốc mười phút. Và lần này, cái tên được ghi trước trên bảng điểm là huean.",
+      "visual": "Hiện tên gốc trên thẻ đấu. huean gặp Quyet Dak."
+    },
+    {
+      "index": 3,
+      "start_est_s": 18,
+      "end_est_s": 29,
+      "narration": "Chín phút bốn mươi chín giây để vượt lên. Quyet Dak cần bảy phút lẻ hai giây để san bằng. Hai ván cộng lại vừa đúng mười sáu phút năm mươi mốt giây.",
+      "visual": "Ghi kết quả của huean ở lượt 8, 9, 10 theo thứ tự 0–2, 1–1, 0–2. Vòng tròn nhấn vào ván 1 lượt 9."
+    },
+    {
+      "index": 4,
+      "start_est_s": 29,
+      "end_est_s": 40,
+      "narration": "Điều đáng chú ý trên hành trình của huean là kết quả lượt chín nằm giữa hai trận thua không hai. Một điểm trước Quyet Dak đã chen vào giữa hai lần trắng tay ấy.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. huean  1–1  Quyet Dak."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3484925779",
+      "winner": "huean",
+      "seconds": 589
+    },
+    {
+      "game": 2,
+      "game_id": "3485039963",
+      "winner": "Quyet Dak",
+      "seconds": 422
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "CU05",
+  "priority": 5,
+  "chronological_order": 43,
+  "title": "Ván bán kết ngắn nhất thuộc về ai?",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Bán kết",
+  "date": "23/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Hadon",
+    "Elise"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 1,
+  "winner_display": "Elise",
+  "source_duration_seconds": 225,
+  "game_id": "3491602638",
+  "match_id": "269634",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269634",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 39,
+  "editor_note": "Hiện bốn thanh không tên, mở dần 16:01, 13:19, 04:19 và cuối cùng 03:45. Khoanh mốc nhỏ nhất.",
+  "voice_text": "Có bốn ván ở hai trận bán kết cờ úp. Ba ván lần lượt kéo dài hơn mười sáu phút, hơn mười ba phút và hơn bốn phút. Ván còn lại thậm chí chưa chạm mốc bốn phút.\n\nĐó là ván mở màn giữa Hadon và Elise. Cả hai vừa vượt qua tứ kết bằng hai con đường khác nhau. Hadon cần đến ván ba, Elise chỉ đánh hai ván.\n\nBa phút bốn mươi lăm giây, Elise lấy điểm trước. Đây cũng là ván ngắn nhất trong cả hai cặp bán kết.\n\nNếu nghĩ rằng Elise sẽ sớm xong việc, bạn thử nhìn thanh thời gian kế bên. Ván kế tiếp dài hơn ván này tới mười hai phút mười sáu giây.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 12,
+      "narration": "Có bốn ván ở hai trận bán kết cờ úp. Ba ván lần lượt kéo dài hơn mười sáu phút, hơn mười ba phút và hơn bốn phút. Ván còn lại thậm chí chưa chạm mốc bốn phút.",
+      "visual": "Ván bán kết ngắn nhất thuộc về ai? • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 12,
+      "end_est_s": 22,
+      "narration": "Đó là ván mở màn giữa Hadon và Elise. Cả hai vừa vượt qua tứ kết bằng hai con đường khác nhau. Hadon cần đến ván ba, Elise chỉ đánh hai ván.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Hadon gặp Elise."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 29,
+      "narration": "Ba phút bốn mươi lăm giây, Elise lấy điểm trước. Đây cũng là ván ngắn nhất trong cả hai cặp bán kết.",
+      "visual": "Hiện bốn thanh không tên, mở dần 16:01, 13:19, 04:19 và cuối cùng 03:45. Khoanh mốc nhỏ nhất."
+    },
+    {
+      "index": 4,
+      "start_est_s": 29,
+      "end_est_s": 39,
+      "narration": "Nếu nghĩ rằng Elise sẽ sớm xong việc, bạn thử nhìn thanh thời gian kế bên. Ván kế tiếp dài hơn ván này tới mười hai phút mười sáu giây.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Hadon  0–2  Elise."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3491602638",
+      "winner": "Elise",
+      "seconds": 225
+    },
+    {
+      "game": 2,
+      "game_id": "3491639717",
+      "winner": "Elise",
+      "seconds": 961
+    }
+  ]
+}

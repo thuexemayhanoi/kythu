@@ -1,0 +1,7 @@
+Trong cặp Nghia Phan gặp Tàn Cục Diệu Thủ, có một ván kết thúc sớm hơn mốc hai phút đúng một giây. Thử đoán xem, đó có phải là ván mở màn không?
+
+Hãy đặt kim đồng hồ ở phút thứ hai. Khi ván đầu đi qua mốc này, vẫn còn hơn bốn phút nữa mới tới lúc Nghia Phan lấy điểm. Tổng cộng là sáu phút bốn mươi sáu giây.
+
+Tới ván sau, Tàn Cục Diệu Thủ mới là người để lại con số đặc biệt ấy. Một phút năm mươi chín giây, tỷ số được kéo về một đều.
+
+Chênh nhau bốn phút bốn mươi bảy giây, hai chiến thắng có cùng giá trị trên bảng điểm. Nếu phải chọn một ván để xem kỹ trước, bạn sẽ mở ván dài hay ván gỡ ngay sát hai phút?

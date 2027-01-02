@@ -1,0 +1,73 @@
+{
+  "id": "CU34",
+  "priority": 34,
+  "chronological_order": 4,
+  "title": "Hai ván thắng cùng vượt mười tám phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 7",
+  "date": "20/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Thanhtu Duong",
+    "ThuVien 0102"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 2,
+  "winner_display": "ThuVien 0102",
+  "source_duration_seconds": 1093,
+  "game_id": "3481605609",
+  "match_id": "271533",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271533",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 41,
+  "editor_note": "Đặt ván 2 của lượt 7 và lượt 8 vào hai khung giờ, ghi 18:13 và 18:41. Không hiển thị là hai ván liên tiếp.",
+  "voice_text": "Tối hai mươi tháng Hai, tài khoản ThuVien có hai ván thắng cùng vượt mốc mười tám phút. Đối thủ ở hai ván ấy lại là hai người khác nhau.\n\nLần đầu diễn ra ở lượt bảy trước Thanhtu Duong. Sau chiến thắng năm phút năm mươi sáu giây ở ván mở màn, ThuVien cần thêm mười tám phút mười ba giây để khép lại trận đấu.\n\nHai không. Tưởng chừng đây đã là ván dài đáng nhớ nhất buổi tối, nhưng ngay lượt kế tiếp, ThuVien còn thắng một ván kéo dài hơn thế hai mươi tám giây.\n\nHai ván dài, một ván để thắng trọn trận, một ván để cứu lại tỷ số. Cùng một người thắng, nhưng mỗi điểm có một câu chuyện riêng.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Tối hai mươi tháng Hai, tài khoản ThuVien có hai ván thắng cùng vượt mốc mười tám phút. Đối thủ ở hai ván ấy lại là hai người khác nhau.",
+      "visual": "Hai ván thắng cùng vượt mười tám phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 22,
+      "narration": "Lần đầu diễn ra ở lượt bảy trước Thanhtu Duong. Sau chiến thắng năm phút năm mươi sáu giây ở ván mở màn, ThuVien cần thêm mười tám phút mười ba giây để khép lại trận đấu.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Thanhtu Duong gặp ThuVien 0102."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 32,
+      "narration": "Hai không. Tưởng chừng đây đã là ván dài đáng nhớ nhất buổi tối, nhưng ngay lượt kế tiếp, ThuVien còn thắng một ván kéo dài hơn thế hai mươi tám giây.",
+      "visual": "Đặt ván 2 của lượt 7 và lượt 8 vào hai khung giờ, ghi 18:13 và 18:41. Không hiển thị là hai ván liên tiếp."
+    },
+    {
+      "index": 4,
+      "start_est_s": 32,
+      "end_est_s": 41,
+      "narration": "Hai ván dài, một ván để thắng trọn trận, một ván để cứu lại tỷ số. Cùng một người thắng, nhưng mỗi điểm có một câu chuyện riêng.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Thanhtu Duong  0–2  ThuVien 0102."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3481566881",
+      "winner": "ThuVien 0102",
+      "seconds": 356
+    },
+    {
+      "game": 2,
+      "game_id": "3481605609",
+      "winner": "ThuVien 0102",
+      "seconds": 1093
+    }
+  ]
+}

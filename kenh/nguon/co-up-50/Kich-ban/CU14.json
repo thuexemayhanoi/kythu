@@ -1,0 +1,73 @@
+{
+  "id": "CU14",
+  "priority": 14,
+  "chronological_order": 38,
+  "title": "Đối thủ vừa chơi hai ván dài hơn chín phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Quoc Thang Nguyen",
+    "vungga"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 1,
+  "winner_display": "Quoc Thang Nguyen",
+  "source_duration_seconds": 279,
+  "game_id": "3488585798",
+  "match_id": "269632",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269632",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 38,
+  "editor_note": "Ghép 09:09 và 11:19 của vungga, so với 04:49, 01:51 và 04:18 của đối thủ. Đưa 04:39 ra giữa.",
+  "voice_text": "Trước khi gặp Quốc Thắng Nguyễn, vungga thắng ThuVien cả hai ván. Ván nhanh hơn trong số đó cũng đã mất chín phút chín giây.\n\nCòn Quốc Thắng vừa phải đánh đến ván thứ ba mới vượt qua phongnguyen. Đặt hai hành trình cạnh nhau, một người thắng gọn về tỷ số, người kia lại có tổng thời gian thi đấu ngắn hơn.\n\nSang tứ kết, họ chỉ mất bốn phút ba mươi chín giây để có điểm đầu tiên. Người dẫn trước là Quốc Thắng Nguyễn.\n\nThời lượng ván mở màn mới bằng khoảng một nửa ván nhanh hơn của vungga ở vòng trước. Nhưng đến ván hai, con số ấy sẽ tăng gần gấp ba.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 8,
+      "narration": "Trước khi gặp Quốc Thắng Nguyễn, vungga thắng ThuVien cả hai ván. Ván nhanh hơn trong số đó cũng đã mất chín phút chín giây.",
+      "visual": "Đối thủ vừa chơi hai ván dài hơn chín phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 8,
+      "end_est_s": 20,
+      "narration": "Còn Quốc Thắng vừa phải đánh đến ván thứ ba mới vượt qua phongnguyen. Đặt hai hành trình cạnh nhau, một người thắng gọn về tỷ số, người kia lại có tổng thời gian thi đấu ngắn hơn.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Quoc Thang Nguyen gặp vungga."
+    },
+    {
+      "index": 3,
+      "start_est_s": 20,
+      "end_est_s": 28,
+      "narration": "Sang tứ kết, họ chỉ mất bốn phút ba mươi chín giây để có điểm đầu tiên. Người dẫn trước là Quốc Thắng Nguyễn.",
+      "visual": "Ghép 09:09 và 11:19 của vungga, so với 04:49, 01:51 và 04:18 của đối thủ. Đưa 04:39 ra giữa."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 38,
+      "narration": "Thời lượng ván mở màn mới bằng khoảng một nửa ván nhanh hơn của vungga ở vòng trước. Nhưng đến ván hai, con số ấy sẽ tăng gần gấp ba.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Quoc Thang Nguyen  2–0  vungga."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488585798",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 279
+    },
+    {
+      "game": 2,
+      "game_id": "3488624702",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 777
+    }
+  ]
+}

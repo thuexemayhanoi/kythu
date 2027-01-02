@@ -1,0 +1,73 @@
+{
+  "id": "CU39",
+  "priority": 39,
+  "chronological_order": 11,
+  "title": "Rùa Siêu Tốc gặp chiếc đồng hồ tròn mười hai phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 9",
+  "date": "21/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Rùa Siêu Tốc",
+    "ThuVien 0102"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 2,
+  "winner_display": "ThuVien 0102",
+  "source_duration_seconds": 720,
+  "game_id": "3484969570",
+  "match_id": "271800",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271800",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Cho khán giả đoán thứ tự 05:54 và 12:00. Kết bằng hai thẻ trận khác nhau có tên ThuVien 0102.",
+  "voice_text": "Cái tên Rùa Siêu Tốc rất hợp để thử tài đoán thời gian. Trong lần gặp ThuVien ở lượt chín, có một ván dài gần sáu phút, một ván dài đúng mười hai phút. Ván nào tới trước?\n\nNăm phút năm mươi tư giây là độ dài ván đầu. ThuVien lấy điểm. Bây giờ cứ nhân đôi con số đó, ta được mười một phút bốn mươi tám giây.\n\nVán kế tiếp vẫn còn thêm đúng mười hai giây nữa. Đồng hồ dừng ở mười hai phút tròn. ThuVien giành luôn điểm thứ hai.\n\nMột tỷ số hai không trước Rùa Siêu Tốc. Và lần sau khi bước vào vòng mười sáu, chính ThuVien lại ở phía thua của một tỷ số như thế trước vungga.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 12,
+      "narration": "Cái tên Rùa Siêu Tốc rất hợp để thử tài đoán thời gian. Trong lần gặp ThuVien ở lượt chín, có một ván dài gần sáu phút, một ván dài đúng mười hai phút. Ván nào tới trước?",
+      "visual": "Rùa Siêu Tốc gặp chiếc đồng hồ tròn mười hai phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 12,
+      "end_est_s": 22,
+      "narration": "Năm phút năm mươi tư giây là độ dài ván đầu. ThuVien lấy điểm. Bây giờ cứ nhân đôi con số đó, ta được mười một phút bốn mươi tám giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Rùa Siêu Tốc gặp ThuVien 0102."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 30,
+      "narration": "Ván kế tiếp vẫn còn thêm đúng mười hai giây nữa. Đồng hồ dừng ở mười hai phút tròn. ThuVien giành luôn điểm thứ hai.",
+      "visual": "Cho khán giả đoán thứ tự 05:54 và 12:00. Kết bằng hai thẻ trận khác nhau có tên ThuVien 0102."
+    },
+    {
+      "index": 4,
+      "start_est_s": 30,
+      "end_est_s": 40,
+      "narration": "Một tỷ số hai không trước Rùa Siêu Tốc. Và lần sau khi bước vào vòng mười sáu, chính ThuVien lại ở phía thua của một tỷ số như thế trước vungga.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Rùa Siêu Tốc  0–2  ThuVien 0102."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3484920302",
+      "winner": "ThuVien 0102",
+      "seconds": 354
+    },
+    {
+      "game": 2,
+      "game_id": "3484969570",
+      "winner": "ThuVien 0102",
+      "seconds": 720
+    }
+  ]
+}

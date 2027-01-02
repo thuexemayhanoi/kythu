@@ -1,0 +1,67 @@
+{
+  "id": "CU40",
+  "priority": 40,
+  "chronological_order": 19,
+  "title": "Ván mở màn trước khi gặp Elise",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 10",
+  "date": "21/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Quyet Dak",
+    "ginseng"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 1,
+  "winner_display": "Quyet Dak",
+  "source_duration_seconds": 677,
+  "game_id": "3485165510",
+  "match_id": "271938",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271938",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 42,
+  "editor_note": "Chỉ dựng 11:17 cho ván 1 trước ginseng. Đặt cạnh tổng 12:07 trước Elise, ghi rõ một ván so với hai ván.",
+  "voice_text": "Khi lần theo nhánh đấu của Elise, bạn sẽ gặp cái tên Quyet Dak ngay ở vòng mười sáu. Nhưng trước cuộc hẹn đó, Quyet Dak vừa có một trận thắng trọn vẹn.\n\nLượt mười, đối diện Quyet Dak là ginseng. Ván mở màn kéo dài mười một phút mười bảy giây. Điểm đầu tiên thuộc về Quyet Dak. Trận này khép lại với tỷ số hai không.\n\nHãy mang mốc mười một phút mười bảy giây ấy sang cuộc gặp Elise vào tối hôm sau. Cả hai ván trước Elise cộng lại chỉ dài hơn đúng năm mươi giây.\n\nHai trận kế tiếp nhau trên hành trình của Quyet Dak, một lần thắng hai không, một lần thua không hai. Chênh lệch về thời gian nhỏ đến bất ngờ.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Khi lần theo nhánh đấu của Elise, bạn sẽ gặp cái tên Quyet Dak ngay ở vòng mười sáu. Nhưng trước cuộc hẹn đó, Quyet Dak vừa có một trận thắng trọn vẹn.",
+      "visual": "Ván mở màn trước khi gặp Elise • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 22,
+      "narration": "Lượt mười, đối diện Quyet Dak là ginseng. Ván mở màn kéo dài mười một phút mười bảy giây. Điểm đầu tiên thuộc về Quyet Dak. Trận này khép lại với tỷ số hai không.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Quyet Dak gặp ginseng."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 32,
+      "narration": "Hãy mang mốc mười một phút mười bảy giây ấy sang cuộc gặp Elise vào tối hôm sau. Cả hai ván trước Elise cộng lại chỉ dài hơn đúng năm mươi giây.",
+      "visual": "Chỉ dựng 11:17 cho ván 1 trước ginseng. Đặt cạnh tổng 12:07 trước Elise, ghi rõ một ván so với hai ván."
+    },
+    {
+      "index": 4,
+      "start_est_s": 32,
+      "end_est_s": 42,
+      "narration": "Hai trận kế tiếp nhau trên hành trình của Quyet Dak, một lần thắng hai không, một lần thua không hai. Chênh lệch về thời gian nhỏ đến bất ngờ.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Quyet Dak  2–0  ginseng."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3485165510",
+      "winner": "Quyet Dak",
+      "seconds": 677
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "CU24",
+  "priority": 24,
+  "chronological_order": 25,
+  "title": "Một phút năm mươi mốt giây làm khó nhà vô địch",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Quoc Thang Nguyen",
+    "phongnguyen"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 2,
+  "winner_display": "phongnguyen",
+  "source_duration_seconds": 111,
+  "game_id": "3488272643",
+  "match_id": "269626",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269626",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 38,
+  "editor_note": "Dừng đồng hồ trước 02:00 chín giây, đổi 1–0 thành 1–1. Không gán nguyên nhân ván kết thúc sớm.",
+  "voice_text": "Trên đường tới ngôi vô địch, Quốc Thắng Nguyễn có một lần bị đối thủ gỡ điểm ở vòng mười sáu. Và người làm được điều đó chỉ cần một phút năm mươi mốt giây.\n\nPhongnguyen vừa thua ván đầu kéo dài bốn phút bốn mươi chín giây. Khi ván hai bắt đầu, người xem còn chưa chờ tới nửa khoảng thời gian ấy thì kết quả đã đảo chiều.\n\nMột đều. Vậy là cả hai phải bước vào ván quyết định. Người sau này cầm cúp đã có lúc chỉ cách việc bị loại đúng một ván thua.\n\nNhìn vào ba ván của cặp này, điểm duy nhất của phongnguyen cũng chính là điểm được ghi nhanh nhất.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Trên đường tới ngôi vô địch, Quốc Thắng Nguyễn có một lần bị đối thủ gỡ điểm ở vòng mười sáu. Và người làm được điều đó chỉ cần một phút năm mươi mốt giây.",
+      "visual": "Một phút năm mươi mốt giây làm khó nhà vô địch • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 22,
+      "narration": "Phongnguyen vừa thua ván đầu kéo dài bốn phút bốn mươi chín giây. Khi ván hai bắt đầu, người xem còn chưa chờ tới nửa khoảng thời gian ấy thì kết quả đã đảo chiều.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Quoc Thang Nguyen gặp phongnguyen."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 31,
+      "narration": "Một đều. Vậy là cả hai phải bước vào ván quyết định. Người sau này cầm cúp đã có lúc chỉ cách việc bị loại đúng một ván thua.",
+      "visual": "Dừng đồng hồ trước 02:00 chín giây, đổi 1–0 thành 1–1. Không gán nguyên nhân ván kết thúc sớm."
+    },
+    {
+      "index": 4,
+      "start_est_s": 31,
+      "end_est_s": 38,
+      "narration": "Nhìn vào ba ván của cặp này, điểm duy nhất của phongnguyen cũng chính là điểm được ghi nhanh nhất.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Quoc Thang Nguyen  2–1  phongnguyen."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488236142",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 289
+    },
+    {
+      "game": 2,
+      "game_id": "3488272643",
+      "winner": "phongnguyen",
+      "seconds": 111
+    },
+    {
+      "game": 3,
+      "game_id": "3488296541",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 258
+    }
+  ]
+}

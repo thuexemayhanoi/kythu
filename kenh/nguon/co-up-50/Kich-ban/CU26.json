@@ -1,0 +1,73 @@
+{
+  "id": "CU26",
+  "priority": 26,
+  "chronological_order": 27,
+  "title": "Vungga lấy điểm trước ThuVien",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "ThuVien 0102",
+    "vungga"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 1,
+  "winner_display": "vungga",
+  "source_duration_seconds": 549,
+  "game_id": "3488236167",
+  "match_id": "269627",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269627",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 38,
+  "editor_note": "Ghi đủ ThuVien 0102 trên màn hình. Đổi ngày giữa lượt 8, lượt 9 và vòng 16 để tránh hiểu là thắng liền toàn giải.",
+  "voice_text": "Trước khi vào vòng mười sáu, ThuVien đã thắng cả hai ván trước Rùa Siêu Tốc ở lượt chín. Riêng ván thứ hai hôm ấy đã kéo dài tròn mười hai phút.\n\nĐối thủ lần này là vungga. Hai người bước vào một trận mà bên thắng có thể gặp Quốc Thắng Nguyễn hoặc phongnguyen ở vòng sau.\n\nChín phút chín giây, vungga lấy điểm đầu. ThuVien đã từng lâm vào thế bị dẫn ở lượt tám trước Trần Phước Hội, và khi ấy đã kịp gỡ.\n\nLiệu câu chuyện cũ có lặp lại? Câu trả lời mất thêm hơn mười một phút thi đấu, lâu hơn cả khoảng thời gian vungga vừa dùng để giành lợi thế.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Trước khi vào vòng mười sáu, ThuVien đã thắng cả hai ván trước Rùa Siêu Tốc ở lượt chín. Riêng ván thứ hai hôm ấy đã kéo dài tròn mười hai phút.",
+      "visual": "Vungga lấy điểm trước ThuVien • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 19,
+      "narration": "Đối thủ lần này là vungga. Hai người bước vào một trận mà bên thắng có thể gặp Quốc Thắng Nguyễn hoặc phongnguyen ở vòng sau.",
+      "visual": "Hiện tên gốc trên thẻ đấu. ThuVien 0102 gặp vungga."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 28,
+      "narration": "Chín phút chín giây, vungga lấy điểm đầu. ThuVien đã từng lâm vào thế bị dẫn ở lượt tám trước Trần Phước Hội, và khi ấy đã kịp gỡ.",
+      "visual": "Ghi đủ ThuVien 0102 trên màn hình. Đổi ngày giữa lượt 8, lượt 9 và vòng 16 để tránh hiểu là thắng liền toàn giải."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 38,
+      "narration": "Liệu câu chuyện cũ có lặp lại? Câu trả lời mất thêm hơn mười một phút thi đấu, lâu hơn cả khoảng thời gian vungga vừa dùng để giành lợi thế.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. ThuVien 0102  0–2  vungga."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488236167",
+      "winner": "vungga",
+      "seconds": 549
+    },
+    {
+      "game": 2,
+      "game_id": "3488340628",
+      "winner": "vungga",
+      "seconds": 679
+    }
+  ]
+}

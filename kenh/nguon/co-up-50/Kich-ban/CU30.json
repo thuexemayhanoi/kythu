@@ -1,0 +1,79 @@
+{
+  "id": "CU30",
+  "priority": 30,
+  "chronological_order": 31,
+  "title": "Ba phút mười bảy giây của Vũ Đình Phong",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Kiên Lê Trung",
+    "Vũ Đình Phong"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 2,
+  "winner_display": "Vũ Đình Phong",
+  "source_duration_seconds": 197,
+  "game_id": "3488237226",
+  "match_id": "269629",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269629",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 36,
+  "editor_note": "Đặt vạch 03:37 ngay giữa thanh 07:14. Cho kim dừng sớm ở 03:17 và mở thẻ gỡ hòa.",
+  "voice_text": "Bảy phút mười bốn giây cho Kiên Lê Trung ở ván đầu. Theo bạn, Vũ Đình Phong sẽ mất bao lâu để giành lại thế cân bằng?\n\nNếu chia đôi thời gian ván một, ta được ba phút ba mươi bảy giây. Phong còn về đích sớm hơn mốc ấy đúng hai mươi giây.\n\nBa phút mười bảy giây. Tỷ số trở về một đều. Với chiến thắng này, Phong buộc Kiên phải chơi thêm ván thứ ba ngay ở vòng mười sáu.\n\nHai người từng cùng thắng hai không tại lượt chín. Thế mà đến lúc đối đầu trực tiếp, chẳng ai có thể giải quyết trận này sau hai ván.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 9,
+      "narration": "Bảy phút mười bốn giây cho Kiên Lê Trung ở ván đầu. Theo bạn, Vũ Đình Phong sẽ mất bao lâu để giành lại thế cân bằng?",
+      "visual": "Ba phút mười bảy giây của Vũ Đình Phong • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 9,
+      "end_est_s": 18,
+      "narration": "Nếu chia đôi thời gian ván một, ta được ba phút ba mươi bảy giây. Phong còn về đích sớm hơn mốc ấy đúng hai mươi giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Kiên Lê Trung gặp Vũ Đình Phong."
+    },
+    {
+      "index": 3,
+      "start_est_s": 18,
+      "end_est_s": 27,
+      "narration": "Ba phút mười bảy giây. Tỷ số trở về một đều. Với chiến thắng này, Phong buộc Kiên phải chơi thêm ván thứ ba ngay ở vòng mười sáu.",
+      "visual": "Đặt vạch 03:37 ngay giữa thanh 07:14. Cho kim dừng sớm ở 03:17 và mở thẻ gỡ hòa."
+    },
+    {
+      "index": 4,
+      "start_est_s": 27,
+      "end_est_s": 36,
+      "narration": "Hai người từng cùng thắng hai không tại lượt chín. Thế mà đến lúc đối đầu trực tiếp, chẳng ai có thể giải quyết trận này sau hai ván.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Kiên Lê Trung  2–1  Vũ Đình Phong."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488199096",
+      "winner": "Kiên Lê Trung",
+      "seconds": 434
+    },
+    {
+      "game": 2,
+      "game_id": "3488237226",
+      "winner": "Vũ Đình Phong",
+      "seconds": 197
+    },
+    {
+      "game": 3,
+      "game_id": "3488304810",
+      "winner": "Kiên Lê Trung",
+      "seconds": 388
+    }
+  ]
+}

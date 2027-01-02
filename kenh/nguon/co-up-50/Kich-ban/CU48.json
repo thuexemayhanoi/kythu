@@ -1,0 +1,73 @@
+{
+  "id": "CU48",
+  "priority": 48,
+  "chronological_order": 17,
+  "title": "Hai ván nhanh hơn một ván của David",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 10",
+  "date": "21/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "David",
+    "Bang Nguyen Dinh"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 2,
+  "winner_display": "Bang Nguyen Dinh",
+  "source_duration_seconds": 409,
+  "game_id": "3485220844",
+  "match_id": "271935",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271935",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 39,
+  "editor_note": "Xếp 04:13 và 06:49 nối nhau dưới thanh 12:39. Phần chênh 01:37 hiện sau khi khán giả đoán.",
+  "voice_text": "Tối hai mươi mốt tháng Hai, David gặp Kiên Lê Trung rồi đến Bang Nguyễn Đình. Có một phép so sánh khá lạ giữa hai cuộc gặp này.\n\nTrước Kiên, ván ngắn hơn của David đã dài mười hai phút ba mươi chín giây. Sang lượt mười, Bang lấy ván mở màn chỉ sau bốn phút mười ba giây.\n\nVán thứ hai kéo dài sáu phút bốn mươi chín giây. Bang giành thêm một điểm và thắng hai không. Cộng cả hai ván mới được mười một phút lẻ hai giây.\n\nNghĩa là vừa đủ xem trọn hai chiến thắng của Bang, bạn vẫn còn dư một phút ba mươi bảy giây so với ván ngắn hơn của David trước Kiên.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 9,
+      "narration": "Tối hai mươi mốt tháng Hai, David gặp Kiên Lê Trung rồi đến Bang Nguyễn Đình. Có một phép so sánh khá lạ giữa hai cuộc gặp này.",
+      "visual": "Hai ván nhanh hơn một ván của David • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 9,
+      "end_est_s": 19,
+      "narration": "Trước Kiên, ván ngắn hơn của David đã dài mười hai phút ba mươi chín giây. Sang lượt mười, Bang lấy ván mở màn chỉ sau bốn phút mười ba giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. David gặp Bang Nguyen Dinh."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 29,
+      "narration": "Ván thứ hai kéo dài sáu phút bốn mươi chín giây. Bang giành thêm một điểm và thắng hai không. Cộng cả hai ván mới được mười một phút lẻ hai giây.",
+      "visual": "Xếp 04:13 và 06:49 nối nhau dưới thanh 12:39. Phần chênh 01:37 hiện sau khi khán giả đoán."
+    },
+    {
+      "index": 4,
+      "start_est_s": 29,
+      "end_est_s": 39,
+      "narration": "Nghĩa là vừa đủ xem trọn hai chiến thắng của Bang, bạn vẫn còn dư một phút ba mươi bảy giây so với ván ngắn hơn của David trước Kiên.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. David  0–2  Bang Nguyen Dinh."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3485164096",
+      "winner": "Bang Nguyen Dinh",
+      "seconds": 253
+    },
+    {
+      "game": 2,
+      "game_id": "3485220844",
+      "winner": "Bang Nguyen Dinh",
+      "seconds": 409
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "CU38",
+  "priority": 38,
+  "chronological_order": 13,
+  "title": "Một người thắng ván dài, một người thắng ván ngắn",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 10",
+  "date": "21/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Håi Bi Lê",
+    "Tran Phuoc Hoi"
+  ],
+  "score_in_display_order": "1–1",
+  "game_no": 1,
+  "winner_display": "Håi Bi Lê",
+  "source_duration_seconds": 742,
+  "game_id": "3485165208",
+  "match_id": "271930",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271930",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 38,
+  "editor_note": "Chia thanh 17:07 tại 12:22, đổi màu đoạn 04:45. Giữ nguyên cách viết Håi Bi Lê trên màn hình.",
+  "voice_text": "Một trận đấu kéo dài tổng cộng mười bảy phút lẻ bảy giây, nhưng người thắng ván đầu đã dùng tới hơn mười hai phút. Theo bạn, người ấy có lấy luôn điểm thứ hai?\n\nLượt mười, Hải Bi Lê đối đầu Trần Phước Hội. Mười hai phút hai mươi hai giây trôi qua trước khi điểm đầu tiên thuộc về Hải Bi Lê.\n\nKhi đồng hồ khởi động lại, Trần Phước Hội chỉ cần bốn phút bốn mươi lăm giây để gỡ lại. Vậy là một đều.\n\nThử che bảng tỷ số và nhìn hai cột thời gian. Một cột dài hơn gấp đôi cột còn lại, thế mà mỗi người vẫn rời trận với đúng một ván thắng.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Một trận đấu kéo dài tổng cộng mười bảy phút lẻ bảy giây, nhưng người thắng ván đầu đã dùng tới hơn mười hai phút. Theo bạn, người ấy có lấy luôn điểm thứ hai?",
+      "visual": "Một người thắng ván dài, một người thắng ván ngắn • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 20,
+      "narration": "Lượt mười, Hải Bi Lê đối đầu Trần Phước Hội. Mười hai phút hai mươi hai giây trôi qua trước khi điểm đầu tiên thuộc về Hải Bi Lê.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Håi Bi Lê gặp Tran Phuoc Hoi."
+    },
+    {
+      "index": 3,
+      "start_est_s": 20,
+      "end_est_s": 28,
+      "narration": "Khi đồng hồ khởi động lại, Trần Phước Hội chỉ cần bốn phút bốn mươi lăm giây để gỡ lại. Vậy là một đều.",
+      "visual": "Chia thanh 17:07 tại 12:22, đổi màu đoạn 04:45. Giữ nguyên cách viết Håi Bi Lê trên màn hình."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 38,
+      "narration": "Thử che bảng tỷ số và nhìn hai cột thời gian. Một cột dài hơn gấp đôi cột còn lại, thế mà mỗi người vẫn rời trận với đúng một ván thắng.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Håi Bi Lê  1–1  Tran Phuoc Hoi."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3485165208",
+      "winner": "Håi Bi Lê",
+      "seconds": 742
+    },
+    {
+      "game": 2,
+      "game_id": "3485258521",
+      "winner": "Tran Phuoc Hoi",
+      "seconds": 285
+    }
+  ]
+}

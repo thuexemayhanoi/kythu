@@ -18,6 +18,8 @@ Chép nguyên từ hai repo của chủ kênh ngày 01/01/2027, mỗi trang Exce
 | `co-vua-tran-de-doi-du-bi.csv` | covua-clip | fcf548b | `WORLD_CHESS_LEGENDS_S03_MASTER_MATRIX.xlsx` | Dự phòng | 4 | 6b6b868f65d4 |
 | `co-vua-50-tap-da-lam.csv` | covua-clip | fcf548b | `WORLD_CHESS_LEGENDS_S03_MASTER_MATRIX.xlsx` | Video cũ đã loại | 51 | 6b6b868f65d4 |
 | `co-tuong-100-van-hien-dai.csv` | chủ kênh gửi | | `Matrix_100_van_co_tuong_hien_dai.xlsx` (có ở đây) | Matrix_100 | 100 | 5ca6853826ee |
+| `co-up-50/` | chủ kênh gửi 02/01/2027 | | `Co-up-50-loi-doc-va-du-lieu.zip`, `Co-up-50-kich-ban.pdf` (giải nén nguyên bản) | 50 kịch bản CU01 tới CU50 | 50 | 5ce7d3643abf |
 
 - Kỳ phổ chỉ lấy nước đi, tên người, giải, kết quả và đường dẫn nguồn. Không chép lời bình của trang nguồn, không đăng lại cả kho.
 - Tiêu đề trên kênh này viết mới, không trùng tiêu đề của hai kênh kia. `python3 -m studio kenh kiem` soát việc đó.
+- `co-up-50/`: đọc `HUONG-DAN.txt` trước. Chỉ CU01 có biên bản nước đi (41 lượt, đã đi lại đúng luật, thế cuối khớp); CU02 tới CU50 là bản tin tỷ số, không được dựng nước đi từ tỷ số. Kỳ phổ chép từ GameVH, tên là tên tài khoản. Trước khi dựng để đăng phải rõ quyền dùng dữ liệu (luật 20 trong `AGENTS.md`).

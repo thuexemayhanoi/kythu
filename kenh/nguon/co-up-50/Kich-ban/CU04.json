@@ -1,0 +1,85 @@
+{
+  "id": "CU04",
+  "priority": 4,
+  "chronological_order": 49,
+  "title": "Một điểm đổi người dẫn đầu",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Chung kết",
+  "date": "24/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Elise",
+    "Quoc Thang Nguyen"
+  ],
+  "score_in_display_order": "1–3",
+  "game_no": 3,
+  "winner_display": "Quoc Thang Nguyen",
+  "source_duration_seconds": 611,
+  "game_id": "3495447551",
+  "match_id": "269636",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269636",
+  "source_select": "Xem lại ván 3",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 41,
+  "editor_note": "Dùng thanh tỷ số 1–0, 1–1, 1–2 theo thứ tự Elise đứng trước. Nếu nhá ván 4, ghi rõ Ván tiếp theo và chỉ dùng lượt 1–5 của tập 01.",
+  "voice_text": "Có một thời điểm trong trận chung kết mà cả hai cùng cần đúng hai ván thắng nữa để cầm cúp. Đó là lúc tỷ số vừa trở về một đều.\n\nElise mất hơn mười bốn phút để thắng ván mở màn. Quốc Thắng Nguyễn mất hơn mười tám phút để đáp lại. Còn ván thứ ba chỉ kéo dài mười phút mười một giây.\n\nQuốc Thắng Nguyễn lấy điểm thứ hai liên tiếp. Lần đầu trong trận chung kết, cái tên đứng sau ở ván mở màn lại vượt lên dẫn trước.\n\nGiờ Elise cần thắng hai ván liên tiếp. Trong khi đó, đối thủ chỉ cần thêm một. Và ở ván tới, chỉ trong năm lượt đi đầu tiên, bên Đen sẽ mở được cả hai Xe.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Có một thời điểm trong trận chung kết mà cả hai cùng cần đúng hai ván thắng nữa để cầm cúp. Đó là lúc tỷ số vừa trở về một đều.",
+      "visual": "Một điểm đổi người dẫn đầu • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 21,
+      "narration": "Elise mất hơn mười bốn phút để thắng ván mở màn. Quốc Thắng Nguyễn mất hơn mười tám phút để đáp lại. Còn ván thứ ba chỉ kéo dài mười phút mười một giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Elise gặp Quoc Thang Nguyen."
+    },
+    {
+      "index": 3,
+      "start_est_s": 21,
+      "end_est_s": 30,
+      "narration": "Quốc Thắng Nguyễn lấy điểm thứ hai liên tiếp. Lần đầu trong trận chung kết, cái tên đứng sau ở ván mở màn lại vượt lên dẫn trước.",
+      "visual": "Dùng thanh tỷ số 1–0, 1–1, 1–2 theo thứ tự Elise đứng trước. Nếu nhá ván 4, ghi rõ Ván tiếp theo và chỉ dùng lượt 1–5 của tập 01."
+    },
+    {
+      "index": 4,
+      "start_est_s": 30,
+      "end_est_s": 41,
+      "narration": "Giờ Elise cần thắng hai ván liên tiếp. Trong khi đó, đối thủ chỉ cần thêm một. Và ở ván tới, chỉ trong năm lượt đi đầu tiên, bên Đen sẽ mở được cả hai Xe.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Elise  1–3  Quoc Thang Nguyen."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3495164354",
+      "winner": "Elise",
+      "seconds": 862
+    },
+    {
+      "game": 2,
+      "game_id": "3495292514",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 1113
+    },
+    {
+      "game": 3,
+      "game_id": "3495447551",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 611
+    },
+    {
+      "game": 4,
+      "game_id": "3495521856",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 180
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "CU44",
+  "priority": 44,
+  "chronological_order": 8,
+  "title": "Hai chiến thắng lệch nhau hơn hai phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 8",
+  "date": "20/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Dich Trung Dang",
+    "Sao Băng"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 1,
+  "winner_display": "Dich Trung Dang",
+  "source_duration_seconds": 509,
+  "game_id": "3481816458",
+  "match_id": "271705",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271705",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Đặt tổng hai ván trước Sao Băng 14:43 bên cạnh ván 1 lượt 10 là 19:54. Dùng đúng tên Dich Trung Dang.",
+  "voice_text": "Tối hai mươi tháng Hai, Dịch Trung Đặng gặp Sao Băng ở lượt tám. Nếu chỉ biết ván đầu dài tám phút hai mươi chín giây, bạn thử đoán xem ván hai dài hay ngắn hơn?\n\nĐiểm đầu tiên về tay Dịch Trung Đặng. Ván sau người thắng vẫn vậy, nhưng lần này đồng hồ dừng ở sáu phút mười bốn giây. Ngắn hơn hai phút mười lăm giây.\n\nTổng cộng mười bốn phút bốn mươi ba giây cho hai điểm. Đến lượt mười trước Thanhtu Duong, chỉ riêng điểm đầu đã mất tới mười chín phút năm mươi bốn giây.\n\nLần trước đã thắng xong cả trận, lần sau phải chơi thêm năm phút mười một giây mới có được một điểm mở màn.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Tối hai mươi tháng Hai, Dịch Trung Đặng gặp Sao Băng ở lượt tám. Nếu chỉ biết ván đầu dài tám phút hai mươi chín giây, bạn thử đoán xem ván hai dài hay ngắn hơn?",
+      "visual": "Hai chiến thắng lệch nhau hơn hai phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 22,
+      "narration": "Điểm đầu tiên về tay Dịch Trung Đặng. Ván sau người thắng vẫn vậy, nhưng lần này đồng hồ dừng ở sáu phút mười bốn giây. Ngắn hơn hai phút mười lăm giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Dich Trung Dang gặp Sao Băng."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 32,
+      "narration": "Tổng cộng mười bốn phút bốn mươi ba giây cho hai điểm. Đến lượt mười trước Thanhtu Duong, chỉ riêng điểm đầu đã mất tới mười chín phút năm mươi bốn giây.",
+      "visual": "Đặt tổng hai ván trước Sao Băng 14:43 bên cạnh ván 1 lượt 10 là 19:54. Dùng đúng tên Dich Trung Dang."
+    },
+    {
+      "index": 4,
+      "start_est_s": 32,
+      "end_est_s": 40,
+      "narration": "Lần trước đã thắng xong cả trận, lần sau phải chơi thêm năm phút mười một giây mới có được một điểm mở màn.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Dich Trung Dang  2–0  Sao Băng."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3481816458",
+      "winner": "Dich Trung Dang",
+      "seconds": 509
+    },
+    {
+      "game": 2,
+      "game_id": "3481892923",
+      "winner": "Dich Trung Dang",
+      "seconds": 374
+    }
+  ]
+}

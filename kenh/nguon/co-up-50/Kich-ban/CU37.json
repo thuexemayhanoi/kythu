@@ -1,0 +1,73 @@
+{
+  "id": "CU37",
+  "priority": 37,
+  "chronological_order": 5,
+  "title": "Từ hai ván thua đến hai điểm trọn vẹn",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 8",
+  "date": "20/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Quoc Thang Nguyen",
+    "huean"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 1,
+  "winner_display": "Quoc Thang Nguyen",
+  "source_duration_seconds": 763,
+  "game_id": "3481816778",
+  "match_id": "271690",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271690",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 41,
+  "editor_note": "Hiện nhãn Giờ xếp lịch trên hai mốc 20:00 và 21:00. Hai khối kết quả dùng cùng thứ tự Quốc Thắng đứng trước.",
+  "voice_text": "Một giờ theo lịch giải có thể thay đổi bảng kết quả của một người đến mức nào? Hãy theo dõi Quốc Thắng Nguyễn vào tối hai mươi tháng Hai.\n\nLượt bảy bắt đầu lúc tám giờ. Elise thắng Quốc Thắng cả hai ván. Đến lượt tám, theo lịch chín giờ, cái tên phía đối diện đổi thành huean.\n\nLần này, ván mở màn kéo dài mười hai phút bốn mươi ba giây. Quốc Thắng giành điểm. Sang ván hai chỉ cần thêm hai phút lẻ một giây, Quốc Thắng đã có đủ hai chiến thắng.\n\nTừ thua trắng sang thắng trắng trong hai lượt kế nhau. Còn cuộc hẹn với Elise vẫn chưa kết thúc. Bốn ngày sau họ sẽ gặp lại nhau để tranh cúp.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Một giờ theo lịch giải có thể thay đổi bảng kết quả của một người đến mức nào? Hãy theo dõi Quốc Thắng Nguyễn vào tối hai mươi tháng Hai.",
+      "visual": "Từ hai ván thua đến hai điểm trọn vẹn • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 19,
+      "narration": "Lượt bảy bắt đầu lúc tám giờ. Elise thắng Quốc Thắng cả hai ván. Đến lượt tám, theo lịch chín giờ, cái tên phía đối diện đổi thành huean.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Quoc Thang Nguyen gặp huean."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 31,
+      "narration": "Lần này, ván mở màn kéo dài mười hai phút bốn mươi ba giây. Quốc Thắng giành điểm. Sang ván hai chỉ cần thêm hai phút lẻ một giây, Quốc Thắng đã có đủ hai chiến thắng.",
+      "visual": "Hiện nhãn Giờ xếp lịch trên hai mốc 20:00 và 21:00. Hai khối kết quả dùng cùng thứ tự Quốc Thắng đứng trước."
+    },
+    {
+      "index": 4,
+      "start_est_s": 31,
+      "end_est_s": 41,
+      "narration": "Từ thua trắng sang thắng trắng trong hai lượt kế nhau. Còn cuộc hẹn với Elise vẫn chưa kết thúc. Bốn ngày sau họ sẽ gặp lại nhau để tranh cúp.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Quoc Thang Nguyen  2–0  huean."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3481816778",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 763
+    },
+    {
+      "game": 2,
+      "game_id": "3481894563",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 121
+    }
+  ]
+}

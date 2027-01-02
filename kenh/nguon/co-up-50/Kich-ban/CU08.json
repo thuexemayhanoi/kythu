@@ -1,0 +1,73 @@
+{
+  "id": "CU08",
+  "priority": 8,
+  "chronological_order": 46,
+  "title": "Hai ván cách nhau đúng chín phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Bán kết",
+  "date": "23/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Quoc Thang Nguyen",
+    "Bang Nguyen Dinh"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 2,
+  "winner_display": "Quoc Thang Nguyen",
+  "source_duration_seconds": 259,
+  "game_id": "3491940571",
+  "match_id": "269635",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269635",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Chồng 04:19 lên 13:19, tô đoạn dư 09:00. Chốt bằng hai nhánh tên người vào chung kết và tổng thời lượng.",
+  "voice_text": "Bấm đồng hồ ở phút thứ tư, giây mười chín. Nếu đây là ván đầu, hai người vẫn còn chơi thêm đúng chín phút nữa. Nhưng ở ván hai, trận bán kết đã có chủ.\n\nQuốc Thắng Nguyễn đang dẫn Bang Nguyễn Đình một không. Ở nhánh còn lại, Elise đã lấy vé sau hai chiến thắng trước Hadon.\n\nĐiểm tiếp theo vẫn về tay Quốc Thắng. Hai không. Cả hai người vào chung kết đều đi qua bán kết mà không để đối phương ghi điểm.\n\nCộng thời lượng các ván của mỗi người, Quốc Thắng mất mười bảy phút ba mươi tám giây. Elise mất mười chín phút bốn mươi sáu giây. Cách nhau hai phút tám giây, rồi cùng hẹn ở trận cuối.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Bấm đồng hồ ở phút thứ tư, giây mười chín. Nếu đây là ván đầu, hai người vẫn còn chơi thêm đúng chín phút nữa. Nhưng ở ván hai, trận bán kết đã có chủ.",
+      "visual": "Hai ván cách nhau đúng chín phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 19,
+      "narration": "Quốc Thắng Nguyễn đang dẫn Bang Nguyễn Đình một không. Ở nhánh còn lại, Elise đã lấy vé sau hai chiến thắng trước Hadon.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Quoc Thang Nguyen gặp Bang Nguyen Dinh."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 28,
+      "narration": "Điểm tiếp theo vẫn về tay Quốc Thắng. Hai không. Cả hai người vào chung kết đều đi qua bán kết mà không để đối phương ghi điểm.",
+      "visual": "Chồng 04:19 lên 13:19, tô đoạn dư 09:00. Chốt bằng hai nhánh tên người vào chung kết và tổng thời lượng."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 40,
+      "narration": "Cộng thời lượng các ván của mỗi người, Quốc Thắng mất mười bảy phút ba mươi tám giây. Elise mất mười chín phút bốn mươi sáu giây. Cách nhau hai phút tám giây, rồi cùng hẹn ở trận cuối.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Quoc Thang Nguyen  2–0  Bang Nguyen Dinh."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3491840882",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 799
+    },
+    {
+      "game": 2,
+      "game_id": "3491940571",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 259
+    }
+  ]
+}

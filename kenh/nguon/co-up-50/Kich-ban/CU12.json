@@ -1,0 +1,73 @@
+{
+  "id": "CU12",
+  "priority": 12,
+  "chronological_order": 36,
+  "title": "Chênh đúng ba phút ở hai vòng đấu",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Dich Trung Dang",
+    "Elise"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 1,
+  "winner_display": "Elise",
+  "source_duration_seconds": 547,
+  "game_id": "3488490588",
+  "match_id": "269631",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269631",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 39,
+  "editor_note": "Ghi tên gốc Dich Trung Dang và Elise. So cặp 12:07 và 09:07, dùng dấu ngoặc ghi khoảng cách 03:00.",
+  "voice_text": "Ở lượt chín, Elise thắng cả hai ván trước Tàn Cục Diệu Thủ. Cũng trong lượt ấy, Dịch Trung Đặng thắng Thieu Duong hai không. Đến tứ kết, họ phải tranh nhau đúng một chỗ.\n\nTrước đó vài giờ, Elise vừa vượt qua Quyet Dak sau hai ván. Nếu lấy thời lượng hai ván ấy cộng lại, ta được mười hai phút bảy giây.\n\nCòn ở cuộc đối đầu này, ván đầu kéo dài chín phút bảy giây. Elise giành điểm trước. Đúng ba phút ít hơn tổng thời lượng hai ván vòng mười sáu.\n\nLúc này, cách ngắn nhất để trở thành đối thủ của Hadon ở bán kết là thắng ngay ván kế tiếp. Elise sẽ cần bao nhiêu phút nữa?",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Ở lượt chín, Elise thắng cả hai ván trước Tàn Cục Diệu Thủ. Cũng trong lượt ấy, Dịch Trung Đặng thắng Thieu Duong hai không. Đến tứ kết, họ phải tranh nhau đúng một chỗ.",
+      "visual": "Chênh đúng ba phút ở hai vòng đấu • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 20,
+      "narration": "Trước đó vài giờ, Elise vừa vượt qua Quyet Dak sau hai ván. Nếu lấy thời lượng hai ván ấy cộng lại, ta được mười hai phút bảy giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Dich Trung Dang gặp Elise."
+    },
+    {
+      "index": 3,
+      "start_est_s": 20,
+      "end_est_s": 30,
+      "narration": "Còn ở cuộc đối đầu này, ván đầu kéo dài chín phút bảy giây. Elise giành điểm trước. Đúng ba phút ít hơn tổng thời lượng hai ván vòng mười sáu.",
+      "visual": "Ghi tên gốc Dich Trung Dang và Elise. So cặp 12:07 và 09:07, dùng dấu ngoặc ghi khoảng cách 03:00."
+    },
+    {
+      "index": 4,
+      "start_est_s": 30,
+      "end_est_s": 39,
+      "narration": "Lúc này, cách ngắn nhất để trở thành đối thủ của Hadon ở bán kết là thắng ngay ván kế tiếp. Elise sẽ cần bao nhiêu phút nữa?",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Dich Trung Dang  0–2  Elise."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488490588",
+      "winner": "Elise",
+      "seconds": 547
+    },
+    {
+      "game": 2,
+      "game_id": "3488589061",
+      "winner": "Elise",
+      "seconds": 333
+    }
+  ]
+}

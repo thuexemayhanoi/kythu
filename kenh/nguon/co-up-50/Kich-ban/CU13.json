@@ -1,0 +1,73 @@
+{
+  "id": "CU13",
+  "priority": 13,
+  "chronological_order": 37,
+  "title": "Hai lần cùng dừng ở 5 phút 33 giây",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Dich Trung Dang",
+    "Elise"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 2,
+  "winner_display": "Elise",
+  "source_duration_seconds": 333,
+  "game_id": "3488589061",
+  "match_id": "269631",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269631",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 39,
+  "editor_note": "Dùng hai đồng hồ 05:33, tách nhãn vòng 16 ván 1 và tứ kết ván 2. Nối hai nét thắng vào cùng tên Elise.",
+  "voice_text": "Năm phút ba mươi ba giây. Nếu theo dõi Elise suốt tối hai mươi hai tháng Hai, bạn sẽ gặp đúng con số này hai lần, ở hai vòng khác nhau.\n\nLần đầu là ván mở màn vòng mười sáu trước Quyet Dak. Lần thứ hai là ngay đây, ván hai tứ kết gặp Dịch Trung Đặng.\n\nỞ lần trước, Elise giành điểm mở màn. Còn lần này, Elise đã dẫn một không. Cùng một khoảng thời gian, cùng một người thắng, nhưng ý nghĩa của điểm số đã đổi.\n\nElise khép lại tứ kết với tỷ số hai không. Một buổi tối, hai đối thủ, bốn ván thắng. Phía trước là Hadon ở bán kết.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Năm phút ba mươi ba giây. Nếu theo dõi Elise suốt tối hai mươi hai tháng Hai, bạn sẽ gặp đúng con số này hai lần, ở hai vòng khác nhau.",
+      "visual": "Hai lần cùng dừng ở 5 phút 33 giây • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 19,
+      "narration": "Lần đầu là ván mở màn vòng mười sáu trước Quyet Dak. Lần thứ hai là ngay đây, ván hai tứ kết gặp Dịch Trung Đặng.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Dich Trung Dang gặp Elise."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 30,
+      "narration": "Ở lần trước, Elise giành điểm mở màn. Còn lần này, Elise đã dẫn một không. Cùng một khoảng thời gian, cùng một người thắng, nhưng ý nghĩa của điểm số đã đổi.",
+      "visual": "Dùng hai đồng hồ 05:33, tách nhãn vòng 16 ván 1 và tứ kết ván 2. Nối hai nét thắng vào cùng tên Elise."
+    },
+    {
+      "index": 4,
+      "start_est_s": 30,
+      "end_est_s": 39,
+      "narration": "Elise khép lại tứ kết với tỷ số hai không. Một buổi tối, hai đối thủ, bốn ván thắng. Phía trước là Hadon ở bán kết.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Dich Trung Dang  0–2  Elise."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488490588",
+      "winner": "Elise",
+      "seconds": 547
+    },
+    {
+      "game": 2,
+      "game_id": "3488589061",
+      "winner": "Elise",
+      "seconds": 333
+    }
+  ]
+}

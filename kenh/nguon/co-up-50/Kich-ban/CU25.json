@@ -1,0 +1,79 @@
+{
+  "id": "CU25",
+  "priority": 25,
+  "chronological_order": 26,
+  "title": "Ván quyết định đầu tiên của Quốc Thắng",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Quoc Thang Nguyen",
+    "phongnguyen"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 3,
+  "winner_display": "Quoc Thang Nguyen",
+  "source_duration_seconds": 258,
+  "game_id": "3488296541",
+  "match_id": "269626",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269626",
+  "source_select": "Xem lại ván 3",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 41,
+  "editor_note": "Tạo nhịp dừng ở 1–1, cho người xem chọn. Sau 04:18, mở chuỗi hai trận thắng 2–0 ở tứ kết và bán kết.",
+  "voice_text": "Đặt mình vào vị trí khán giả lúc ấy. Bạn vừa thấy một người thắng ván đầu, rồi để đối diện gỡ lại trong chưa đầy hai phút. Nếu chỉ được chọn một người đi tiếp, bạn chọn ai?\n\nTại vòng mười sáu, Quốc Thắng Nguyễn và phongnguyen đang hòa một đều. Ván thứ ba đã vượt qua mốc một phút năm mươi mốt giây của ván hai. Rồi đến phút thứ tư.\n\nBốn phút mười tám giây. Quốc Thắng Nguyễn giành phần thắng. Ván này ngắn hơn ván đầu ba mươi mốt giây, nhưng có giá trị bằng cả chiếc vé tứ kết.\n\nTừ đây, Quốc Thắng sẽ thắng thêm bốn ván liền qua hai vòng. Lần tới người ấy mất điểm đã là trận chung kết.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 12,
+      "narration": "Đặt mình vào vị trí khán giả lúc ấy. Bạn vừa thấy một người thắng ván đầu, rồi để đối diện gỡ lại trong chưa đầy hai phút. Nếu chỉ được chọn một người đi tiếp, bạn chọn ai?",
+      "visual": "Ván quyết định đầu tiên của Quốc Thắng • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 12,
+      "end_est_s": 23,
+      "narration": "Tại vòng mười sáu, Quốc Thắng Nguyễn và phongnguyen đang hòa một đều. Ván thứ ba đã vượt qua mốc một phút năm mươi mốt giây của ván hai. Rồi đến phút thứ tư.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Quoc Thang Nguyen gặp phongnguyen."
+    },
+    {
+      "index": 3,
+      "start_est_s": 23,
+      "end_est_s": 33,
+      "narration": "Bốn phút mười tám giây. Quốc Thắng Nguyễn giành phần thắng. Ván này ngắn hơn ván đầu ba mươi mốt giây, nhưng có giá trị bằng cả chiếc vé tứ kết.",
+      "visual": "Tạo nhịp dừng ở 1–1, cho người xem chọn. Sau 04:18, mở chuỗi hai trận thắng 2–0 ở tứ kết và bán kết."
+    },
+    {
+      "index": 4,
+      "start_est_s": 33,
+      "end_est_s": 41,
+      "narration": "Từ đây, Quốc Thắng sẽ thắng thêm bốn ván liền qua hai vòng. Lần tới người ấy mất điểm đã là trận chung kết.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Quoc Thang Nguyen  2–1  phongnguyen."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488236142",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 289
+    },
+    {
+      "game": 2,
+      "game_id": "3488272643",
+      "winner": "phongnguyen",
+      "seconds": 111
+    },
+    {
+      "game": 3,
+      "game_id": "3488296541",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 258
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "CU35",
+  "priority": 35,
+  "chronological_order": 1,
+  "title": "Hai ván chiếm gần nửa giờ thi đấu",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 7",
+  "date": "20/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Dung Do",
+    "Nghia Tranhuu"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 1,
+  "winner_display": "Nghia Tranhuu",
+  "source_duration_seconds": 1070,
+  "game_id": "3481567522",
+  "match_id": "271524",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271524",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Ghép 17:50 và 11:46 thành 29:36. So 17:50 với tổng 12:53 của lượt 10, giữ rõ hai ngày khác nhau.",
+  "voice_text": "Có những trận hai không gói gọn trong chưa tới mười phút. Riêng ván đầu của Nghia Tranhuu gặp Dung Do ở lượt bảy đã ngốn gần mười tám phút rồi.\n\nĐồng hồ dừng sau mười bảy phút năm mươi giây. Người lấy được điểm đầu tiên là Nghia Tranhuu. Ván sau nhanh hơn, nhưng vẫn mất thêm mười một phút bốn mươi sáu giây.\n\nCả hai điểm đều thuộc về Nghia. Cộng hai đồng hồ, ta được hai mươi chín phút ba mươi sáu giây, còn thiếu hai mươi bốn giây là đủ nửa giờ.\n\nĐến lượt mười, Nghia lại thắng hai không, lần ấy trước huean. Hai chiến thắng sau cộng lại vẫn ngắn hơn riêng ván mở màn hôm nay.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Có những trận hai không gói gọn trong chưa tới mười phút. Riêng ván đầu của Nghia Tranhuu gặp Dung Do ở lượt bảy đã ngốn gần mười tám phút rồi.",
+      "visual": "Hai ván chiếm gần nửa giờ thi đấu • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 21,
+      "narration": "Đồng hồ dừng sau mười bảy phút năm mươi giây. Người lấy được điểm đầu tiên là Nghia Tranhuu. Ván sau nhanh hơn, nhưng vẫn mất thêm mười một phút bốn mươi sáu giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Dung Do gặp Nghia Tranhuu."
+    },
+    {
+      "index": 3,
+      "start_est_s": 21,
+      "end_est_s": 31,
+      "narration": "Cả hai điểm đều thuộc về Nghia. Cộng hai đồng hồ, ta được hai mươi chín phút ba mươi sáu giây, còn thiếu hai mươi bốn giây là đủ nửa giờ.",
+      "visual": "Ghép 17:50 và 11:46 thành 29:36. So 17:50 với tổng 12:53 của lượt 10, giữ rõ hai ngày khác nhau."
+    },
+    {
+      "index": 4,
+      "start_est_s": 31,
+      "end_est_s": 40,
+      "narration": "Đến lượt mười, Nghia lại thắng hai không, lần ấy trước huean. Hai chiến thắng sau cộng lại vẫn ngắn hơn riêng ván mở màn hôm nay.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Dung Do  0–2  Nghia Tranhuu."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3481567522",
+      "winner": "Nghia Tranhuu",
+      "seconds": 1070
+    },
+    {
+      "game": 2,
+      "game_id": "3481705625",
+      "winner": "Nghia Tranhuu",
+      "seconds": 706
+    }
+  ]
+}

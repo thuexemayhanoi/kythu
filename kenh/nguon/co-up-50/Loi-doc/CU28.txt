@@ -1,0 +1,7 @@
+Nhìn bảng đấu, bạn thấy boychess thua Bang Nguyễn Đình không một. Nhưng khi mở chi tiết, lại có tới ba ván. Có phải bảng điểm đã thiếu mất hai ván đầu?
+
+Ván thứ nhất, hai người hòa nhau. Ván thứ hai tiếp tục hòa. Trên bảng đếm số ván thắng, chưa ai có điểm. Hai ván đã kết thúc mà hai cột vẫn là số không.
+
+Phải đến ván thứ ba mới có người thắng. Ba phút tám giây, Bang Nguyễn Đình lấy điểm duy nhất của trận và đi tiếp.
+
+Vì thế, nếu chỉ đọc tỷ số chung cuộc, chúng ta sẽ bỏ qua hai lần đôi bên bất phân thắng bại. Đây là cặp đấu đặc biệt nhất khi nhìn vào ba ô kết quả.

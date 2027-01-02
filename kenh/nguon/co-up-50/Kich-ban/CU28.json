@@ -1,0 +1,71 @@
+{
+  "id": "CU28",
+  "priority": 28,
+  "chronological_order": 29,
+  "title": "Ba ván, tại sao tỷ số chỉ là một không?",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "boychess",
+    "Bang Nguyen Dinh"
+  ],
+  "score_in_display_order": "0–1",
+  "game_no": 3,
+  "winner_display": "Bang Nguyen Dinh",
+  "source_duration_seconds": 188,
+  "game_id": "3488273630",
+  "match_id": "269628",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269628",
+  "source_select": "Xem lại ván 3",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Viết rõ Hòa, Hòa, Bang thắng. Chỉ ván 3 có đồng hồ 03:08. Không điền 0 giây cho hai ván hòa.",
+  "voice_text": "Nhìn bảng đấu, bạn thấy boychess thua Bang Nguyễn Đình không một. Nhưng khi mở chi tiết, lại có tới ba ván. Có phải bảng điểm đã thiếu mất hai ván đầu?\n\nVán thứ nhất, hai người hòa nhau. Ván thứ hai tiếp tục hòa. Trên bảng đếm số ván thắng, chưa ai có điểm. Hai ván đã kết thúc mà hai cột vẫn là số không.\n\nPhải đến ván thứ ba mới có người thắng. Ba phút tám giây, Bang Nguyễn Đình lấy điểm duy nhất của trận và đi tiếp.\n\nVì thế, nếu chỉ đọc tỷ số chung cuộc, chúng ta sẽ bỏ qua hai lần đôi bên bất phân thắng bại. Đây là cặp đấu đặc biệt nhất khi nhìn vào ba ô kết quả.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Nhìn bảng đấu, bạn thấy boychess thua Bang Nguyễn Đình không một. Nhưng khi mở chi tiết, lại có tới ba ván. Có phải bảng điểm đã thiếu mất hai ván đầu?",
+      "visual": "Ba ván, tại sao tỷ số chỉ là một không? • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 21,
+      "narration": "Ván thứ nhất, hai người hòa nhau. Ván thứ hai tiếp tục hòa. Trên bảng đếm số ván thắng, chưa ai có điểm. Hai ván đã kết thúc mà hai cột vẫn là số không.",
+      "visual": "Hiện tên gốc trên thẻ đấu. boychess gặp Bang Nguyen Dinh."
+    },
+    {
+      "index": 3,
+      "start_est_s": 21,
+      "end_est_s": 29,
+      "narration": "Phải đến ván thứ ba mới có người thắng. Ba phút tám giây, Bang Nguyễn Đình lấy điểm duy nhất của trận và đi tiếp.",
+      "visual": "Viết rõ Hòa, Hòa, Bang thắng. Chỉ ván 3 có đồng hồ 03:08. Không điền 0 giây cho hai ván hòa."
+    },
+    {
+      "index": 4,
+      "start_est_s": 29,
+      "end_est_s": 40,
+      "narration": "Vì thế, nếu chỉ đọc tỷ số chung cuộc, chúng ta sẽ bỏ qua hai lần đôi bên bất phân thắng bại. Đây là cặp đấu đặc biệt nhất khi nhìn vào ba ô kết quả.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. boychess  0–1  Bang Nguyen Dinh."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 3,
+      "game_id": "3488273630",
+      "winner": "Bang Nguyen Dinh",
+      "seconds": 188
+    }
+  ],
+  "draws": [
+    1,
+    2
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "CU16",
+  "priority": 16,
+  "chronological_order": 40,
+  "title": "Cuộc hẹn sau lần chia điểm",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Bang Nguyen Dinh",
+    "Kiên Lê Trung"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 1,
+  "winner_display": "Bang Nguyen Dinh",
+  "source_duration_seconds": 485,
+  "game_id": "3488585762",
+  "match_id": "269633",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269633",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 36,
+  "editor_note": "Đặt lượt 8 và tứ kết thành hai hàng. Đảo vị trí thẻ người thắng ván đầu, để ô ván hai trống đến khi kết.",
+  "voice_text": "Ở lượt tám, Kiên Lê Trung thắng Bang Nguyễn Đình ngay ván đầu. Bang gỡ lại ở ván sau. Một đều. Hai ngày sau, cả hai gặp lại ở tứ kết.\n\nLần trước, ván mở màn chỉ kéo dài ba phút ba mươi tư giây. Lần này, tới mốc ấy, họ còn chưa đi được nửa thời lượng ván đấu.\n\nTám phút năm giây. Bên lấy điểm trước lần này là Bang Nguyễn Đình. Thứ tự người thắng đã đảo chiều so với lần chạm trán cũ.\n\nThế còn ván thứ hai? Nếu lịch sử tiếp tục lặp lại theo chiều ngược, đến lượt Kiên phải kéo trận đấu về một đều.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Ở lượt tám, Kiên Lê Trung thắng Bang Nguyễn Đình ngay ván đầu. Bang gỡ lại ở ván sau. Một đều. Hai ngày sau, cả hai gặp lại ở tứ kết.",
+      "visual": "Cuộc hẹn sau lần chia điểm • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 19,
+      "narration": "Lần trước, ván mở màn chỉ kéo dài ba phút ba mươi tư giây. Lần này, tới mốc ấy, họ còn chưa đi được nửa thời lượng ván đấu.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Bang Nguyen Dinh gặp Kiên Lê Trung."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 28,
+      "narration": "Tám phút năm giây. Bên lấy điểm trước lần này là Bang Nguyễn Đình. Thứ tự người thắng đã đảo chiều so với lần chạm trán cũ.",
+      "visual": "Đặt lượt 8 và tứ kết thành hai hàng. Đảo vị trí thẻ người thắng ván đầu, để ô ván hai trống đến khi kết."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 36,
+      "narration": "Thế còn ván thứ hai? Nếu lịch sử tiếp tục lặp lại theo chiều ngược, đến lượt Kiên phải kéo trận đấu về một đều.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Bang Nguyen Dinh  2–1  Kiên Lê Trung."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488585762",
+      "winner": "Bang Nguyen Dinh",
+      "seconds": 485
+    },
+    {
+      "game": 2,
+      "game_id": "3488699234",
+      "winner": "Kiên Lê Trung",
+      "seconds": 639
+    },
+    {
+      "game": 3,
+      "game_id": "3488783597",
+      "winner": "Bang Nguyen Dinh",
+      "seconds": 210
+    }
+  ]
+}

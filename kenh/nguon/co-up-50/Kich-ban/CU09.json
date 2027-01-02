@@ -1,0 +1,79 @@
+{
+  "id": "CU09",
+  "priority": 9,
+  "chronological_order": 33,
+  "title": "Vừa đủ chín phút, Hadon vượt lên",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Hadon",
+    "tuan_tan_satsat_saker"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 1,
+  "winner_display": "Hadon",
+  "source_duration_seconds": 549,
+  "game_id": "3488363930",
+  "match_id": "269630",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269630",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 39,
+  "editor_note": "Ghi đúng tài khoản tuan_tan_satsat_saker. Đưa hai thanh 04:27 và 05:24 ghép thành 09:51, so với 09:09.",
+  "voice_text": "Vòng trước, Hadon đã đánh hai ván với Nghia Tranhuu. Cộng cả hai lại được chín phút năm mươi mốt giây. Sang tứ kết, chỉ riêng ván đầu đã suýt chạm con số ấy.\n\nNgười ngồi phía bên kia lần này là tài khoản có đuôi Saker. Để ý hai mốc trên đồng hồ. Chín phút chín giây cho ván này, và chín phút năm mươi mốt giây cho cả trận trước.\n\nChỉ kém bốn mươi hai giây. Hadon giành chiến thắng và nối dài chuỗi ba ván toàn thắng tính từ vòng mười sáu.\n\nNhưng chính đối thủ vừa thua ván này sẽ khiến Hadon lần đầu phải đánh ván thứ ba ở vòng loại trực tiếp của giải.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Vòng trước, Hadon đã đánh hai ván với Nghia Tranhuu. Cộng cả hai lại được chín phút năm mươi mốt giây. Sang tứ kết, chỉ riêng ván đầu đã suýt chạm con số ấy.",
+      "visual": "Vừa đủ chín phút, Hadon vượt lên • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 23,
+      "narration": "Người ngồi phía bên kia lần này là tài khoản có đuôi Saker. Để ý hai mốc trên đồng hồ. Chín phút chín giây cho ván này, và chín phút năm mươi mốt giây cho cả trận trước.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Hadon gặp tuan_tan_satsat_saker."
+    },
+    {
+      "index": 3,
+      "start_est_s": 23,
+      "end_est_s": 31,
+      "narration": "Chỉ kém bốn mươi hai giây. Hadon giành chiến thắng và nối dài chuỗi ba ván toàn thắng tính từ vòng mười sáu.",
+      "visual": "Ghi đúng tài khoản tuan_tan_satsat_saker. Đưa hai thanh 04:27 và 05:24 ghép thành 09:51, so với 09:09."
+    },
+    {
+      "index": 4,
+      "start_est_s": 31,
+      "end_est_s": 39,
+      "narration": "Nhưng chính đối thủ vừa thua ván này sẽ khiến Hadon lần đầu phải đánh ván thứ ba ở vòng loại trực tiếp của giải.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Hadon  2–1  tuan_tan_satsat_saker."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488363930",
+      "winner": "Hadon",
+      "seconds": 549
+    },
+    {
+      "game": 2,
+      "game_id": "3488440268",
+      "winner": "tuan_tan_satsat_saker",
+      "seconds": 512
+    },
+    {
+      "game": 3,
+      "game_id": "3488503777",
+      "winner": "Hadon",
+      "seconds": 323
+    }
+  ]
+}

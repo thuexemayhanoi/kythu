@@ -1,0 +1,79 @@
+{
+  "id": "CU18",
+  "priority": 18,
+  "chronological_order": 42,
+  "title": "Ba phút rưỡi chia đôi hai con đường",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Bang Nguyen Dinh",
+    "Kiên Lê Trung"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 3,
+  "winner_display": "Bang Nguyen Dinh",
+  "source_duration_seconds": 210,
+  "game_id": "3488783597",
+  "match_id": "269633",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269633",
+  "source_select": "Xem lại ván 3",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 36,
+  "editor_note": "Kéo ba cột 08:05, 10:39, 03:30. Đặt vé bán kết lên cột cuối. Hiện tỷ số chính thức 2–1.",
+  "voice_text": "Sau bốn ván chia đều qua hai lần gặp nhau, Bang Nguyễn Đình và Kiên Lê Trung bước vào ván thứ năm tính riêng hai trận ấy. Đây cũng là ván quyết định ở tứ kết.\n\nHai ván trước của buổi tối nay đã chiếm mười tám phút bốn mươi bốn giây. Ván cuối chỉ thêm đúng ba phút rưỡi.\n\nBang giành phần thắng, lấy vé gặp Quốc Thắng Nguyễn. Kiên dừng lại sau khi vừa thắng ván dài nhất trong cả ba ván tứ kết của cặp này.\n\nMột chi tiết đáng nhớ của trận đấu. Ván kéo dài nhất thuộc về người bị loại. Ván ngắn nhất thuộc về người đi tiếp.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Sau bốn ván chia đều qua hai lần gặp nhau, Bang Nguyễn Đình và Kiên Lê Trung bước vào ván thứ năm tính riêng hai trận ấy. Đây cũng là ván quyết định ở tứ kết.",
+      "visual": "Ba phút rưỡi chia đôi hai con đường • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 19,
+      "narration": "Hai ván trước của buổi tối nay đã chiếm mười tám phút bốn mươi bốn giây. Ván cuối chỉ thêm đúng ba phút rưỡi.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Bang Nguyen Dinh gặp Kiên Lê Trung."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 28,
+      "narration": "Bang giành phần thắng, lấy vé gặp Quốc Thắng Nguyễn. Kiên dừng lại sau khi vừa thắng ván dài nhất trong cả ba ván tứ kết của cặp này.",
+      "visual": "Kéo ba cột 08:05, 10:39, 03:30. Đặt vé bán kết lên cột cuối. Hiện tỷ số chính thức 2–1."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 36,
+      "narration": "Một chi tiết đáng nhớ của trận đấu. Ván kéo dài nhất thuộc về người bị loại. Ván ngắn nhất thuộc về người đi tiếp.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Bang Nguyen Dinh  2–1  Kiên Lê Trung."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488585762",
+      "winner": "Bang Nguyen Dinh",
+      "seconds": 485
+    },
+    {
+      "game": 2,
+      "game_id": "3488699234",
+      "winner": "Kiên Lê Trung",
+      "seconds": 639
+    },
+    {
+      "game": 3,
+      "game_id": "3488783597",
+      "winner": "Bang Nguyen Dinh",
+      "seconds": 210
+    }
+  ]
+}

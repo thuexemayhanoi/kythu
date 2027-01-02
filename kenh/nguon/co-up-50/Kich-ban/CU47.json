@@ -1,0 +1,67 @@
+{
+  "id": "CU47",
+  "priority": 47,
+  "chronological_order": 2,
+  "title": "Bảy phút lẻ ba giây giữ lại một điểm",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 7",
+  "date": "20/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Kiên Lê Trung",
+    "boychess"
+  ],
+  "score_in_display_order": "1–1",
+  "game_no": 2,
+  "winner_display": "Kiên Lê Trung",
+  "source_duration_seconds": 423,
+  "game_id": "3481581585",
+  "match_id": "271525",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271525",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 44,
+  "editor_note": "Hiện hai hàng kết quả 1–1. Nhấn cột ván 2 ở lượt 7 và cột ván 1 ở lượt 8. Không gán thời lượng ván 1 lượt 7.",
+  "voice_text": "Nếu nhìn nhanh vào bảng kết quả của Kiên Lê Trung và boychess ở lượt bảy, bạn thấy một đều. Điều dễ bỏ lỡ là ai đã phải đi tìm điểm gỡ.\n\nMở riêng ván thứ hai, đồng hồ ghi bảy phút lẻ ba giây. Người thắng có tên Kiên Lê Trung. Đặt kết quả ấy về đúng vị trí, ta thấy chính Kiên là người giành lại phần điểm còn thiếu.\n\nMột lượt sau, khi gặp Bang Nguyễn Đình, Kiên lại thắng ngay ván đầu. Lần ấy, đến lượt đối thủ đưa trận đấu trở về thế cân bằng.\n\nHai lượt liền nhau, hai tỷ số một đều. Kiên thắng ván thứ hai ở lượt bảy, rồi thắng ván thứ nhất ở lượt tám. Chỉ cần đổi thứ tự, câu chuyện của người dẫn điểm đã khác.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Nếu nhìn nhanh vào bảng kết quả của Kiên Lê Trung và boychess ở lượt bảy, bạn thấy một đều. Điều dễ bỏ lỡ là ai đã phải đi tìm điểm gỡ.",
+      "visual": "Bảy phút lẻ ba giây giữ lại một điểm • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 23,
+      "narration": "Mở riêng ván thứ hai, đồng hồ ghi bảy phút lẻ ba giây. Người thắng có tên Kiên Lê Trung. Đặt kết quả ấy về đúng vị trí, ta thấy chính Kiên là người giành lại phần điểm còn thiếu.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Kiên Lê Trung gặp boychess."
+    },
+    {
+      "index": 3,
+      "start_est_s": 23,
+      "end_est_s": 32,
+      "narration": "Một lượt sau, khi gặp Bang Nguyễn Đình, Kiên lại thắng ngay ván đầu. Lần ấy, đến lượt đối thủ đưa trận đấu trở về thế cân bằng.",
+      "visual": "Hiện hai hàng kết quả 1–1. Nhấn cột ván 2 ở lượt 7 và cột ván 1 ở lượt 8. Không gán thời lượng ván 1 lượt 7."
+    },
+    {
+      "index": 4,
+      "start_est_s": 32,
+      "end_est_s": 44,
+      "narration": "Hai lượt liền nhau, hai tỷ số một đều. Kiên thắng ván thứ hai ở lượt bảy, rồi thắng ván thứ nhất ở lượt tám. Chỉ cần đổi thứ tự, câu chuyện của người dẫn điểm đã khác.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Kiên Lê Trung  1–1  boychess."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 2,
+      "game_id": "3481581585",
+      "winner": "Kiên Lê Trung",
+      "seconds": 423
+    }
+  ]
+}

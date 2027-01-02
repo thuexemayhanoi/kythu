@@ -1,0 +1,73 @@
+{
+  "id": "CU21",
+  "priority": 21,
+  "chronological_order": 22,
+  "title": "Dấu mốc 05:33 của Elise",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Elise",
+    "Quyet Dak"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 1,
+  "winner_display": "Elise",
+  "source_duration_seconds": 333,
+  "game_id": "3488236297",
+  "match_id": "269625",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269625",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Hiện 05:33 đối chiếu 11:17 ở lượt 10. Lần lượt mở sáu chấm thắng rồi quay về chấm đầu.",
+  "voice_text": "Điều đầu tiên hiện lên khi xem lại cặp Elise và Quyet Dak là ba con số. Năm phút ba mươi ba giây. Hãy nhớ mốc này, vì nó còn xuất hiện ở một vòng khác.\n\nỞ lượt mười, Quyet Dak đã thắng ginseng hai không. Sang vòng mười sáu, đối thủ mới là Elise. Ván đầu của hai người kéo dài chưa bằng một nửa ván mở màn của Quyet Dak ở lượt trước.\n\nNgười lấy điểm là Elise. Đây cũng là chiến thắng đầu tiên trong chuỗi sáu ván liên tiếp từ vòng mười sáu tới hết bán kết.\n\nTrong sáu chiến thắng ấy, sẽ còn một ván nữa dừng đúng ở phút thứ năm, giây ba mươi ba. Bạn đoán là vòng nào?",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Điều đầu tiên hiện lên khi xem lại cặp Elise và Quyet Dak là ba con số. Năm phút ba mươi ba giây. Hãy nhớ mốc này, vì nó còn xuất hiện ở một vòng khác.",
+      "visual": "Dấu mốc 05:33 của Elise • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 23,
+      "narration": "Ở lượt mười, Quyet Dak đã thắng ginseng hai không. Sang vòng mười sáu, đối thủ mới là Elise. Ván đầu của hai người kéo dài chưa bằng một nửa ván mở màn của Quyet Dak ở lượt trước.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Elise gặp Quyet Dak."
+    },
+    {
+      "index": 3,
+      "start_est_s": 23,
+      "end_est_s": 32,
+      "narration": "Người lấy điểm là Elise. Đây cũng là chiến thắng đầu tiên trong chuỗi sáu ván liên tiếp từ vòng mười sáu tới hết bán kết.",
+      "visual": "Hiện 05:33 đối chiếu 11:17 ở lượt 10. Lần lượt mở sáu chấm thắng rồi quay về chấm đầu."
+    },
+    {
+      "index": 4,
+      "start_est_s": 32,
+      "end_est_s": 40,
+      "narration": "Trong sáu chiến thắng ấy, sẽ còn một ván nữa dừng đúng ở phút thứ năm, giây ba mươi ba. Bạn đoán là vòng nào?",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Elise  2–0  Quyet Dak."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488236297",
+      "winner": "Elise",
+      "seconds": 333
+    },
+    {
+      "game": 2,
+      "game_id": "3488308026",
+      "winner": "Elise",
+      "seconds": 394
+    }
+  ]
+}

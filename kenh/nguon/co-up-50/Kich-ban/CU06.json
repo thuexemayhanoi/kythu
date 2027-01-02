@@ -1,0 +1,73 @@
+{
+  "id": "CU06",
+  "priority": 6,
+  "chronological_order": 44,
+  "title": "Một giây qua mốc mười sáu phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Bán kết",
+  "date": "23/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Hadon",
+    "Elise"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 2,
+  "winner_display": "Elise",
+  "source_duration_seconds": 961,
+  "game_id": "3491639717",
+  "match_id": "269634",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269634",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 38,
+  "editor_note": "Xếp bốn đoạn 03:45 nối nhau đến 15:00. Tô phần dư 01:01 và mở nhánh Elise vào chung kết.",
+  "voice_text": "Nếu lấy độ dài ván đầu làm thước đo, bạn có thể xem trọn ván ấy bốn lần mà ván thứ hai vẫn chưa xong.\n\nElise dẫn Hadon một không ở bán kết. Ba phút bốn mươi lăm giây đã đủ cho điểm đầu tiên. Bây giờ, từng ấy thời gian chỉ bằng chưa đầy một phần tư ván quyết định.\n\nMười lăm phút trôi qua. Thêm đúng một phút một giây nữa, Elise giành điểm thứ hai. Hadon dừng bước ở bán kết.\n\nCùng một tỷ số hai không, nhưng hãy thử đặt hai chiến thắng ấy cạnh nhau. Một ván ngắn nhất và một ván dài nhất trong bốn ván bán kết, đều thuộc về Elise.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 8,
+      "narration": "Nếu lấy độ dài ván đầu làm thước đo, bạn có thể xem trọn ván ấy bốn lần mà ván thứ hai vẫn chưa xong.",
+      "visual": "Một giây qua mốc mười sáu phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 8,
+      "end_est_s": 19,
+      "narration": "Elise dẫn Hadon một không ở bán kết. Ba phút bốn mươi lăm giây đã đủ cho điểm đầu tiên. Bây giờ, từng ấy thời gian chỉ bằng chưa đầy một phần tư ván quyết định.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Hadon gặp Elise."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 27,
+      "narration": "Mười lăm phút trôi qua. Thêm đúng một phút một giây nữa, Elise giành điểm thứ hai. Hadon dừng bước ở bán kết.",
+      "visual": "Xếp bốn đoạn 03:45 nối nhau đến 15:00. Tô phần dư 01:01 và mở nhánh Elise vào chung kết."
+    },
+    {
+      "index": 4,
+      "start_est_s": 27,
+      "end_est_s": 38,
+      "narration": "Cùng một tỷ số hai không, nhưng hãy thử đặt hai chiến thắng ấy cạnh nhau. Một ván ngắn nhất và một ván dài nhất trong bốn ván bán kết, đều thuộc về Elise.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Hadon  0–2  Elise."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3491602638",
+      "winner": "Elise",
+      "seconds": 225
+    },
+    {
+      "game": 2,
+      "game_id": "3491639717",
+      "winner": "Elise",
+      "seconds": 961
+    }
+  ]
+}

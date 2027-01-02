@@ -1,0 +1,73 @@
+{
+  "id": "CU27",
+  "priority": 27,
+  "chronological_order": 28,
+  "title": "Hai chiến thắng cộng lại hơn hai mươi phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "ThuVien 0102",
+    "vungga"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 2,
+  "winner_display": "vungga",
+  "source_duration_seconds": 679,
+  "game_id": "3488340628",
+  "match_id": "269627",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269627",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Tạo hai thanh tổng 09:51 và 20:28. Điểm nối giữa hai ván của vungga đặt ở 09:09.",
+  "voice_text": "Cùng thắng hai không ở vòng mười sáu, Hadon chỉ dùng chín phút năm mươi mốt giây thi đấu. Còn với vungga, thời lượng ấy vừa đủ cho ván đầu và bốn mươi hai giây của ván sau.\n\nThuVien bước vào ván hai với nhiệm vụ gỡ hòa. Lần trước gặp Trần Phước Hội, ThuVien đã gỡ được sau một ván dài gần mười chín phút.\n\nNhưng ở đây, đến phút mười một giây mười chín, vungga lấy nốt điểm còn lại. Tổng thời lượng hai ván là hai mươi phút hai mươi tám giây.\n\nTấm vé tiếp theo của nhánh này sẽ do vungga và Quốc Thắng Nguyễn tranh nhau. Ở đó, người chiến thắng hôm nay lại gặp một thử thách rất khác.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 12,
+      "narration": "Cùng thắng hai không ở vòng mười sáu, Hadon chỉ dùng chín phút năm mươi mốt giây thi đấu. Còn với vungga, thời lượng ấy vừa đủ cho ván đầu và bốn mươi hai giây của ván sau.",
+      "visual": "Hai chiến thắng cộng lại hơn hai mươi phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 12,
+      "end_est_s": 21,
+      "narration": "ThuVien bước vào ván hai với nhiệm vụ gỡ hòa. Lần trước gặp Trần Phước Hội, ThuVien đã gỡ được sau một ván dài gần mười chín phút.",
+      "visual": "Hiện tên gốc trên thẻ đấu. ThuVien 0102 gặp vungga."
+    },
+    {
+      "index": 3,
+      "start_est_s": 21,
+      "end_est_s": 30,
+      "narration": "Nhưng ở đây, đến phút mười một giây mười chín, vungga lấy nốt điểm còn lại. Tổng thời lượng hai ván là hai mươi phút hai mươi tám giây.",
+      "visual": "Tạo hai thanh tổng 09:51 và 20:28. Điểm nối giữa hai ván của vungga đặt ở 09:09."
+    },
+    {
+      "index": 4,
+      "start_est_s": 30,
+      "end_est_s": 40,
+      "narration": "Tấm vé tiếp theo của nhánh này sẽ do vungga và Quốc Thắng Nguyễn tranh nhau. Ở đó, người chiến thắng hôm nay lại gặp một thử thách rất khác.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. ThuVien 0102  0–2  vungga."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488236167",
+      "winner": "vungga",
+      "seconds": 549
+    },
+    {
+      "game": 2,
+      "game_id": "3488340628",
+      "winner": "vungga",
+      "seconds": 679
+    }
+  ]
+}

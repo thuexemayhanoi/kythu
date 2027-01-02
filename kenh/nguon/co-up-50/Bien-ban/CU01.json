@@ -1,0 +1,845 @@
+{
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "competition": "online",
+  "variant": "Cờ úp, không lật quân ăn theo điều lệ GameVH",
+  "date": "2025-02-24",
+  "stage": "Chung kết",
+  "game": 4,
+  "game_id": "3495521856",
+  "match_id": "269636",
+  "sources": {
+    "event": "https://gamevh.me/tour/14130",
+    "match": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269636",
+    "replay": "https://gamevh.me/wc41/replay_xiangqi.jsp?pk=3495521856&gameId=mystery_xiangqi"
+  },
+  "source_method": "Chép tay từ chức năng Xem lại ván 4 của GameVH. Tên là tên hiển thị. Chưa đối chiếu nguồn độc lập.",
+  "players": {
+    "black": "Quoc Thang Nguyen",
+    "red": "Elise"
+  },
+  "first": "black",
+  "winner": "black",
+  "termination_reason": null,
+  "match_wins": {
+    "red": 1,
+    "black": 3
+  },
+  "duration_seconds_match_page": 180,
+  "duration_seconds_replay_info": 179,
+  "ply_count": 41,
+  "coordinates": "a đến i từ trái sang phải khi Đỏ ở dưới. Hàng 0 ở đáy, 9 trên cùng. Mỗi ply là một lượt của một bên.",
+  "legend": {
+    "R": "Xe",
+    "A": "Sĩ",
+    "N": "Mã",
+    "B": "Tượng",
+    "P": "Tốt",
+    "C": "Pháo",
+    "K": "Tướng"
+  },
+  "annotation": "move_as là cách đi trước khi lật. reveal là quân lật sau khi di chuyển. replay_tray_piece là quân xuất hiện ở khay quân bị bắt của bản xem lại. Không tiết lộ quân bị bắt khi còn úp trong lời bình trực tiếp. Không suy đoán 9 quân còn úp. check tính từ thế cờ. Không có thời gian từng nước.",
+  "initial": {
+    "a0": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "R"
+    },
+    "a3": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "a6": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "a9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "R"
+    },
+    "b0": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "N"
+    },
+    "b2": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "C"
+    },
+    "b7": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "C"
+    },
+    "b9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "N"
+    },
+    "c0": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "B"
+    },
+    "c3": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "c6": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "c9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "B"
+    },
+    "d0": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "A"
+    },
+    "d9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "A"
+    },
+    "e0": {
+      "side": "red",
+      "face_up": true,
+      "piece": "K",
+      "move_as": "K"
+    },
+    "e3": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "e6": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "e9": {
+      "side": "black",
+      "face_up": true,
+      "piece": "K",
+      "move_as": "K"
+    },
+    "f0": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "A"
+    },
+    "f9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "A"
+    },
+    "g0": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "B"
+    },
+    "g3": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "g6": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "g9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "B"
+    },
+    "h0": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "N"
+    },
+    "h2": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "C"
+    },
+    "h7": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "C"
+    },
+    "h9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "N"
+    },
+    "i0": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "R"
+    },
+    "i3": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "i6": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "i9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "R"
+    }
+  },
+  "moves": [
+    {
+      "ply": 1,
+      "side": "black",
+      "from": "a6",
+      "to": "a5",
+      "move_as": "P",
+      "reveal": "R",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 2,
+      "side": "red",
+      "from": "b0",
+      "to": "c2",
+      "move_as": "N",
+      "reveal": "A",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "from": "i6",
+      "to": "i5",
+      "move_as": "P",
+      "reveal": "P",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 4,
+      "side": "red",
+      "from": "h0",
+      "to": "g2",
+      "move_as": "N",
+      "reveal": "R",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "from": "e6",
+      "to": "e5",
+      "move_as": "P",
+      "reveal": "R",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 6,
+      "side": "red",
+      "from": "f0",
+      "to": "e1",
+      "move_as": "A",
+      "reveal": "B",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "from": "g9",
+      "to": "e7",
+      "move_as": "B",
+      "reveal": "A",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 8,
+      "side": "red",
+      "from": "g0",
+      "to": "e2",
+      "move_as": "B",
+      "reveal": "P",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 9,
+      "side": "black",
+      "from": "a5",
+      "to": "b5",
+      "move_as": "R",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 10,
+      "side": "red",
+      "from": "b2",
+      "to": "b7",
+      "move_as": "C",
+      "reveal": "P",
+      "capture": {
+        "side": "black",
+        "was_face_down": true,
+        "face_up_piece": null,
+        "replay_tray_piece": "C"
+      },
+      "check": false
+    },
+    {
+      "ply": 11,
+      "side": "black",
+      "from": "g6",
+      "to": "g5",
+      "move_as": "P",
+      "reveal": "A",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 12,
+      "side": "red",
+      "from": "c3",
+      "to": "c4",
+      "move_as": "P",
+      "reveal": "P",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 13,
+      "side": "black",
+      "from": "b5",
+      "to": "b7",
+      "move_as": "R",
+      "reveal": null,
+      "capture": {
+        "side": "red",
+        "was_face_down": false,
+        "face_up_piece": "P",
+        "replay_tray_piece": "P"
+      },
+      "check": false
+    },
+    {
+      "ply": 14,
+      "side": "red",
+      "from": "g3",
+      "to": "g4",
+      "move_as": "P",
+      "reveal": "P",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 15,
+      "side": "black",
+      "from": "g5",
+      "to": "f4",
+      "move_as": "A",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 16,
+      "side": "red",
+      "from": "h2",
+      "to": "h6",
+      "move_as": "C",
+      "reveal": "P",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 17,
+      "side": "black",
+      "from": "h7",
+      "to": "g7",
+      "move_as": "C",
+      "reveal": "C",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 18,
+      "side": "red",
+      "from": "g2",
+      "to": "h2",
+      "move_as": "R",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 19,
+      "side": "black",
+      "from": "b7",
+      "to": "b2",
+      "move_as": "R",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 20,
+      "side": "red",
+      "from": "e1",
+      "to": "c3",
+      "move_as": "B",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 21,
+      "side": "black",
+      "from": "e5",
+      "to": "e6",
+      "move_as": "R",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 22,
+      "side": "red",
+      "from": "h6",
+      "to": "h7",
+      "move_as": "P",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 23,
+      "side": "black",
+      "from": "g7",
+      "to": "g8",
+      "move_as": "C",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 24,
+      "side": "red",
+      "from": "a3",
+      "to": "a4",
+      "move_as": "P",
+      "reveal": "N",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 25,
+      "side": "black",
+      "from": "b2",
+      "to": "c2",
+      "move_as": "R",
+      "reveal": null,
+      "capture": {
+        "side": "red",
+        "was_face_down": false,
+        "face_up_piece": "A",
+        "replay_tray_piece": "A"
+      },
+      "check": false
+    },
+    {
+      "ply": 26,
+      "side": "red",
+      "from": "h7",
+      "to": "h8",
+      "move_as": "P",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 27,
+      "side": "black",
+      "from": "g8",
+      "to": "e8",
+      "move_as": "C",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 28,
+      "side": "red",
+      "from": "h8",
+      "to": "h9",
+      "move_as": "P",
+      "reveal": null,
+      "capture": {
+        "side": "black",
+        "was_face_down": true,
+        "face_up_piece": null,
+        "replay_tray_piece": "N"
+      },
+      "check": false
+    },
+    {
+      "ply": 29,
+      "side": "black",
+      "from": "a9",
+      "to": "a4",
+      "move_as": "R",
+      "reveal": "B",
+      "capture": {
+        "side": "red",
+        "was_face_down": false,
+        "face_up_piece": "N",
+        "replay_tray_piece": "N"
+      },
+      "check": false
+    },
+    {
+      "ply": 30,
+      "side": "red",
+      "from": "c0",
+      "to": "a2",
+      "move_as": "B",
+      "reveal": "N",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 31,
+      "side": "black",
+      "from": "c2",
+      "to": "b2",
+      "move_as": "R",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 32,
+      "side": "red",
+      "from": "d0",
+      "to": "e1",
+      "move_as": "A",
+      "reveal": "B",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 33,
+      "side": "black",
+      "from": "a4",
+      "to": "c2",
+      "move_as": "B",
+      "reveal": null,
+      "capture": null,
+      "check": true
+    },
+    {
+      "ply": 34,
+      "side": "red",
+      "from": "e0",
+      "to": "f0",
+      "move_as": "K",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 35,
+      "side": "black",
+      "from": "e8",
+      "to": "f8",
+      "move_as": "C",
+      "reveal": null,
+      "capture": null,
+      "check": true
+    },
+    {
+      "ply": 36,
+      "side": "red",
+      "from": "h2",
+      "to": "f2",
+      "move_as": "R",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 37,
+      "side": "black",
+      "from": "f8",
+      "to": "f2",
+      "move_as": "C",
+      "reveal": null,
+      "capture": {
+        "side": "red",
+        "was_face_down": false,
+        "face_up_piece": "R",
+        "replay_tray_piece": "R"
+      },
+      "check": false
+    },
+    {
+      "ply": 38,
+      "side": "red",
+      "from": "i0",
+      "to": "i2",
+      "move_as": "R",
+      "reveal": "R",
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 39,
+      "side": "black",
+      "from": "f4",
+      "to": "g3",
+      "move_as": "A",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 40,
+      "side": "red",
+      "from": "i2",
+      "to": "g2",
+      "move_as": "R",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    },
+    {
+      "ply": 41,
+      "side": "black",
+      "from": "e6",
+      "to": "f6",
+      "move_as": "R",
+      "reveal": null,
+      "capture": null,
+      "check": false
+    }
+  ],
+  "final": {
+    "a0": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "R"
+    },
+    "a2": {
+      "side": "red",
+      "face_up": true,
+      "piece": "N",
+      "move_as": "N"
+    },
+    "b2": {
+      "side": "black",
+      "face_up": true,
+      "piece": "R",
+      "move_as": "R"
+    },
+    "b9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "N"
+    },
+    "c2": {
+      "side": "black",
+      "face_up": true,
+      "piece": "B",
+      "move_as": "B"
+    },
+    "c3": {
+      "side": "red",
+      "face_up": true,
+      "piece": "B",
+      "move_as": "B"
+    },
+    "c4": {
+      "side": "red",
+      "face_up": true,
+      "piece": "P",
+      "move_as": "P"
+    },
+    "c6": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "c9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "B"
+    },
+    "d9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "A"
+    },
+    "e1": {
+      "side": "red",
+      "face_up": true,
+      "piece": "B",
+      "move_as": "B"
+    },
+    "e2": {
+      "side": "red",
+      "face_up": true,
+      "piece": "P",
+      "move_as": "P"
+    },
+    "e3": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "e7": {
+      "side": "black",
+      "face_up": true,
+      "piece": "A",
+      "move_as": "A"
+    },
+    "e9": {
+      "side": "black",
+      "face_up": true,
+      "piece": "K",
+      "move_as": "K"
+    },
+    "f0": {
+      "side": "red",
+      "face_up": true,
+      "piece": "K",
+      "move_as": "K"
+    },
+    "f2": {
+      "side": "black",
+      "face_up": true,
+      "piece": "C",
+      "move_as": "C"
+    },
+    "f6": {
+      "side": "black",
+      "face_up": true,
+      "piece": "R",
+      "move_as": "R"
+    },
+    "f9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "A"
+    },
+    "g2": {
+      "side": "red",
+      "face_up": true,
+      "piece": "R",
+      "move_as": "R"
+    },
+    "g3": {
+      "side": "black",
+      "face_up": true,
+      "piece": "A",
+      "move_as": "A"
+    },
+    "g4": {
+      "side": "red",
+      "face_up": true,
+      "piece": "P",
+      "move_as": "P"
+    },
+    "h9": {
+      "side": "red",
+      "face_up": true,
+      "piece": "P",
+      "move_as": "P"
+    },
+    "i3": {
+      "side": "red",
+      "face_up": false,
+      "piece": null,
+      "move_as": "P"
+    },
+    "i5": {
+      "side": "black",
+      "face_up": true,
+      "piece": "P",
+      "move_as": "P"
+    },
+    "i9": {
+      "side": "black",
+      "face_up": false,
+      "piece": null,
+      "move_as": "R"
+    }
+  },
+  "qa": {
+    "checks": [
+      "Thứ tự, bên đi, ô nguồn, ô đích, hình học, chân Mã, mắt Tượng, ngòi Pháo, an toàn Tướng và số lượng quân",
+      "Khớp thế cờ cuối của bản xem lại"
+    ],
+    "reveals": 19,
+    "captures": 6,
+    "hidden_captures": 2,
+    "remaining_hidden": 9
+  }
+}

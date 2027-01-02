@@ -1,0 +1,73 @@
+{
+  "id": "CU41",
+  "priority": 41,
+  "chronological_order": 7,
+  "title": "Một ván chưa đến hai phút, một ván gần mười một phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 8",
+  "date": "20/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "vungga",
+    "Dung Do"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 2,
+  "winner_display": "vungga",
+  "source_duration_seconds": 657,
+  "game_id": "3481843174",
+  "match_id": "271698",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271698",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 37,
+  "editor_note": "Cho sáu đoạn 01:44 xếp liên tục thành 10:24, nối phần 00:33 và mở kết quả 2–0.",
+  "voice_text": "Dung Do vừa trải qua hai ván kéo dài gần nửa giờ ở lượt bảy. Tới lượt tám gặp vungga, ván mở màn chỉ mất một phút bốn mươi bốn giây.\n\nVungga là người vượt lên. Nếu bạn chờ thêm một phút bốn mươi bốn giây nữa để biết kết quả cuối cùng, sẽ còn phải đợi khá lâu đấy.\n\nMười phút năm mươi bảy giây mới là thời lượng ván thứ hai. Vungga lấy nốt điểm còn lại, khép trận ở tỷ số hai không.\n\nĐặt hai thanh đồng hồ cạnh nhau, thanh ngắn phải lặp tới sáu lần mà vẫn còn thiếu ba mươi ba giây mới đuổi kịp thanh dài.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Dung Do vừa trải qua hai ván kéo dài gần nửa giờ ở lượt bảy. Tới lượt tám gặp vungga, ván mở màn chỉ mất một phút bốn mươi bốn giây.",
+      "visual": "Một ván chưa đến hai phút, một ván gần mười một phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 19,
+      "narration": "Vungga là người vượt lên. Nếu bạn chờ thêm một phút bốn mươi bốn giây nữa để biết kết quả cuối cùng, sẽ còn phải đợi khá lâu đấy.",
+      "visual": "Hiện tên gốc trên thẻ đấu. vungga gặp Dung Do."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 28,
+      "narration": "Mười phút năm mươi bảy giây mới là thời lượng ván thứ hai. Vungga lấy nốt điểm còn lại, khép trận ở tỷ số hai không.",
+      "visual": "Cho sáu đoạn 01:44 xếp liên tục thành 10:24, nối phần 00:33 và mở kết quả 2–0."
+    },
+    {
+      "index": 4,
+      "start_est_s": 28,
+      "end_est_s": 37,
+      "narration": "Đặt hai thanh đồng hồ cạnh nhau, thanh ngắn phải lặp tới sáu lần mà vẫn còn thiếu ba mươi ba giây mới đuổi kịp thanh dài.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. vungga  2–0  Dung Do."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3481816361",
+      "winner": "vungga",
+      "seconds": 104
+    },
+    {
+      "game": 2,
+      "game_id": "3481843174",
+      "winner": "vungga",
+      "seconds": 657
+    }
+  ]
+}

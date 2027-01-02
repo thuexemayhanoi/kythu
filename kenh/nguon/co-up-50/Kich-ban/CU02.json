@@ -1,0 +1,85 @@
+{
+  "id": "CU02",
+  "priority": 2,
+  "chronological_order": 47,
+  "title": "Elise giữ được chuỗi thắng đến bao giờ?",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Chung kết",
+  "date": "24/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Elise",
+    "Quoc Thang Nguyen"
+  ],
+  "score_in_display_order": "1–3",
+  "game_no": 1,
+  "winner_display": "Elise",
+  "source_duration_seconds": 862,
+  "game_id": "3495164354",
+  "match_id": "269636",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269636",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 41,
+  "editor_note": "Đặt hai ô thắng ở lượt 7 cạnh một ô trống. Chạy đồng hồ qua 03:12 tới 14:22 rồi mới lật ô thứ ba.",
+  "voice_text": "Trước khi gặp lại nhau ở chung kết, Elise đã thắng Quốc Thắng Nguyễn cả hai ván ở lượt bảy. Bạn thử đoán xem, lần tái đấu này ai sẽ ghi điểm đầu tiên?\n\nLần trước, hai ván cộng lại chỉ mất ba phút mười hai giây. Tối hai mươi bốn tháng Hai, đồng hồ ván mở màn chạy qua mốc ấy mà vẫn chưa có kết quả.\n\nKhi đồng hồ chỉ mười bốn phút hai mươi hai giây, cái tên hiện lên vẫn là Elise. Tính riêng hai lần gặp này, Elise đã thắng cả ba ván đầu tiên.\n\nNhưng cúp chưa thuộc về ai cả. Quốc Thắng sắp có cơ hội san bằng tỷ số trong ván dài nhất của cả trận chung kết.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Trước khi gặp lại nhau ở chung kết, Elise đã thắng Quốc Thắng Nguyễn cả hai ván ở lượt bảy. Bạn thử đoán xem, lần tái đấu này ai sẽ ghi điểm đầu tiên?",
+      "visual": "Elise giữ được chuỗi thắng đến bao giờ? • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 22,
+      "narration": "Lần trước, hai ván cộng lại chỉ mất ba phút mười hai giây. Tối hai mươi bốn tháng Hai, đồng hồ ván mở màn chạy qua mốc ấy mà vẫn chưa có kết quả.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Elise gặp Quoc Thang Nguyen."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 32,
+      "narration": "Khi đồng hồ chỉ mười bốn phút hai mươi hai giây, cái tên hiện lên vẫn là Elise. Tính riêng hai lần gặp này, Elise đã thắng cả ba ván đầu tiên.",
+      "visual": "Đặt hai ô thắng ở lượt 7 cạnh một ô trống. Chạy đồng hồ qua 03:12 tới 14:22 rồi mới lật ô thứ ba."
+    },
+    {
+      "index": 4,
+      "start_est_s": 32,
+      "end_est_s": 41,
+      "narration": "Nhưng cúp chưa thuộc về ai cả. Quốc Thắng sắp có cơ hội san bằng tỷ số trong ván dài nhất của cả trận chung kết.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Elise  1–3  Quoc Thang Nguyen."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3495164354",
+      "winner": "Elise",
+      "seconds": 862
+    },
+    {
+      "game": 2,
+      "game_id": "3495292514",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 1113
+    },
+    {
+      "game": 3,
+      "game_id": "3495447551",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 611
+    },
+    {
+      "game": 4,
+      "game_id": "3495521856",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 180
+    }
+  ]
+}

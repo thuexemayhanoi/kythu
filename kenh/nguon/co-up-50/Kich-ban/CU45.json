@@ -1,0 +1,67 @@
+{
+  "id": "CU45",
+  "priority": 45,
+  "chronological_order": 18,
+  "title": "Rùa Siêu Tốc giữ lại một điểm",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 10",
+  "date": "21/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "Long Tu",
+    "Rùa Siêu Tốc"
+  ],
+  "score_in_display_order": "1–1",
+  "game_no": 1,
+  "winner_display": "Long Tu",
+  "source_duration_seconds": 490,
+  "game_id": "3485164672",
+  "match_id": "271937",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271937",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 38,
+  "editor_note": "Cho xuất hiện 08:10 cho ván 1. Chuyển thẳng sang tỷ số trận 1–1, không dựng thời lượng ván còn thiếu.",
+  "voice_text": "Ở lượt chín, Rùa Siêu Tốc thua ThuVien hai không. Sang lượt mười, đối thủ mới là Long Tu. Nhưng ô tỷ số đầu tiên vẫn chưa đổi chiều.\n\nTám phút mười giây trôi qua trước khi Long Tu ghi điểm. Nếu chỉ nhìn một nửa bảng, người ta có thể nghĩ rằng Rùa Siêu Tốc lại sắp gặp câu chuyện cũ.\n\nHãy mở phần còn lại. Bảng chung cuộc ghi một đều. Sau khi để Long Tu vượt lên, Rùa Siêu Tốc đã giành lại được một điểm trong trận.\n\nSo với trận gặp ThuVien, cả hai lần đều bị dẫn. Chỉ lần thứ hai, Rùa Siêu Tốc mới rời cuộc đấu với một ván thắng trong tay.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 9,
+      "narration": "Ở lượt chín, Rùa Siêu Tốc thua ThuVien hai không. Sang lượt mười, đối thủ mới là Long Tu. Nhưng ô tỷ số đầu tiên vẫn chưa đổi chiều.",
+      "visual": "Rùa Siêu Tốc giữ lại một điểm • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 9,
+      "end_est_s": 20,
+      "narration": "Tám phút mười giây trôi qua trước khi Long Tu ghi điểm. Nếu chỉ nhìn một nửa bảng, người ta có thể nghĩ rằng Rùa Siêu Tốc lại sắp gặp câu chuyện cũ.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Long Tu gặp Rùa Siêu Tốc."
+    },
+    {
+      "index": 3,
+      "start_est_s": 20,
+      "end_est_s": 29,
+      "narration": "Hãy mở phần còn lại. Bảng chung cuộc ghi một đều. Sau khi để Long Tu vượt lên, Rùa Siêu Tốc đã giành lại được một điểm trong trận.",
+      "visual": "Cho xuất hiện 08:10 cho ván 1. Chuyển thẳng sang tỷ số trận 1–1, không dựng thời lượng ván còn thiếu."
+    },
+    {
+      "index": 4,
+      "start_est_s": 29,
+      "end_est_s": 38,
+      "narration": "So với trận gặp ThuVien, cả hai lần đều bị dẫn. Chỉ lần thứ hai, Rùa Siêu Tốc mới rời cuộc đấu với một ván thắng trong tay.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Long Tu  1–1  Rùa Siêu Tốc."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3485164672",
+      "winner": "Long Tu",
+      "seconds": 490
+    }
+  ]
+}

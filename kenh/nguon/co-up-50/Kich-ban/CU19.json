@@ -1,0 +1,73 @@
+{
+  "id": "CU19",
+  "priority": 19,
+  "chronological_order": 20,
+  "title": "Bốn phút hai mươi bảy giây của Hadon",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Hadon",
+    "Nghia Tranhuu"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 1,
+  "winner_display": "Hadon",
+  "source_duration_seconds": 267,
+  "game_id": "3488236238",
+  "match_id": "269622",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269622",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "So 06:05 và 06:48 của Nghia ở lượt 10 với 04:27 của Hadon ở vòng 16. Tách hai vòng bằng nhãn ngày.",
+  "voice_text": "Nghia Tranhuu đến vòng mười sáu với hai cột thời gian trông gần như bằng nhau. Một ván sáu phút lẻ năm giây. Một ván sáu phút bốn mươi tám giây. Cùng một người thắng.\n\nĐó là hai chiến thắng trước huean ở lượt mười. Bước vào vòng loại trực tiếp, Nghia gặp Hadon. Chỉ một trong hai người được quyền đi tiếp.\n\nVào trận, Hadon chỉ cần bốn phút hai mươi bảy giây để lấy điểm trước. Nhanh hơn gần hai phút so với ván ngắn hơn của Nghia ở lượt mười.\n\nBây giờ Nghia cần một điểm để kéo Hadon vào ván quyết định. Ở ván kế tiếp, đồng hồ sẽ chạy thêm đúng năm mươi bảy giây so với ván này.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Nghia Tranhuu đến vòng mười sáu với hai cột thời gian trông gần như bằng nhau. Một ván sáu phút lẻ năm giây. Một ván sáu phút bốn mươi tám giây. Cùng một người thắng.",
+      "visual": "Bốn phút hai mươi bảy giây của Hadon • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 20,
+      "narration": "Đó là hai chiến thắng trước huean ở lượt mười. Bước vào vòng loại trực tiếp, Nghia gặp Hadon. Chỉ một trong hai người được quyền đi tiếp.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Hadon gặp Nghia Tranhuu."
+    },
+    {
+      "index": 3,
+      "start_est_s": 20,
+      "end_est_s": 30,
+      "narration": "Vào trận, Hadon chỉ cần bốn phút hai mươi bảy giây để lấy điểm trước. Nhanh hơn gần hai phút so với ván ngắn hơn của Nghia ở lượt mười.",
+      "visual": "So 06:05 và 06:48 của Nghia ở lượt 10 với 04:27 của Hadon ở vòng 16. Tách hai vòng bằng nhãn ngày."
+    },
+    {
+      "index": 4,
+      "start_est_s": 30,
+      "end_est_s": 40,
+      "narration": "Bây giờ Nghia cần một điểm để kéo Hadon vào ván quyết định. Ở ván kế tiếp, đồng hồ sẽ chạy thêm đúng năm mươi bảy giây so với ván này.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Hadon  2–0  Nghia Tranhuu."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488236238",
+      "winner": "Hadon",
+      "seconds": 267
+    },
+    {
+      "game": 2,
+      "game_id": "3488289853",
+      "winner": "Hadon",
+      "seconds": 324
+    }
+  ]
+}

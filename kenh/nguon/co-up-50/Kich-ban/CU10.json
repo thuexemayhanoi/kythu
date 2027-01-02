@@ -1,0 +1,79 @@
+{
+  "id": "CU10",
+  "priority": 10,
+  "chronological_order": 34,
+  "title": "Người chặn chuỗi ba ván của Hadon",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Hadon",
+    "tuan_tan_satsat_saker"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 2,
+  "winner_display": "tuan_tan_satsat_saker",
+  "source_duration_seconds": 512,
+  "game_id": "3488440268",
+  "match_id": "269630",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269630",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 37,
+  "editor_note": "Đổi màu người thắng giữa hai thẻ 09:09 và 08:32. Giữ nguyên tên đầy đủ tuan_tan_satsat_saker trên thẻ.",
+  "voice_text": "Hadon vừa thắng hai ván ở vòng mười sáu, rồi giành luôn ván đầu tứ kết. Chỉ cần thêm một điểm, chuỗi thắng sẽ đưa Hadon tới bán kết.\n\nỞ phía đối diện, Saker đang đứng trước nguy cơ dừng giải. Ván đầu kéo dài chín phút chín giây. Ván hai kết thúc sớm hơn ba mươi bảy giây.\n\nNhưng lần này, cái tên xuất hiện ở ô chiến thắng đã đổi. Tám phút ba mươi hai giây, Saker gỡ một đều.\n\nCả hai vừa dành mười bảy phút bốn mươi mốt giây để trở lại thế ngang điểm. Chiếc vé bán kết giờ được quyết định trong đúng một ván nữa.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 9,
+      "narration": "Hadon vừa thắng hai ván ở vòng mười sáu, rồi giành luôn ván đầu tứ kết. Chỉ cần thêm một điểm, chuỗi thắng sẽ đưa Hadon tới bán kết.",
+      "visual": "Người chặn chuỗi ba ván của Hadon • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 9,
+      "end_est_s": 19,
+      "narration": "Ở phía đối diện, Saker đang đứng trước nguy cơ dừng giải. Ván đầu kéo dài chín phút chín giây. Ván hai kết thúc sớm hơn ba mươi bảy giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Hadon gặp tuan_tan_satsat_saker."
+    },
+    {
+      "index": 3,
+      "start_est_s": 19,
+      "end_est_s": 27,
+      "narration": "Nhưng lần này, cái tên xuất hiện ở ô chiến thắng đã đổi. Tám phút ba mươi hai giây, Saker gỡ một đều.",
+      "visual": "Đổi màu người thắng giữa hai thẻ 09:09 và 08:32. Giữ nguyên tên đầy đủ tuan_tan_satsat_saker trên thẻ."
+    },
+    {
+      "index": 4,
+      "start_est_s": 27,
+      "end_est_s": 37,
+      "narration": "Cả hai vừa dành mười bảy phút bốn mươi mốt giây để trở lại thế ngang điểm. Chiếc vé bán kết giờ được quyết định trong đúng một ván nữa.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Hadon  2–1  tuan_tan_satsat_saker."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488363930",
+      "winner": "Hadon",
+      "seconds": 549
+    },
+    {
+      "game": 2,
+      "game_id": "3488440268",
+      "winner": "tuan_tan_satsat_saker",
+      "seconds": 512
+    },
+    {
+      "game": 3,
+      "game_id": "3488503777",
+      "winner": "Hadon",
+      "seconds": 323
+    }
+  ]
+}

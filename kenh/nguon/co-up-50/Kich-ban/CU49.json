@@ -1,0 +1,73 @@
+{
+  "id": "CU49",
+  "priority": 49,
+  "chronological_order": 16,
+  "title": "Hai chiếc đồng hồ gần bằng nhau",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 10",
+  "date": "21/02/2025",
+  "scheduled_time": "21:00",
+  "players_display": [
+    "huean",
+    "Nghia Tranhuu"
+  ],
+  "score_in_display_order": "0–2",
+  "game_no": 2,
+  "winner_display": "Nghia Tranhuu",
+  "source_duration_seconds": 408,
+  "game_id": "3485230679",
+  "match_id": "271934",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271934",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 39,
+  "editor_note": "So độ lệch 00:43 ở lượt 10 và 00:57 ở vòng 16. Cho hai cột đổi màu khi chuyển đối thủ từ huean sang Hadon.",
+  "voice_text": "Một ván sáu phút lẻ năm giây. Ván còn lại sáu phút bốn mươi tám giây. Trong số những cặp đấu có hai thanh thời gian gần bằng nhau, đây là một ví dụ rất dễ nhớ.\n\nỞ lượt mười, Nghia Tranhuu đã thắng ván đầu trước huean. Sang ván tiếp theo, chiếc đồng hồ vượt qua mốc cũ và chỉ chạy thêm bốn mươi ba giây.\n\nChiến thắng thứ hai cũng thuộc về Nghia. Tổng cộng mười hai phút năm mươi ba giây cho một trận hai không.\n\nĐến tối hôm sau, trong trận gặp Hadon, hai ván của Nghia lại chỉ chênh nhau chưa đầy một phút. Nhưng lần này, cả hai điểm thuộc về phía đối diện.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 12,
+      "narration": "Một ván sáu phút lẻ năm giây. Ván còn lại sáu phút bốn mươi tám giây. Trong số những cặp đấu có hai thanh thời gian gần bằng nhau, đây là một ví dụ rất dễ nhớ.",
+      "visual": "Hai chiếc đồng hồ gần bằng nhau • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 12,
+      "end_est_s": 22,
+      "narration": "Ở lượt mười, Nghia Tranhuu đã thắng ván đầu trước huean. Sang ván tiếp theo, chiếc đồng hồ vượt qua mốc cũ và chỉ chạy thêm bốn mươi ba giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. huean gặp Nghia Tranhuu."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 29,
+      "narration": "Chiến thắng thứ hai cũng thuộc về Nghia. Tổng cộng mười hai phút năm mươi ba giây cho một trận hai không.",
+      "visual": "So độ lệch 00:43 ở lượt 10 và 00:57 ở vòng 16. Cho hai cột đổi màu khi chuyển đối thủ từ huean sang Hadon."
+    },
+    {
+      "index": 4,
+      "start_est_s": 29,
+      "end_est_s": 39,
+      "narration": "Đến tối hôm sau, trong trận gặp Hadon, hai ván của Nghia lại chỉ chênh nhau chưa đầy một phút. Nhưng lần này, cả hai điểm thuộc về phía đối diện.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. huean  0–2  Nghia Tranhuu."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3485164329",
+      "winner": "Nghia Tranhuu",
+      "seconds": 365
+    },
+    {
+      "game": 2,
+      "game_id": "3485230679",
+      "winner": "Nghia Tranhuu",
+      "seconds": 408
+    }
+  ]
+}

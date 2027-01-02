@@ -1,0 +1,73 @@
+{
+  "id": "CU36",
+  "priority": 36,
+  "chronological_order": 10,
+  "title": "Kiên Lê Trung và hai ván dài trước David",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 9",
+  "date": "21/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Kiên Lê Trung",
+    "David"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 2,
+  "winner_display": "Kiên Lê Trung",
+  "source_duration_seconds": 989,
+  "game_id": "3485015117",
+  "match_id": "271796",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271796",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 43,
+  "editor_note": "Vẽ đường thời gian hai ván 12:39 và 16:29. Mở ô lịch kế tiếp David gặp Bang Nguyen Dinh, tránh tự ghi số phút nghỉ.",
+  "voice_text": "Có hai con số dễ khiến người ta tưởng đây là thời lượng cả một trận đấu. Mười hai phút ba mươi chín giây và mười sáu phút hai mươi chín giây. Thực ra đó là hai ván cùng một trận.\n\nỞ lượt chín, Kiên Lê Trung đã lấy điểm đầu trước David. Sang ván hai, mốc mười hai phút ba mươi chín giây xuất hiện lần nữa, nhưng lần này chưa phải lúc kết thúc.\n\nKiên cần thêm ba phút năm mươi giây để lấy điểm thứ hai. Hai không sau tổng cộng hai mươi chín phút lẻ tám giây thi đấu.\n\nChính tối ấy, David còn phải gặp Bang Nguyễn Đình ở lượt mười. Sau một cặp đấu dài như vậy, lần gặp tiếp theo sẽ có nhịp hoàn toàn khác.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 13,
+      "narration": "Có hai con số dễ khiến người ta tưởng đây là thời lượng cả một trận đấu. Mười hai phút ba mươi chín giây và mười sáu phút hai mươi chín giây. Thực ra đó là hai ván cùng một trận.",
+      "visual": "Kiên Lê Trung và hai ván dài trước David • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 13,
+      "end_est_s": 24,
+      "narration": "Ở lượt chín, Kiên Lê Trung đã lấy điểm đầu trước David. Sang ván hai, mốc mười hai phút ba mươi chín giây xuất hiện lần nữa, nhưng lần này chưa phải lúc kết thúc.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Kiên Lê Trung gặp David."
+    },
+    {
+      "index": 3,
+      "start_est_s": 24,
+      "end_est_s": 33,
+      "narration": "Kiên cần thêm ba phút năm mươi giây để lấy điểm thứ hai. Hai không sau tổng cộng hai mươi chín phút lẻ tám giây thi đấu.",
+      "visual": "Vẽ đường thời gian hai ván 12:39 và 16:29. Mở ô lịch kế tiếp David gặp Bang Nguyen Dinh, tránh tự ghi số phút nghỉ."
+    },
+    {
+      "index": 4,
+      "start_est_s": 33,
+      "end_est_s": 43,
+      "narration": "Chính tối ấy, David còn phải gặp Bang Nguyễn Đình ở lượt mười. Sau một cặp đấu dài như vậy, lần gặp tiếp theo sẽ có nhịp hoàn toàn khác.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Kiên Lê Trung  2–0  David."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3484924880",
+      "winner": "Kiên Lê Trung",
+      "seconds": 759
+    },
+    {
+      "game": 2,
+      "game_id": "3485015117",
+      "winner": "Kiên Lê Trung",
+      "seconds": 989
+    }
+  ]
+}

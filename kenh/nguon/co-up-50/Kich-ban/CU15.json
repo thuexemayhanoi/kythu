@@ -1,0 +1,73 @@
+{
+  "id": "CU15",
+  "priority": 15,
+  "chronological_order": 39,
+  "title": "Mười hai phút năm mươi bảy giây cho tấm vé",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Quoc Thang Nguyen",
+    "vungga"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 2,
+  "winner_display": "Quoc Thang Nguyen",
+  "source_duration_seconds": 777,
+  "game_id": "3488624702",
+  "match_id": "269632",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269632",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 37,
+  "editor_note": "Kéo thanh thứ hai qua mốc 04:39, dừng ở 12:57. Tô đường đi từ tứ kết đến bán kết.",
+  "voice_text": "Nếu chỉ xem bốn phút ba mươi chín giây đầu, khán giả đã được chứng kiến trọn chiến thắng mở màn của Quốc Thắng Nguyễn trước vungga. Ở ván hai, chừng ấy còn chưa được nửa đường.\n\nMốc chín phút trôi qua. Rồi mười một phút, lâu hơn cả ván đầu của vungga ở vòng trước. Đồng hồ cuối cùng dừng ở mười hai phút năm mươi bảy giây.\n\nQuốc Thắng giành thêm một điểm, thắng hai không. Lần này không cần đến ván thứ ba như khi gặp phongnguyen.\n\nBên kia nhánh đấu, Bang Nguyễn Đình vừa thắng Kiên Lê Trung hai một. Cặp bán kết thứ hai đã có đủ hai cái tên.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 12,
+      "narration": "Nếu chỉ xem bốn phút ba mươi chín giây đầu, khán giả đã được chứng kiến trọn chiến thắng mở màn của Quốc Thắng Nguyễn trước vungga. Ở ván hai, chừng ấy còn chưa được nửa đường.",
+      "visual": "Mười hai phút năm mươi bảy giây cho tấm vé • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 12,
+      "end_est_s": 22,
+      "narration": "Mốc chín phút trôi qua. Rồi mười một phút, lâu hơn cả ván đầu của vungga ở vòng trước. Đồng hồ cuối cùng dừng ở mười hai phút năm mươi bảy giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Quoc Thang Nguyen gặp vungga."
+    },
+    {
+      "index": 3,
+      "start_est_s": 22,
+      "end_est_s": 29,
+      "narration": "Quốc Thắng giành thêm một điểm, thắng hai không. Lần này không cần đến ván thứ ba như khi gặp phongnguyen.",
+      "visual": "Kéo thanh thứ hai qua mốc 04:39, dừng ở 12:57. Tô đường đi từ tứ kết đến bán kết."
+    },
+    {
+      "index": 4,
+      "start_est_s": 29,
+      "end_est_s": 37,
+      "narration": "Bên kia nhánh đấu, Bang Nguyễn Đình vừa thắng Kiên Lê Trung hai một. Cặp bán kết thứ hai đã có đủ hai cái tên.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Quoc Thang Nguyen  2–0  vungga."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488585798",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 279
+    },
+    {
+      "game": 2,
+      "game_id": "3488624702",
+      "winner": "Quoc Thang Nguyen",
+      "seconds": 777
+    }
+  ]
+}

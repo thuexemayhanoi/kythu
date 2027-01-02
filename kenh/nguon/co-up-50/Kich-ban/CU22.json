@@ -1,0 +1,73 @@
+{
+  "id": "CU22",
+  "priority": 22,
+  "chronological_order": 23,
+  "title": "Đối thủ từng thắng hai không cũng có thể thua hai không",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Elise",
+    "Quyet Dak"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 2,
+  "winner_display": "Elise",
+  "source_duration_seconds": 394,
+  "game_id": "3488308026",
+  "match_id": "269625",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269625",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Ghi bảng 21/02 Quyet Dak 2–0 ginseng và 22/02 Elise 2–0 Quyet Dak. Hiện 05:33 rồi 06:34.",
+  "voice_text": "Từ tối hai mươi mốt sang tối hai mươi hai tháng Hai, Quyet Dak đi từ một trận thắng trọn hai ván trước ginseng đến lúc phải tìm điểm gỡ trước Elise.\n\nVán đầu vòng mười sáu khép lại sau năm phút ba mươi ba giây. Sang ván hai, khi đồng hồ trở lại đúng mốc đó, người xem còn phải chờ thêm một phút lẻ một giây.\n\nSáu phút ba mươi tư giây. Elise có chiến thắng thứ hai, lấy luôn vé tứ kết. Hai ván của cặp này cộng lại thành mười hai phút bảy giây.\n\nVòng tới, Elise sẽ gặp Dịch Trung Đặng. Và một trong hai mốc thời gian vừa thấy sẽ xuất hiện lại chính xác đến từng giây.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Từ tối hai mươi mốt sang tối hai mươi hai tháng Hai, Quyet Dak đi từ một trận thắng trọn hai ván trước ginseng đến lúc phải tìm điểm gỡ trước Elise.",
+      "visual": "Đối thủ từng thắng hai không cũng có thể thua hai không • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 21,
+      "narration": "Ván đầu vòng mười sáu khép lại sau năm phút ba mươi ba giây. Sang ván hai, khi đồng hồ trở lại đúng mốc đó, người xem còn phải chờ thêm một phút lẻ một giây.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Elise gặp Quyet Dak."
+    },
+    {
+      "index": 3,
+      "start_est_s": 21,
+      "end_est_s": 31,
+      "narration": "Sáu phút ba mươi tư giây. Elise có chiến thắng thứ hai, lấy luôn vé tứ kết. Hai ván của cặp này cộng lại thành mười hai phút bảy giây.",
+      "visual": "Ghi bảng 21/02 Quyet Dak 2–0 ginseng và 22/02 Elise 2–0 Quyet Dak. Hiện 05:33 rồi 06:34."
+    },
+    {
+      "index": 4,
+      "start_est_s": 31,
+      "end_est_s": 40,
+      "narration": "Vòng tới, Elise sẽ gặp Dịch Trung Đặng. Và một trong hai mốc thời gian vừa thấy sẽ xuất hiện lại chính xác đến từng giây.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Elise  2–0  Quyet Dak."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488236297",
+      "winner": "Elise",
+      "seconds": 333
+    },
+    {
+      "game": 2,
+      "game_id": "3488308026",
+      "winner": "Elise",
+      "seconds": 394
+    }
+  ]
+}

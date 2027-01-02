@@ -1,0 +1,79 @@
+{
+  "id": "CU31",
+  "priority": 31,
+  "chronological_order": 32,
+  "title": "Bốn mươi sáu giây chênh lệch giữa hai chiến thắng",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Vòng 16",
+  "date": "22/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Kiên Lê Trung",
+    "Vũ Đình Phong"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 3,
+  "winner_display": "Kiên Lê Trung",
+  "source_duration_seconds": 388,
+  "game_id": "3488304810",
+  "match_id": "269629",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269629",
+  "source_select": "Xem lại ván 3",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 40,
+  "editor_note": "Tô hai cột thắng 07:14 và 06:28. Nhánh bên kia ghi hai ván hòa và một ván thắng.",
+  "voice_text": "Kiên Lê Trung có hai ván thắng cách nhau bốn mươi sáu giây nếu so về thời lượng. Xen giữa lại là một chiến thắng rất nhanh của Vũ Đình Phong.\n\nVán đầu, Kiên lấy điểm sau bảy phút mười bốn giây. Ván kế, Phong gỡ chỉ trong ba phút mười bảy. Thế là hai người phải chơi thêm một ván nữa.\n\nLần này, sáu phút hai mươi tám giây đủ để Kiên chốt tỷ số hai một. Kiên đã thắng cả ván dài nhất và ván dài thứ hai của cặp đấu.\n\nBên kia nhánh, Bang Nguyễn Đình cũng vừa phải qua ba ván, nhưng chỉ có đúng một ván phân thắng bại. Hai con đường khác nhau sẽ gặp nhau ở tứ kết.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 10,
+      "narration": "Kiên Lê Trung có hai ván thắng cách nhau bốn mươi sáu giây nếu so về thời lượng. Xen giữa lại là một chiến thắng rất nhanh của Vũ Đình Phong.",
+      "visual": "Bốn mươi sáu giây chênh lệch giữa hai chiến thắng • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 10,
+      "end_est_s": 20,
+      "narration": "Ván đầu, Kiên lấy điểm sau bảy phút mười bốn giây. Ván kế, Phong gỡ chỉ trong ba phút mười bảy. Thế là hai người phải chơi thêm một ván nữa.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Kiên Lê Trung gặp Vũ Đình Phong."
+    },
+    {
+      "index": 3,
+      "start_est_s": 20,
+      "end_est_s": 30,
+      "narration": "Lần này, sáu phút hai mươi tám giây đủ để Kiên chốt tỷ số hai một. Kiên đã thắng cả ván dài nhất và ván dài thứ hai của cặp đấu.",
+      "visual": "Tô hai cột thắng 07:14 và 06:28. Nhánh bên kia ghi hai ván hòa và một ván thắng."
+    },
+    {
+      "index": 4,
+      "start_est_s": 30,
+      "end_est_s": 40,
+      "narration": "Bên kia nhánh, Bang Nguyễn Đình cũng vừa phải qua ba ván, nhưng chỉ có đúng một ván phân thắng bại. Hai con đường khác nhau sẽ gặp nhau ở tứ kết.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Kiên Lê Trung  2–1  Vũ Đình Phong."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488199096",
+      "winner": "Kiên Lê Trung",
+      "seconds": 434
+    },
+    {
+      "game": 2,
+      "game_id": "3488237226",
+      "winner": "Vũ Đình Phong",
+      "seconds": 197
+    },
+    {
+      "game": 3,
+      "game_id": "3488304810",
+      "winner": "Kiên Lê Trung",
+      "seconds": 388
+    }
+  ]
+}

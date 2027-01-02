@@ -1,0 +1,67 @@
+{
+  "id": "CU42",
+  "priority": 42,
+  "chronological_order": 3,
+  "title": "Long Tu qua mốc mười phút",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Lượt 7",
+  "date": "20/02/2025",
+  "scheduled_time": "20:00",
+  "players_display": [
+    "Long Tu",
+    "LKB016"
+  ],
+  "score_in_display_order": "2–0",
+  "game_no": 1,
+  "winner_display": "Long Tu",
+  "source_duration_seconds": 616,
+  "game_id": "3481566097",
+  "match_id": "271531",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=271531",
+  "source_select": "Xem lại ván 1",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 41,
+  "editor_note": "Ghi đúng LKB016 và Long Tu. Chỉ so ván đầu của hai trận, dùng thẻ riêng để mở tỷ số chung cuộc.",
+  "voice_text": "Trong hai lần Long Tu lấy điểm mở màn mà chúng ta đang so sánh, một lần dẫn tới chiến thắng hai không. Lần kia kết thúc với tỷ số một đều. Đố bạn lần nào có ván đầu dài hơn?\n\nỞ lượt bảy trước tài khoản L K B không một sáu, Long Tu thắng ván một sau mười phút mười sáu giây. Chung cuộc, Long Tu thắng cả trận hai không.\n\nBa lượt sau, gặp Rùa Siêu Tốc, Long Tu lại là người mở điểm. Lần này chỉ hết tám phút mười giây, nhanh hơn hai phút lẻ sáu giây.\n\nNhưng trận mở điểm nhanh hơn lại kết thúc một đều. Còn trận có ván đầu vượt mốc mười phút mới là lần Long Tu lấy đủ hai điểm.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 13,
+      "narration": "Trong hai lần Long Tu lấy điểm mở màn mà chúng ta đang so sánh, một lần dẫn tới chiến thắng hai không. Lần kia kết thúc với tỷ số một đều. Đố bạn lần nào có ván đầu dài hơn?",
+      "visual": "Long Tu qua mốc mười phút • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 13,
+      "end_est_s": 23,
+      "narration": "Ở lượt bảy trước tài khoản L K B không một sáu, Long Tu thắng ván một sau mười phút mười sáu giây. Chung cuộc, Long Tu thắng cả trận hai không.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Long Tu gặp LKB016."
+    },
+    {
+      "index": 3,
+      "start_est_s": 23,
+      "end_est_s": 32,
+      "narration": "Ba lượt sau, gặp Rùa Siêu Tốc, Long Tu lại là người mở điểm. Lần này chỉ hết tám phút mười giây, nhanh hơn hai phút lẻ sáu giây.",
+      "visual": "Ghi đúng LKB016 và Long Tu. Chỉ so ván đầu của hai trận, dùng thẻ riêng để mở tỷ số chung cuộc."
+    },
+    {
+      "index": 4,
+      "start_est_s": 32,
+      "end_est_s": 41,
+      "narration": "Nhưng trận mở điểm nhanh hơn lại kết thúc một đều. Còn trận có ván đầu vượt mốc mười phút mới là lần Long Tu lấy đủ hai điểm.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Long Tu  2–0  LKB016."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3481566097",
+      "winner": "Long Tu",
+      "seconds": 616
+    }
+  ]
+}

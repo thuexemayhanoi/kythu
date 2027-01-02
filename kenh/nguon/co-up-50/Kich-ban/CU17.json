@@ -1,0 +1,79 @@
+{
+  "id": "CU17",
+  "priority": 17,
+  "chronological_order": 41,
+  "title": "Kiên trả lại đúng kịch bản cũ",
+  "genre": "Tin nhanh",
+  "event": "Giải Cờ Úp Mừng Xuân Ất Tỵ 2025",
+  "stage": "Tứ kết",
+  "date": "22/02/2025",
+  "scheduled_time": "21:30",
+  "players_display": [
+    "Bang Nguyen Dinh",
+    "Kiên Lê Trung"
+  ],
+  "score_in_display_order": "2–1",
+  "game_no": 2,
+  "winner_display": "Kiên Lê Trung",
+  "source_duration_seconds": 639,
+  "game_id": "3488699234",
+  "match_id": "269633",
+  "source": "https://gamevh.me/domain/vh/tour/match_detail.jsp?pk=269633",
+  "source_select": "Xem lại ván 2",
+  "moves_available": false,
+  "moves_file": null,
+  "visual_mode": "scoreboard_only",
+  "estimated_seconds": 39,
+  "editor_note": "So hai ván gỡ 01:58 và 10:39. Mở bảng đối đầu 2–2 riêng với tỷ số tứ kết 1–1.",
+  "voice_text": "Có một sự trùng hợp giữa hai lần Kiên Lê Trung gặp Bang Nguyễn Đình. Cả hai lần, người thất bại ở ván mở màn đều có cơ hội lấy lại điểm ngay sau đó.\n\nỞ lượt tám, Bang chỉ mất một phút năm mươi tám giây để gỡ hòa. Sang tứ kết, người cần san bằng tỷ số là Kiên.\n\nLần này mất tới mười phút ba mươi chín giây. Kiên làm được. Hai người lại đứng ngang nhau, và nếu tính cả bốn ván trong hai lần gặp, mỗi bên thắng đúng hai ván.\n\nLần trước họ có thể kết thúc ở tỷ số một đều. Lần này, một trong hai người phải giành chiếc vé bán kết.",
+  "segments": [
+    {
+      "index": 1,
+      "start_est_s": 0,
+      "end_est_s": 11,
+      "narration": "Có một sự trùng hợp giữa hai lần Kiên Lê Trung gặp Bang Nguyễn Đình. Cả hai lần, người thất bại ở ván mở màn đều có cơ hội lấy lại điểm ngay sau đó.",
+      "visual": "Kiên trả lại đúng kịch bản cũ • Gợi mở, chưa hiện kết quả."
+    },
+    {
+      "index": 2,
+      "start_est_s": 11,
+      "end_est_s": 20,
+      "narration": "Ở lượt tám, Bang chỉ mất một phút năm mươi tám giây để gỡ hòa. Sang tứ kết, người cần san bằng tỷ số là Kiên.",
+      "visual": "Hiện tên gốc trên thẻ đấu. Bang Nguyen Dinh gặp Kiên Lê Trung."
+    },
+    {
+      "index": 3,
+      "start_est_s": 20,
+      "end_est_s": 31,
+      "narration": "Lần này mất tới mười phút ba mươi chín giây. Kiên làm được. Hai người lại đứng ngang nhau, và nếu tính cả bốn ván trong hai lần gặp, mỗi bên thắng đúng hai ván.",
+      "visual": "So hai ván gỡ 01:58 và 10:39. Mở bảng đối đầu 2–2 riêng với tỷ số tứ kết 1–1."
+    },
+    {
+      "index": 4,
+      "start_est_s": 31,
+      "end_est_s": 39,
+      "narration": "Lần trước họ có thể kết thúc ở tỷ số một đều. Lần này, một trong hai người phải giành chiếc vé bán kết.",
+      "visual": "Khép bằng tỷ số cả trận theo thứ tự trên thẻ. Bang Nguyen Dinh  2–1  Kiên Lê Trung."
+    }
+  ],
+  "match_rows": [
+    {
+      "game": 1,
+      "game_id": "3488585762",
+      "winner": "Bang Nguyen Dinh",
+      "seconds": 485
+    },
+    {
+      "game": 2,
+      "game_id": "3488699234",
+      "winner": "Kiên Lê Trung",
+      "seconds": 639
+    },
+    {
+      "game": 3,
+      "game_id": "3488783597",
+      "winner": "Bang Nguyen Dinh",
+      "seconds": 210
+    }
+  ]
+}
