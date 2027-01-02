@@ -160,7 +160,7 @@
 141|CK|ke|^Tướng sang bên. ^Xe đỏ nhích vào.|cho=0.9
 143|CK|cao|^Tượng đen lại ra biên. ^Xe đỏ lại chiếu.|cho=0.9
 143|C|phan|Cái khéo là đi vòng vòng mà bên kia không dám đi sai một bước. Mỗi lần Tượng ra biên là mỗi lần đường về dài thêm một nhịp.|vong=i8 cho=1.8
-144|CK|ke|^Tướng đen về giữa.|cho=0.9
+144|CK|ke|^Tướng đen quay lại giữa cung.|cho=0.9
 145|CK|ke|^Xe 6 tiến 2. Xe đỏ lên đứng cùng hàng với Tốt.|vong=d8,g8 cho=0.9
 146|CK|ke|^Tượng đen vội về nhà.|cho=0.9
 146|C|phan|Tướng bước sang phía con Tốt mà chặn thì vẫn còn đường hòa. Từ chỗ này, Hắc Tướng bắt đầu chậm một nhịp.|bien=145:e10f10 cho=1.8
@@ -172,11 +172,11 @@
 152|CK|cao|^Xe đen lên, dòm con Tốt.|doa=h8-f8 cho=0.9
 153|CK|cao|^Tốt bước xuống, kề vai Sĩ!|doa=f9-e9 cho=0.9
 153|C|phan|Tốt đứng ở đây thì Sĩ không dám nhúc nhích, Tướng không dám sang phía ấy. Một con Tốt chặn được hai cửa.|vong=f9,e9,e10 cho=1.8
-154|CK|cao|^Xe đen vào giữa, chiếu.|doa=e8-e1 cho=0.9
-155|CK|ke|^Soái đỏ né.|cho=0.9
+154|CK|cao|^Xe đen từ trên nhà nhắm thẳng trung lộ, chiếu.|doa=e8-e1 cho=0.9
+155|CK|ke|^Soái đỏ nép sang một bên.|cho=0.9
 156|CK|ke|^Tượng đen lại phải ra biên.|cho=0.9
 157|CK|ke|^Xe đỏ sang cột bên.|vong=b6 cho=0.9
-158|CK|cao|^Xe đen chiếu.|cho=0.9
+158|CK|cao|^Xe đen lại chiếu thêm một tiếng.|cho=0.9
 159|CK|ke|^Soái về giữa.|cho=0.9
 160|CK|cao|^Xe đen theo về, chiếu.|cho=0.9
 161|CK|ke|^Soái lại né.|cho=0.9
