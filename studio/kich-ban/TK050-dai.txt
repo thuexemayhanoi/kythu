@@ -1,0 +1,150 @@
+# nguồn: ky-pho/co-tuong/TK050.json, hai kho khớp nước, giải cá nhân toàn quốc 24/10/1996, Ninh Ba. Bảng vô địch 1989, 1996, 1997: https://blog.sina.com.cn/s/blog_49fa3ec301030191.html . Từ Thiên Hồng vô địch thế giới 1993, tháng 5/1996 một mình đấu một trăm người: https://sports.sina.cn/sa/2001-04-18/detail-ikftpnnz0695840.d.html . Hồ sinh 14/11/1945.
+@tieu_de: Ván Tạt Lon
+@bia: NÉ TÁM BƯỚC | PHẢN CÔNG
+@bia_luot: 89
+@bia_phu: -
+@seo_tieu_de: Tướng đen né 8 bước rồi phản công: Từ Thiên Hồng vs Hồ Vinh Hoa 1996 | Cao thủ cờ tướng
+@tu_khoa: cao thủ cờ tướng
+0|K|ke|Trò tạt lon, ném chiếc dép cho trúng cái lon thì dễ. Khó là ném xong phải chạy lên nhặt dép về, trước khi người giữ lon tóm được mình.|cho=1.5
+0|K|phan|Ván này, cái lon là ông Tướng đen. Lon bị xô đi đúng tám bước mà không đổ. Còn dép thì có chiếc không bao giờ về nữa.|cho=2.5
+0|C|phan|Ngày 24 tháng 10 năm 1996, Ninh Ba, giải cá nhân toàn quốc Trung Quốc. Cầm Đỏ là Từ Thiên Hồng, vô địch toàn quốc 1989, vô địch thế giới 1993.|cho=2.5
+0|C|phan|Tháng năm cùng năm ấy, ông một mình ngồi đấu với một trăm người một lúc. Làng cờ gọi ông là Phật Mặt Cười.|cho=2.5
+0|C|phan|Cầm Đen là Hồ Vinh Hoa, năm mươi tuổi, mười hai lần vô địch. Lần vô địch gần nhất của ông đã cách đây mười một năm.|cho=2.5
+0|K|ke|Hồng Soái là tay ném dép giỏi nhất xóm. Hắc Tướng giữ lon. Giữ lon thì chỉ được né, chưa được đánh.|cho=2.5
+1|CK|cao|^Pháo 2 bình 5. Hồng Soái vẽ vạch giữa sân.|vong=e3 cho=1.5
+2|CK|ke|^Mã đen ra giữ Tốt giữa.|cho=1.5
+3|CK|ke|^Mã đỏ ra.|cho=1.5
+4|CK|ke|^Pháo đen dịch vào sát cung.|vong=f8 cho=1.5
+4|C|phan|Nhớ giùm tôi khẩu Pháo này. Nó vào đứng bên hông nhà, và sẽ đứng đó rất, rất lâu. Lâu tới mức hai bên đều quên.|vong=f8 cho=2.5
+5|CK|ke|^Tốt đỏ lộ 3 tiến.|cho=1.5
+6|CK|ke|^Mã đen kia ra.|cho=1.5
+6|C|phan|Hai Mã kẹp một Pháo ở giữa, tên là Phản cung mã. Đây là thế trận ruột của Hồ Vinh Hoa, ông từng viết cả sách về nó.|vong=c8,f8,g8 cho=2.5
+7|CK|ke|^Pháo đỏ sang cột bên.|cho=1.5
+8|CK|ke|^Tượng đen vào giữa.|cho=1.5
+9|CK|ke|^Tốt đỏ lộ 7 tiến.|cho=1.5
+10|CK|ke|^Xe đen ra cột.|cho=1.5
+11|CK|ke|^Xe đỏ ra đối mặt, mời đổi.|doa=h1-h10 cho=1.5
+11|C|phan|Đổi sớm thì cũng được, nhưng Mã đỏ bị kéo về đáy. Cho con Mã bên kia ra biên trước thì đội hình đều hơn. Hồng Soái thích sân rộng.|bien=10:b1a3,b8b5,g1i3 cho=2.5
+12|CK|cao|^Xe đen nhận lời, chém Xe.|cho=1.5
+13|CK|cao|^Mã đỏ lùi về bắt lại.|cho=1.5
+13|C|phan|Sân thoáng hẳn. Mỗi bên mất một cỗ Xe ngay hiệp bảy. Con Mã đỏ đang đứng đẹp, giờ phải ngồi lại ở đáy.|vong=h1 cho=2.5
+14|CK|cao|^Pháo đen lên bờ sông, dòm Tốt.|doa=b5-g5 cho=1.5
+15|CK|cao|^Pháo đỏ giữa chạy sang đỡ.|cho=1.5
+16|CK|cao|^Pháo đen vẫn chém Tốt!|vong=g5 cho=1.5
+17|CK|ke|^Tượng đỏ lên giữa, hỏi Pháo.|cho=1.5
+18|CK|ke|^Pháo đen lùi một bậc.|cho=1.5
+18|C|phan|Khẩu Pháo đen này lanh. Ăn một con Tốt, bị đuổi, lùi đúng một ô là lại đứng che cho Tốt nhà mình.|vong=g6,g7 cho=2.5
+19|CK|ke|^Xe đỏ còn lại nhích lên.|cho=1.5
+20|CK|cao|^Xe đen ra cột, dòm Mã.|doa=b10-b1 cho=1.5
+21|CK|ke|^Mã đỏ nhảy ra biên.|cho=1.5
+22|CK|cao|^Xe đen sang sông, nhìn ngang hàng Tốt.|doa=b4-a4,b4-e4 cho=1.5
+23|CK|ke|^Xe đỏ sang sườn, dòm đúng khẩu Pháo kia.|doa=f2-f8 cho=1.5
+24|CK|ke|^Sĩ đen lên giữ.|cho=1.5
+24|C|phan|Chiếc dép đầu tiên được nhắm thử vào khẩu Pháo bên hông nhà. Hắc Tướng chỉ lên một con Sĩ. Pháo không thèm nhúc nhích.|vong=f8,e9 cho=2.5
+25|CK|ke|^Pháo đỏ nhích lên, dòm Tốt.|doa=c4-c7 cho=1.5
+26|CK|ke|^Mã đen lùi hẳn về đáy.|cho=1.5
+26|C|phan|Lùi để đi đường khác. Hồ Vinh Hoa năm mươi tuổi không tranh ném. Ông ngồi xổm cạnh cái lon, mắt nhìn xem chiếc dép nào bay tới.|vong=h10 cho=2.5
+27|CK|ke|^Tốt biên đỏ tiến.|cho=1.5
+28|CK|ke|^Tốt biên đen bên kia cũng tiến.|cho=1.5
+29|CK|cao|^Pháo đỏ qua lưng Pháo đen, chém Tốt.|vong=g7 cho=1.5
+30|CK|ke|^Mã đen từ đáy nhảy ra, hỏi Pháo.|doa=i8-g7 cho=1.5
+30|C|phan|Con Mã vừa lùi về đáy hai hiệp trước, giờ đã quay ra bằng cửa khác. Chỗ nó đứng vừa khéo bắt được khẩu Pháo đỏ.|vong=i8,g7 cho=2.5
+31|CK|cao|^Pháo đỏ bay ngang, chém thêm con Tốt nữa.|vong=c7 cho=1.5
+31|C|phan|Một khẩu Pháo ăn liền hai con Tốt, vừa ăn vừa chạy. Ném trúng, nhặt được dép, lại ném tiếp. Hồng Soái đang vào tay.|vong=c7 cho=2.5
+32|CK|ke|^Xe đen về bờ sông nhà.|cho=1.5
+33|CK|ke|^Xe đỏ sang sông.|cho=1.5
+34|CK|ke|^Tốt biên đen tiến.|cho=1.5
+35|CK|cao|^Tốt biên đỏ chém, chọc Xe.|cho=1.5
+36|CK|cao|^Pháo đen qua lưng Xe nhà, chém lại.|vong=a6 cho=1.5
+37|CK|ke|^Mã đỏ ở đáy lúc này mới ra.|cho=1.5
+38|CK|cao|^Mã đen nhảy lên, dòm Xe.|doa=h6-f7 cho=1.5
+39|CK|cao|^Xe đỏ dạt ra, dòm Tốt biên.|doa=i7-i6 cho=1.5
+40|CK|ke|^Xe đen sang sườn.|cho=1.5
+40|C|phan|Xe đen vào sườn, đứng cùng cột với khẩu Pháo hông nhà. Hai quân ấy che lưng cho nhau mà không nói câu nào.|vong=f6,f8 cho=2.5
+41|CK|cao|^Xe đỏ chém Tốt.|cho=1.5
+41|C|phan|Hai mươi mốt hiệp. Đỏ hơn hai con Tốt, mà máy vẫn chấm gần như cân. Bên Đen quân nào cũng đứng đúng chỗ, chưa ai phải chạy.|vong=i6,f6,h6,a6 cho=2.5
+42|CK|ke|^Tốt giữa đen tiến.|cho=1.5
+43|CK|ke|^Tốt đỏ lộ 7 sang sông.|cho=1.5
+44|CK|cao|^Mã đen nhảy vào giữa, hỏi Tốt.|doa=e7-c6 cho=1.5
+45|CK|cao|^Tốt đỏ bước ngang, hỏi lại Pháo.|doa=b6-a6 cho=1.5
+46|CK|cao|^Pháo đen sang sông.|cho=1.5
+46|C|phan|Con Tốt đỏ nhỏ mà lì. Qua sông hai bước, đuổi được cả Pháo. Hồng Soái có thêm một chiếc dép nhỏ nữa trong sân người ta.|vong=b6,a4 cho=2.5
+47|CK|ke|^Pháo đỏ trước ra tận biên.|vong=a7 cho=1.5
+48|CK|ke|^Tốt giữa đen sang sông.|cho=1.5
+48|C|phan|Chỗ này Hắc Tướng nhìn sang phải mà hở bên trái. Cả cánh trái từ đáy trở xuống không còn một ai. Đường bay của chiếc dép trống trơn.|vong=a7,c4,e5 cho=2.5
+49|CK|ke|^Pháo đỏ bay xuống đáy!|vong=a10 cho=1.5
+49|C|phan|Chiếc dép thứ nhất nằm cạnh cái lon. Nó chưa trúng gì cả. Nhưng ở hàng dưới còn chiếc thứ hai, đang ngắm cùng một chỗ.|vong=a10,c4,c10 cho=2.5
+50|CK|ke|^Tướng đen né sang. Một bước.|vong=d10 cho=1.5
+51|CK|cao|^Pháo đỏ thứ hai bay suốt cột, chiếu!|doa=a10-d10 cho=1.5
+51|C|phan|Trúng! Hai khẩu Pháo cùng một hàng đáy, khẩu này làm ngòi cho khẩu kia. Dân tạt lon gọi là ném chồng dép.|vong=a10,c10,d10 cho=2.5
+52|CK|ke|^Tướng đen nhảy lên. Hai bước.|vong=d9 cho=1.5
+52|C|phan|Máy chấm Đỏ hơn hẳn, gần bằng một con Mã. Giờ chỉ việc nhặt một chiếc dép về. Pháo góc lùi xuống là ngắm đúng Xe đen, vừa nhặt vừa ném tiếp.|bien=52:a10a6,f6b6 cho=2.5
+53|CK|cao|^Mã đỏ biên nhảy vào.|vong=c4 cho=1.5
+53|C|phan|Quên nhặt dép. Hồng Soái mải chạy vào sân, hai chiếc dép vẫn nằm ở đầu kia, ngay dưới chân người giữ lon.|vong=c4,a10,c10 cho=2.5
+54|CK|cao|^Mã đen nhảy ra, dòm Mã.|doa=f5-g3 cho=1.5
+54|C|phan|Hắc Tướng bắt đầu chạy. Né thì né, nhưng hễ người ta quên dép là ông chạy tới liền.|vong=f5 cho=2.5
+55|CK|cao|^Giờ Pháo đỏ mới lùi, dòm Xe.|doa=a6-f6 cho=1.5
+56|CK|ke|^Tượng đen nhảy vào chắn.|vong=c6 cho=1.5
+57|CK|cao|^Tốt đỏ chém Tượng.|cho=1.5
+57|C|phan|Cái lon mất một người che. Nhưng con Tượng ấy không uổng. Nó chết đúng ngay trước mặt cỗ Xe đen.|vong=c6,f6 cho=2.5
+58|CK|cao|^Xe đen chém Tốt, một lúc dòm ba quân!|doa=c6-a6,c6-c10,c6-c4 cho=1.5
+58|C|phan|Một cỗ Xe, ba sợi chỉ. Bên trái là Pháo, phía trên là Pháo, phía dưới là Mã. Cả ba đều là dép của Hồng Soái ném ra chưa kịp nhặt.|vong=c6,a6,c10,c4 cho=2.5
+59|CK|cao|^Mã đỏ bên kia chém Mã!|vong=f5 cho=1.5
+60|CK|cao|^Pháo đen quét ngang, chém Tốt giữa, chiếu!|doa=e4-e1 cho=1.5
+61|CK|cao|^Sĩ đỏ lên che.|cho=1.5
+62|CK|cao|^Tốt đen bắt Mã.|cho=1.5
+63|CK|ke|^Mã đỏ kia lùi về, dòm Pháo.|doa=d2-e4 cho=1.5
+64|CK|ke|^Pháo đen lui một ô, vẫn giữ cột giữa.|cho=1.5
+64|C|phan|Chỉ trong bốn hiệp, năm quân rời sân. Bụi bay mù, mà chiếc dép thứ hai vẫn nằm trơ ở đáy.|vong=c10,e5 cho=2.5
+65|CK|cao|^Pháo đỏ bay ngang qua Xe đen, chém Mã!|vong=h6 cho=1.5
+65|C|phan|Nhặt được một chiếc. Lại còn tiện tay lấy thêm con Mã. Từ Thiên Hồng chạy nhanh lắm, chỉ tiếc là có hai chiếc mà ông chỉ có một đôi chân.|vong=h6,c10 cho=2.5
+66|CK|ke|^Tướng đen lùi xuống, áp sát chiếc dép còn lại. Ba bước.|vong=d10,c10 cho=1.5
+67|CK|ke|^Pháo đỏ vừa về, ra chặn mặt Tướng.|vong=d6 cho=1.5
+68|CK|cao|^Xe đen lên đáy, chém Pháo!|vong=c10 cho=1.5
+68|C|phan|Chiếc dép thứ hai. Nó bay đẹp nhất, trúng cái lon đau nhất, và nằm lại đó luôn. Hai bên giờ cân nhau từng quân.|vong=c10 cho=2.5
+68|K|ke|Tôi gọi chỗ này là Ném Dép Quên Nhặt. Không ai thua ở cú ném. Thua ở mấy bước chạy lên.|cho=2.5
+69|CK|ke|^Pháo đỏ lùi một bậc, dòm Tốt.|doa=d5-f5 cho=1.5
+69|C|phan|Đỏ nên lấy Pháo đuổi Xe, rồi cho Xe mình vào cột có Tướng. Cân là cân, nhưng người vừa mất dép hay bị rối chân.|bien=68:d6c6,c10c7,i6f6 cho=2.5
+70|CK|ke|^Pháo đen giữa lùi sâu.|vong=e8 cho=1.5
+70|C|phan|Hắc Tướng có hai khẩu Pháo đứng kề nhau, trên cùng một hàng. Khẩu bên hông nhà, tới giờ vẫn chưa bước thêm bước nào.|vong=e8,f8 cho=2.5
+71|CK|cao|^Mã đỏ nhảy ra cánh trái.|vong=b3 cho=1.5
+72|CK|ke|^Xe đen từ đáy chạy xuống bờ bên kia.|cho=1.5
+73|CK|cao|^Xe đỏ sang cột, dòm Tốt.|doa=f6-f5 cho=1.5
+73|C|phan|Hai hiệp liền, hai lần bỏ cột có Tướng. Xe vào cột ấy chiếu một cái, bên Đen phải chạy, còn mình giữ thế. Giờ thì hết lượt ném.|bien=72:i6d6,d10e10 cho=2.5
+74|CK|cao|^Xe đen hỏi Mã.|doa=b4-b3 cho=1.5
+75|CK|ke|^Mã đỏ rúc vào góc.|vong=a1 cho=1.5
+76|CK|cao|^Xe đen xuống đáy, hỏi cả Mã lẫn Tượng!|doa=b1-a1,b1-c1 cho=1.5
+76|C|phan|Tới lượt Hồng Soái biết cảm giác giữ lon. Con Mã kẹt ở góc, Tượng ở đáy, mà người ném thì đứng ngay sau lưng.|vong=b1,a1,c1 cho=2.5
+77|CK|ke|^Xe đỏ bỏ mặc, sang cánh trống.|cho=1.5
+78|CK|cao|^Xe đen chém Tượng.|cho=1.5
+78|C|phan|Con Tượng rơi, nhà Đỏ hở một bên hông. Cỗ Xe đen ở đáy giờ đi tới đi lui như người ta đi trong vườn nhà mình.|vong=c1 cho=2.5
+79|CK|cao|^Xe đỏ xuống đáy, chiếu!|doa=a10-d10 cho=1.5
+80|CK|ke|^Tướng đen né lên. Bốn bước.|cho=1.5
+81|CK|ke|^Xe đỏ lùi về.|cho=1.5
+82|CK|ke|^Tướng đen cũng về. Năm bước.|cho=1.5
+83|CK|cao|^Xe đỏ lại xuống, chiếu tiếp.|doa=a10-d10 cho=1.5
+84|CK|ke|^Tướng đen lại lên. Sáu bước.|cho=1.5
+84|C|phan|Cái lon này biết né. Dép tới thì nó lách, dép về thì nó đứng lại chỗ cũ. Cứ thế này thì hòa, và hòa là công bằng.|vong=d9,a10 cho=2.5
+85|CK|ke|^Xe đỏ lùi sâu, dòm con Tốt.|vong=a5,f5 cho=1.5
+86|CK|cao|^Xe đen ra khỏi đáy, dòm Tượng.|doa=c3-e3 cho=1.5
+86|C|phan|Hai cỗ Xe, mỗi cỗ ngắm một món ở nhà người kia. Ai ăn trước cũng được, quan trọng là ăn xong có ai đứng chờ không.|vong=c3,e3,a5,f5 cho=2.5
+87|CK|ke|^Pháo đỏ lùi, mở đường cho Xe ngắm Tốt.|doa=a5-f5 cho=1.5
+88|CK|ke|^Tướng đen tự bước xuống. Bảy bước.|vong=d10 cho=1.5
+88|C|phan|Không ai ném mà ông tự bước. Lạ chưa? Ông bước đúng vào chỗ mà Xe đỏ vừa nhìn thấy. Giống như người giữ lon tự đá cái lon ra xa.|vong=d10,a5 cho=2.5
+88|K|phan|Bạn cầm Đỏ. Xe xuống đáy lại hòa. Xe vào giữa thì được chiếu, mà chiếu xong còn ăn được con Tốt. Bạn chọn bên nào?|cho=2.5
+89|CK|cao|^Xe đỏ vào cột Tướng, chiếu!|doa=d5-d10 cho=1.5
+89|C|phan|Hồng Soái chọn con Tốt. Một chiếc dép nữa bay đi, chiếc cuối cùng. Xuống đáy chiếu như hai lần trước, ván cờ đã yên.|vong=f5 bien=88:a5a10,d10d9,a10a5 cho=2.5
+90|CK|ke|^Tướng đen né về ghế giữa. Tám bước, xong.|vong=e10 cho=1.5
+90|C|phan|Tám bước, bước nào cũng nhỏ. Về tới đây, ông đứng ngay sau một khẩu Pháo nhà, đường giữa thẳng một mạch xuống tận Tượng đỏ.|vong=e10,e8,e3 cho=2.5
+91|CK|cao|^Xe đỏ chém con Tốt ấy.|vong=f5 cho=1.5
+91|C|phan|Giờ bạn nhìn cái cột này. Xe đỏ vừa bước vào. Trên đầu nó, cách ba bậc, là khẩu Pháo mà tôi dặn bạn nhớ từ hiệp thứ hai.|vong=f5,f8 cho=2.5
+92|CK|cao|^Xe đen chém Tượng giữa!|vong=e3 cho=1.5
+92|C|phan|Xe ngồi ở cột giữa, sau lưng có Pháo. Nhà Đỏ hết sạch Tượng. Còn hai con Sĩ với một con Mã chết kẹt trong góc.|vong=e3,e8,e2,a1 cho=2.5
+93|CK|ke|^Pháo đỏ chạy sang núp sau lưng Xe.|vong=f4,f5 cho=1.5
+93|C|phan|Chạy vào đúng cái cột ấy. Xe đứng trước, Pháo đứng sau. Mà người cầm Pháo thì chỉ thích nhất hai quân đứng xếp hàng.|vong=f4,f5,f8 cho=2.5
+94|CK|cao|^Khẩu Pháo bên hông nhà bước đi, qua lưng Xe, chém Pháo!|vong=f4 cho=2
+94|C|phan|Nước đi đầu tiên của nó kể từ hiệp thứ hai. Bốn mươi lăm hiệp đứng yên. Từ Thiên Hồng dừng ở đây, Hồ Vinh Hoa thắng ở hiệp 47.|vong=f4,f8 cho=2.5
+94|K|ke|Người giữ lon giỏi là thế. Né cho hết dép của người ta đã. Rồi mới thong thả xỏ dép của mình vào, chạy một phát.|cho=1.5
+94|C|phan|Từ Thiên Hồng có hai cú ném quá đẹp, thắng thế rõ ràng ở hiệp 26. Ông chỉ chậm đúng một bước nhặt dép. Cờ đỉnh cao, chậm một bước là đủ dài.|cho=2.5
+94|C|phan|Năm ấy chức vô địch về tay Hứa Ngân Xuyên. Năm sau, 1997, đã ngoài năm mươi tuổi, Hồ Vinh Hoa lại vô địch toàn quốc.|cho=2.5
+94|K|phan|Ném trúng rồi, bạn chạy lên nhặt dép ngay, hay bạn ném luôn chiếc nữa?|cho=2.5
