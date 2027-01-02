@@ -4,6 +4,7 @@ from .dong_co import xac_suat_thang
 from .tro_choi import SaiLuat, tao
 
 PHIEN_BAN = "kythu-van-1"
+NGOAI_BAN = ("xin thua", "hết giờ")          # ván người thật dừng vì chuyện ngoài bàn cờ, trọng tài không tự xử được
 
 
 def choi(tro, hai, nut=None, ms=None, toi_da=5000):
@@ -22,7 +23,7 @@ def choi(tro, hai, nut=None, ms=None, toi_da=5000):
 
 def dung_lai(bg):
     """Tạo lại ván trống đúng thế xuất phát của bản ghi."""
-    if bg["mon"] == "co-up": return CoUp(hat=int(bg["hat"]), luat=bg["luat"]) if bg.get("hat") is not None else CoUp(xep=bg["xep"], luat=bg["luat"])
+    if bg["mon"] == "co-up": return CoUp(hat=int(bg["hat"]), luat=bg["luat"]) if bg.get("hat") is not None else CoUp(xep=bg["xep"], luat=bg["luat"], dau=bg.get("dau", 0))
     return tao(bg["mon"], fen=bg["fen"])
 
 
@@ -34,7 +35,7 @@ def tai_hien(bg):
         sk = v.di(n["m"])
         for k in ("l", "b", "bu", "x"):
             if k in sk and (sk[k] or None) != (n.get(k) or None): raise SaiLuat(f"lượt {i} {n['m']}: ghi {k}={n.get(k)!r}, đúng ra là {sk[k]!r}")
-    if bg.get("kq", "*") != "*" and (v.ket_qua or ("*",))[0] != bg["kq"]: raise SaiLuat(f"kết quả ghi {bg['kq']}, trọng tài xử {v.ket_qua}")
+    if not (bg.get("ly") in NGOAI_BAN and v.ket_qua is None) and bg.get("kq", "*") != "*" and (v.ket_qua or ("*",))[0] != bg["kq"]: raise SaiLuat(f"kết quả ghi {bg['kq']}, trọng tài xử {v.ket_qua}")
     if bg.get("ly") and v.ket_qua and v.ket_qua[1] != bg["ly"]: raise SaiLuat(f"lý do ghi {bg['ly']!r}, trọng tài xử {v.ket_qua[1]!r}")
     if bg.get("n") not in (None, len(bg["nuoc"])): raise SaiLuat("số lượt ghi không khớp")
     return v

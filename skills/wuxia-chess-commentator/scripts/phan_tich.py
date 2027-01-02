@@ -55,7 +55,7 @@ def ngoi_phao(b, d, ben):
 class BanUp:
     """Cờ úp, dùng thẳng trọng tài của kho."""
     mon = "co-up"
-    def __init__(s, bg): s.v = U.CoUp(hat=int(bg["hat"]), luat=bg["luat"]) if bg.get("hat") is not None else U.CoUp(xep=bg["xep"], luat=bg.get("luat", "viet-nam"))
+    def __init__(s, bg): s.v = U.CoUp(hat=int(bg["hat"]), luat=bg["luat"]) if bg.get("hat") is not None else U.CoUp(xep=bg["xep"], luat=bg.get("luat", "viet-nam"), dau=bg.get("dau", 0))
     ben = property(lambda s: s.v.ben)
     ket_qua = property(lambda s: s.v.ket_qua)
     def hop_le(s): return s.v.nuoc_hop_le()
@@ -271,7 +271,7 @@ def doc(tep, mon=None, ma=None):
 
 
 _len = lambda m: re.sub(r"([a-i])(\d)", lambda t: t[1] + str(int(t[2]) + 1), m)      # ICCS hàng 0-9 thành hàng 1-10
-def _tu_up(bg, r): return r | {"mon": "co-up", "may": [bg["do"], bg["den"]], "giai": bg.get("giai"), "kq": bg["kq"], "ly": bg.get("ly"), "nuoc": [n["m"] for n in bg["nuoc"]], "goc": bg}
+def _tu_up(bg, r): return r | {"mon": "co-up", **({"ben": [bg["do"], bg["den"]], "ghi_chu": bg.get("ghi_chu")} if bg.get("nguoi") else {"may": [bg["do"], bg["den"]]}), "giai": bg.get("giai"), "kq": bg["kq"], "ly": bg.get("ly"), "nuoc": [n["m"] for n in bg["nuoc"]], "goc": bg}
 
 
 def _sgf(s):

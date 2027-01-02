@@ -197,16 +197,16 @@ def _duoi(ban, ben):
 class CoUp(TroChoi):
     ten = "co-up"
 
-    def __init__(self, hat=None, xep=None, luat="viet-nam"):
+    def __init__(self, hat=None, xep=None, luat="viet-nam", dau=0):
         if (hat is None) == (xep is None): raise ValueError("cần đúng một trong hai: hat (hạt giống) hoặc xep (hai chuỗi 15 quân)")
         self.hat, self.xep, self.luat = hat, tuple(xep or xao(hat)), luat; self.gh = LUAT[luat]
         if any(sorted(x) != sorted(KHO) for x in self.xep): raise ValueError("bộ quân không đủ 15 quân")
         b = ["."] * 90; b[4], b[85] = "K", "k"; self._that = {}
         for o, do, den in zip(O_UP, *self.xep): b[o] = "X"; self._that[o] = do; d = (9 - o // 9) * 9 + o % 9; b[d] = "x"; self._that[d] = den.lower()
-        self.b, self.ben, self.ket_qua, self.khong_an, self.nuoc = b, 0, None, 0, []
+        self.b, self.ben, self.dau, self.ket_qua, self.khong_an, self.nuoc = b, dau, dau, None, 0, []          # dau: bên đi trước, vài trang chơi cờ cho Đen đi trước ở ván lượt về
         self.be = [{t: KHO.count(t) for t in THU_TU} for _ in "01"]     # quân chưa lộ của mỗi bên theo mắt mọi người
         self.rieng = [dict.fromkeys(THU_TU, 0) for _ in "01"]           # rieng[i]: quân úp của đối phương mà bên i đã bắt và chỉ bên i biết
-        self._gui = ([], []); self._ma = list(range(90)); self._su = [("".join(b), 0, list(self._ma), False)]; self._moc = 0
+        self._gui = ([], []); self._ma = list(range(90)); self._su = [("".join(b), dau, list(self._ma), False)]; self._moc = 0
 
     # --- điều một bên được biết ---
     def be_quan(self, mat, cua):
@@ -232,12 +232,12 @@ class CoUp(TroChoi):
 
     def vi_tri(self, ben, dem=False):
         """dem: engine đời Pikafish cũ cần thêm chữ x sau nước chỉ có quân lật, để phân biệt với nước chỉ có quân bị bắt."""
-        n = [x + "x" if dem and lat and len(x) == 5 else x for x, lat in self._gui[ben]]; return f"position fen {FEN_DAU}" + (" moves " + " ".join(n) if n else "")
+        n = [x + "x" if dem and lat and len(x) == 5 else x for x, lat in self._gui[ben]]; return f"position fen {FEN_DAU if self.dau == 0 else FEN_DAU.replace(' w ', ' b ')}" + (" moves " + " ".join(n) if n else "")
 
     def doc_nuoc(self, s): return s[:4]
 
     def the_ban_dau(self):
-        return {"hat": None if self.hat is None else str(self.hat), "xep": list(self.xep), "luat": self.luat}
+        return {"hat": None if self.hat is None else str(self.hat), "xep": list(self.xep), "luat": self.luat, **({"dau": self.dau} if self.dau else {})}
 
     # --- đi quân ---
     def nuoc_hop_le(self): return [] if self.ket_qua else [ten_o(o) + ten_o(d) for o, d in cac_nuoc(self.b, self.ben)]
@@ -266,7 +266,7 @@ class CoUp(TroChoi):
     def _xet(self, chieu):
         thua = lambda i, ly: ("0-1" if i == 0 else "1-0", ly)
         if next(cac_nuoc(self.b, self.ben), None) is None: self.ket_qua = thua(self.ben, "chiếu bí" if chieu else "hết nước đi"); return
-        ly = self._lap()
+        ly = self._lap() if self.gh.get("xet_lap", True) else None
         if ly: self.ket_qua = ("1/2-1/2", "lặp thế ba lần") if ly == "hoa" else thua(ly[0], ly[1]); return
         if self.khong_an >= self.gh["hoa_khong_an"]: self.ket_qua = ("1/2-1/2", f"{self.gh['hoa_khong_an']} lượt không bắt quân")
 
