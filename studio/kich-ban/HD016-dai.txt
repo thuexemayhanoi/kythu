@@ -1,0 +1,161 @@
+# nguồn: kỳ phổ ky-pho/co-tuong/HD016.json, một trang kỳ phổ. Giải vô địch cờ tướng thế giới lần 18, Houston, 24/11/2023, chung kết, ván cờ nhanh phân định; Mạnh Thần vô địch (theo Matrix 100 ván). Kỷ luật: Mạnh Thần bị cấm thi đấu 6 tháng (công bố 12/1/2025). Phân tích: hội đồng engine mức deep.
+@tieu_de: Đồng Hồ Cát
+@bia: ĐỒNG HỒ CÁT | CHẢY NGƯỢC
+@bia_luot: 43
+@bia_phu: -
+@seo_tieu_de: Ván cờ nhanh phân định ngôi vua thế giới 2023: Mạnh Thần – Lại Lý Huynh | Cờ tướng hay
+@tu_khoa: cờ tướng lại lý huynh mạnh thần cờ nhanh 2023
+0|K|cao|Trên bàn có một chiếc đồng hồ cát. Cát chảy xuống, không thương ai. Hạt nào đã rơi thì không nhặt lên được.|cho=1
+0|C|phan|Houston, ngày 24 tháng 11 năm 2023. Chung kết giải vô địch cờ tướng thế giới lần thứ 18. Ván cờ chậm dài một trăm lẻ ba hiệp vừa kết thúc, hòa.|cho=1.0
+0|C|phan|Luật là luật. Hòa thì đánh nhanh để phân định. Ván này, thắng là vô địch thế giới, thua là về nhì.|cho=1.0
+0|C|phan|Đổi màu quân. Cầm Đỏ bây giờ là Mạnh Thần. Cầm Đen là Lại Lý Huynh của Việt Nam.|cho=1.0
+0|C|phan|Một câu bối cảnh. Về sau Mạnh Thần bị cấm thi đấu sáu tháng, còn ở đây ta chỉ bàn nước cờ.|cho=1.0
+0|C|phan|Kỳ phổ tôi tìm được ở một trang, nói trước với bạn.|cho=1.0
+0|C|phan|Cờ nhanh thì hai bên đều đi lệch, và ta sẽ không trách ai. Ta chỉ lật từng hạt cát lên, xem ngôi vua đã trượt qua trượt lại mấy lần.|cho=1.0
+0|K|ke|Hồng Soái lật úp chiếc đồng hồ. Cát bắt đầu rơi. Hắc Tướng xoa hai bàn tay vào nhau, hít một hơi dài.
+1|CK|ke|^Mã đỏ trái ra trước.
+1|C|phan|Mạnh Thần không vào Pháo đầu. Đánh nhanh mà đi lối lạ, là muốn đối thủ phải tự nghĩ từ nước một. Nghĩ thì mất cát.|vong=c3 cho=1.0
+2|CK|ke|^Tốt đen lộ 3 lên, chặn đường Mã.
+3|CK|ke|^Mã đỏ phải ra mép.
+3|C|phan|Hai con Mã đi hai kiểu, con vào trong, con ra mép. Mạnh Thần bày một thế méo. Méo có chủ ý.|vong=c3,i3 cho=1.0
+4|CK|ke|^Mã đen trái ra.
+5|CK|ke|^Tốt đỏ mép phải lên.
+6|CK|ke|^Tốt đen lộ 7 lên.
+6|C|phan|Hai con Tốt đen hai bên cùng lên một bước. Nhìn cân như hai tay vịn ghế. Lại Lý Huynh trả lời nhanh, gọn, và đúng.|vong=c6,g6 cho=1.0
+7|CK|ke|^Mã đỏ mép nhảy lên bờ sông.
+8|CK|ke|^Xe đen trái nhích lên.
+8|C|phan|Một bước nhỏ, mà cỗ Xe có ngay cả hàng chín để đi. Lại Lý Huynh ra quân như người biết đường về nhà, không cần nhìn biển báo.|vong=a9 cho=1.0
+9|CK|ke|^Pháo đỏ trái dạt ra mép.
+9|C|ke|Bạn cầm Đen. Đồng hồ đang chảy. Khẩu Pháo đỏ bên phải đứng dưới con Mã nhà nó. Có một phát bắn đang chờ. Bạn có thấy không?|vong=h3,h5,h8 cho=3
+10|CK|cao|^Pháo đen phải bắn thẳng xuống, ăn Pháo!
+10|C|phan|Con Mã đỏ nhảy lên bờ sông, vô tình thành cái ngòi. Lại Lý Huynh thấy liền. Đổi Pháo sớm, nhà nhẹ, đầu óc cũng nhẹ.|vong=h3,h5 cho=1.0
+11|CK|ke|^Pháo đỏ mép quét ngang, ăn lại.
+11|C|phan|Mỗi bên còn một khẩu Pháo. Khẩu Pháo đỏ từ mép trái chạy sang đầu bên kia, bỏ cánh trái lại cho hai con Xe Mã tự lo.|vong=h3,a1,c3 cho=1.0
+12|CK|ke|^Mã đen trái ra bờ sông.
+12|K|ke|Cả khán phòng chắc nín thở. Chỉ nghe tiếng quân cờ chạm mặt bàn, và tiếng cát. Tiếng cát thì không ai nghe, nhưng ai cũng đếm.
+13|CK|cao|^Mã đỏ nhảy vào đất Đen.
+13|C|phan|Con Mã này đi ba nước liền rồi, một mình chạy tuốt lên trên. Quân khác thì chưa ra hết. Đi nhanh, mà đi lẻ.|vong=f6,a1,i1 cho=1.0
+14|CK|ke|^Xe đen sang sườn.
+14|C|phan|Cỗ Xe đen chiếm sườn trái. Quân Đen ra đủ, quân Đỏ ra lệch. Ở ván phân định ngôi vua, người Việt Nam đang được cái thế trước.|vong=d9,b6 cho=1.0
+14|K|ke|Cát rơi được một phần tư. Hắc Tướng gõ nhịp ngón tay xuống bàn. Hồng Soái nhìn cát, nhìn bàn cờ, rồi lại nhìn cát.
+15|CK|ke|^Xe đỏ trái nhích lên.
+15|C|phan|Hạt cát đầu tiên rơi lệch phía Đỏ. Con Mã phía trên đang chờ người ra đỡ. Con Tốt lộ 3 nên lên trước, mở đường cho nó.|bien=14:g4g5,g10e8,g5g6 vong=g4,g5,f6 cho=2
+16|CK|cao|^Xe đen phải lên hai bước.
+16|C|phan|Hay! Cỗ Xe thứ hai ra mà không cần mở lộ. Nó lên hàng Pháo, nhìn ngang suốt một lượt. Hai Xe đen giờ hai tầng, cả hai đều sáng.|vong=i8,d9 cho=1.0
+17|CK|ke|^Tốt đỏ lộ 3 xông lên.
+17|C|phan|Giờ mới đẩy Tốt, chậm một nhịp. Cờ nhanh là thế, nước đúng mà trễ thì thành nước khác.|vong=g5,g6 cho=1.0
+17|C|ke|Bạn cầm Đen. Con Tốt đỏ nằm trong miệng con Tốt bạn. Ăn được. Nhưng cỗ Xe bạn cũng đang có một chỗ rất gắt. Chọn nhanh đi, cát đang rơi!|vong=g5,g6,i8,h3 cho=4
+18|CK|cao|^Tốt đen ăn Tốt.
+18|C|cao|Ăn liền. Ai đánh nhanh cũng ăn liền. Nhưng hạt cát này đắt lắm.|vong=g5,i8
+18|C|phan|Cỗ Xe chỉ cần bước sang một ô, chĩa xuống khẩu Pháo đỏ duy nhất. Pháo phải chạy. Rồi con Tốt ăn sau cũng chưa muộn.|bien=17:i8h8,h3g3,g6g5 vong=i8,h8,h3 cho=2
+18|C|phan|Ở đó Lại Lý Huynh có thể hơn rất rõ. Anh không thấy, và khán giả lúc ấy chắc cũng không mấy ai thấy.|vong=h8,h3 cho=1.0
+19|CK|cao|^Mã đỏ nhảy chéo lên, tìm lối.
+19|C|phan|Con Mã lẻ loi tự cứu mình. Nó nhảy vào chỗ chạm được vào con Tốt đen vừa ăn. Mạnh Thần thở được một hơi.|vong=h7,g5 doa=h7-g5 cho=1.0
+20|CK|ke|^Tốt đen né sang phải.
+20|C|phan|Con Tốt đen thoát được, mà lại đứng trong đất Đỏ rồi. Nó sẽ chạy dọc mép này gây phiền. Tốt qua sông ở cờ nhanh đáng giá gấp rưỡi.|vong=h5 cho=1.0
+21|CK|ke|^Xe đỏ trái chạy suốt sang lộ 3.
+21|C|phan|Tới lượt Đỏ làm rơi cát. Con Tượng phải nên vào giữa trước, cho nhà liền một khối. Cỗ Xe chạy sang đây thì đẹp mà vội.|bien=20:g1e3 vong=g1,e3 cho=2
+22|CK|cao|^Xe đen phải sang, mời đổi.
+22|C|phan|Hai cỗ Xe cùng lộ 3 nhìn nhau. Lại Lý Huynh không sợ đổi. Nhà Đen xếp gọn hơn, đổi cái gì cũng có lợi.|vong=g8,g2 doa=g8-g2 cho=1.0
+23|CK|ke|^Xe đỏ kia nhích lên, đứng cùng hàng.
+23|C|phan|Hai cỗ Xe đỏ đứng cạnh nhau ở hàng hai, đỡ lưng cho nhau. Anh đổi một cỗ thì tôi còn một cỗ thế vào. Chắc, nhưng bị động.|vong=g2,i2 cho=1.0
+24|CK|cao|^Tốt đen tiến xuống, đòi Pháo!
+24|C|phan|Con Tốt này qua sông, đi lộ cuối, dí thẳng vào khẩu Pháo. Một con Tốt mà làm nguyên cánh phải Đỏ phải lùi.|vong=h4,h3 cho=1.0
+25|CK|ke|^Pháo đỏ né vào giữa.
+25|C|phan|Khẩu Pháo né, mà né đúng vào trung lộ. Ngồi đó nó nhìn được con Tốt giữa đen. Bạn nhớ khẩu Pháo này, lát nữa nó quyết định ngôi vua.|vong=e3,e7 cho=1.0
+26|CK|cao|^Tốt đen rẽ vào, chắn trước mặt Xe.
+26|C|phan|Con Tốt bước sang, đứng ngay trước mũi cỗ Xe đỏ. Phía trên có cỗ Xe nhà chống lưng. Muốn ăn nó thì phải đổi.|vong=g4,g8,g2 cho=1.0
+26|C|phan|Dừng lại một chút ở đây. Đây là lúc Lại Lý Huynh gần ngôi vua nhất. Cát hai bên như nhau, mà thế cờ thì nghiêng về anh.|vong=g4,g8,d9,b6 cho=1.0
+26|K|ke|Trong ánh đèn, hạt cát rơi nghe như mưa xa. Hắc Tướng ngồi thẳng lưng. Hồng Soái tháo một cúc áo cổ.
+27|CK|ke|^Mã đỏ quay về.
+27|C|phan|Con Mã lại quay đầu, định bắt con Tốt gan lì kia. Từ đầu tới giờ nó đi năm nước. Nó là người chạy việc mệt nhất bên Đỏ.|vong=f6,g4 doa=f6-g4 cho=1.0
+28|CK|ke|^Xe đen xuống hai bước, kề bên Mã.
+28|C|phan|Cỗ Xe vừa giữ con Tốt, vừa dòm con Mã. Nhìn thì hai việc. Nhưng nó cũng vừa bước vào chỗ người ta muốn nó đứng.|vong=g6,f6,g4 cho=1.0
+29|CK|cao|^Mã đỏ ăn Tốt.
+29|C|phan|Con Tốt nằm xuống. Nhưng con Mã đỏ giờ kẹt giữa hai cỗ Xe cùng một lộ, Xe nhà ở dưới, Xe người ở trên.|vong=g4,g2,g6 cho=1.0
+29|C|ke|Bạn cầm Đen. Cỗ Xe của bạn đứng yên đó thì sẽ bị đổi. Bạn cho đổi, hay bạn dạt sang chỗ khác giữ thế?|vong=g6,d9,h10 cho=4
+30|CK|cao|^Mã đen phải nhảy ra.
+30|C|cao|Hạt cát lớn thứ hai. Con Mã ra thì đúng bài, nhưng sai lúc. Cỗ Xe nên dạt sang lộ 4 trước.|bien=29:g6d6,g4f2 vong=g6,d6 cho=2
+30|C|phan|Dạt sang đó, hai Xe đen chồng nhau một lộ, nhà Đỏ ngộp liền. Còn giờ thì cỗ Xe sắp bị kéo vào một cuộc đổi huề vốn.|bien=29:g6d6,g4f2 vong=d6,d9 cho=2
+31|CK|cao|^Mã đỏ nhảy lên giữa, lộ Xe ra!
+31|C|phan|Con Mã bước khỏi lộ, cỗ Xe dưới liền nhìn thấy cỗ Xe trên. Mạnh Thần chờ đúng nhịp ấy. Giỏi.|vong=e5,g2,g6 doa=g2-g6 cho=1.0
+32|CK|cao|^Xe đen ăn Xe.
+33|CK|cao|^Xe đỏ kia ăn lại.
+33|C|phan|Mỗi bên còn một Xe, một Pháo, hai Mã. Mọi thứ Lại Lý Huynh dựng được trong mười lăm hiệp, trả lại sạch. Ván cờ ngang nhau.|vong=g2,d9 cho=1.0
+33|K|ke|Cát đã qua nửa. Ai cũng thấy chiếc đồng hồ nghiêng đi một chút, dù không ai đụng vào nó.
+34|CK|ke|^Mã đen phải ra bờ sông.
+34|C|phan|Hai con Mã đen ở hai đầu bờ sông, cân như hai cánh chim. Chưa mất gì đâu. Tâm lý người vừa mất thế trước mới là thứ khó giữ.|vong=b6,f6 cho=1.0
+35|CK|cao|^Mã đỏ giữa nhảy lên, ăn Tốt.
+35|C|phan|Một con Tốt nhỏ về túi Đỏ. Trong cờ nhanh, hơn một con Tốt là hơn một chỗ để bấu víu.|vong=c6 cho=1.0
+36|CK|ke|^Pháo đen vào giữa.
+36|C|phan|Hai khẩu Pháo nhìn nhau qua trung lộ. Giữa chúng là hai con Tốt giữa chưa đi bước nào. Ai bỏ trung lộ trước thì người đó phải có lý do lớn.|vong=e8,e3,e7,e4 cho=1.0
+37|CK|ke|^Tốt đỏ lộ 7 lên.
+37|C|phan|Con Tốt lên đỡ lưng cho con Mã trước. Một lớn một nhỏ đứng thành cột ở lộ 7, trông mong manh mà khó nhổ.|vong=c5,c6 cho=1.0
+38|CK|ke|^Sĩ đen khép cung.
+39|CK|ke|^Sĩ đỏ cũng khép cung.
+39|C|phan|Hai ông Tướng cùng lúc cài then. Lạ nhỉ, đánh nhanh mà cùng dừng lại thở. Người từng trải biết, sắp tới khúc cuối.|vong=e9,e2 cho=1.0
+39|C|ke|Bạn cầm Đen. Hai con Mã đen đều ở bờ sông, con nào cũng muốn xuống. Cho con nào đi trước?|vong=b6,f6 cho=4
+40|CK|ke|^Mã đen trái nhảy xuống sân Đỏ.
+40|C|phan|Con bên phải đi trước thì hay hơn, nó xuống giữa bàn, đổi bớt Mã cho nhẹ. Con bên trái đi trước thì bỏ cánh phải lại trống trải.|bien=39:f6d5,c3d5,d9d5 vong=f6,d5 cho=2
+41|CK|cao|^Xe đỏ phóng suốt lên đáy, ăn Tượng!
+41|C|phan|Tám bước, một mạch, tới tận đáy. Cánh phải nhà Đen không còn ai. Cỗ Xe ngồi sát vách ông Tướng, chỉ cách con Sĩ.|vong=g10,f10,e10 cho=1.0
+41|C|phan|Đây là nước đổi hẳn không khí. Từ giờ Đen phải lo nhà. Mà con Mã bên kia thì đang đứng ngay cạnh khẩu Pháo đỏ.|vong=g10,c4,e3 cho=1.0
+41|C|ke|Cát còn một phần ba. Bạn cầm Đen. Khẩu Pháo đỏ giữa bàn, con Mã của bạn bắt được nó. Bạn bắt, hay bạn đem quân khác tới phụ?|vong=e3,c4,f6,d5 cho=6
+42|CK|cao|^Mã đen phải nhảy vào giữa bàn.|ten=Hạt_Cát_Cuối cho=1.5
+42|C|cao|Lại Lý Huynh đem thêm quân tới phụ. Hai con Mã, một Pháo, một Xe, cùng hướng xuống. Thế công đẹp như tranh. Và là nước thua.|vong=d5,c4,e3
+42|C|phan|Phải lấy khẩu Pháo đỏ ngay. Con Mã kia ăn nó, Tượng ăn lại, rồi hai bên kéo nhau vào cờ tàn. Kém một chút, mà còn đánh được lâu.|bien=41:c4e3,c1e3 vong=c4,e3 cho=2
+42|C|phan|Vì sao khẩu Pháo ấy quan trọng vậy? Vì nó là nửa còn lại của đòn đánh. Cỗ Xe đã ở trên đáy. Nó chỉ chờ một khẩu Pháo.|vong=e3,g10 cho=1.0
+43|CK|cao|^Pháo đỏ giữa tạt sang phải!|ten=Lật_Đồng_Hồ cho=1.5
+43|C|cao|Đây rồi. Khẩu Pháo dạt sang lộ 2, và cả lộ ấy trống từ dưới lên tới đáy. Một bước nữa thôi, nó sẽ đứng cạnh cỗ Xe.|vong=h3,h10,g10 doa=h3-h10
+43|C|phan|Xe với Pháo cùng một hàng đáy, đó là đòn bắt Tướng quen nhất, và cũng khó đỡ nhất. Mạnh Thần tìm ra nó trong tiếng cát rơi.|vong=h10,g10,e10 cho=1.0
+43|C|phan|Đem con Mã ăn con Mã ở lộ 7 thì sao? Pháo xuống đáy, chiếu liên tiếp, và cái giá phải trả lớn hơn một con Mã nhiều.|bien=43:d5c3,h3h10,e9f8,g10g8 vong=h10,g10 cho=2
+44|CK|ke|^Pháo đen giữa vội chạy sang đỡ.
+44|C|phan|Khẩu Pháo đen chạy sang chặn đúng lộ ấy. Chỗ chặn thì đúng. Nhưng trung lộ nhà Đen vừa mất người trông.|vong=h8,h3,e8 cho=1.0
+45|CK|ke|^Xe đỏ lùi hai bước, dồn Pháo.
+45|C|phan|Cỗ Xe đứng ngay cạnh khẩu Pháo đen, gí sát. Không cho nó yên, mà cũng không cho nó đi. Khẩu Pháo đỏ thì vẫn ngó thẳng lên.|vong=g8,h8,h3 cho=1.0
+46|CK|ke|^Pháo đen lùi về tận đáy.
+46|C|phan|Khẩu Pháo đen bị ép vào góc. Từ giờ nó chỉ làm được một việc, là ngồi đó chắn lối. Một quân lớn, thành cái then cửa.|vong=h10,g8 cho=1.0
+47|CK|ke|^Tượng đỏ phải vào giữa.
+47|C|phan|Đang thắng thế, Mạnh Thần dừng lại vá nhà một nước. Con Tượng vào giữa, hai con Mã đen hết chỗ quậy.|vong=e3,c4,d5 cho=1.0
+48|CK|ke|^Xe đen lên, đòi con Mã lộ 7.
+49|CK|ke|^Mã đỏ nhảy lên, ngó con Tượng trái.
+50|CK|ke|^Mã đen giữa nhảy sang phải.
+50|K|ke|Hắc Tướng lau mồ hôi, tay vẫn đi quân. Cát không đợi người lau mồ hôi.
+51|CK|ke|^Xe đỏ lùi về đón đầu.
+52|CK|ke|^Mã đen quay lên.
+52|C|phan|Lại Lý Huynh không buông. Con Mã chạy ngược về, tìm con Tốt mép. Kém thì kém, mà nước nào cũng phải có việc.|vong=g6,i5 doa=g6-i5 cho=1.0
+53|CK|cao|^Mã đỏ ăn nốt Tượng.
+53|C|phan|Con Tượng thứ hai cũng mất. Nhà Đen còn hai con Sĩ với ông Tướng. Không có Tượng thì mưa nắng gì cũng tới thẳng đầu giường.|vong=c10,e10,e9 cho=1.0
+54|CK|ke|^Mã đen ăn Tốt mép.
+55|CK|ke|^Pháo đỏ lên bờ sông.
+55|C|phan|Khẩu Pháo đứng kề con Mã đen mép. Nó chờ. Chờ một người bước vào đúng chỗ giữa nó với khẩu Pháo đen trên kia.|vong=h5,h10,i5 cho=1.0
+56|CK|ke|^Xe đen sang đuổi Pháo.
+57|CK|cao|^Pháo đỏ bắn qua đầu Xe, ăn Pháo, chiếu!
+57|C|phan|Cỗ Xe đen tới đuổi, lại thành cái ngòi. Khẩu Pháo đỏ mượn nó mà bắn. Người đuổi đưa lưng cho người chạy bước lên.|vong=h10,h6 cho=1.0
+58|CK|ke|^Xe đen về ăn lại.
+58|C|phan|Đổi xong Pháo, bàn còn mỗi bên một Xe hai Mã. Nhưng Đỏ còn đủ Sĩ Tượng, còn ba con Tốt. Đen thì trống mái.|vong=c10,c3,g4,h10,c4,i5,e7 cho=1.0
+59|CK|ke|^Xe đỏ sang dòm Mã.
+60|CK|ke|^Mã đen lùi vào.
+61|CK|ke|^Xe đỏ bước theo.
+62|CK|ke|^Mã đen ra lại mép.
+62|C|phan|Cỗ Xe đi đâu, con Mã né đấy. Một bên rượt thong thả, một bên chạy từng hơi. Cát chỉ còn một nhúm mỏng.|vong=g4,i5 cho=1.0
+63|CK|ke|^Xe đỏ lên hàng Tốt Đen.
+64|CK|ke|^Mã đen nhảy xuống sân Đỏ.
+64|C|phan|Anh vẫn đánh tới. Con Mã xuống tận hông cung Đỏ, tìm một cơ hội mong manh. Thua cũng phải thua khi đang bước lên.|vong=h3 cho=1.0
+65|CK|ke|^Mã đỏ từ góc quay ra.
+65|C|phan|Ăn xong con Tượng, con Mã quay ra liền. Người đang thắng mà vẫn nhớ đường về, đó là dấu hiệu của tay cờ lớn.|vong=b8 cho=1.0
+66|CK|ke|^Xe đen xuống bờ sông Đỏ.
+67|CK|cao|^Mã đỏ nhảy vào sát cung.
+67|C|phan|Con Mã này đã ăn của Đen hai con Tốt, một con Tượng. Nó chính là con Mã từng lẻ loi ở đầu ván, được giữ lại tới phút này.|vong=d7,e7 cho=1.0
+68|CK|ke|^Tướng đen né sang trái.
+69|CK|cao|^Mã đỏ nhảy lùi, đòi con Mã đen.
+69|C|cao|Lại Lý Huynh buông cờ. Hạt cát cuối rơi xuống. Mạnh Thần vô địch thế giới năm ấy.|vong=b6,c4,g7
+69|C|phan|Cỗ Xe đỏ trên hàng Tốt, hai con Mã đỏ hai bên, còn nhà Đen không mái. Đánh nữa thì chỉ kéo dài nỗi buồn.|vong=g7,b6,c3,d10 cho=1.0
+69|C|phan|Ta lật lại chiếc đồng hồ. Hiệp chín, Đen có nước Xe dòm Pháo. Hiệp mười lăm, Đen có nước Xe chồng Xe. Hiệp hai mươi mốt, Đen phải ăn khẩu Pháo.|cho=1.0
+69|C|phan|Ba hạt cát. Hai hạt đầu là hơn hẳn, hạt thứ ba là cầm cự. Trong cờ nhanh, mỗi hạt chỉ dừng trên tay vài giây.|cho=1.0
+69|C|phan|Năm 2023, Việt Nam đứng cách ngôi vua thế giới đúng ba hạt cát. Nghe thì buồn. Mà nghe kỹ thì cũng đáng tự hào.|cho=1.0
+69|C|phan|Và hai năm sau, chiếc đồng hồ được lật lại thật. Lại Lý Huynh trở lại trận chung kết, và lần ấy anh lên ngôi. Kênh có phim riêng về ván đó.|cho=1.0
+69|C|phan|Khen Mạnh Thần cho công bằng. Bị ép suốt mười lăm hiệp, ông vẫn chờ được lúc đổi Xe, rồi thấy nước Pháo sang ngang.|cho=1.0
+69|C|phan|Cờ nhanh mà lạnh được như thế là bản lĩnh.|cho=1.0
+69|K|ke|Cát chảy hết. Hắc Tướng nhìn chiếc đồng hồ một lúc lâu. Rồi ông đưa tay, lật nó lại. Cát lại bắt đầu rơi, từ đầu.
+69|X|ke|Bạn hay thua vì hết giờ, hay thua vì đi vội? Kể tôi nghe ở phần bình luận. Hẹn bạn ở ván sau.
