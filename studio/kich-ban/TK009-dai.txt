@@ -1,0 +1,161 @@
+# nguồn: ky-pho/co-tuong/TK009.json, hai kho khớp nước, kho ghi ván biểu diễn ngày 31/8/1954. Ngôi vô địch 1958 của Lý Nghĩa Đình và bốn lần vô địch của Dương Quan Lân: https://blog.sina.com.cn/s/blog_49fa3ec301030191.html
+@tieu_de: Mười Một Bước Của Lão Tướng
+@bia: 17 TUỔI | RƯỢT TƯỚNG 11 BƯỚC
+@bia_luot: 78
+@bia_phu: -
+@seo_tieu_de: Cậu bé 17 TUỔI rượt Tướng Dương Quan Lân 11 bước: Lý Nghĩa Đình 1954 | Cao thủ cờ tướng
+@tu_khoa: cao thủ cờ tướng
+0|K|cao|Hơn ba mươi hiệp đầu, con Tướng đỏ ngồi yên không nhúc nhích. Hơn hai mươi hiệp sau, nó đi mười một bước. Không bước nào là tự nguyện.|cho=1.5
+0|C|phan|Kho ván cờ ghi ngày 31 tháng 8 năm 1954, một ván biểu diễn.|cho=2.5
+0|C|phan|Cầm Đỏ là Dương Quan Lân, cao thủ lừng lẫy miền Nam Trung Quốc, sau này bốn lần vô địch quốc gia.
+0|C|phan|Cầm Đen là Lý Nghĩa Đình, khi ấy mới khoảng mười bảy tuổi. Bốn năm nữa, cậu cũng sẽ là nhà vô địch. Còn hôm nay, người ta gọi cậu là cậu bé.|cho=2.5
+0|K|ke|Một bên đã có tên trong sách. Một bên còn đang mua sách ấy về học. Bày bàn ra.|cho=1.5
+0|K|phan|Xin gọi bên Đỏ là Hồng Soái, bên Đen là Hắc Tướng. Bạn nhìn con Mã đen này. Cả ván, mọi chuyện rồi sẽ quay về nó.|vong=h10 cho=2.5
+1|CK|ke|^Pháo đỏ vào giữa bàn.|cho=1.5
+2|CK|ke|^Chính nó, con Mã lộ 8 ấy, đi nước đầu tiên của bên Đen.|vong=g8 cho=1.5
+4|CK|ke|^Mã đỏ nhảy lên. ^Xe đen sang cột trống.|cho=1.5
+6|CK|ke|^Xe đỏ cũng ra. ^Hắc Tướng nhảy nốt con Mã bên kia, dựng xong bình phong.|cho=1.5
+7|CK|ke|^Mã 8 tiến 9. Hồng Soái cho Mã ra biên.|cho=1.5
+7|C|phan|Mở Tốt lộ 3 trước thì Mã kia dễ thở hơn. Đi thế này, Đen sẽ lên Tốt đúng chỗ đó, và con Mã đỏ bên phải bị nhốt sau hàng rào.|bien=6:g4g5,c7c6,b1a3 cho=2.5
+8|CK|ke|^Tốt đen lộ 7 tiến một bước. Cậu bé thấy ngay, và cài then.|vong=g6,g3 cho=1.5
+9|CK|ke|^Pháo đỏ còn lại sang lộ 6.|cho=1.5
+9|C|phan|Một Pháo ở giữa, một Pháo ở sườn. Kiểu bày này chắc chân, ít hở, hợp với người thích đánh dài.|vong=e3,d3 cho=2.5
+10|CK|ke|^Xe đen thứ hai ra.|cho=1.5
+11|CK|ke|^Xe đỏ thứ hai cũng ra. Bốn cỗ Xe, hai cột, nhìn thẳng vào nhau.|vong=h1,h10,b1,b10 cho=1.5
+12|CK|cao|^Pháo 8 tiến 4. Pháo đen sang sông, ngồi trước mặt cỗ Xe đỏ.|doa=h4-h1 cho=1.5
+13|CK|cao|^Xe 8 tiến 6. Xe đỏ bên kia cũng sang sông, dòm hai con Tốt.|doa=b7-a7,b7-c7 cho=1.5
+13|K|ke|Cậu sang nhà tôi, tôi sang nhà cậu. Chưa ai mời nước.|cho=2.5
+14|CK|ke|^Tượng đen vào giữa.|cho=1.5
+15|CK|ke|^Xe đỏ bắt Tốt, tiện thể kề dao vào con Mã.|doa=c7-c8 cho=1.5
+16|CK|ke|^Xe đen dời sang, đứng sau Mã mà đỡ.|doa=c10-c8 cho=1.5
+17|CK|ke|^Pháo đỏ cũng dời sang, đứng sau Xe nhà.|cho=1.5
+17|C|phan|Giờ cột này đông như ngày chợ. Pháo đỏ, Tốt đỏ, Xe đỏ, Mã đen, Xe đen. Ai bước ra khỏi hàng thì người sau lưng lộ mặt.|vong=c3,c4,c7,c8,c10 cho=2.5
+18|CK|cao|^Mã 3 thoái 5. Cậu bé cho Mã rút vào giữa cung, và hai cỗ Xe đối mặt.|doa=c10-c7 cho=1.5
+18|C|phan|Xe đen không dám chém, vì sau lưng Xe đỏ còn khẩu Pháo ngồi chờ. Nhưng Xe đỏ cũng không ở lại được lâu.|doa=c3-c10 cho=2.5
+19|CK|cao|^Xe đỏ chém Tốt giữa!|cho=1.5
+19|C|phan|Xe đỏ dọn đường cho Pháo nhìn lên Xe đen. Nghe rất hiểm. Nhưng chính nó lại vừa đặt mình vào miệng con Mã lộ 8.|doa=g8-e7,c3-c10 cho=2.5
+19|C|phan|Chém Tốt ở biên thì yên thân hơn. Được một miếng, mà không phải trả lời câu nào.|bien=18:c7a7 cho=2.5
+20|CK|ke|^Pháo 2 bình 3. Cậu lấy Pháo che cột, chưa động tới Xe.|cho=1.5
+20|C|phan|Thật ra cậu bắt được. Mã ăn Xe, Pháo đỏ ăn lại Xe, rồi khẩu Pháo ấy đi lạc trong nhà Đen, ra rất khó. Hắc Tướng cho qua.|bien=19:g8e7,c3c10 cho=2.5
+20|K|ke|Mười bảy tuổi mà biết bỏ qua thứ mình chưa nhìn rõ. Có người bảy mươi vẫn chưa học được.|cho=2.5
+21|CK|ke|^Xe đỏ lùi về cột cũ.|cho=1.5
+22|CK|cao|^Con Mã lộ 8 nhảy lên, ra giữa sông.|doa=f6-g4 cho=1.5
+23|CK|ke|^Pháo đỏ nhún một bước, tránh tầm ngắm.|cho=1.5
+24|CK|cao|^Mã 6 tiến 4! Nó nhảy tiếp, một chân dọa Xe, một chân dọa Pháo.|doa=d5-c7,d5-e3 ten=Gõ_Một_Cửa_Hai_Nhà_Thưa cho=1.5
+24|K|phan|Mã đứng trơ trọi giữa sông, không ai đỡ. Hồng Soái có bắt được không?|cho=2.5
+25|CK|ke|^Xe đỏ lùi về sát bên, đòi Mã.|doa=c5-d5 cho=1.5
+26|CK|cao|^Mã đen không đợi. Nó chém luôn Pháo giữa.|cho=1.5
+26|C|phan|Khẩu Pháo đầu của Hồng Soái đi từ nước thứ nhất. Giờ nó ngã trước tiên. Mã đổi Pháo, trên giấy thì bằng nhau.|vong=e3 cho=2.5
+27|CK|ke|^Tượng đỏ bắt lại Mã.|cho=1.5
+28|CK|cao|^Pháo đen quét ngang, chém Tốt giữa, chiếu!|doa=e4-e1 cho=1.5
+29|CK|ke|^Sĩ đỏ lên che. Xe đỏ sau lưng nhìn lên, hỏi thẳng Xe đen.|doa=h1-h10 cho=1.5
+30|CK|cao|^Xe đen xuống tận đáy, chém Xe trước, lại chiếu!|cho=1.5
+31|CK|ke|^Mã đỏ quay về bắt Xe.|cho=1.5
+31|C|phan|Đếm lại: mỗi bên một Xe, hai Mã với một Pháo bên Đỏ, hai Pháo với một Mã bên Đen.|vong=c5,a3,h1,c2 cho=2.5
+31|C|phan|Bằng nhau. Mười sáu hiệp, cậu bé đổi quân với danh thủ mà không lỗ một đồng.
+32|CK|ke|^Pháo đen sau lên một bậc, đỡ cho Pháo trước.|vong=c6,e4 cho=1.5
+33|CK|ke|^Mã đỏ từ đáy nhảy ra, đuổi Pháo giữa.|doa=g3-e4 cho=1.5
+34|CK|ke|^Pháo giữa lùi về nhà.|cho=1.5
+35|CK|ke|^Xe đỏ vào trung lộ, đuổi tiếp.|doa=e5-e7 cho=1.5
+36|CK|ke|^Mã đen trong cung nhảy ra, đứng đúng chỗ con Mã lộ 8 từng đứng.|vong=g8 cho=1.5
+36|K|ke|Người cũ ngã xuống thì có người mới vào thay. Từ giờ ta gọi nó bằng cái tên ấy.|cho=2.5
+37|CK|ke|^Tốt đỏ lên, hỏi Pháo đen kia.|doa=c5-c6 cho=1.5
+38|CK|ke|^Pháo đen nhảy qua đầu Tốt, chém Pháo đỏ.|cho=1.5
+39|CK|ke|^Mã đỏ từ biên về bắt lại.|cho=1.5
+39|C|phan|Thế là hết Pháo đỏ. Hồng Soái còn một Xe, hai Mã. Hắc Tướng còn một Xe, một Mã, một Pháo. Bàn cờ rộng hẳn ra.|vong=e5,g3,c2 cho=2.5
+40|CK|ke|^Sĩ đen lên.|cho=1.5
+41|CK|ke|^Mã đỏ nhảy lên bờ sông.|cho=1.5
+42|CK|ke|^Xe đen sang cột bên, nhìn xuống Mã.|doa=d10-d4 cho=1.5
+43|CK|ke|^Mã đỏ nhảy tiếp, dòm Pháo.|doa=f5-e7 cho=1.5
+44|CK|ke|^Pháo đen lánh sang cánh trái bàn.|cho=1.5
+45|CK|ke|^Xe đỏ nhích một bước, sang đất Đen.|cho=1.5
+46|CK|ke|^Xe đen xuống bờ sông, đuổi Mã.|doa=d5-f5 cho=1.5
+47|CK|ke|^Mã 4 tiến 6. Mã đỏ đổi bên, lại dòm Pháo.|doa=d6-b7 cho=1.5
+48|CK|ke|^Pháo đen chạy sang cánh kia.|cho=1.5
+48|K|ke|Bốn hiệp liền, hai người đuổi nhau vòng quanh một cái sân. Chưa ai chạm được áo ai.|cho=2.5
+49|CK|ke|^Mã đỏ lùi về, nhắm Tốt biên.|doa=b5-a7 cho=1.5
+50|CK|cao|^Xe đen xuống thêm một bước, quét cả hàng Tốt đỏ.|doa=d4-a4,d4-g4 cho=1.5
+50|C|phan|Ở đây Hồng Soái vẫn hoàn toàn có thể hòa. Lùi Xe về đối mặt, đổi Xe, rồi hai bên bắt tay.|bien=50:e6e4,d4e4,g3e4 cho=2.5
+50|K|phan|Danh thủ đánh biểu diễn với cậu bé mười bảy tuổi. Bạn nghĩ ông có muốn hòa không?|cho=2.5
+51|CK|cao|^Mã 3 tiến 5. Ông lấy Mã chặn hàng, giữ Xe lại.|vong=e4 cho=1.5
+52|CK|ke|^Pháo đen nhích lên, nấp sau Tốt ngắm Xe.|doa=h6-e6 cho=1.5
+53|CK|ke|^Xe đỏ lùi về, đứng trên đầu Mã.|cho=1.5
+54|CK|cao|^Và con Mã lộ 8 đời thứ hai nhảy lên. Nó đòi Mã, đòi luôn cả Tốt.|doa=f6-e4,f6-g4 cho=1.5
+55|CK|ke|^Xe đỏ bỏ Mã, sang đuổi Pháo.|doa=h5-h6 cho=1.5
+56|CK|ke|^Xe đen chém Mã.|cho=1.5
+57|CK|ke|^Xe đỏ chém Pháo.|cho=1.3
+58|CK|ke|^Xe đen chém thêm Tốt.|cho=1.3
+58|C|phan|Đổi xong, bàn cờ gọn lỏn. Mỗi bên một Xe một Mã. Đỏ ba Tốt, Đen cũng ba.|vong=g4,f6 cho=2.5
+58|C|phan|Sĩ Tượng hai nhà còn đủ cả. Chỉ khác là quân Đen, con nào cũng đang hướng xuống dưới.
+59|CK|ke|^Xe đỏ tiến lên, dòm Tốt hai bên.|doa=h7-a7,h7-i7 cho=1.3
+60|CK|cao|^Mã 6 tiến 4. Con Mã ấy nhảy vào đúng ô mà người anh của nó từng đứng.|vong=d5 ten=Giẫm_Lên_Dấu_Chân_Cũ cho=1.3
+61|CK|ke|^Tốt biên đỏ lên một bước.|cho=1.3
+62|CK|ke|^Xe đen sang chém Tốt biên.|cho=1.3
+62|C|phan|Cỗ Xe đen bây giờ ở ngoài cùng, trước mặt là cả một cột trống chạy thẳng xuống đáy nhà Soái. Còn hàng đáy ấy ai giữ? Không ai.|doa=i4-i1 vong=e1 cho=2.5
+63|CK|cao|^Xe đỏ sang bên kia, đòi Mã, đòi Tốt.|doa=d7-d5,d7-a7 cho=1.3
+63|C|phan|Đây là chỗ ván cờ rẽ. Lùi Xe về đứng ngang trước cửa thì nhà còn. Ông đem Xe đi đòi nợ, mà quên là nhà mình chưa khóa.|bien=62:h7h2 cho=2.5
+64|CK|ke|^Mã 4 tiến 6. Con Mã né, và cái né ấy là một bước vào sân.|cho=1.3
+65|CK|ke|^Sĩ đỏ nhảy lên chặn đầu Mã.|cho=1.3
+66|CK|cao|^Xe đen xuống tận đáy, chiếu!|doa=i1-e1 cho=1.3
+67|CK|cao|^Soái đỏ đứng dậy. Bước thứ nhất.|cho=1.3
+68|CK|ke|^Tốt đen qua sông. Cậu bé chưa chiếu tiếp, cậu gọi thêm người.|cho=1.3
+68|C|phan|Chiếu thêm một cái ở hàng hai thì gắt hơn, Soái phải quay về chỗ hẹp. Cho ông thở một nhịp là cậu còn non tay.|bien=67:i1i2,e2e1 cho=2.5
+69|CK|ke|^Mã đỏ nhảy lên. Hồng Soái cũng không lùi, ông phản công.|cho=1.3
+69|C|phan|Nhịp thở ấy dùng để dời Soái sang cột có Xe nhà thì còn giữ được lâu. Ông lại dùng để đánh.|bien=68:e2d2 cho=2.5
+70|CK|ke|^Tượng đen lùi về, tránh con Mã đang tới.|cho=1.3
+71|CK|cao|^Mã đỏ chui vào tận cung Đen!|vong=d9 cho=1.3
+71|C|phan|Con Mã này đứng cạnh Sĩ, cạnh Tướng. Đỏ mà có thêm một nhịp, một nhịp thôi, là nhà Đen cũng bốc khói.|vong=d9,e10 cho=2.5
+72|CK|ke|^Tốt đen lại tiến, đứng sát con Mã nhà.|cho=1.3
+73|CK|cao|^Xe đỏ quét sang, dọa Tượng, dọa Tốt.|doa=g7-g10,g7-g4 cho=1.3
+73|K|ke|Năm hiệp trước ông đem Xe đi đòi nợ. Lần này cũng vậy.|cho=1.3
+73|C|phan|Soái phải sang bên trước, dựa lưng vào Xe. Xe mà bỏ cột đi, hai cái cột hai bên Soái đều thành đất người khác.|bien=72:e2d2 cho=2.5
+73|K|phan|Cậu bé có Xe ở đáy, có Mã ở sân. Bạn chiếu bằng con nào trước?|cho=2.5
+74|CK|cao|^Xe trước! Chiếu!|doa=i2-e2 cho=1.3
+75|CK|ke|^Soái quay về ghế. Bước thứ hai.|cho=1.3
+76|CK|cao|^Giờ mới tới Mã. Chiếu!|doa=d3-e1 ten=Tay_Trái_Bảo_Tay_Phải cho=1.3
+77|CK|ke|^Soái nép sang bên. Bước thứ ba.|cho=1.3
+78|CK|cao|^Xe lại xuống đáy, chiếu!|doa=i1-f1 cho=1.3
+79|CK|ke|^Soái trèo lên. Bước thứ tư.|cho=1.3
+80|CK|ke|^Mã 4 thoái 5. Con Mã lùi lại một nhịp, không chiếu.|cho=1.3
+80|C|phan|Nó nhìn con Sĩ vừa bỏ nhà ra chặn đường. Nó cũng nhường chỗ cho Xe nhìn suốt hàng đáy, tới con Sĩ còn lại.|doa=e5-f3,i1-d1 cho=2.5
+81|CK|ke|^Soái về giữa. Bước thứ năm.|cho=1.3
+82|CK|cao|^Mã đen chém Sĩ!|cho=1.3
+83|CK|ke|^Soái lại phải dời. Bước thứ sáu.|cho=1.3
+84|CK|ke|^Mã đen lùi về chỗ cũ, ngồi giữa sân.|cho=1.3
+85|CK|ke|^Soái quay lại. Bước thứ bảy.|cho=1.3
+85|K|ke|Hai bước qua, hai bước lại. Nhà thì hẹp, mà khách thì không chịu về.|cho=2.5
+86|CK|ke|^Tốt 7 bình 6. Con Tốt cậu gọi từ nãy, giờ mới tới cổng.|vong=f4 cho=1.3
+87|CK|ke|^Xe đỏ về, mười hai hiệp muộn. Nó đứng đúng hàng mà lẽ ra phải đứng.|vong=g2 cho=1.3
+87|C|phan|Cũng hàng ấy, cũng cỗ Xe ấy. Về lúc trước là khóa cửa. Về lúc này là dọn nhà.|cho=2.5
+88|CK|cao|^Xe đen chém nốt Sĩ đỏ.|vong=d1 cho=1.3
+88|C|phan|Hai Sĩ đi cả hai. Soái đỏ giờ đứng giữa cung, trên người không còn áo.|vong=e2,e3 cho=2.5
+89|CK|ke|^Mã đỏ bỏ trận, chạy về cứu giá.|cho=1.3
+90|CK|ke|^Tốt đen bước vào cung.|vong=f3 cho=1.3
+91|CK|ke|^Xe đỏ lên đuổi Mã.|doa=g5-e5 cho=1.3
+92|CK|ke|^Mã đen né.|cho=1.3
+93|CK|ke|^Xe đỏ sang cột, hỏi Xe đen.|doa=d5-d1 cho=1.3
+94|CK|ke|^Xe đen tránh qua bên kia.|cho=1.3
+95|CK|ke|^Xe đỏ bám theo.|doa=f5-f3 cho=1.3
+96|CK|ke|^Mã đen nhảy về giữa sân, đỡ cho Tốt.|cho=1.3
+97|CK|ke|^Mã đỏ cũng vừa tới nơi.|cho=1.3
+97|K|ke|Đủ mặt rồi. Một Xe một Mã vây, một Xe một Mã đỡ. Khác nhau đúng một con Tốt đứng trong cửa.|vong=f3 cho=2.5
+98|CK|cao|^Xe đen chiếu!|doa=f2-e2 cho=1.3
+99|CK|ke|^Soái lùi. Bước thứ tám.|cho=1.3
+100|CK|cao|^Mã nhảy vào, chiếu!|doa=d3-e1 cho=1.3
+101|CK|ke|^Soái nép sang trái. Bước thứ chín.|cho=1.3
+102|CK|ke|^Xe đen vào chiếm giữa cung.|vong=e2 cho=1.3
+103|CK|ke|^Mã đỏ lùi, đòi Xe.|doa=c3-e2 cho=1.3
+104|CK|cao|^Xe xuống đáy, chiếu!|doa=e1-d1 cho=1.3
+105|CK|ke|^Soái trèo lên, chạm mặt Mã. Bước thứ mười.|doa=d2-d3 cho=1.3
+106|CK|cao|^Con Tốt nhỏ bước ngang, chém Tượng, đứng kề vai Mã.|ten=Đứa_Bé_Cầm_Đèn cho=1.3
+106|C|phan|Nó vừa ăn, vừa đỡ. Soái muốn bắt Mã thì Tốt bắt Soái. Một con Tốt đi từ hiệp thứ tư, sáu bước, tới được đây.|vong=e3,d3 cho=2.5
+107|CK|ke|^Tượng đỏ cuối cùng chạy ra biên.|cho=1.3
+108|CK|cao|^Xe đen lên một bậc, chiếu!|doa=e2-d2 cho=1.3
+109|CK|cao|^Soái lùi xuống góc. Bước thứ mười một.|cho=1.3
+110|CK|cao|^Xe đen trượt sang, đòi Mã, và khóa cửa.|doa=c2-c3 cho=1.5
+110|C|phan|Mã đi thì Tốt bước xuống, Xe chỉ việc ghé sang bên là hết. Xe đỏ về giữ cột thì Xe đen chém Mã, rồi Tốt vẫn bước xuống.|bien=110:f5d5,c2c3,d5d4,e3e2 cho=2.5
+110|C|phan|Kỳ phổ dừng ở hiệp 55. Lý Nghĩa Đình thắng. Con Tướng đỏ đứng nép dưới góc cung, quanh nó không còn Sĩ nào.|vong=d1 cho=2.5
+110|K|ke|Cậu bé không đánh nước nào như sấm sét. Có lúc cậu còn đi sai. Cậu chỉ không bao giờ để ông ngồi xuống.|cho=1.3
+110|K|ke|Còn họ Dương, hai năm sau ông thành nhà vô địch quốc gia đầu tiên của Trung Quốc. Người biết đau ở đâu thì biết vá ở đâu.|cho=1.3
+110|C|phan|Chỗ ông đau hôm ấy rất nhỏ. Một cỗ Xe, đáng lẽ về hàng hai, lại sang cột bên đòi một con Mã.|cho=2.5
+110|K|phan|Bạn thì sao? Đang bằng quân, đối thủ kém mình cả một thế hệ: bạn đổi Xe cầu hòa, hay giữ Xe đánh tiếp?|cho=2.5
